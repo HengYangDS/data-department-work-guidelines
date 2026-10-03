@@ -51,15 +51,22 @@ profile fields.
 
 ## Evidence and Revisit
 
-The
-[adoption repair](../../openspec/changes/archive/2026-07-18-adoption-lifecycle-repair/design.md)
+The adoption repair ([GitLab][adoption-gitlab] · [GitHub][adoption-github])
 records the separation of decision rationale, methods, and Change authority. The
-[English and release-truth correction](../../openspec/changes/archive/2026-09-25-ddwg-english-release-truth/design.md)
+English and release-truth correction
+([GitLab][english-gitlab] · [GitHub][english-github])
 reaffirms that boundary without claiming the original adoption followed a later
-lifecycle. These records explain the choice, not current product behavior or
+lifecycle. Both cited designs name Git commit
+`1a9d69448e9221f15a0dbe978cab2ed98dc95510` and their exact historical paths.
+These records explain the choice, not current product behavior or
 remote delivery. [Repository governance](../governance/ethos.md) and the
 [official OpenSpec workspace](../../openspec/README.md) own the current rules.
 
 Revisit the product and adopter boundary if the official mechanism cannot bind
 material changes or completion claims. A defect needs an explicit authorized
 repair, not a permanent private lifecycle.
+
+[adoption-gitlab]: http://4358705e2986f0965a8d07ee6cfb92c7.af4b8a395b3e1851cc5b82d01d654646.private-peer.invalid/-/blob/1a9d69448e9221f15a0dbe978cab2ed98dc95510/openspec/changes/archive/2026-07-18-adoption-lifecycle-repair/design.md
+[adoption-github]: https://github.com/HengYangDS/data-department-work-guidelines/blob/1a9d69448e9221f15a0dbe978cab2ed98dc95510/openspec/changes/archive/2026-07-18-adoption-lifecycle-repair/design.md
+[english-gitlab]: http://4358705e2986f0965a8d07ee6cfb92c7.af4b8a395b3e1851cc5b82d01d654646.private-peer.invalid/-/blob/1a9d69448e9221f15a0dbe978cab2ed98dc95510/openspec/changes/archive/2026-09-25-ddwg-english-release-truth/design.md
+[english-github]: https://github.com/HengYangDS/data-department-work-guidelines/blob/1a9d69448e9221f15a0dbe978cab2ed98dc95510/openspec/changes/archive/2026-09-25-ddwg-english-release-truth/design.md
