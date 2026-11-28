@@ -15,10 +15,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Changed
 
 - [Hiring](docs/grow.md#hiring) may also weigh qualities that growth in post cannot be counted on
-  to supply. They are declared before the interviews, read from evidence of how the candidate has
-  worked, and decide only whether to hire, setting neither the entry grade nor a tier.
-- After [confirming a tier](docs/grow.md#assess-fairly), the decision owner tells the member the
-  tier and its records in person and agrees with the member on the next step it points to.
+  to supply. They are declared in writing for the role before its interviews begin, read from
+  recorded evidence of how the candidate has worked, and bear only on whether to hire, beside the
+  grade's description; they set neither the entry grade nor a tier.
+- After [confirming a tier](docs/grow.md#assess-fairly), the decision owner tells the member in
+  person the tier and its records and goes through with the member the next step the tier points
+  to.
 
 ## [10.1.4] - 2026-11-28
 
