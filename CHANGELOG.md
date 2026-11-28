@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [10.2.0] - 2026-11-28
+
 ### Changed
 
 - [Hiring](docs/grow.md#hiring) may also weigh qualities that growth in post cannot be counted on
