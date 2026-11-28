@@ -237,8 +237,8 @@ chooses two assessors who know the work, neither of them the member.
    again once it is examined. They do not average or use half tiers.
 4. **Confirm, record, and tell.** The decision owner confirms the tier, which is
    recorded with its period, scope, and the records it rests on, then tells the
-   member the tier and those records in person and agrees with the member on the
-   next step the tier points to.
+   member in person the tier and those records and goes through with the member
+   the [next step](#the-next-step) the tier points to.
 5. **Review on request.** The member may ask for one review with new evidence;
    the result and its reasons are recorded.
 
@@ -290,7 +290,9 @@ promotion requires.
 A grade's description is the bar for hiring at that grade. Interview evidence
 sets the entry grade; you should read interview scores against the target grade,
 and they do not convert into a tier. Hiring may also weigh qualities, such as
-initiative, that growth in post cannot be counted on to supply. They are declared
-before the interviews and read from evidence of how the candidate has worked, and
-they decide only whether to hire: they set neither the entry grade nor a tier.
-The first tier comes from the first period in post.
+initiative, that growth in post cannot be counted on to supply. They are
+declared in writing for the role before its interviews begin and read from
+evidence of how the candidate has worked, and that evidence is recorded. They
+bear only on whether to hire, beside the grade's description and never in place
+of it, and set neither the entry grade nor a tier. The first tier comes from the
+first period in post.
