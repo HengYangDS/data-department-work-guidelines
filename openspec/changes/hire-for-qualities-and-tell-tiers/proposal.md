@@ -20,8 +20,9 @@ Change is that recommendation.
   do not convert into a tier.
 - Assessing fairly, step 4: the decision owner tells the member in person the confirmed tier and the
   records it rests on, and goes through with the member the next step the tier points to.
-- The work-practice requirements "Hiring reads the same grades" and "Tier assessment is evidenced
-  and fair" change to match, each with a new scenario.
+- In the work-practice specification, "Hiring reads the same grades" changes two phrases, and two
+  requirements are added, "Hiring may weigh declared qualities" and "A confirmed tier is told in
+  person", each with a scenario. "Tier assessment is evidenced and fair" stays as it is.
 - Record both under `Unreleased` in the Changelog.
 
 Nothing else changes: grades, tiers, evidence rules, the other assessment steps and promotion stay
@@ -36,8 +37,8 @@ None.
 
 ### Modified Capabilities
 
-- `work-practice`: the requirements "Hiring reads the same grades" and "Tier assessment is
-  evidenced and fair".
+- `work-practice`: "Hiring reads the same grades" is modified; "Hiring may weigh declared
+  qualities" and "A confirmed tier is told in person" are added.
 
 ## Impact
 
