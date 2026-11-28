@@ -41,6 +41,10 @@ below are that recommendation.
   with qualities it would also exclude the decision to hire. "Its hiring bar" becomes "the bar for
   hiring at that grade", so the sentence no longer reads as the whole bar. The rest of the
   sentence stays word for word.
+- **Two added requirements, not longer ones.** Each new rule is its own requirement, so the tier
+  requirement stays word for word and each requirement states one behavior; the official strict
+  validation also refuses a requirement text over 500 characters, which either rule would have made
+  the existing one exceed.
 - **Telling is part of step 4.** Confirming, recording and telling happen in one act, so the step
   grows rather than a sixth step being added. The decision owner goes through the next step with
   the member rather than agreeing it: after a C the department sets the goal and names the coach,
