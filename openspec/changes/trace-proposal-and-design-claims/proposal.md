@@ -20,8 +20,9 @@ artifact rules.
   contradicts or narrows, with its capability path; set `skip_specs` only when the search finds
   none, and then say what was searched.
 - Add to the shared context, which OpenSpec returns with every artifact's instructions: whenever an
-  artifact is written or revised, read each figure, count, quoted result and account of another
-  Change or run in it again from its source, and name that source.
+  artifact is written or revised, read each reported figure, count, quoted result and account of
+  another Change or run in it again from its source, and name that source. A value that a
+  requirement sets is a rule, not a report, and needs no source.
 - Record the change under `Unreleased`.
 
 ## Capabilities

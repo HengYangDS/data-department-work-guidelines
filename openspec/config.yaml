@@ -4,10 +4,11 @@ context: |
   design, specification deltas, and task progress. ETHOS owns material-path
   attribution, Work Lane admission, proof, acceptance, and publication.
   Source, tests, and current observations bound each completion claim.
-  Whenever an artifact is written or revised, read each figure, count, quoted
-  result and account of another Change or run in it again from its source, and
-  name that source: a tracked path, a commit, a CI run or the command that
-  produced it. Quote the result, not the log.
+  Whenever an artifact is written or revised, read each reported figure, count,
+  quoted result and account of another Change or run in it again from its
+  source, and name that source: a tracked path, a commit, a CI run or the
+  command that produced it. Quote the result, not the log. A value that a
+  requirement sets is a rule, not a report, and needs no source.
 rules:
   proposal:
     - Follow the official proposal template. State why the change is needed, what changes, the
