@@ -58,9 +58,11 @@ and single-peer execution SHALL remain independent of an unavailable peer.
 
 ### Requirement: Proof uses only installed shared checks
 
-The profile SHALL declare no proof gates. Installed ETHOS SHALL derive the applicable shared
-checks from the authored Markdown, configuration, and OpenSpec artifacts, and its full host
-graph SHALL be the one verification command, locally and on both Forges.
+The profile SHALL put no gate of its own in either proof set. Installed ETHOS SHALL derive the
+applicable shared checks from the authored Markdown, configuration, and OpenSpec artifacts, and
+its full host graph SHALL be the one verification command, locally and on both Forges. A
+repository gate registry MAY declare, outside both proof sets, a gate that runs an installed ETHOS
+provider for a duty that no shared check owns.
 
 #### Scenario: A contributor runs the full source check
 
@@ -74,6 +76,12 @@ graph SHALL be the one verification command, locally and on both Forges.
 - **THEN** review requires the duty it owns and refuses one that an installed
   check already owns
 - **AND** passing repository commands do not replace a shared check's result.
+
+#### Scenario: The release link check is declared
+
+- **WHEN** a release runs the `external-links` gate that the repository gate registry declares
+- **THEN** the gate runs installed ETHOS's provider and no repository command
+- **AND** the full host graph runs the same shared checks as it would without the registry.
 
 ### Requirement: Current commands and CI names remain executable
 
