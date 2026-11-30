@@ -4,9 +4,10 @@
 
 Source link checks SHALL remain offline. Release qualification SHALL run the declared
 `external-links` gate, with installed ETHOS's Lychee and shipped policy, on current authored
-Markdown after the selected peer's targets exist. Broken in-scope links, including comparison
-404s, SHALL fail. Failures on the unselected peer's repository URL SHALL be listed as pending in
-the existing Change, not block the selected release or be reported as passed.
+Markdown for non-peer external links and the selected peer, once its targets exist. Broken
+in-scope links, including comparison 404s, SHALL fail. Failures on the unselected peer's
+repository URL SHALL be listed as pending in the existing Change, not block the selected release
+or be reported as passed.
 
 #### Scenario: A version is prepared but not tagged
 
