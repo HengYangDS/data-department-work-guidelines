@@ -3,11 +3,11 @@
 See proposal.md. ETHOS commit `258d183e2` (2026-10-28) left in the packaged `system/gates.toml`
 only the obligations ETHOS owns for every repository, and declared its own gates, `external-links`
 among them, in `system/repository-gates.toml`. A repository adds gates through a registry that
-its profile names under `[proof] gate_registry`; filmkit and ethos-film do so. Installed ETHOS
+its profile names under `[proof] gate_registry`; the film repositories do so. Installed ETHOS
 still ships the provider `provider.external-links`, its Lychee and its Lychee policy.
 
 The provider runs Lychee once per configuration: the shipped policy, then the repository's
-`.config/checks/lychee/lychee.toml` when it exists. DDWG's file sets `offline = true`,
+`.config/checks/lychee/lychee.toml` when it exists. The file in this repository sets `offline = true`,
 `include_fragments = "anchor-only"`, `no_progress = true` and `max_retries = 0`. Offline, ETHOS
 passes `--offline`, `--include-fragments=anchor-only` and `--no-progress` itself, so the file
 adds nothing. Online, it re-checks every external link without the shipped policy's `github.com`
