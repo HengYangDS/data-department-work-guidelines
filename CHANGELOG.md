@@ -12,6 +12,30 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Added
+
+- A responsibility that the [next grade](docs/grow.md#the-next-step) adds (for a chief member, one
+  beyond the chief row) is delegated only to a member who has shown both willingness and ability
+  to carry it. Willingness is the member's agreement and, of their own accord, a request or work of
+  that kind; ability is the capability shown in the records of the member's own work, as the
+  authorized owner judges, without A's evidence rules. The delegation record names the member's
+  agreement and the records each judgment rests on, citing no tier. No one reading S or a promotion
+  re-judges the member's willingness or ability; a record that lacks these items is the authorized
+  owner's lapse and does not change how S or a promotion is read. An attempt in L0 work, within the
+  limits of the member's own grade, may come first; the authorized owner records it, and it can
+  show willingness or ability, but it is not a delegation, gives no S, and does not count as a
+  responsibility carried for promotion. The rule applies to delegations made from the first period declared after the
+  edition that publishes it.
+
+### Changed
+
+- [Grades, tiers, and growth](docs/grow.md) says how a member grows: by widening how far others can
+  rely on their work, through delivery, building methods and mechanisms, and developing others. A
+  grade marks the reach of the responsibility a member has shown they can reliably carry, not the
+  number of people they lead, and because entering senior or expert asks for work that holds in
+  others' hands, assessment does not prize being irreplaceable. These sentences change no grade,
+  tier, evidence rule, assessment step, or promotion or hiring rule.
+
 ## [10.2.0] - 2026-11-28
 
 ### Changed

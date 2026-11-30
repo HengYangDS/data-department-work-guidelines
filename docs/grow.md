@@ -17,6 +17,15 @@ before each period starts. You should use a tier to show each member where they
 stand at their grade and where to go next, to recognize and reward good work, to
 plan development, as evidence for promotion, and in selection.
 
+A member grows by widening how far others can rely on their work. Delivery gives
+others a result they can rely on. Building methods and mechanisms leaves methods,
+checks, and standards that others can rely on without the member. Developing
+others lets more people produce results that others can rely on. One question
+ties the three together: who can now rely on what the member did. The same
+question shows how far each reaches alone: methods or coaching that no one takes
+into their own work reach no one, and delivery that leaves no method or skill
+behind reaches only as far as the member's own work.
+
 The department judges one piece of work, and a member's professional competence
 and work performance over a period, separately, each by its own standard. A
 [work score](evolve.md#use-scores-with-care), where scoring is used, judges the
@@ -45,11 +54,14 @@ not change a tier.
 ## The Professional Sequence
 
 Every member is on one professional sequence. A grade is not a management
-level: a team lead is a member of the sequence who also leads a team. Each band
-changes the kind of responsibility: the tools band uses tools and norms
-correctly, the craft band gets work done with a method, the method band owns
-problems and builds methods, and the direction band defines direction and the
-standards of judgment. At every grade a member grows along the [capability
+level: a team lead is a member of the sequence who also leads a team. A grade
+marks the reach of the responsibility a member has shown they can reliably
+carry, not the number of people they lead: a chief leads no team, yet the
+responsibility a chief can carry reaches the whole department. Each band changes
+the kind of responsibility: the tools band uses tools and norms correctly, the
+craft band gets work done with a method, the method band owns problems and
+builds methods, and the direction band defines direction and the standards of
+judgment. At every grade a member grows along the [capability
 path](evolve.md#grow-capability-through-real-work).
 
 | Band         | Grade             | What the grade shows                                                                                                                           | Responsibility it can carry                                                                                  |
@@ -113,6 +125,33 @@ asks, and the responsibility it adds, delegated to the member and carried for a
 full cycle, as S asks; for the chief grade, it is what the decision owner states
 before the period. From C or D, it is the goal, coaching, and improvement period
 set out below.
+
+A responsibility given to a member who cannot carry it hangs in the air, and
+those who rely on it have nothing to rely on; one pressed on a member who does
+not want it puts pressure in place of coaching. You must therefore delegate a
+responsibility that the next grade's "Responsibility it can carry" adds (for a
+chief member, one beyond the chief row) only to a member who has shown both
+willingness and ability to carry it. Willingness means the member agrees to take
+it and, of their own accord, has asked for it or taken up work of that kind,
+within their own assignments or in an attempt described below. Ability means the
+records of the member's own work show the capability the responsibility needs;
+it need not meet A's evidence rules or follow a period read A. The authorized
+owner judges both from the records and must name in the delegation record the
+member's agreement and the records each judgment rests on, citing no tier. No
+one reading S or a promotion re-judges the member's willingness or ability; a
+delegation record that lacks these items is the authorized owner's lapse and
+does not change how S or a promotion is read. This rule applies to delegations
+made from the first period declared after the edition that publishes it; an
+earlier delegation stands as recorded.
+
+Willingness and ability can show before any delegation: building methods and
+developing others can begin at any grade. Before delegating, the authorized
+owner may let the member attempt the responsibility in [L0
+work](charter.md#form-follows-risk), within the limits that hold at the member's
+own grade, such as not leading a team below senior. The authorized owner records
+the attempt; its records can show willingness or ability, but it is not a
+delegation, gives no S, and does not count as a responsibility carried for
+promotion; otherwise it is read like any other work of the period.
 
 After a C, the member keeps the grade, and for the next period the department
 sets the member a goal and names a coach for each requirement that had no result
@@ -278,6 +317,12 @@ change.
   the member is not there, has been adopted for a full cycle by people outside
   the member's own work, and has been found fit to use by a cross-domain review
   that stated when it stops applying.
+
+Both entries ask for work that holds in others' hands: a method another person
+adopted, and a standard that holds when the member is not there. Assessment
+therefore does not prize being irreplaceable: a member who keeps what they know
+to themselves gives others nothing they can rely on without the member, and
+cannot show this evidence.
 
 Years, calendar time, and a single high score do not replace any of this
 evidence.
