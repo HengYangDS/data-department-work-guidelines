@@ -9,9 +9,10 @@ rules:
     - Follow the official proposal template. State why the change is needed, what changes, the
       affected capabilities and the impact; mark breaking changes and name the out-of-scope boundary
       without copying implementation or execution history.
-    - Search the specifications for every behavior the change touches, and name under Modified
-      Capabilities each current requirement that the change contradicts or narrows; use the no-spec
-      marker only when that search finds none.
+    - Search `openspec/specs` for every behavior the change touches. Under Modified Capabilities,
+      name each current requirement that the change contradicts or narrows, with its capability
+      path. Set `skip_specs` in `.openspec.yaml` only when the search finds none, and then say what
+      was searched.
   specs:
     - Use the native delta operations ADDED, MODIFIED, REMOVED and RENAMED at exact capability
       paths. A MODIFIED requirement restates its complete block with every retained scenario; main
@@ -34,5 +35,6 @@ rules:
       semantic owner, and reference the proposal and specs instead of restating them.
     - Keep execution history, logs and acceptance reports with their Git, CI and native evidence
       owners, not in design prose.
-    - Read each figure, count and quoted result again from its source when writing the design, and
-      name that source, such as a tracked file, a commit, a CI run or the command that produced it.
+    - Whenever the design is written or revised, read each figure, count and quoted result again
+      from its source and name that source, such as a tracked file, a commit, a CI run or the
+      command that produced it; quote the result, not the log.
