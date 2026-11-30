@@ -9,17 +9,22 @@ default = []
 full = []
 
 # Declared as installed ETHOS declares its shipped `markdown-links` gate, so that the provider
-# binds to the installed product, with the network required instead of refused.
+# binds to the installed product (profile `repository`, adapter `ethos`), with the network
+# required instead of refused.
 [[gates]]
 id = "external-links"
 kind = "docs"
 providers = ["provider.external-links"]
 tools = ["lychee"]
+policy = "required"
 profile = "repository"
+toolchain = "quality-adapter"
 asset_classes = ["markdown-docs"]
 dimensions = ["external-reachability"]
 execution_mode = "provider"
 evidence_class = "diagnostic"
 trust_bearing = true
+tool_adapter = "ethos"
+writes_files = false
 network_policy = "required"
 version_source = "adopter-toolchain"

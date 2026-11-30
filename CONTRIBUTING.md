@@ -46,8 +46,9 @@ ethos prove --host --execute --full --json
 The command executes the installed ETHOS full host graph. ETHOS selects the
 shared checks that apply to the authored Markdown, configuration, and OpenSpec
 artifacts, including official OpenSpec validation, formatting, Markdown lint,
-prose, local links, and the document registry. The profile declares no gate of
-its own. Host verification needs a coherent committed source and does not mint
+prose, local links, and the document registry. The profile puts no gate of its
+own in either proof set; its [gate registry](system/gates.toml) declares only
+the release's live link check. Host verification needs a coherent committed source and does not mint
 repository proof or source acceptance.
 
 `ethos status --json` reports the repository paradigm, including Changelog
@@ -164,6 +165,11 @@ formatters, and prose and link tools. Run this guide's commands through
 `mise exec --locked --` or with Mise activated in your shell. The repository's
 hooks and Git-common runtime do not install a shell command, and an existing host
 installation does not prove the clean route that CI uses.
+
+When a Change moves the locked ETHOS release, run
+`ethos prove --host --execute --gate external-links --json` once on its lane
+head. ETHOS checks that gate's provider only when the gate is selected, and no
+proof set selects it.
 
 Use Mise 2026.10.14 or later, as the project configuration requires. Upgrade
 through the destination's existing installation owner; the version floor rejects
@@ -309,15 +315,16 @@ ethos prove --host --execute --gate external-links --expect-head OID --json
 ```
 
 The [repository gate registry](system/gates.toml) declares this gate outside
-both proof sets. It runs the Lychee and the Lychee policy that installed ETHOS
-ships, online, on the Markdown that installed ETHOS treats as authored, which
-leaves out archived Changes. Retain its complete report. A broken link to the
-selected peer or to any other site fails that peer's release check; do not
-waive it. When the unselected peer is unavailable, list each failure on its
-repository URL as pending, never as passed; it does not block this release. Do
-not count a pre-tag check as release acceptance. The local `markdown-links`
-gate remains offline and guards committed source membership and confinement.
-Neither check issues repository proof.
+both proof sets. It runs installed ETHOS's Lychee with only its shipped policy,
+online, on the Markdown that installed ETHOS treats as authored, which leaves
+out archived Changes. The shipped policy accepts a `503` answer as temporary
+unavailability, not a broken link. Retain the complete report. A broken link to
+the selected peer or to any non-peer site fails that peer's release check; do
+not waive it. Treat every failure on the unselected peer's repository URL as out
+of scope: list it as pending in the existing Change, never as passed; it does
+not block this release. Do not count a pre-tag check as release acceptance. The
+local `markdown-links` gate remains offline and guards committed source
+membership and confinement. This host run issues no repository proof.
 
 Check the selected Forge's exact refs, Release object, and source CI at the
 selected tag. One successful host or peer proves nothing about another. Keep

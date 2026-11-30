@@ -29,7 +29,9 @@ host-local observations belong in evidence, never portable configuration.
 
 ### Proof and Configuration
 
-The [profile](../../.ethos/profile.toml) declares no gates. Installed ETHOS selects the applicable
+The [profile](../../.ethos/profile.toml) puts no gate in either proof set; the
+[repository gate registry](../../system/gates.toml) declares only the release's live link check.
+Installed ETHOS selects the applicable
 shared checks from the authored Markdown, configuration, and OpenSpec artifacts; `source-format`
 checks selected source once, for byte integrity before native layout, and `config-quality` owns
 configuration syntax. These checks do not establish English prose quality or impose a second raw
@@ -72,8 +74,8 @@ not establish committed-link acceptance. The
 also covers tracked working edits and non-ignored candidate links. Shared qualification of those
 inputs remains pending; do not infer it from committed checks or remove the requirement. External
 reachability uses the `external-links` gate, which the
-[repository gate registry](../../system/gates.toml) declares on installed ETHOS's provider, and the
-selected peer's actual endpoints. A successful local check cannot establish remote availability or
+[repository gate registry](../../system/gates.toml) declares with installed ETHOS's
+`provider.external-links`, and the selected peer's actual endpoints. A successful local check cannot establish remote availability or
 publication.
 
 The [decision register](../decisions/README.md#add-only-a-decision-worth-keeping) helps reviewers
