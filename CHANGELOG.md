@@ -25,8 +25,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 - The [OpenSpec artifact rules](openspec/config.yaml) ask a proposal to search the specifications
   for every behavior it touches, name each current requirement it contradicts or narrows, and say
-  what it searched when it finds none; and ask a design to read each figure again from its source
-  whenever the design is written or revised, and name that source.
+  what it searched when it finds none; and ask every artifact to read each figure and each account
+  of another Change or run again from its source whenever it is written or revised, and name that
+  source.
 - The release's external link check reads the Markdown that installed ETHOS treats as authored,
   which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
   answer as temporary unavailability and does not check fragments on remote pages.
