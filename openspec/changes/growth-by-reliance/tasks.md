@@ -11,7 +11,7 @@
 
 - [x] 2.1 Have a reviewer who did not write the change read the whole diff, and settle each point in
       the page or in this Change; done when the review and its answers are in the lane's evidence.
-- [ ] 2.2 Run the format, Markdown lint, prose, OpenSpec, link and registry checks on the committed
+- [x] 2.2 Run the format, Markdown lint, prose, OpenSpec, link and registry checks on the committed
       source; done when each passes.
 
 ## Workflow follow-up
