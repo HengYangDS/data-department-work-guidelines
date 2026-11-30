@@ -1,9 +1,10 @@
 ## Context
 
-See proposal.md. `openspec/config.yaml` already holds the repository's rules for each artifact, and
-`openspec instructions proposal|design --change <id> --json` returns them under `rules` to whoever
-writes the artifact (run on this Change). A rule placed there therefore reaches every writer,
-person or Agent, at the moment of writing, without a second document.
+See proposal.md. `openspec/config.yaml` holds a shared `context` and the repository's rules for
+each artifact. `openspec instructions <artifact> --change <id> --json` returns the context with
+every artifact and each artifact's own rules under `rules` (run on this Change for all four
+artifacts). A statement placed there therefore reaches every writer, person or Agent, at the moment
+of writing, without a second document.
 
 ## Goals / Non-Goals
 
@@ -11,7 +12,8 @@ person or Agent, at the moment of writing, without a second document.
 
 - A proposal says which current requirements it contradicts or narrows, and what it searched,
   before review rather than after.
-- A design's figures come from their sources, named, in every revision.
+- Every artifact's figures and accounts of other Changes or runs come from their sources, named, in
+  every revision.
 
 **Non-Goals:**
 
@@ -30,15 +32,16 @@ person or Agent, at the moment of writing, without a second document.
   the rule asks for a search of `openspec/specs` for every behavior the change touches. When it
   finds none, the proposal says what was searched, so a reviewer can see a search that stopped
   early, as the one behind `2a60dcd7` did. `skip_specs` stays available for that case, as here.
-- **Name a source a reader can open, in every revision.** A design names a tracked file, a commit, a
-  CI run or the command that produced the figure, and quotes the result, not the log; execution
-  logs stay with their owners, as the existing design rule requires. The rule covers revisions
-  because the defect in `814743d5` was written in one.
+- **State the re-read once, for every artifact.** The second defect sat in a design and its repeat
+  in a proposal, so the statement goes in the shared context rather than in one artifact's rules,
+  where it would have to be copied. It names a source a reader can open (a tracked path, a commit,
+  a CI run or a command), and quotes the result, not the log; execution logs stay with their owners,
+  as the existing design rule requires. It covers revisions because the defect corrected in
+  `814743d5` was written in `42a49c96`, a revision.
 
 ## Risks / Trade-offs
 
 - [A writer names a search without doing it] → Review still reads the specifications; the rule
   makes a search's scope visible rather than proving it complete.
-- [Writing a proposal or design takes one more step] → The case in the proposal cost a review round
-  and two corrections (`build/evidence/declare-the-external-links-gate/review-answers.md` in the
-  main checkout); the added step is a search and a re-read.
+- [Writing an artifact takes one more step] → The case in the proposal cost a review round and two
+  corrections (`42a49c96`, `814743d5`); the added step is a search and a re-read.

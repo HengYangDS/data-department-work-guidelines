@@ -4,6 +4,10 @@ context: |
   design, specification deltas, and task progress. ETHOS owns material-path
   attribution, Work Lane admission, proof, acceptance, and publication.
   Source, tests, and current observations bound each completion claim.
+  Whenever an artifact is written or revised, read each figure, count, quoted
+  result and account of another Change or run in it again from its source, and
+  name that source: a tracked path, a commit, a CI run or the command that
+  produced it. Quote the result, not the log.
 rules:
   proposal:
     - Follow the official proposal template. State why the change is needed, what changes, the
@@ -35,6 +39,3 @@ rules:
       semantic owner, and reference the proposal and specs instead of restating them.
     - Keep execution history, logs and acceptance reports with their Git, CI and native evidence
       owners, not in design prose.
-    - Whenever the design is written or revised, read each figure, count and quoted result again
-      from its source and name that source, such as a tracked file, a commit, a CI run or the
-      command that produced it; quote the result, not the log.
