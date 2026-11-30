@@ -32,9 +32,15 @@ GitHub blob pages, a different four each time; each page answered 200 alone.
 
 - **Declare the gate in DDWG.** A repository registry is ETHOS's documented extension point, and
   a live link check is not an obligation of every repository, so this is not an ETHOS defect to
-  report. The declaration copies the fields of ETHOS's own `external-links` gate that differ from
-  the defaults, so the gate runs as it does there. Rejected: keep the direct Lychee commands, which
-  every release must resolve by hand, beside a second mechanism.
+  report. The declaration follows installed ETHOS's shipped `markdown-links` gate (profile
+  `repository`, the default `ethos` adapter), which binds the provider's source to the installed
+  product, with the network required instead of refused. ETHOS's own declaration (profile
+  `hosted`, the `lychee` adapter) binds it to `src/ethos/` in ETHOS's tree and is refused here as a
+  missing gate source. Rejected: keep the direct Lychee commands, which every release must resolve
+  by hand, beside a second mechanism.
+- **Check the Markdown ETHOS treats as authored.** The gate reads the 32 files that
+  `markdown-links` reads; the direct commands also read the 274 files of archived Changes, which
+  are frozen records. Step 5 says so.
 - **Remove the repository Lychee file rather than repair it.** Repairing it would copy the shipped
   policy's GitHub settings into a second place. Without it, `markdown-links` and `external-links`
   each run the shipped policy only. The online run no longer checks fragments of remote pages,
