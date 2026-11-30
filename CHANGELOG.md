@@ -15,10 +15,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Fixed
 
 - The release's external link check runs again. Installed ETHOS no longer ships the
-  `external-links` gate to every repository, so `system/gates.toml` declares it, outside both
-  proof sets, and step 5 of [publishing a release](CONTRIBUTING.md#5-verify-the-published-edition)
-  runs it alone in place of two direct Lychee commands. The repository's Lychee increment, which
-  repeated options that ETHOS passes and failed online on GitHub's `503` answers, is removed.
+  `external-links` gate to every repository, so `system/gates.toml` declares it with installed
+  ETHOS's provider, outside both proof sets, and step 5 of
+  [publishing a release](CONTRIBUTING.md#5-verify-the-published-edition) runs it in place of two
+  direct Lychee commands. The repository's Lychee file, which rejected GitHub's `503` answers
+  online, is removed.
+
+### Changed
+
+- The release's external link check reads the Markdown that installed ETHOS treats as authored,
+  which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
+  answer as temporary unavailability and does not check fragments on remote pages.
 
 ## [10.3.0] - 2026-11-30
 
