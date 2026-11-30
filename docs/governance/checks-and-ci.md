@@ -71,8 +71,10 @@ not establish committed-link acceptance. The
 [existing quality requirement](../../openspec/specs/quality/spec.md#requirement-local-references-resolve-to-delivered-source)
 also covers tracked working edits and non-ignored candidate links. Shared qualification of those
 inputs remains pending; do not infer it from committed checks or remove the requirement. External
-reachability uses the installed `external-links` gate and the selected peer's actual endpoints. A
-successful local check cannot establish remote availability or publication.
+reachability uses the `external-links` gate, which the
+[repository gate registry](../../system/gates.toml) declares on installed ETHOS's provider, and the
+selected peer's actual endpoints. A successful local check cannot establish remote availability or
+publication.
 
 The [decision register](../decisions/README.md#add-only-a-decision-worth-keeping) helps reviewers
 decide whether a lasting choice needs a record. Installed `docs-registry` owns its identity,

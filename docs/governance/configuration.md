@@ -19,7 +19,8 @@ boundaries. Common rules come from the installed ETHOS product, not this map.
 | TOML formatting                           | [Installed ETHOS](checks-and-ci.md#proof-and-configuration), using its shipped Taplo policy                 |
 | Non-spacing Markdown checks               | [Installed ETHOS](checks-and-ci.md#proof-and-configuration), using shared native policy                     |
 | English prose and department terms        | Installed `prose`, with a temporary [spelling increment](../../.config/checks/vale/vale.ini) and vocabulary |
-| Committed local links and fragments       | Installed `markdown-links`, with [Lychee parameters](../../.config/checks/lychee/lychee.toml)               |
+| Committed local links and fragments       | Installed `markdown-links`, using its shipped Lychee policy                                                 |
+| External links at release                 | `external-links` in the [repository gate registry](../../system/gates.toml), with the shipped policy        |
 | ETHOS installation                        | [Mise configuration](../../.config/mise/config.toml) and [lock](../../.config/mise/mise.lock)               |
 | Generated CI parameters                   | [Verification parameters](../../.config/ci/verification.toml)                                               |
 | CI runner command prerequisites           | [Runner declarations](../../.config/ci/runners.toml)                                                        |

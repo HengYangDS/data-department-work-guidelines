@@ -12,6 +12,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Fixed
+
+- The release's external link check runs again. Installed ETHOS no longer ships the
+  `external-links` gate to every repository, so `system/gates.toml` declares it, outside both
+  proof sets, and step 5 of [publishing a release](CONTRIBUTING.md#5-verify-the-published-edition)
+  runs it alone in place of two direct Lychee commands. The repository's Lychee increment, which
+  repeated options that ETHOS passes and failed online on GitHub's `503` answers, is removed.
+
 ## [10.3.0] - 2026-11-30
 
 ### Added
