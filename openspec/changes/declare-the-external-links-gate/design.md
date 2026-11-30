@@ -47,8 +47,9 @@ Each page answered 200 when fetched alone, and a run one request at a time passe
 - **Check the Markdown that ETHOS treats as authored.** The gate reads the files that
   `markdown-links` reads, 29 at `019e53b9`; the direct commands also read the 274 files of
   archived Changes. Archived Changes are frozen records: a broken link in one cannot be repaired
-  without rewriting the record, and their historical GitHub links were the only failures in
-  10.3.0. Trade-off: a link that rots in an archived Change is no longer reported.
+  without rewriting the record. Two of the five distinct URLs that failed with `503` in 10.3.0 were
+  in an archived Change; the other three are in decision records, which the gate still reads.
+  Trade-off: a link that rots in an archived Change is no longer reported.
 - **Accept a `503` answer.** The shipped policy accepts it for every site as temporary
   unavailability, not a broken link; a `404` or another rejected status still fails. Trade-off: a
   peer that answers `503` during the check passes it; step 5's checks of the peer's refs, Release

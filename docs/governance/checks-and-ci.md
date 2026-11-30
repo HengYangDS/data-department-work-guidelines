@@ -31,12 +31,11 @@ host-local observations belong in evidence, never portable configuration.
 
 The [profile](../../.ethos/profile.toml) puts no gate in either proof set; the
 [repository gate registry](../../system/gates.toml) declares only the release's live link check.
-Installed ETHOS selects the applicable
-shared checks from the authored Markdown, configuration, and OpenSpec artifacts; `source-format`
-checks selected source once, for byte integrity before native layout, and `config-quality` owns
-configuration syntax. These checks do not establish English prose quality or impose a second raw
-blank-line rule. Review new authored text for English and department terminology without rewriting
-quoted originals, historical text, or meaningful literals.
+Installed ETHOS selects the applicable shared checks from the authored Markdown, configuration, and
+OpenSpec artifacts; `source-format` checks selected source once, for byte integrity before native
+layout, and `config-quality` owns configuration syntax. These checks do not establish English prose
+quality or impose a second raw blank-line rule. Review new authored text for English and department
+terminology without rewriting quoted originals, historical text, or meaningful literals.
 
 | Concern                              | Current consumer                                                    | Ownership boundary                                                              |
 | ------------------------------------ | ------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
@@ -75,8 +74,8 @@ also covers tracked working edits and non-ignored candidate links. Shared qualif
 inputs remains pending; do not infer it from committed checks or remove the requirement. External
 reachability uses the `external-links` gate, which the
 [repository gate registry](../../system/gates.toml) declares with installed ETHOS's
-`provider.external-links`, and the selected peer's actual endpoints. A successful local check cannot establish remote availability or
-publication.
+`provider.external-links`, and the selected peer's actual endpoints. A successful local check
+cannot establish remote availability or publication.
 
 The [decision register](../decisions/README.md#add-only-a-decision-worth-keeping) helps reviewers
 decide whether a lasting choice needs a record. Installed `docs-registry` owns its identity,

@@ -48,8 +48,8 @@ shared checks that apply to the authored Markdown, configuration, and OpenSpec
 artifacts, including official OpenSpec validation, formatting, Markdown lint,
 prose, local links, and the document registry. The profile puts no gate of its
 own in either proof set; its [gate registry](system/gates.toml) declares only
-the release's live link check. Host verification needs a coherent committed source and does not mint
-repository proof or source acceptance.
+the release's live link check. Host verification needs a coherent committed
+source and does not mint repository proof or source acceptance.
 
 `ethos status --json` reports the repository paradigm, including Changelog
 structure: `Unreleased` first, standard categories, strict SemVer headings, real
@@ -169,7 +169,8 @@ installation does not prove the clean route that CI uses.
 When a Change moves the locked ETHOS release, run
 `ethos prove --host --execute --gate external-links --json` once on its lane
 head. ETHOS checks that gate's provider only when the gate is selected, and no
-proof set selects it.
+proof set selects it. The run confirms that installed ETHOS still runs the gate;
+its link results are not release acceptance.
 
 Use Mise 2026.10.14 or later, as the project configuration requires. Upgrade
 through the destination's existing installation owner; the version floor rejects
