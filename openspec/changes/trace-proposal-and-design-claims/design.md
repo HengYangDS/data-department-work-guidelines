@@ -37,7 +37,9 @@ of writing, without a second document.
   where it would have to be copied. It names a source a reader can open (a tracked path, a commit,
   a CI run or a command), and quotes the result, not the log; execution logs stay with their owners,
   as the existing design rule requires. It covers revisions because the defect corrected in
-  `814743d5` was written in `42a49c96`, a revision.
+  `814743d5` was written in `42a49c96`, a revision. It applies to reported facts only: a count that
+  a requirement sets, such as a number of pieces of evidence, is a rule with no source to read, and
+  the specs rule keeps implementation names out of requirements.
 
 ## Risks / Trade-offs
 
