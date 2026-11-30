@@ -11,11 +11,12 @@ adoption; human review assesses meaning and reading quality.
 
 ### Requirement: Live links qualify the published edition
 
-Source link checks SHALL remain offline. Release qualification SHALL use pinned
-Lychee on current Markdown to check non-peer external links and the selected
-peer after its targets exist. Broken in-scope links, including comparison
-404s, SHALL fail. Unavailable unselected-peer links SHALL remain explicitly
-scoped and pending, not block the selected release or be reported as passed.
+Source link checks SHALL remain offline. Release qualification SHALL run the declared
+`external-links` gate, with installed ETHOS's Lychee and shipped policy, on current authored
+Markdown for non-peer external links and the selected peer, once its targets exist. Broken
+in-scope links, including comparison 404s, SHALL fail. Failures on the unselected peer's
+repository URL SHALL be listed as pending in the existing Change, not block the selected release
+or be reported as passed.
 
 #### Scenario: A version is prepared but not tagged
 
@@ -27,10 +28,16 @@ scoped and pending, not block the selected release or be reported as passed.
 #### Scenario: The version tag is published
 
 - **WHEN** the selected peer's tag exists and release qualification runs
-- **THEN** the explicit live link check uses the pinned lychee and current
-  Markdown inventory for non-peer external links and the selected peer
+- **THEN** the declared `external-links` gate checks, online, the Markdown that installed ETHOS
+  treats as authored, which leaves out archived Changes
 - **AND THEN** any broken in-scope link prevents that peer's complete release claim
-- **AND THEN** unavailable unselected-peer links remain pending, not passed.
+- **AND THEN** failures on the unselected peer's repository URL remain pending, not passed.
+
+#### Scenario: A linked site is temporarily unavailable
+
+- **WHEN** a linked site answers `503` during the release check
+- **THEN** the shipped policy accepts it as temporary unavailability, not a broken link
+- **AND** a `404` or another status the policy rejects still fails.
 
 ### Requirement: Local references resolve to delivered source
 
