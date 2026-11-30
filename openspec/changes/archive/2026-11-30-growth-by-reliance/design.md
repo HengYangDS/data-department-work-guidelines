@@ -49,7 +49,7 @@ findings shaped the decisions below.
   pressure; a request, or work of that kind taken up of the member's own accord, shows the
   willingness was theirs. An offer the member merely accepts is agreement, not that sign.
 - **The record is the authorized owner's duty; S is read as before.** Delegation is the authorized owner's
-  act under [two kinds of authority](../../../docs/charter.md#two-kinds-of-authority). Making a
+  act under [two kinds of authority](../../../../docs/charter.md#two-kinds-of-authority). Making a
   complete record a condition of S would change S's evidence rule, which the department head kept
   unchanged, and would make the member pay for the owner's omission. A record that lacks the
   agreement or the records is therefore the authorized owner's lapse, and no one reading S or a
