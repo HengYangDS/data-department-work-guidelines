@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [10.3.0] - 2026-11-30
+
 ### Added
 
 - A responsibility that the [next grade](docs/grow.md#the-next-step) adds (for a chief member, one
