@@ -21,5 +21,8 @@ record_roots = [
 # these patterns must be attributed to one selected active official Change.
 material_paths = ["**"]
 
-# No proof gates: installed ETHOS derives the applicable shared checks from the
-# authored Markdown, configuration and OpenSpec artifacts.
+# Installed ETHOS derives the applicable shared checks from the authored
+# Markdown, configuration and OpenSpec artifacts. The repository registry adds
+# only the live link check, outside both proof sets.
+[proof]
+gate_registry = "system/gates.toml"

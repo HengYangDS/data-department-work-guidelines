@@ -1,0 +1,24 @@
+schema_version = 1
+id = "data-department-work-guidelines-gate-registry"
+source_refs = ["system/gates.toml"]
+
+# The live link check needs the network, so it stays out of both proof sets. A release runs it
+# by name after the selected peer's tag exists; the contributor procedure owns that step.
+[proof_sets]
+default = []
+full = []
+
+[[gates]]
+id = "external-links"
+kind = "docs"
+providers = ["provider.external-links"]
+tools = ["lychee"]
+profile = "hosted"
+asset_classes = ["markdown-docs"]
+dimensions = ["external-reachability"]
+execution_mode = "provider"
+evidence_class = "diagnostic"
+trust_bearing = true
+tool_adapter = "lychee"
+network_policy = "required"
+version_source = "adopter-toolchain"
