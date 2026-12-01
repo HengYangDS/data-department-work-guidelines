@@ -104,7 +104,8 @@ either is missing; expertise does not itself grant authority to decide or act.
 The same rule words bind members and their Agents unless a rule names a narrower
 subject. **Must** and **must not** allow no departure; **should** and **should
 not** set the default, from which a stated reason allows departure; **may**
-leaves a choice to the responsible person. Risk determines the form, not whether
+leaves a choice to the responsible person. A rule stated as fact, such as "a
+tier is never published", binds like must. Risk determines the form, not whether
 the underlying duty exists.
 
 | Level         | When it applies                                                                                                               | Minimum response                                                                                                                         |
