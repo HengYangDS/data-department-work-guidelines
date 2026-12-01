@@ -34,8 +34,9 @@ character blacklist cannot establish language or translation quality.
 
 The [department work Skill](.agents/skills/README.md) routes Agents in other
 projects to the task map and states no rule. After editing its `SKILL.md`, run
-`ethos prove --host --execute --gate skills --json` on the committed edit and copy
-the package digest it reports into `package.toml`.
+`mise run check`: the `skills` gate refuses the edit until `package.toml` holds
+the new package digest, which its report gives as `digest`. Copy that digest
+into `package.toml` and run `check` again.
 
 ## Verify the source
 
@@ -64,11 +65,11 @@ dates, and newest-first versions. The Changelog carries no link to a Forge.
 For an uncommitted edit, run `mise run check`. It checks formatting, refuses
 drift between the generated CI files and their installed model, and then runs
 every gate that installed ETHOS plans for this repository, on this host and
-without proof authority. The shared lint gate checks Git-selected working
-Markdown without writing, including non-ignored candidate files. Installed
-ETHOS checks authored-source bytes, the repository license grant, and effective
-Git text and line-ending attributes through its repository paradigm; DDWG keeps
-no second implementation.
+without proof authority. The gates read the working files, including
+non-ignored new files, and write nothing. Installed ETHOS checks authored-source
+bytes, the repository license grant, and effective Git text and line-ending
+attributes through its repository paradigm; DDWG keeps no second
+implementation.
 
 The installed prose gate runs the shared provider: Codespell, shipped
 Vale rules, and a temporary repository spelling increment. The increment
@@ -80,7 +81,8 @@ replace it.
 For official OpenSpec artifacts, run
 `ethos prove --host --execute --gate openspec --json`. ETHOS invokes its locked
 official tool and retains the complete result; DDWG has no second report parser.
-Use this scoped command while editing OpenSpec, without rerunning the full check.
+Use this scoped command while editing OpenSpec, without running all of
+`mise run check`.
 These checks download nothing.
 
 For configuration changes, run
@@ -88,16 +90,15 @@ For configuration changes, run
 Installed ETHOS owns native syntax, formatting, and authored-source byte
 integrity. These checks do not establish language or translation quality.
 
-For local links and fragments, commit the reviewed source and run
-`ethos prove --host --execute --gate markdown-links --json`. The installed
-provider checks the committed delivery, refusing changed bytes, missing targets,
-broken headings, and paths outside delivered source. ETHOS includes this gate in
-the applicable default and full graphs, without a local descriptor or duplicate
-checker. Working edits and non-ignored candidate files remain available to the
-formatter and lint checks; they are not committed-link acceptance.
-Working and candidate links remain required by the [current source contract](openspec/specs/quality/spec.md#requirement-local-references-resolve-to-delivered-source).
-The installed link interface has not yet qualified that scope. Keep this
-acceptance pending; the other working-edit checks do not cover it.
+For local links and fragments, `mise run check` runs the installed link gate
+on the working files, including non-ignored new files, as the
+[current source contract](openspec/specs/quality/spec.md#requirement-local-references-resolve-to-delivered-source)
+requires. It refuses missing targets, broken headings, and paths outside
+delivered source. To check the committed delivery, run
+`ethos prove --host --execute --gate markdown-links --expect-head OID --json`;
+it also refuses bytes changed since that commit. ETHOS includes this gate in the
+applicable default and full graphs, without a local descriptor or duplicate
+checker.
 
 For document metadata or decision-record validation, run
 `ethos prove --host --execute --gate docs-registry --json`. The installed
@@ -126,8 +127,8 @@ configuration and byte ownership; locks and official OpenSpec artifacts keep
 separate owners. These maintenance tasks are not repository proof.
 
 The installed `markdown-lint` gate owns non-spacing checks alongside
-the native formatter. ETHOS includes it in the applicable default and full graphs
-and the explicit working-edit command above; DDWG has no second lint driver.
+the native formatter. ETHOS includes it in the applicable default and full
+graphs, so `mise run check` runs it; DDWG has no second lint driver.
 
 The [configuration map](docs/governance/configuration.md) locates each native input; it does not
 restate common standards. Use the installed ETHOS rules and the declared native
