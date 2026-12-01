@@ -70,9 +70,18 @@ repository's Changes; the shared product keeps its own closure decision.
 
 ## Evidence and Revisit
 
-The archived Change records each withdrawn task with its reason beside its
-original text. On 2026-10-24 the ETHOS owner withdrew public supply for every
+The archived Changes record each withdrawn task with its reason beside its
+original text, in the task lists of
+[`native-document-quality`][ndq-tasks], [`rebind-ethos-alpha-21`][alpha21-tasks]
+and [`retire-maintenance-toolkit`][toolkit-tasks] at the full commit of `v10.3.0`, the
+last edition that keeps them in its tree. Later Changes delivered or superseded
+18 of the 20; the reader-route review of tasks 2.40 and 3.5 was not taken up
+again. On 2026-10-24 the ETHOS owner withdrew public supply for every
 declared platform from ETHOS 0.2.0, which tasks 2.38 and 2.45.2 depend on, and
 the GitLab peer was unreachable. Revisit when a new Change takes up
 publication, when the shared product ships public supply for every declared
 platform, or when a withdrawn task proves necessary for current work.
+
+[ndq-tasks]: https://github.com/HengYangDS/data-department-work-guidelines/blob/019e53b92b0657061fe2939d20707535d72d5019/openspec/changes/archive/2026-10-24-native-document-quality/tasks.md
+[alpha21-tasks]: https://github.com/HengYangDS/data-department-work-guidelines/blob/019e53b92b0657061fe2939d20707535d72d5019/openspec/changes/archive/2026-10-30-rebind-ethos-alpha-21/tasks.md
+[toolkit-tasks]: https://github.com/HengYangDS/data-department-work-guidelines/blob/019e53b92b0657061fe2939d20707535d72d5019/openspec/changes/archive/2026-10-29-retire-maintenance-toolkit/tasks.md

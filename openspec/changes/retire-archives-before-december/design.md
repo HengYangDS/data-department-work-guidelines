@@ -13,8 +13,9 @@ See proposal.md for why. Read at `69c215c4`:
   path.
 - The removed copies hold 20 tasks that DR-0005 withdrew, in three `tasks.md` files whose bytes at
   `v10.3.0` equal those at `69c215c4` (`git rev-parse` of each blob).
-- A throwaway clone with the 81 copies removed passed the eight fast gates (source-format,
-  markdown-lint, prose, openspec, markdown-links, docs-registry, schemas, config-quality).
+- A throwaway clone with the 81 copies removed passed the eight fast gates: `source-format`,
+  `markdown-lint`, `prose`, `openspec`, `markdown-links`, `docs-registry`, `schemas` and
+  `config-quality`.
 
 ## Goals / Non-Goals
 
