@@ -30,7 +30,9 @@ host-local observations belong in evidence, never portable configuration.
 ### Proof and Configuration
 
 The [profile](../../.ethos/profile.toml) puts no gate in either proof set; the
-[repository gate registry](../../system/gates.toml) declares only the release's live link check.
+[repository gate registry](../../system/gates.toml) lists installed ETHOS's `skills` check in both
+proof sets, because the installed product does not select it for `.agents/skills/`, and declares the
+release's live link check outside them.
 Installed ETHOS selects the applicable shared checks from the authored Markdown, configuration, and
 OpenSpec artifacts; `source-format` checks selected source once, for byte integrity before native
 layout, and `config-quality` owns configuration syntax. These checks do not establish English prose
@@ -88,7 +90,8 @@ establish a sound decision or current delivery.
 Reading the guidelines requires no installation. Maintainers and CI need only installed ETHOS: Mise
 installs the locked release from the [project configuration](../../.config/mise/config.toml) and its
 [lock](../../.config/mise/mise.lock). ETHOS supplies its own Node, formatters, and prose and link
-tools; the repository ships no package, maintenance toolkit, native binary, or offline bundle.
+tools; the repository ships no maintenance toolkit, native binary, or offline bundle, and its one
+Skill package is checked by the installed `skills` check.
 [Contributing](../../CONTRIBUTING.md#make-ethos-available) owns the commands. Those procedures
 preserve the destination's installation owner and global configuration; local checks do not upgrade
 host tools or Runner services.

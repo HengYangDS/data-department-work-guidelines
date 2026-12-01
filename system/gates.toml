@@ -4,9 +4,12 @@ source_refs = ["system/gates.toml"]
 
 # The live link check needs the network, so it stays out of both proof sets. A release runs it
 # by name after the selected peer's tag exists; the contributor procedure owns that step.
+# Installed ETHOS ships the `skills` check without the paths it is required for, so its full graph
+# does not select it here; both proof sets list it until the installed product selects it for
+# `.agents/skills/**` itself.
 [proof_sets]
-default = []
-full = []
+default = ["skills"]
+full = ["skills"]
 
 # Declared as installed ETHOS declares its shipped `markdown-links` gate, so that the provider
 # binds to the installed product (profile `repository`, adapter `ethos`), with the network
@@ -28,3 +31,22 @@ tool_adapter = "ethos"
 writes_files = false
 network_policy = "required"
 version_source = "adopter-toolchain"
+
+# Copied from installed ETHOS's packaged declaration; the packaged provider checks the Skill
+# portfolio under `.agents/skills/`, and no repository command takes part.
+[[gates]]
+id = "skills"
+kind = "governance"
+providers = ["provider.skill-portfolio"]
+policy = "required"
+profile = "repository"
+toolchain = "ethos"
+asset_classes = ["skills", "assistant-projections"]
+dimensions = ["projection", "activation", "schema"]
+execution_mode = "provider"
+evidence_class = "contract"
+trust_bearing = true
+tool_adapter = "ethos"
+writes_files = false
+network_policy = "offline"
+version_source = "product"

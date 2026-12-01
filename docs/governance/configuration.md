@@ -21,6 +21,7 @@ boundaries. Common rules come from the installed ETHOS product, not this map.
 | English prose and department terms        | Installed `prose`, with a temporary [spelling increment](../../.config/checks/vale/vale.ini) and vocabulary                |
 | Committed local links and fragments       | Installed `markdown-links`, using its shipped Lychee policy                                                                |
 | External links at release                 | `external-links` in the [repository gate registry](../../system/gates.toml), using installed ETHOS's shipped Lychee policy |
+| Agent Skill package                       | `skills` in the [repository gate registry](../../system/gates.toml), using installed ETHOS's packaged provider             |
 | ETHOS installation                        | [Mise configuration](../../.config/mise/config.toml) and [lock](../../.config/mise/mise.lock)                              |
 | Generated CI parameters                   | [Verification parameters](../../.config/ci/verification.toml)                                                              |
 | CI runner command prerequisites           | [Runner declarations](../../.config/ci/runners.toml)                                                                       |

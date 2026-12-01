@@ -1,0 +1,20 @@
+[meta]
+version = 2
+source_of_truth = "repository"
+
+[coverage]
+required_primary_subjects = ["department-work-routing"]
+single_owner_subjects = ["department-work-routing"]
+
+[[skill]]
+id = "data-department-work"
+path = ".agents/skills/data-department-work/SKILL.md"
+package_manifest = ".agents/skills/data-department-work/package.toml"
+subject = "department-work-routing"
+operation = "route"
+authority = "primary"
+lifecycle = "active"
+path_globs = [".agents/skills/data-department-work/**", "docs/README.md"]
+pre_reads = ["docs/README.md"]
+post_checks = ["ethos prove --gate skills --json"]
+boundary = "workflow-package-projection"

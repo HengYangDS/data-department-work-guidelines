@@ -22,7 +22,8 @@ record_roots = [
 material_paths = ["**"]
 
 # Installed ETHOS derives the applicable shared checks from the authored
-# Markdown, configuration and OpenSpec artifacts. The repository registry adds
-# only the live link check, outside both proof sets.
+# Markdown, configuration and OpenSpec artifacts. The repository registry lists
+# installed ETHOS's `skills` check in both proof sets and adds the live link
+# check outside them.
 [proof]
 gate_registry = "system/gates.toml"

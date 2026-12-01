@@ -32,10 +32,15 @@ department's terminology. Preserve quoted originals, captured historical text,
 and meaningful code or data literals. Review authored prose in context; a
 character blacklist cannot establish language or translation quality.
 
+The [department work Skill](.agents/skills/README.md) routes Agents in other
+projects to the task map and states no rule. After editing its `SKILL.md`, run
+`ethos prove --host --execute --gate skills --json` on the committed edit and copy
+the package digest it reports into `package.toml`.
+
 ## Verify the source
 
 The checks need only [installed ETHOS](#make-ethos-available). The repository
-has no package, test, or check command of its own.
+has no test or check command of its own.
 
 ### Run the full source check
 
@@ -47,8 +52,9 @@ The command executes the installed ETHOS full host graph. ETHOS selects the
 shared checks that apply to the authored Markdown, configuration, and OpenSpec
 artifacts, including official OpenSpec validation, formatting, Markdown lint,
 prose, local links, and the document registry. The profile puts no gate of its
-own in either proof set; its [gate registry](system/gates.toml) declares only
-the release's live link check. Host verification needs a coherent committed
+own in either proof set; its [gate registry](system/gates.toml) lists installed
+ETHOS's `skills` check in both proof sets and declares the release's live link
+check outside them. Host verification needs a coherent committed
 source and does not mint repository proof or source acceptance.
 
 `ethos status --json` reports the repository paradigm, including Changelog

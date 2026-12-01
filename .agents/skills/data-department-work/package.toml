@@ -1,0 +1,15 @@
+schema_version = 2
+id = "data-department-work"
+entrypoint = "SKILL.md"
+digest_algorithm = "sha256"
+include = ["SKILL.md"]
+required_sections = ["When to Use", "Workflow", "Evidence", "Trust Boundary"]
+expected_digest = "sha256:f5016c3dcc72149d9aed48a238f94d5bdbcee7435c049c2bb0051813260958da"
+
+[quality]
+placeholder_allowed = false
+
+[[capability]]
+id = "ethos.prove.skills"
+kind = "command_proof"
+command = ["ethos", "prove", "--gate", "skills", "--json"]
