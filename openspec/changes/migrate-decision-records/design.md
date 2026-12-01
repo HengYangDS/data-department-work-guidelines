@@ -61,9 +61,9 @@ other than accepted.
 
 - [The installed check does not detect the form] → Acceptance reads each record against the form,
   in review, until ETHOS checks it (requested 2026-12-01).
-- [DR-0001 and DR-0004 still name no decider] → The repository owner is asked before this Change
-  archives; an answer is written into the record, and without one the gap stays stated. After
-  acceptance the form allows no such addition.
+- [DR-0001 and DR-0004 still name no decider] → The repository owner, asked on 2026-12-01, could not
+  say who decided them, so each record states the gap. After acceptance the form allows no such
+  addition.
 - [The number DR-0004 may have been used twice] → `f4242fb5` removed `DR-0004-ethos-adoption.md`
   (2026-07-12) and added the current DR-0004 (2026-09-25) in one commit. Whether that rewrote one
   decision or gave its number to another is not settled here; a later Change takes it up.
