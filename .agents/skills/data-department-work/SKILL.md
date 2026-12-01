@@ -33,9 +33,9 @@ guidelines repository and the tools that check it.
    clone, or `https://github.com/HengYangDS/data-department-work-guidelines/blob/<tag>/docs/README.md`.
    If neither can be reached, say that the guidelines could not be read.
 3. In the task map, take the route for the question.
-4. Read the section the route reaches, with the section that contains it; the
-   task map's "Follow the Work Through" section says what else to read and when
-   to stop.
+4. Read the section the route reaches; when it is a subsection, read the section
+   above it too. The task map's "Follow the Work Through" section says what else
+   to read and when to stop.
 5. Report the release and the sections applied.
 
 ## Evidence
