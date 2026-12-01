@@ -72,9 +72,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The five [decision records](docs/decisions/README.md) and their index follow installed ETHOS's
   form of a decision record, with no change of ruling. Each record's front matter gives its subject
   as a decision, its date and the current owner of what it decided, and no title carries a status.
-  DR-0005 names the repository owner as the one who directed it; DR-0001 and DR-0004 do not name
-  who decided, which the form asks for. The index has a row for each number from DR-0001 to DR-0007; DR-0002 and DR-0003, removed on
-  2026-09-25, return when the engine reads their status. The index keeps no rules of its own.
+  Each record names by role who decided it; DR-0001, DR-0004 and DR-0005 did not before. The index
+  has a row for each number from DR-0001 to DR-0007; DR-0002 and DR-0003, removed on 2026-09-25,
+  return when the engine reads their status. The index keeps no rules of its own.
 - How a Change closes on its delivered scope, which tasks leave before archive and how they are
   marked, is stated in the [OpenSpec configuration](openspec/config.yaml).
   [DR-0005](docs/decisions/dr-0005-change-closure-scope.md) keeps it as the reason.

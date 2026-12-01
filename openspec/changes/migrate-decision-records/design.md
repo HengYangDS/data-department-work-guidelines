@@ -31,8 +31,10 @@ repository owner and the department head. DR-0005's Context said the direction c
 the repository owner who directs the work here; Context now names that role and its Evidence and
 Revisit says so. The role rests on an inference: the commit that wrote DR-0005 (`17f3c57c`) says
 only "the user", and the user of the agent sessions in this repository is its owner. DR-0001 and
-DR-0004 name no one, and neither did their earlier carriers; guessing would add a fact the records
-never held, so each says that it does not name who decided.
+DR-0004 named no one, nor did their earlier carriers. Asked on 2026-12-01, the repository owner
+took both decisions as theirs. DR-0001 therefore names the department head, since it fixes the
+department's terms, and DR-0004 the repository owner, since it sets this repository's change
+lifecycle; each says that it named no one until then.
 
 DR-0004 names the official OpenSpec workspace and repository governance as owners of the current
 rules. Of the two, the workspace page states the decided rule (one active Change carries a material
@@ -61,9 +63,9 @@ other than accepted.
 
 - [The installed check does not detect the form] → Acceptance reads each record against the form,
   in review, until ETHOS checks it (requested 2026-12-01).
-- [DR-0001 and DR-0004 still name no decider] → The repository owner, asked on 2026-12-01, could not
-  say who decided them, so each record states the gap. After acceptance the form allows no such
-  addition.
+- [DR-0001 and DR-0004 name a decider that no earlier record named] → The role rests on the
+  repository owner taking both decisions as theirs on 2026-12-01, and each record says that it named
+  no one until then.
 - [The number DR-0004 may have been used twice] → `f4242fb5` removed `DR-0004-ethos-adoption.md`
   (2026-07-12) and added the current DR-0004 (2026-09-25) in one commit. Whether that rewrote one
   decision or gave its number to another is not settled here; a later Change takes it up.
