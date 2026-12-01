@@ -21,20 +21,17 @@ duties of members and Agents. The two texts stood at the same level of authority
 which one prevails, and they had already parted: the specification made the review cadence a
 binding default, while its topic says the owner should use those defaults. Each change to a duty
 had to be written in both, and the specification's own requirement of one editable owner for each
-obligation was broken by the specification itself. A requirement could only be written with SHALL
-or MUST, so a duty the topic sets as a default could not keep its strength there. Nothing runs the
-scenarios; the repository has no tests.
+obligation was broken by the specification itself. The rules for writing a requirement ask for a
+SHALL or MUST obligation and discourage should, so a duty the topic sets as a default was mostly
+written there as binding. Nothing runs the scenarios; the repository has no tests.
 
 ## Decision
 
-The topics are the only normative text for a duty of members and Agents. A specification states
-only what the repository promises its readers, the projects that cite it, and its maintainers, and
-what can be checked about the repository itself: its routes, the ownership of each duty,
-publication and governance.
-Where a specification needs a duty, it cites the topic section that owns it. A Change that adds,
-alters or removes a duty edits the topic, names the duty and what happens to it in its proposal,
-and records it in the Changelog; it carries no specification delta for the duty. The department
-head chose this over keeping both texts with a rule for which one prevails.
+The topics are the only normative text for a work duty, a duty of members and Agents in the
+department's work. A specification states only what the repository promises its readers, the
+projects that cite it, and its maintainers, and what can be checked about the repository itself:
+its routes, the ownership of each duty, publication and governance. The department head chose this
+over keeping both texts with a rule for which one prevails.
 
 ## Alternatives Rejected
 
@@ -49,9 +46,13 @@ head chose this over keeping both texts with a rule for which one prevails.
 
 ## Consequences and Boundary
 
-To read every duty, a reader reads the topics; the specifications no longer list them. A duty that
-only a specification stated is either added to its topic or given up by the department head before
-the specification text goes. The topics' wording does not change through this decision. The
+To read every work duty, a reader reads the topics; the specifications no longer list them. Where
+a specification needs a work duty, it cites the topic section that owns it. So a Change that adds,
+alters or removes a work duty edits the topic, names the duty and what happens to it in its
+proposal, and records it in the Changelog, with no specification delta for the duty. A duty that
+only a specification stated, or stated more firmly, is either added to its topic or given up by the
+department head before the specification text goes. The duties of contributors to this repository
+stay where repository governance places them. The decision itself changes no topic's wording. The
 specifications that restate shared ETHOS mechanisms rather than duties are outside this record;
 they follow the same idea, but each is judged on its own owner.
 

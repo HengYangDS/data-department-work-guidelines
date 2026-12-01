@@ -15,23 +15,28 @@ promises; DR-0007 records it.
 
 ## What Changes
 
-- DR-0007 records the decision: a duty of members and Agents is stated only in its topic; a
+- DR-0007 records the decision: a work duty of members and Agents is stated only in its topic; a
   specification states what the repository promises its readers, the projects that cite it, and
   its maintainers, and cites a topic where it needs a duty.
 - The `work-practice` capability is retired: all 19 requirements are removed.
 - In `guidance-discovery`, the requirements "Task routes preserve the work-quality contract" and
   "New verified facts govern current work" are removed. Three of the removed scenarios state reader
-  routes, not duties, and join "Task-oriented guidance discovery". "Unique normative owner" names
-  the topic section as the owner of a duty and specifications among the texts that cite it.
+  routes, not duties, and join "Task-oriented guidance discovery", with a scenario that keeps the
+  removed requirement's promise of start, stop and verification cues. "Unique normative owner"
+  names the topic section as the owner of a work duty and specifications among the texts that cite
+  it and do not restate it; the work-practice scenario on owning the writing definition moves
+  there. "Reading guidance is independent of tool installation" states its first sentence as a
+  promise of the repository.
 - `openspec/config.yaml` carries the decision to authors: a proposal names each duty it adds,
   alters or removes; a specification cites the topic that owns a duty instead of restating it.
-- `openspec/specs/README.md` drops its route from "Apply it to actual work" to the work-practice
-  specification; the task map is the reader's route.
-- The design maps every obligation of the removed text to the page that states it and lists where
-  the two differ.
+- `openspec/specs/README.md`, the maintainers' index of capabilities, drops its row for the
+  work-practice specification; the task map stays the route for members and Agents.
+- The design maps every obligation of the removed text to the topic that states it, and lists
+  where the removed text said more (D3) and the rules a topic states without must, should or may
+  (D4).
 
 No topic under `docs/` changes in this Change unless the department head decides to bring a
-difference into a topic; the design lists the differences.
+difference into a topic or to settle how the rules in D4 bind.
 
 ## Capabilities
 
@@ -42,19 +47,20 @@ None.
 ### Modified Capabilities
 
 - `work-practice`: retired; every requirement is removed.
-- `guidance-discovery`: "Task-oriented guidance discovery" and "Unique normative owner" are
-  modified; "Task routes preserve the work-quality contract" and "New verified facts govern current
-  work" are removed.
+- `guidance-discovery`: "Task-oriented guidance discovery", "Unique normative owner" and "Reading
+  guidance is independent of tool installation" are modified; "Task routes preserve the
+  work-quality contract" and "New verified facts govern current work" are removed.
 
 ## Impact
 
 - `openspec/specs/work-practice/` is deleted at archive; `openspec/specs/guidance-discovery/spec.md`,
   `openspec/specs/README.md`, `openspec/config.yaml`, `docs/decisions/` (DR-0007 and the register),
   `CHANGELOG.md`.
-- No duty, member or Agent route, or contributor command changes, so the public surface that
-  `publication` defines for SemVer is unchanged. A later Change that changes a duty edits its topic
-  and names the duty in its proposal.
+- No member or Agent route or contributor command changes. Whether a duty changes depends on the
+  department head's disposition of D3 and D4 (task 1.4): if every difference stands as its topic
+  states it, the duties read as the topics already state them; if a topic is changed, that duty
+  changes. The SemVer increment is judged once the dispositions are known.
 - Nothing runs the removed scenarios: the repository has no tests (`CONTRIBUTING.md:37-38`).
 - Out of scope: the specifications that restate ETHOS or configuration mechanisms (`quality`,
   `verification`, and parts of `publication` and `repository-governance`), the reader-route repair,
-  and skills, which are later steps of the committee's roadmap.
+  and skills, each for a later Change.

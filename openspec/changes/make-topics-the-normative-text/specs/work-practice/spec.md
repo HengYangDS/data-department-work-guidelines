@@ -5,6 +5,8 @@ eight declared topics state. DR-0007 makes the topics the only statement of a
 duty of members and Agents.
 
 **Migration**: Each duty stays in its topic section; the task map routes to it.
+The scenario "Another page restates the principle in its own words" moves to
+"Unique normative owner" in guidance-discovery.
 The Change's design lists where the removed text and the topic differ and the
 department head's disposition of each. With `retire_capabilities: true`, archive
 deletes this capability.
