@@ -12,7 +12,7 @@
 
 ## 2. Verification
 
-- [ ] 2.1 `openspec validate allow-the-decided-history-rewrite --strict` passes, and the fast
+- [x] 2.1 `openspec validate allow-the-decided-history-rewrite --strict` passes, and the fast
       gates pass on the final commit.
 
 ## Workflow follow-up
