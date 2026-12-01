@@ -2,8 +2,9 @@
 
 ## Purpose
 
-Define signed versioned publication, protected platform qualification, native
-release navigation, and bounded download retirement on both independent Forges.
+State what the repository promises the projects that cite it: how versions
+change, that published history stays fixed, when an edition counts as released
+on a Forge, and how to cite an exact edition.
 
 ## Requirements
 

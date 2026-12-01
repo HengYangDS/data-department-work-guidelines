@@ -17,10 +17,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the owner's decision of
   2026-12-01 to rewrite the history of `dev` once, from its commit of 2026-10-23 onward, removing
   the line `Generated with Claude Code` from 73 commit messages. A new requirement,
-  [Published history changes only by the recorded decision](openspec/specs/repository-governance/spec.md),
+  [Published history changes only by the recorded decision](openspec/specs/publication/spec.md),
   allows that rewrite alone: commits keep their content, authors and dates, and the 16 release tags
-  from `v8.0.0` to `v10.3.0` keep their names and messages on the new commits. The commit-graph
-  requirement and the [release steps](CONTRIBUTING.md#publish-a-release) point to it. After the
+  from `v8.0.0` to `v10.3.0` keep their names and messages on the new commits. The
+  [release steps](CONTRIBUTING.md#publish-a-release) point to it. After the
   rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
 - [DR-0007](docs/decisions/dr-0007-topics-are-the-normative-text.md) records the department head's
   decision of 2026-12-01 that the topics are the only text that states a work duty of members and
@@ -36,14 +36,18 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Removed
 
+- The `quality` and `repository-governance` specifications with their eleven requirements, and
+  sixteen requirements of the other three. Their statements are now held by installed ETHOS, a
+  declaration, [Contributing](CONTRIBUTING.md), a topic or a remaining requirement, or leave, each
+  with its reason in the Change's design.
 - The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each
   remains in Git history, and 79 of them are in the tree of 10.3.0. [DR-0005](docs/decisions/dr-0005-change-closure-scope.md)
   links the task lists that hold the tasks it withdrew at the full commit of 10.3.0.
 - The work-practice specification, and the guidance-discovery requirements "Task routes preserve
   the work-quality contract" and "New verified facts govern current work", which restated duties of
   the topics. Each duty stays in its topic as the topic states it, apart from two that only the
-  specification stated. The promises to readers stay in guidance-discovery: three scenarios move
-  into its route requirement with two new ones that keep promises of the removed text, and the
+  specification stated. The promises to readers stay in guidance-discovery, whose route
+  requirement keeps the work-question routes and the high-risk boundaries from that move, and the
   scenario on owning the writing definition moves there from work-practice.
 - The four governance pages, `docs/governance/README.md`, `change-and-release.md`,
   `checks-and-ci.md` and `configuration.md`, and the OpenSpec indexes `openspec/README.md` and
@@ -61,6 +65,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Fixed
 
+- The specifications no longer say that the CI projection check refuses a declared Linux job or a
+  Runner tag shared by review and protected jobs: it refuses only CI files that differ from the
+  declaration. They and [Contributing](CONTRIBUTING.md) no longer say that maintenance needs only
+  installed ETHOS: verification does, through the locked Mise configuration, and Contributing names
+  Mise, Git with an SSH signing key, the OpenSpec CLI, and `gh` or `glab` for a release.
 - The release's external link check runs again. Installed ETHOS no longer ships the
   `external-links` gate to every repository, so `system/gates.toml` declares it with installed
   ETHOS's provider, outside both proof sets, and step 5 of
@@ -70,8 +79,21 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
-- [Contributing](CONTRIBUTING.md) is the one maintainer entry, in 159 lines instead of 384: set
-  up, make a change, check, prove and land, publish a release, retire superseded downloads, and CI
+- The [specifications](openspec/specs) hold eleven requirements in three:
+  [guidance-discovery](openspec/specs/guidance-discovery/spec.md) for readers,
+  [publication](openspec/specs/publication/spec.md) for citing projects, and
+  [verification](openspec/specs/verification/spec.md) for maintainers.
+  [Published history changes only by the recorded decision](openspec/specs/publication/spec.md)
+  moves to publication under its name and takes in the requirement that both Forges carry the same
+  signed commit graph; four requirements return under new names, three of them with fewer
+  scenarios. They name branches, tags and the runner label by role, and the
+  [release steps](CONTRIBUTING.md#publish-a-release) take the branches from the
+  [verification parameters](.config/ci/verification.toml). Contributing adds the GitLab Runners'
+  access levels and the checks that admit a protected Runner, each Forge's history settings, a
+  Changelog record for a withdrawn download, no download or bundle on a Release, a check of each
+  changed command against its `--help`, and reading a changed page at the desktop width.
+- [Contributing](CONTRIBUTING.md) is the one maintainer entry, in under half its former 384 lines:
+  set up, make a change, check, prove and land, publish a release, retire superseded downloads, and CI
   and runners. Its former sections move: "Edit a documentation page" and the commit subject of
   "Commit and release" to [make a change](CONTRIBUTING.md#make-a-change); "Verify the source", "Run
   the full source check" and "Inspect Change readiness" to [check](CONTRIBUTING.md#check); "Make

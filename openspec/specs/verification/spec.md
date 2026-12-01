@@ -2,8 +2,8 @@
 
 ## Purpose
 
-Define complete source verification, native proof prerequisites, execution
-evidence, and shared CI admission without replacing OpenSpec or ETHOS authority.
+State what the repository promises its maintainers: that installed ETHOS's full
+proof verifies the source, and that review and protected CI stay isolated.
 
 ## Requirements
 

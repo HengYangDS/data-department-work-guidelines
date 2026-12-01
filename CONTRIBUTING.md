@@ -1,8 +1,10 @@
 # Contributing
 
 This guide is the one entry for maintainers who change, check, or publish this repository. Reading
-or applying the guidelines needs no installation; maintaining them needs only installed ETHOS. The
-guide holds the procedures and links the one owner of every other kind of statement:
+or applying the guidelines needs no installation. Maintaining them needs Mise, Git with an SSH
+signing key, installed ETHOS, and the OpenSpec CLI, as [Set up](#set-up) describes, and a release
+also needs `gh` or `glab`. The guide holds the procedures and links the one owner of every other
+kind of statement:
 
 | Statement                                             | Owner                                                                                                                                      |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -21,13 +23,16 @@ the [project configuration](.config/mise/config.toml), and keep its global confi
 If Mise does not trust this reviewed checkout yet, run `mise trust .config/mise/config.toml`. From
 the root, `mise run bootstrap` installs the locked ETHOS release and
 `mise exec --locked -- ethos status --json` reports it; run this guide's commands the same way or
-with Mise activated. Leave `MISE_CONFIG_FILE` and `MISE_OVERRIDE_CONFIG_FILENAMES` unset: they
-make Mise treat the global `github.credential_command` as project-local and reject it. Configure
-your clone's author, committer, public SSH signing-key path, and protected external trust anchor
-with your own identity, and keep host paths and credentials out of source. ETHOS finds each peer's
-web repository in your clone's Git configuration, never in a tracked file: in
-`remote.<name>.forgeRepository` when it is set, as an SSH remote needs, else in the URL of an
-`http` or `https` remote without credentials. Check each commit's trusted signature and attribution before acceptance.
+with Mise activated. Install the OpenSpec CLI through the same owner as Mise for the `openspec`
+commands of [make a change](#make-a-change): installed ETHOS validates and archives Changes with
+the OpenSpec it bundles, which it does not put on your path. Leave `MISE_CONFIG_FILE` and
+`MISE_OVERRIDE_CONFIG_FILENAMES` unset: they make Mise treat the global `github.credential_command`
+as project-local and reject it. Configure your clone's author, committer, public SSH signing-key
+path, and protected external trust anchor with your own identity, and keep host paths and
+credentials out of source. ETHOS finds each peer's web repository in your clone's Git
+configuration, never in a tracked file: in `remote.<name>.forgeRepository` when it is set, as an
+SSH remote needs, else in the URL of an `http` or `https` remote without credentials. Check each
+commit's trusted signature and attribution before acceptance.
 
 ## Make a change
 
@@ -40,11 +45,13 @@ web repository in your clone's Git configuration, never in a tracked file: in
 4. Edit. A `docs/` page copies a current page's YAML front matter and leaves one blank line before
    its H1 title. Write new text in English with the department's terms; keep quoted originals,
    historical text, and literals, and keep generated output out of Git. Cite a file no longer in
-   the tree by its full commit and exact path, and check its bytes there. Read the changed page in
-   its reading order, and its meaning against [communication](docs/communicate.md) and the topic
-   that owns it. Review a change to a check's input with its consumers and current findings. After
-   editing the [Skill](.agents/skills/README.md)'s `SKILL.md`, run `mise run check`, copy the
-   `digest` that the `skills` gate reports into `package.toml`, and run it again.
+   the tree by its full commit and exact path, and check its bytes there. Read the changed page as
+   rendered at the desktop reading width, in its reading order, and its meaning against
+   [communication](docs/communicate.md) and the topic that owns it. Review a change to a check's
+   input with its consumers and current findings, and check each command the change adds or alters
+   against its installed `--help`. After editing the [Skill](.agents/skills/README.md)'s `SKILL.md`,
+   run `mise run check`, copy the `digest` that the `skills` gate reports into `package.toml`, and
+   run it again.
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer
    receives the same file. [Check](#check) the edit, then commit with a scoped
    [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as
@@ -64,7 +71,9 @@ web repository in your clone's Git configuration, never in a tracked file: in
 | See what the changed source or a Change still needs    | `ethos plan --changed --json` or `ethos plan --change CHANGE_ID --json` |
 | Check the Changelog and repository structure           | `ethos status --json`                                                   |
 
-`OID` is the current `git rev-parse HEAD`, and `GATE` a gate ID as `mise run check` reports it.
+`OID` is the current `git rev-parse HEAD`, and `GATE` a gate ID as `mise run check` reports it;
+`ACCEPTED` and `RELEASE` are `accepted_branch` and `release_branch` in the
+[verification parameters](.config/ci/verification.toml).
 Follow each result's verdict and next action. `check` takes no paths: its gates read the working
 files, non-ignored new files included, and write nothing; `fix` takes literal paths to limit it.
 The [gate registry](system/gates.toml) puts installed ETHOS's `skills` check in both proof sets and
@@ -87,28 +96,28 @@ applied as its result says, once every obligation it declares has evidence: a so
 may archive before it lands, and one that still owes delivery, such as to a Forge that is down,
 stays active until it has it. The [task rules](openspec/config.yaml) say how a task leaves, and
 [DR-0005](docs/decisions/dr-0005-change-closure-scope.md) why. The archive is a new commit: check
-its signature, prove it, and land it the same way. The
-[repository-governance requirements](openspec/specs/repository-governance/spec.md) set the refs
-that each peer of the [release declaration](.ethos/release.toml) receives and how history is kept.
+its signature, prove it, and land it the same way. Installed ETHOS sets the refs that each peer of
+the [release declaration](.ethos/release.toml) receives, and the
+[history requirement](openspec/specs/publication/spec.md) how their history is kept.
 
 ## Publish a release
 
 Read these steps afresh for each release, taking versions and identities from the current checkout.
 They publish a new edition; the one recreation of earlier tags follows
 [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) and its requirement
-[Published history changes only by the recorded decision](openspec/specs/repository-governance/spec.md#requirement-published-history-changes-only-by-the-recorded-decision),
-and the next edition waits until `dev` tracks its commit map.
+[Published history changes only by the recorded decision](openspec/specs/publication/spec.md),
+and the next edition waits until the accepted branch tracks its commit map.
 
 1. **Prepare.** Under the Change, judge the public rule, route, and contributor-command diff under
-   [SemVer](openspec/specs/publication/spec.md#requirement-version-identity-follows-semver-compatibility),
+   [SemVer](openspec/specs/publication/spec.md),
    set [`VERSION`](VERSION), and keep the notes under `Unreleased`.
 2. **Prove.** Prove and accept the source as in [Prove and land](#prove-and-land).
 3. **Cut and tag.** Move `Unreleased` into a section with the actual date and commit; one untagged
    dated heading is allowed only while that exact source is committed and proved before tagging.
-   Prove again, preview the publication of
-   `dev` and `main` to the selected peer with
-   `ethos publish --peer PEER --ref refs/heads/dev --ref refs/heads/main --probe-remote --expect-head OID --json`,
-   and run the `next` command it returns. Once that peer's `dev` and `main` are at this commit and
+   Prove again, preview the publication of the accepted and release branches to the selected peer
+   with
+   `ethos publish --peer PEER --ref refs/heads/ACCEPTED --ref refs/heads/RELEASE --probe-remote --expect-head OID --json`,
+   and run the `next` command it returns. Once both branches on that peer are at this commit and
    every declared source job at this commit has passed, sign an annotated `vX.Y.Z` tag on it, run
    `git tag -v vX.Y.Z`, and publish it the same way with `--ref refs/tags/vX.Y.Z`. A later peer
    qualifies the same commit before it receives that same tag.
@@ -116,7 +125,8 @@ and the next edition waits until `dev` tracks its commit map.
    the peer's tag and its commit, and create the Release on that peer's Forge only, with
    `gh release create vX.Y.Z --verify-tag --notes-file RELEASE_NOTES_FILE --repo OWNER/REPO` or
    `glab release create vX.Y.Z --no-update --notes-file RELEASE_NOTES_FILE --repo GITLAB_REPOSITORY_URL`;
-   a later peer gets the same notes.
+   a later peer gets the same notes. Attach no download or bundle; downloads withdrawn from earlier
+   editions stay withdrawn.
 5. **Verify.** Once the peer's tag exists, run
    `ethos prove --host --execute --gate external-links --expect-head OID --json` in the final
    checkout and keep its full report. The shipped policy counts a `503` as temporary; any other
@@ -142,18 +152,23 @@ identifiers, taking CI records only by commits that are proper ancestors of the 
 never by age. Re-read each item just before changing it, stop if its identity or consumer changed,
 and remove only those identifiers through the API with closed input, no prompts, and a deadline,
 never a signed tag or asset bytes; a withdrawn download loses its link and gains a dated withdrawal
-notice that keeps the original notes. Then re-read the inventory and retained digests, confirm the
-retired resources are gone, keep the evidence with the Change, and report reclaimed storage only
-once the provider shows it.
+notice that keeps the original notes, and the next edition's Changelog records the withdrawal. Then
+re-read the inventory and retained digests, confirm the retired resources are gone, keep the
+evidence with the Change, and report reclaimed storage only once the provider shows it.
 
 ## CI and runners
 
 Installed ETHOS generates both Forges' CI files from the
-[verification parameters](.config/ci/verification.toml), and `mise run check` refuses drift. The
-[runner requirement](openspec/specs/publication/spec.md#requirement-per-forge-runner-isolation-protects-source-verification)
-sets the runners' platform, labels, locking, trust separation, and protected refs; the
-[runner declarations](.config/ci/runners.toml) list each Forge's command prerequisites. To admit a
-runner, run a job of the generated pipeline on it, read the architecture its job log reports, check
-its identity, resources, isolation, and any throughput it claims, and observe its registration,
-polling, and clone paths separately; an unencrypted path needs an authorized risk decision bounded
-to an isolated network.
+[verification parameters](.config/ci/verification.toml), and `mise run check` refuses drift.
+[Review and protected CI are isolated](openspec/specs/verification/spec.md) says what review and
+protected jobs must not share; the [runner declarations](.config/ci/runners.toml) list each Forge's
+command prerequisites. On GitLab, Runners take tagged jobs only, review Runners at access level
+`not_protected` and protected Runners at `ref_protected`. To admit a runner, run a job of the
+generated pipeline on it, read the architecture its job log reports, check its identity, resources,
+isolation, and any throughput it claims, and observe its registration, polling, and clone paths
+separately; an unencrypted path needs an authorized risk decision bounded to an isolated network.
+For a protected Runner, also check that it refuses a job from an unprotected proposal ref and runs
+one from a protected ref once its project binding and account isolation are verified. On each Forge,
+the accepted and release branches require the source checks and trusted signatures, they and the
+release tags refuse force pushes and deletions, and the history rules admit the signed commit graph
+with its merges.

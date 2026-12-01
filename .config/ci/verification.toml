@@ -6,9 +6,9 @@ timeout_minutes = 20
 [supply]
 mise_version = "2026.11.14"
 
-# CI runs only on ARM macOS, and both Forges select it by one label: GitHub's hosted
-# `macos-latest`, and on GitLab the project-locked macOS guest's runners, which carry the same
-# label beside `review` or `protected` (the owner's decision of 2026-11-25).
+# CI runs only on ARM macOS, and both Forges select it by the one label below: GitHub's hosted
+# runner, and on GitLab the project-locked macOS guest's runners, which carry it beside their review
+# or protected tag (the owner's decision of 2026-11-25).
 [github]
 runners = ["macos-latest"]
 
