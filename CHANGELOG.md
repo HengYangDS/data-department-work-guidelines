@@ -79,9 +79,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   marked, is stated in the [OpenSpec configuration](openspec/config.yaml).
   [DR-0005](docs/decisions/dr-0005-change-closure-scope.md) keeps it as the reason.
 - [`mise run check`](CONTRIBUTING.md#verify-the-source) also runs every gate that installed ETHOS
-  plans for the repository, on the contributor's host and without proof authority, so an edit
-  meets the full proof's checks before it is committed. `check` takes no source paths; given one, it
-  used to fail. `fix` still takes paths.
+  plans for the repository, on the working files of the contributor's host and without proof
+  authority, so an edit meets the gates of the full proof before it is committed. `check` takes no
+  source paths; `fix` still does.
 
 ## [10.3.0] - 2026-11-30
 
