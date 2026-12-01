@@ -10,7 +10,6 @@ shape; repository-private metadata does not extend them.
 | Your concern              | Capability                                             |
 | ------------------------- | ------------------------------------------------------ |
 | Find the right guidance   | [Guidance discovery](guidance-discovery/spec.md)       |
-| Apply it to actual work   | [Work practice](work-practice/spec.md)                 |
 | Maintain readable source  | [Document quality](quality/spec.md)                    |
 | Establish checked results | [Verification](verification/spec.md)                   |
 | Change or accept source   | [Repository governance](repository-governance/spec.md) |
