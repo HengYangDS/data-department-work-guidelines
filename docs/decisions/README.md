@@ -13,12 +13,13 @@ Read a record when you need the reason for a lasting choice. The
 [official OpenSpec workspace](../../openspec/README.md) holds Change intent and
 progress.
 
-| Decision                                                                        | Question it resolves                                                                                                |
-| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| [DR-0001: Human–AI collaboration](dr-0001-human-ai-collaboration.md)            | Why name the relationship separately from its executing Agent?                                                      |
-| [DR-0004: Official Change lifecycle](dr-0004-official-lifecycle.md)             | Why do OpenSpec and ETHOS govern material changes rather than methods or local scripts?                             |
-| [DR-0005: Change closure scope](dr-0005-change-closure-scope.md)                | Why does a Change close on the tasks it delivered instead of waiting for every environment?                         |
-| [DR-0006: One rewrite of published history](dr-0006-decided-history-rewrite.md) | Why may the history from 2026-10-23 and its release tags be rewritten once, and never again without a new decision? |
+| Decision                                                                               | Question it resolves                                                                                                |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [DR-0001: Human–AI collaboration](dr-0001-human-ai-collaboration.md)                   | Why name the relationship separately from its executing Agent?                                                      |
+| [DR-0004: Official Change lifecycle](dr-0004-official-lifecycle.md)                    | Why do OpenSpec and ETHOS govern material changes rather than methods or local scripts?                             |
+| [DR-0005: Change closure scope](dr-0005-change-closure-scope.md)                       | Why does a Change close on the tasks it delivered instead of waiting for every environment?                         |
+| [DR-0006: One rewrite of published history](dr-0006-decided-history-rewrite.md)        | Why may the history from 2026-10-23 and its release tags be rewritten once, and never again without a new decision? |
+| [DR-0007: The topics are the normative text](dr-0007-topics-are-the-normative-text.md) | Why is a duty stated only in its topic, and what may a specification state?                                         |
 
 ## Add Only a Decision Worth Keeping
 

@@ -22,12 +22,20 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   from `v8.0.0` to `v10.3.0` keep their names and messages on the new commits. The commit-graph
   requirement and the [release rules](docs/governance/change-and-release.md) point to it. After the
   rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
+- [DR-0007](docs/decisions/dr-0007-topics-are-the-normative-text.md) records the department head's
+  decision of 2026-12-01 that the topics are the only text that states a duty of members and Agents;
+  a specification states what the repository promises its readers, citers and maintainers. The
+  OpenSpec rules ask each proposal to name the duties it changes.
 
 ### Removed
 
 - The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each
   remains in Git history, and 79 of them are in the tree of 10.3.0. [DR-0005](docs/decisions/dr-0005-change-closure-scope.md)
   links the task lists that hold the tasks it withdrew at the full commit of 10.3.0.
+- The work-practice specification, and the guidance-discovery requirements "Task routes preserve
+  the work-quality contract" and "New verified facts govern current work", which restated duties of
+  the topics. Every duty stays in its topic; three reader-route scenarios move to "Task-oriented
+  guidance discovery".
 
 ### Fixed
 
