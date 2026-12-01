@@ -62,8 +62,10 @@ None.
 - No member or Agent route or contributor command changes. The charter's new sentence changes how
   a rule stated as fact is read: it binds like must. For the rules the removed text stated at SHALL
   that is no change; a rule stated as fact that no specification stated now binds more firmly,
-  which is a change of duty. Whether any other duty changes depends on the disposition of D3 (task
-  1.4). The SemVer increment is judged once the dispositions are known.
+  which is a change of duty. The department head left every difference in design D3 as its topic
+  states it. This Change judges the next edition's increment minor: no duty is removed and no route
+  or command changes, and the charter's reading rule is an addition that the published
+  specification already applied to the rules it stated.
 - Nothing runs the removed scenarios: the repository has no tests (`CONTRIBUTING.md:37-38`).
 - Out of scope: the specifications that restate ETHOS or configuration mechanisms (`quality`,
   `verification`, and parts of `publication` and `repository-governance`), the reader-route repair,
