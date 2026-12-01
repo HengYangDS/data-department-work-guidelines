@@ -15,10 +15,12 @@ relations:
 
 On 2026-12-01 the repository owner decided that the commit history of the owner's repositories
 should carry no agent traces: no agent co-authors, no bot identities, and no line
-"Generated with Claude Code" in commit messages. Here the decision reaches only that line, which
-ends 73 commit messages on `dev`, written from 2026-10-23 to 2026-11-04. Removing it gives new ids
-to 290 of the 1,008 commits on `dev` and needs 16 signed release tags, `v8.0.0` to `v10.3.0`,
-recreated on the new commits. The repository's rules promised readers that published history and
+"Generated with Claude Code" in commit messages. Here the decision reaches only that line. Every
+commit on `dev` already has the owner as author and committer and a good signature, and none has a
+co-author line; the line ends 73 commit messages, written from 2026-10-23 to 2026-11-04. Removing
+it from the oldest gives new ids to that commit and every later one: 290 of the 1,008 commits on
+`dev` when the owner decided, and the 16 signed release tags from `v8.0.0` to `v10.3.0`, which must
+be recreated on the new commits. The repository's rules promised readers that published history and
 release tags never change, and the film repositories rely on that promise by pinning a release
 commit by its full id. The owner had to choose whether to break the promise once or to change it.
 
@@ -27,11 +29,9 @@ commit by its full id. The owner had to choose whether to break the promise once
 Allow this one rewrite as a recorded exception, and keep the promise for everything else. The
 requirement
 [Published history changes only by the recorded decision](../../openspec/specs/repository-governance/spec.md)
-owns its conditions: the rewrite removes only that line and re-signs, every commit keeps its tree,
-author, committer and dates, every tag keeps its name and message, and a tracked map leads from
-each replaced commit to its counterpart. The owner chose the exception because this is a single
-clean-up with no second rewrite in sight, and the promise of fixed tags is what makes a release
-citable.
+sets what the rewrite must keep and how it is published. The option put to the owner rested on two
+points: this is a single clean-up with no second rewrite in sight, and fixed tags are what make a
+release citable.
 
 ## Alternatives Rejected
 
@@ -43,14 +43,15 @@ citable.
 ## Consequences and Boundary
 
 Citations of the old commit ids, in archived Changes here and in other repositories, resolve only
-through the map. Clones made before the rewrite diverge from both Forges and must be cloned again or
-reset. Release notes stay as they were. The shared ETHOS product carries out the rewrite under its
-own governance; this record and its requirement set only what the result must keep. A later rewrite
-of any kind needs its own decision record and Change.
+through a map from each replaced commit to its counterpart. Clones made before the rewrite diverge
+from both Forges and must be cloned again or reset. The shared ETHOS product carries out the
+rewrite under its own governance; this record and its requirement set only what the result must
+keep. A later rewrite of any kind needs its own decision record and Change.
 
 ## Evidence and Revisit
 
 The owner chose "re-sign and remove agent traces, including that line" from three options put to
-him on 2026-12-01, and then the recorded exception over a standing rule. The counts come from Git
-at `3f9ee3aa`, the head of `dev` before the rewrite. Revisit if another rewrite of published
-history is proposed, or if the rewrite's result does not meet the requirement's conditions.
+the owner on 2026-12-01, and then the recorded exception over a standing rule. The counts come from
+Git at `3f9ee3aa`, the head of `dev` when the owner decided; after the rewrite that id resolves
+through the map. Revisit if another rewrite of published history is proposed, or if the rewrite's
+result does not meet the requirement's conditions.
