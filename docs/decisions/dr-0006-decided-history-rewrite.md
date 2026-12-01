@@ -1,15 +1,15 @@
 ---
-subject: data-department-work-guidelines:DR-0006-decided-history-rewrite
+subject: data-department-work-guidelines:decision:decided-history-rewrite
 role: decision
 state: canonical
 decision_id: DR-0006
 decision_status: accepted
-decision_date: 2026-12-01
+date: 2026-12-01
 relations:
-  canonical_for: the one rewrite of published history and release tags
+  current_owner: ../../openspec/specs/repository-governance/spec.md
 ---
 
-# DR-0006: One Rewrite of Published History (Accepted)
+# DR-0006: One Rewrite of Published History
 
 ## Context
 

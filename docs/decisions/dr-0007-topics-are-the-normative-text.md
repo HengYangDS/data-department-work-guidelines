@@ -1,15 +1,15 @@
 ---
-subject: data-department-work-guidelines:DR-0007-topics-are-the-normative-text
+subject: data-department-work-guidelines:decision:topics-are-the-normative-text
 role: decision
 state: canonical
 decision_id: DR-0007
 decision_status: accepted
-decision_date: 2026-12-01
+date: 2026-12-01
 relations:
-  canonical_for: where a work duty is stated, and what a specification may state
+  current_owner: ../../openspec/specs/guidance-discovery/spec.md
 ---
 
-# DR-0007: The Topics Are the Normative Text (Accepted)
+# DR-0007: The Topics Are the Normative Text
 
 ## Context
 

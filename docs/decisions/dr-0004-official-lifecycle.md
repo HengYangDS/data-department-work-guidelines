@@ -1,15 +1,15 @@
 ---
-subject: data-department-work-guidelines:DR-0004-official-lifecycle
+subject: data-department-work-guidelines:decision:official-lifecycle
 role: decision
 state: canonical
 decision_id: DR-0004
 decision_status: accepted
-decision_date: 2026-09-25
+date: 2026-09-25
 relations:
-  canonical_for: official repository change lifecycle boundary
+  current_owner: ../../openspec/README.md
 ---
 
-# DR-0004: Official Change Lifecycle (Accepted)
+# DR-0004: Official Change Lifecycle
 
 ## Context
 
@@ -61,6 +61,7 @@ product or repository state.
 These records explain the choice, not current product behavior or
 remote delivery. [Repository governance](../governance/README.md) and the
 [official OpenSpec workspace](../../openspec/README.md) own the current rules.
+This record does not name who decided.
 
 Revisit the product and adopter boundary if the official mechanism cannot bind
 material changes or completion claims. A defect needs an explicit authorized
