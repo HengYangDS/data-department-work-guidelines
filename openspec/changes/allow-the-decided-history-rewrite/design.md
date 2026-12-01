@@ -74,8 +74,9 @@ for, instead of at each line.
 
 ### D5. Tree identity stands in for re-qualifying each recreated tag
 
-Two publication scenarios require source jobs at a release-cut commit before its tag is first
-created, and keep a peer's claim open while they are unobserved (proposal, Modified Capabilities).
+Two publication requirements keep a peer's claim open while its source jobs are unobserved and
+require those jobs at a release-cut commit before its tag is first created (proposal, Modified
+Capabilities); each gains a pointer to the exception, as the graph requirement does.
 A recreated tag's commit has the same tree as the commit its original named, and the exception
 refuses any other difference, so the scenario "A recreated tag is qualified" qualifies it by that
 tree instead. The declared source jobs are still required at the new heads of `dev` and `main`.
@@ -98,9 +99,11 @@ Change's choice.
 
 Lifting protection and moving pins in other repositories are steps of the rewrite, which the ETHOS
 product owns. The requirement states them as conditions of what is published: protection of `dev`,
-`main` and `v*` tags is back and re-read on each peer, and every repository known to pin a replaced
-commit by full id has moved its pin in the same batch. It does not say how the operator does
-either.
+`main` and `v*` tags is back and re-read on each peer, and every full-id pin of a replaced commit
+has moved in the same batch. Pins are the set the operator's search
+finds before the batch, which includes the two film repositories; archived text that cites a
+replaced commit is not a pin and resolves through the map. The requirement does not say how the
+operator does either step.
 
 ## Risks / Trade-offs
 

@@ -16,12 +16,12 @@ exception over a standing rule.
 
 - A new decision record, DR-0006, records the owner's decision, why it is an exception and not a
   standing rule, and what it costs.
-- A new requirement states that published commits, signed tags, original Release notes and
-  acceptance evidence are never rewritten, recreated or deleted, except in that one rewrite, and
-  sets what the rewrite must keep and in what batch it is published: each commit's tree, author,
-  committer, dates and the counterparts of its parents; each tag's name and message; each
-  Release's notes; the protection of `dev`, `main` and `v*` tags; and the pins of repositories that
-  cite a replaced commit by full id, moved in the same batch.
+- A new requirement states that commits published on `dev` and `main`, signed tags, original
+  release notes and historical acceptance evidence are never rewritten, recreated or deleted,
+  except in that one rewrite, and sets what the rewrite must keep and in what batch it is
+  published: each commit's tree, author, committer and dates, with the counterparts of its parents;
+  each tag's name and message; each Release's notes; the protection of `dev`, `main` and `v*` tags;
+  and the full-id pins of replaced commits in other repositories, moved in the same batch.
 - The commit-graph requirement and the repository change and release page point to that exception
   instead of forbidding every force push without one.
 - The download-retention requirement says that retiring downloads never rewrites or deletes signed
@@ -44,12 +44,13 @@ None.
 - `publication`: "Remote download retention is bounded and truthful" says signed tags, source,
   original release notes and historical acceptance evidence are never rewritten or deleted; its
   sentence is scoped to the retirement it governs.
-- `publication`, narrowed without a delta: "Release operations are reproducible from the
-  contributor route" (scenario "One publication or host qualification is missing") and "Per-Forge
-  runner isolation protects source verification" (scenario "Release-cut source differs from an
-  earlier accepted source") require source jobs at a release-cut commit before its tag is first
-  created. They keep governing new editions; the new requirement's scenario "A recreated tag is
-  qualified" qualifies the 16 recreated tags by tree identity instead.
+- `publication`: "Release operations are reproducible from the contributor route" keeps a peer's
+  claim open while its source jobs are unobserved, and does not let an earlier tag job substitute
+  (scenario "One publication or host qualification is missing"); "Per-Forge runner isolation
+  protects source verification" requires source jobs at a release-cut commit before its tag is
+  first created (scenario "Release-cut source differs from an earlier accepted source"). Each
+  gains a pointer: the 16 recreated tags are qualified by tree identity, as the new requirement's
+  scenario "A recreated tag is qualified" says.
 
 Searched `openspec/specs` for the stems `recreat` and `rewrit`, and for force push, immutable,
 signed tag, tag object, commit graph and release-cut. Two other matches do not contradict the

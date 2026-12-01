@@ -218,7 +218,8 @@ This route is for a new edition, not for recreating an earlier tag. The one
 recreation of earlier tags, recorded in
 [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md), follows the
 requirement "Published history changes only by the recorded decision", not this
-route. Replace the
+route; after it, the next edition waits until `dev` tracks its commit map.
+Replace the
 uppercase placeholders below with versions and project identities from the
 current checkout. They are not literal filenames or credentials. Follow the
 installed ETHOS verdict at every source transition; these commands do not grant
