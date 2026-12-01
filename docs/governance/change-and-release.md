@@ -57,7 +57,10 @@ Fast-forward acceptance advances a ref to a descendant; it does not require sing
 Do not squash or rewrite accepted history to satisfy a peer's configuration. Keep `dev` and `main`
 protected, require the declared source checks and trusted signatures, and forbid force pushes and
 deletions. Remote rules must admit the governed graph; GitHub's linear-history requirement conflicts
-with that contract.
+with that contract. The one exception is the rewrite of the history published up to 10.3.0 that
+[DR-0006](../decisions/dr-0006-decided-history-rewrite.md) records; the requirement
+[Published history changes only by the recorded decision](../../openspec/specs/repository-governance/spec.md)
+sets what it must keep.
 
 ## Versioned Releases
 

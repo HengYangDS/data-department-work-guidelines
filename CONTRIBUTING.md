@@ -214,7 +214,10 @@ Changelog structure, signed tags, and independent Forge acceptance.
 
 ## Publish a release
 
-This route is for a new edition, not for recreating an earlier tag. Replace the
+This route is for a new edition, not for recreating an earlier tag; the one
+recreation of earlier tags, which
+[DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records, follows
+the requirement it links to, not this route. Replace the
 uppercase placeholders below with versions and project identities from the
 current checkout. They are not literal filenames or credentials. Follow the
 installed ETHOS verdict at every source transition; these commands do not grant

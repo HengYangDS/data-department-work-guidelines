@@ -12,6 +12,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Added
+
+- [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the owner's decision of
+  2026-12-01 to rewrite the history published up to 10.3.0 once, removing the line
+  `Generated with Claude Code` from 73 commit messages. A new requirement,
+  [Published history changes only by the recorded decision](openspec/specs/repository-governance/spec.md),
+  allows that rewrite alone: commits keep their content, authors and dates, and the 16 release tags
+  from `v8.0.0` to `v10.3.0` keep their names and messages on the new commits. The commit-graph
+  requirement and the [release rules](docs/governance/change-and-release.md) point to it. After the
+  rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
+
 ### Fixed
 
 - The release's external link check runs again. Installed ETHOS no longer ships the
