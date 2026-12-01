@@ -12,7 +12,8 @@
       rules to `openspec/config.yaml`; done when the `markdown-links` and `openspec` gates pass.
 - [ ] 1.4 Record the department head's disposition of each difference in design D3 and of the rules
       in D4, and make any topic change the department head decides; done when every row of D3 and
-      the rules of D4 have a disposition.
+      the rules of D4 have a disposition, and the proposal and the Changelog name each duty that a
+      disposition changes.
 - [ ] 1.5 Add the Changelog entries under `Unreleased`; done when they name DR-0007, the retired
       capability and the two removed requirements.
 

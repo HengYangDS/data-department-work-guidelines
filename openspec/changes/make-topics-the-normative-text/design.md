@@ -8,11 +8,12 @@ the removal keeps every duty. Read at `fb0db667`.
 Four agents, each briefed for this Change, took a part of the removed text, every requirement and
 scenario line of `work-practice` and of the two removed guidance-discovery requirements, and found
 the topic section that states the same obligation, reading the topics themselves. They compared
-actor, action, strength, condition and limit. Every obligation not listed under D3 or D4 is stated
-in a topic with the same meaning, with must, should or may at least as strong. Lines that describe
+actor, action, strength, condition and limit. Every obligation not listed under D3 is stated in a
+topic with the same meaning, either with must, should or may at least as strong, or as a rule
+stated as fact, the kind of sentence D4 describes. Lines that describe
 the guidance's own presentation, review or history were classed as not a duty; D2 says where they
 go. An independent review sampled about 45 removed obligations and found the same, apart from the
-rows it added to D3 and D4.
+rows it added to D3 and the examples it added to D4.
 
 ## Goals / Non-Goals
 
@@ -39,15 +40,17 @@ Three removed scenarios promise readers a route or a form, not a duty: "A compac
 preserves the work", "A work question leads only to a broad topic" and "A reader opens a topic or
 the repository". They join "Task-oriented guidance discovery" unchanged. The removed requirement's
 own text also promised that topics expose start, stop and verification cues without duplicate cards
-or a monolith; a new scenario there keeps those words. The requirement's text already promises a
-route "without unrelated reading", which keeps the promise that the six task boundaries can be
-found without unrelated topics. That the analysis and delivery routes refer to the charter's risk
-levels is a duty, stated at `docs/deliver.md:25-28`.
+or a monolith; a new scenario there keeps those words. The removed scenario "A high-risk task
+enters the route" promised that the task's six boundaries can be found without reading unrelated
+topics; a new scenario keeps that promise, while the L2 floor it also named is a duty of the
+charter. That the analysis and delivery routes refer to the charter's risk levels is a duty, stated
+at `docs/deliver.md:25-28`.
 
 The work-practice scenario "Another page restates the principle in its own words" promises how the
-repository's own text owns one definition, not a duty of members and Agents; it moves unchanged to
-"Unique normative owner". The comparison with the retired guideline stays with "Semantic coverage
-requires editorial review"; the review of a current rule is a maintainer's duty and is listed in D3.
+repository's own text owns one definition, not a duty of members and Agents; it moves to "Unique
+normative owner", naming the shared rules the definition is quoted from. The comparison with the
+retired guideline stays with "Semantic coverage requires editorial review"; the review of a current
+rule is a maintainer's duty and is listed in D3.
 
 "Unique normative owner" gains the decision: a work duty's owner is its topic section, and
 specifications are among the texts that cite it and do not restate it. Its new scenario is the
@@ -62,7 +65,8 @@ The topic is stricter than the removed text in five places (work-practice 373-37
 differences the other way are below, one row each, with two lines in one row where they say the
 same. The class is this Change's reading:
 
-- **Strength**: the specification says SHALL where the topic says should. The specs rule in
+- **Strength**: the specification says SHALL where the topic says should, or lists the item
+  without a rule word of its own under a broader must. The specs rule in
   `openspec/config.yaml` asks for each requirement to be a SHALL or MUST obligation, and OpenSpec's
   spec-driven schema says "avoid should/may", so defaults were mostly written as binding.
 - **Scope**: the topic limits the duty on purpose, by risk level or condition.
@@ -115,8 +119,10 @@ topic states its lightest-form rule.
 
 The charter defines how must, should and may bind (`docs/charter.md:104-108`), but not a rule stated
 as fact, such as "A tier is never published" (`docs/grow.md:292-293`) or "Pay follows the grade"
-(`docs/grow.md:290`). 47 removed obligations have their topic counterpart only in such a sentence,
-by removed work-practice line:
+(`docs/grow.md:290`). The topics state many rules this way. The removed text stated those it
+covered at SHALL; once it goes, how firmly such a sentence binds rests on the reader. The decision
+concerns the whole kind of sentence, not a list. The mapping found at least these, by removed
+work-practice line, and the review added 613-614, 770, 771, 773 and 786-787:
 
 - `grow.md`: 653-656, 668-673, 687-689, 723-724, 726-727, 752-753, 765-766, 772, 784-785, 800-802,
   857-859, 873-875.
@@ -125,8 +131,7 @@ by removed work-practice line:
 - `human-agent.md`: 16-17, 100-102, 119-120. `data.md`: 430-431, 439-440, 447, 450-452.
   `communicate.md`: 470-471, 503-504. `decide.md`: 62-63.
 
-The removed text stated each at SHALL. Once it goes, how firmly these sentences bind rests on the
-reader. The department head decides whether the charter says how such a sentence binds, or each is
+The department head decides whether the charter says how such a sentence binds, or each is
 rewritten with a rule word (task 1.4).
 
 ### D5. Carry the decision to authors through the OpenSpec rules

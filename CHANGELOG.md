@@ -34,8 +34,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   links the task lists that hold the tasks it withdrew at the full commit of 10.3.0.
 - The work-practice specification, and the guidance-discovery requirements "Task routes preserve
   the work-quality contract" and "New verified facts govern current work", which restated duties of
-  the topics. Each duty stays in its topic as the topic states it; four scenarios that promise
-  routes or the ownership of a definition stay in guidance-discovery.
+  the topics. Each duty stays in its topic as the topic states it, apart from two that only the
+  specification stated. The promises to readers stay in guidance-discovery: three scenarios move
+  into its route requirement with two new ones that keep promises of the removed text, and the
+  scenario on owning the writing definition moves there from work-practice.
 
 ### Fixed
 
