@@ -6,7 +6,7 @@ decision_id: DR-0004
 decision_status: accepted
 date: 2026-09-25
 relations:
-  current_owner: ../../openspec/specs/repository-governance/spec.md
+  current_owner: ../../openspec/config.yaml
 ---
 
 # DR-0004: Official Change Lifecycle
@@ -43,8 +43,8 @@ substitute for a missing authorization or lifecycle result.
 Source acceptance and delivery to the two Forges require separate observations.
 GitLab remains the organization release plane; GitHub has an independent
 complete repository and CI/CD plane. Candidate and work branches remain local.
-The [repository-governance requirements](../../openspec/specs/repository-governance/spec.md)
-own publishable refs, the [publication requirements](../../openspec/specs/publication/spec.md)
+Installed ETHOS and the [release declaration](../../.ethos/release.toml)
+own publishable refs, the [verification requirements](../../openspec/specs/verification/spec.md)
 runner boundaries, and the [gate registry](../../system/gates.toml) default gates. The
 [contributor route](../../CONTRIBUTING.md) owns procedures; the native
 [profile](../../.ethos/profile.toml) owns its actual fields. Completed Changes

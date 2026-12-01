@@ -6,7 +6,7 @@ decision_id: DR-0006
 decision_status: accepted
 date: 2026-12-01
 relations:
-  current_owner: ../../openspec/specs/repository-governance/spec.md
+  current_owner: ../../openspec/specs/publication/spec.md
 ---
 
 # DR-0006: One Rewrite of Published History
@@ -28,7 +28,7 @@ commit by its full id. The owner had to choose whether to break the promise once
 
 Allow this one rewrite as a recorded exception, and keep the promise for everything else. The
 requirement
-[Published history changes only by the recorded decision](../../openspec/specs/repository-governance/spec.md)
+[Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md)
 sets what the rewrite must keep and how it is published. The option put to the owner rested on two
 points: this is a single clean-up with no second rewrite in sight, and fixed tags are what make a
 release citable.
