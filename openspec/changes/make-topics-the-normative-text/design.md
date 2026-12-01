@@ -48,9 +48,8 @@ at `docs/deliver.md:25-28`.
 
 The work-practice scenario "Another page restates the principle in its own words" promises how the
 repository's own text owns one definition, not a duty of members and Agents; it moves to "Unique
-normative owner", naming the shared rules the definition is quoted from. The comparison with the
-retired guideline stays with "Semantic coverage requires editorial review"; the review of a current
-rule is a maintainer's duty and is listed in D3.
+normative owner" unchanged. The comparison with the retired guideline stays with "Semantic coverage
+requires editorial review"; the review of a current rule is a maintainer's duty and is listed in D3.
 
 "Unique normative owner" gains the decision: a work duty's owner is its topic section, and
 specifications are among the texts that cite it and do not restate it. Its new scenario is the
