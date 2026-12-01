@@ -74,9 +74,7 @@ The archived Changes record each withdrawn task with its reason beside its
 original text, in the task lists of
 [`native-document-quality`][ndq-tasks], [`rebind-ethos-alpha-21`][alpha21-tasks]
 and [`retire-maintenance-toolkit`][toolkit-tasks] at the full commit of `v10.3.0`, the
-last edition that keeps them in its tree. Later Changes delivered or superseded
-18 of the 20; the reader-route review of tasks 2.40 and 3.5 was not taken up
-again. On 2026-10-24 the ETHOS owner withdrew public supply for every
+last edition that keeps them in its tree. On 2026-10-24 the ETHOS owner withdrew public supply for every
 declared platform from ETHOS 0.2.0, which tasks 2.38 and 2.45.2 depend on, and
 the GitLab peer was unreachable. Revisit when a new Change takes up
 publication, when the shared product ships public supply for every declared

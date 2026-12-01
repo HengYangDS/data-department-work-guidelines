@@ -26,7 +26,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Removed
 
 - The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each
-  remains in Git history and in the tree of every edition up to 10.3.0. [DR-0005](docs/decisions/dr-0005-change-closure-scope.md)
+  remains in Git history, and 79 of them are in the tree of 10.3.0. [DR-0005](docs/decisions/dr-0005-change-closure-scope.md)
   links the task lists that hold the tasks it withdrew at the full commit of 10.3.0.
 
 ### Fixed
