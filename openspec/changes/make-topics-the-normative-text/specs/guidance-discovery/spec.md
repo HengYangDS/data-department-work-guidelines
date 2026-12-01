@@ -69,6 +69,13 @@ proof.
 - **AND** a code example, unused reference, hidden label or image without a
   readable destination SHALL NOT substitute for the actual reader route.
 
+#### Scenario: A high-risk task needs its boundaries
+
+- **WHEN** a member starts a production, sensitive-data, destructive, or
+  externally binding task
+- **THEN** the task's six boundaries can be found without reading unrelated
+  topics.
+
 #### Scenario: A topic shows when to start, stop and verify
 
 - **WHEN** a member or Agent opens a topic to act on it
@@ -79,9 +86,10 @@ proof.
 
 Each current general obligation SHALL have one editable normative owner; for a
 work duty of members and Agents, that owner is its section in a declared topic.
-Navigation, examples, methods, specifications, decision records, and repository
-governance MAY cite that owner but SHALL NOT restate or redefine it. The
-normative source declaration SHALL resolve to those current owners.
+Navigation, examples, methods, decision records, and repository governance MAY
+cite that owner but SHALL NOT independently redefine it; a specification SHALL
+cite it and SHALL NOT restate it. The normative source declaration SHALL resolve
+to those current owners.
 
 #### Scenario: One rule is revised
 
@@ -105,8 +113,8 @@ normative source declaration SHALL resolve to those current owners.
   elegance
 - **THEN** it links to the communication topic's definition and does not
   restate or paraphrase it
-- **AND** the communication topic quotes the definition word for word, without
-  a reading of its own.
+- **AND** the communication topic quotes the definition word for word from the
+  shared rules that own it, without a reading of its own.
 
 ### Requirement: Reading guidance is independent of tool installation
 
@@ -139,8 +147,8 @@ Agents that the topics state; DR-0007 makes the topics their only statement.
 where the removed text and the topic differ. The scenarios "A compact reading
 form preserves the work", "A work question leads only to a broad topic" and "A
 reader opens a topic or the repository" move to "Task-oriented guidance
-discovery", with a new scenario that keeps the requirement's promise of start,
-stop, and verification cues. The review of a retired guideline stays with
+discovery", with two new scenarios that keep the requirement's promise of start,
+stop, and verification cues and the route to a high-risk task's six boundaries. The review of a retired guideline stays with
 "Semantic coverage requires editorial review".
 
 ### Requirement: New verified facts govern current work
