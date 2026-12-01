@@ -2,35 +2,57 @@
 
 ### Requirement: Published history changes only by the recorded decision
 
-Published commits and signed release tags SHALL NOT be rewritten, recreated or
-deleted, except once: in the rewrite that the repository owner decided on
-2026-12-01, which DR-0006 records. That rewrite SHALL only remove the line
-`Generated with Claude Code` from commit messages and sign each replaced
-commit. Each SHALL keep its tree, author, committer, dates and the counterparts
-of its parents, and each tag its name and message.
+Published commits, signed tags, original Release notes and acceptance evidence
+SHALL NOT be rewritten, recreated or deleted, except in the one rewrite that
+DR-0006 records. It SHALL only delete the line "Generated with Claude Code" and
+the blank line above it, sign each new commit and tag, keep tag names, tag
+messages and Release notes, lift protection only while it runs, and be
+published with the moved pins of repositories that cite a replaced commit by
+full id.
 
 #### Scenario: The decided rewrite reaches a peer
 
 - **WHEN** the rewrite is published to GitLab or GitHub
-- **THEN** each recreated tag verifies with a trusted signature, and its commit
-  has the same tree as the commit that the original tag named
+- **THEN** each new commit has its original's tree, author, committer and
+  dates, its message without that line and the blank line above it, and the
+  counterparts of its original's parents
+- **AND THEN** each new commit and each recreated tag verifies with a trusted
+  signature, and each recreated tag names the counterpart of its original's
+  commit
 - **AND THEN** that peer's `dev` and `main` name the counterparts of their
-  former heads, pass their declared source jobs, and are protected again with
-  force pushes and deletions prohibited
-- **AND THEN** each Release of a recreated tag keeps its original notes
-- **AND THEN** the repository tracks a map from each replaced commit to its
-  counterpart, so that a citation of a replaced commit still resolves.
+  former heads and pass their declared source jobs
+- **AND THEN** the peer again protects `dev`, `main` and `v*` tags, with force
+  pushes and deletions prohibited, as re-read from the peer
+- **AND THEN** each Release of a recreated tag carries its original notes
+- **AND THEN** each repository known to pin a replaced commit by full id has
+  moved that pin to the counterpart in the same batch.
+
+#### Scenario: A recreated tag is qualified
+
+- **WHEN** a recreated tag is published
+- **THEN** it is qualified by its commit having the same tree as the commit its
+  original named, instead of new source jobs at that commit
+- **AND THEN** the source jobs that the tag push starts, which run the CI
+  definition in that tag's commit, are recorded but not required.
+
+#### Scenario: A replaced commit is cited
+
+- **WHEN** the rewrite has been published
+- **THEN** before the next edition is released, `dev` tracks a map from each
+  replaced commit to its counterpart
+- **AND THEN** a citation of a replaced commit resolves through that map.
 
 #### Scenario: The rewrite would change more than the line
 
-- **WHEN** a replaced commit's tree, author, committer, dates or message other
-  than that line would differ from the original's
+- **WHEN** a new commit would differ from its original in anything but that
+  line, the blank line above it and its parents' ids, or a recreated tag in its
+  name or message
 - **THEN** the result is outside the exception and is not published.
 
 #### Scenario: Another rewrite is proposed
 
-- **WHEN** a later change would rewrite, recreate or delete a published commit
-  or signed release tag
+- **WHEN** a later change would rewrite, recreate or delete a published commit,
+  signed tag, original Release note or acceptance evidence
 - **THEN** this exception does not cover it
 - **AND THEN** it proceeds only after a new decision record and Change amend
   this requirement.
