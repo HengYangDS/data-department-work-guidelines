@@ -91,7 +91,9 @@ The contributor guide SHALL name the inputs, commands, order, and separate
 checks needed to sign a SemVer edition, publish it on GitLab and GitHub, and
 qualify each peer's source jobs. It SHALL distinguish local source proof, each
 remote ref and Release, and hosted CI. It SHALL embed no operator credential,
-private host path, cache location, or competing lifecycle command.
+private host path, cache location, or competing lifecycle command. Recreated
+tags are qualified as "Published history changes only by the recorded decision"
+says.
 
 #### Scenario: A maintainer prepares and publishes a release
 
@@ -119,9 +121,9 @@ Editions from 8.0.0 SHALL attach no download, and downloads withdrawn from
 earlier editions SHALL stay withdrawn. Each Forge SHALL keep the native tool
 packages that retained source or current CI consume, plus the preceding version
 for a CI rollback. Other packages, downloads and CI records without a current
-consumer SHALL be retired through native provider operations; signed tags,
-source, original release notes and historical acceptance evidence SHALL NOT be
-rewritten or deleted.
+consumer SHALL be retired through native provider operations. Retirement
+SHALL NOT rewrite or delete signed tags, source, original release notes or
+historical acceptance evidence.
 
 #### Scenario: A superseded release asset is retired
 
@@ -277,6 +279,8 @@ review `not_protected`, protected `ref_protected`. GitLab SHALL protect `dev`, `
   commit before its signed version tag is first created
 - **AND THEN** an earlier green job or another peer's result cannot qualify it
 - **AND THEN** an unavailable unselected Forge does not block the selected release.
+- **AND THEN** a tag recreated in the rewrite that "Published history changes
+  only by the recorded decision" allows is qualified as that requirement says.
 
 #### Scenario: A second Forge receives an already published edition
 
