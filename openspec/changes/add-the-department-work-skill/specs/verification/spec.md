@@ -8,14 +8,15 @@ The profile SHALL put no gate of its own in either proof set. Installed ETHOS SH
 applicable shared checks from the authored Markdown, configuration, and OpenSpec artifacts, and
 its full host graph SHALL be the one verification command, locally and on each Forge. A
 repository gate registry MAY declare only gates run by installed ETHOS providers: outside both
-proof sets for a duty no shared check owns, and in both for an installed check the product does
-not select for its paths.
+proof sets for a duty no shared check owns, and in both for an installed check the full graph
+does not select for its paths.
 
 #### Scenario: A contributor runs the full source check
 
 - **WHEN** a contributor runs the installed full host graph on committed source
 - **THEN** installed ETHOS runs the shared checks applicable to that source
-- **AND** no repository command, package, or authored test participates.
+- **AND** no repository command or authored test participates, and the only package
+  is the Skill's, which installed ETHOS checks.
 
 #### Scenario: A repository gate reappears
 

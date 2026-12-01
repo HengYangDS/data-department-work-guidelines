@@ -29,7 +29,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The [department work Skill](.agents/skills/README.md) leads an Agent working in another project
   to the task map at the release that project names, and states no rule. Installing it is optional;
   install it from GitHub at a release tag. Installed ETHOS's `skills` check now runs in the full
-  proof and on both Forges.
+  proof, which both Forges' CI runs.
 
 ### Removed
 

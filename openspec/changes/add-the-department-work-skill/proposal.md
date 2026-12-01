@@ -21,17 +21,23 @@ lacks. Two requirements stand in the way:
 
 - `.agents/skills/` holds one public Skill, `data-department-work`, with its activation file,
   package manifest and a README for people who install it. The Skill tells an Agent how to choose
-  an edition, reach it, and take the task map's route; it states no rule, copies no guidance and
-  has no relative link, since an installed copy holds only its own folder.
+  a release, open its task map and take the route; for what to read and when to stop it names the
+  task map's own section. It states no rule, copies no guidance and has no relative link, since an
+  installed copy holds only its own folder. Its front matter declares MIT, so the grant that
+  "Repository reuse rights have one MIT grant" requires of retained package metadata travels with
+  the copy.
 - `system/gates.toml` declares installed ETHOS's `skills` check with its packaged provider and
   lists it in both proof sets, so the full proof and both Forges' CI check the Skill package.
 - guidance-discovery: "Reading guidance is independent of tool installation" promises the Skill,
   keeps reading free of installation and keeps the bar on repository code; "Task-oriented guidance
   discovery" allows more than one Agent entry, each leading to the one task map.
 - verification: "Proof uses only installed shared checks" lets the registry list, in both proof
-  sets, an installed ETHOS check that the installed product does not select for the paths it
-  governs.
-- `AGENTS.md` becomes a pointer: department work starts at the task map at the edition a project
+  sets, an installed ETHOS check that the full graph does not select for its paths. Its scenarios
+  say that the Skill's package is the only package, that the live link check stays outside both
+  proof sets (the old clause, that the full graph runs the same checks as without the registry,
+  would no longer hold), and that the full proof runs the `skills` check; "both Forges" becomes
+  "each Forge" to keep the requirement within OpenSpec's length.
+- `AGENTS.md` becomes a pointer: department work uses the task map of the release a project
   names; changing this repository starts at `ethos status` and Contributing.
 - README, Contributing and the two governance pages that list the repository's packages and gates
   name the Skill and the `skills` check.
@@ -42,9 +48,11 @@ responsibility for consequences (`docs/human-agent.md`, the opening of Human–A
 current evidence (`docs/charter.md#four-non-negotiable-boundaries`, "Do not claim false completion"). Both stay in
 their topics unchanged.
 
-Out of scope: Skills for maintainers or for single topics; installing the Skill in a real project,
-which needs a released tag; an Agent route on the task map; the ETHOS changes that would make the
-copied gate entry and the hand-copied package digest unnecessary.
+Out of scope: Skills for maintainers or for single topics; installing the Skill in a real project
+and running the README's install commands, which need a released tag; an Agent route on the task
+map, a route for a completion report, and a definition of "the person who must decide", which the
+walkthrough found missing; the ETHOS changes that would make the declared gate entry and the
+hand-copied package digest unnecessary.
 
 The next edition is a minor one: the change adds a route for Agents and a published Skill, and no
 duty, existing route or command changes.
