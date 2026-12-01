@@ -117,8 +117,8 @@ topic states its lightest-form rule.
 ### D4. Rules a topic states without must, should or may
 
 The charter defines how must, should and may bind (`docs/charter.md:104-108`), but not a rule stated
-as fact, such as "A tier is never published" (`docs/grow.md:292-293`) or "Pay follows the grade"
-(`docs/grow.md:290`). The topics state many rules this way. The removed text stated those it
+as fact, such as "A member below senior does not lead a team" (`docs/grow.md:88`) or "Pay follows
+the grade and attainment" (`docs/grow.md:290`). The topics state many rules this way. The removed text stated those it
 covered at SHALL; once it goes, how firmly such a sentence binds rests on the reader. The decision
 concerns the whole kind of sentence, not a list. The mapping found at least these, by removed
 work-practice line, and the review added 613-614, 770, 771, 773 and 786-787:
@@ -134,9 +134,12 @@ The department head decides whether the charter says how such a sentence binds, 
 rewritten with a rule word (task 1.4).
 
 Disposition: on 2026-12-01 the department head chose the charter. Its Form Follows Risk section
-says that a rule stated as fact, such as "a tier is never published", binds like must. The removed
-text stated these rules at SHALL, so they bind as firmly as before; the topic now says so itself,
-for every such sentence, including any the mapping missed.
+says that, outside examples, a rule stated as fact binds like must, unless it continues a should or
+may. The rules the removed text stated at SHALL bind as firmly as before. A rule stated as fact that
+no specification stated now also binds like must; that is a change of duty, weighed when the SemVer
+increment is judged. The two limits keep an illustrative case, such as `docs/data.md:255-269`, and
+the items that continue a should, such as `docs/grow.md:249-253`, from reading as must. Telling a
+rule from a plain description is left to the reader, as it was.
 
 ### D5. Carry the decision to authors through the OpenSpec rules
 
