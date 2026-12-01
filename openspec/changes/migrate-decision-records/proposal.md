@@ -10,8 +10,9 @@ product):
   `date` and `relations.current_owner`, and its subject is `<repository>:DR-NNNN-<topic>` where the
   form has `<repository>:decision:<topic>`;
 - each title ends with "(Accepted)", a status that the form keeps only in front matter;
-- the index has a fourth column and a section of rule text, and no row for DR-0002 and DR-0003,
-  which were removed on 2026-09-25, while the form says no record is ever removed;
+- the index's table has two columns (record, question) where the form has three (record, status,
+  date); it has a section of rule text, and no row for DR-0002 and DR-0003, which were removed on
+  2026-09-25, while the form says no record is ever removed;
 - DR-0005 owns a current rule, the withdrawal mark for tasks, while the form says a record never
   owns current behaviour and names the owner that does.
 
@@ -44,8 +45,12 @@ Work duties of members and Agents: none is added, altered or removed.
 Specifications: `openspec/specs` was searched for decision records ("decision record", "DR-",
 "register"). guidance-discovery "Governance and decision reading follow the reader's task" asks
 records to keep durable choices with alternatives, a basis and a revisit condition, and its scenario
-"A review proposes another decision record" says existing records keep their identity and choice;
-this change keeps both, so no requirement is contradicted or narrowed and `skip_specs` is set.
+"A review proposes another decision record" says existing records keep their identity and choice,
+and that the decision register routes to an existing choice or its official Change instead of
+adding a record. This change keeps both. The register still routes: its table finds the existing
+choice, and its See also sentence leads to the OpenSpec workspace and to the form, which says when
+a record is written and that a command, task or release result is not one. No requirement is
+contradicted or narrowed, and `skip_specs` is set.
 
 Out of scope: returning DR-0002 and DR-0003, which waits for an engine that reads other statuses;
 the front matter of pages that are not decision records; a check of the form, which was requested

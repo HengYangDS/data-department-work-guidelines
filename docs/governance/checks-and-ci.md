@@ -81,8 +81,9 @@ cannot establish remote availability or publication.
 
 The [decision register](../decisions/README.md) lists the records. The form of a record, in
 installed ETHOS's `docs/governance/docs-registry.md`, section "Decision records", says when a
-lasting choice needs one. Installed `docs-registry` checks a record's identity, metadata, section
-structure, and command inspection, without executing the input or requiring a second DDWG parser.
+lasting choice needs one. Installed `docs-registry` checks a record's identity, status, relations
+and section structure, and inspects its commands without executing them or requiring a second DDWG
+parser.
 Reviewers read a record against the form where the check does not, and assess its rationale and
 trade-offs; a structural pass cannot establish a sound decision or current delivery.
 

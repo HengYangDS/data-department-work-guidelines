@@ -12,7 +12,11 @@
       rule text.
 - [ ] 1.4 Add the Changelog entry under `Unreleased`; done when it names the records, the index and
       the moved rule.
+- [ ] 1.5 Ask the repository owner who decided DR-0001 and DR-0004; done when the answer is written
+      into each record's Evidence and Revisit, or the owner says it is not known.
 
 ## 2. Verification
 
-- [ ] 2.1 Run the fast gates on the final commit; done when all pass.
+- [ ] 2.1 Run the nine gates of the full proof one by one on the final commit (`skills`,
+      `source-format`, `markdown-lint`, `prose`, `openspec`, `markdown-links`, `docs-registry`,
+      `schemas`, `config-quality`); done when all pass.
