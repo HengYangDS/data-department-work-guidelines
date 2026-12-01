@@ -148,8 +148,6 @@ installed. Installing Mise or ETHOS does not establish hosted acceptance.
 
 ### Credential-Bearing Paths
 
-Observe registration/polling and clone separately. The
-administrator's HTTP-only GitLab is a fixed deployment boundary. A registration tunnel does not
-protect clone traffic; each unencrypted path needs an authorized bounded risk decision
-for the isolated network. Tags, YAML, or older green runs prove neither actual execution nor
-registration and isolation.
+Observe registration/polling and clone separately. A registration tunnel does not protect clone
+traffic; each unencrypted path needs an authorized, bounded risk decision. Tags, YAML, or older
+green runs prove neither actual execution nor registration and isolation.
