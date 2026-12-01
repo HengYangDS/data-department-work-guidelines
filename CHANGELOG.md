@@ -26,6 +26,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   decision of 2026-12-01 that the topics are the only text that states a work duty of members and
   Agents; a specification states what the repository promises its readers, the projects that cite
   it, and its maintainers. The OpenSpec rules ask each proposal to name the duties it changes.
+- The [department work Skill](.agents/skills/README.md) leads an Agent working in another project
+  to the task map at the release that project names, and states no rule. Installing it is optional;
+  install it from GitHub at a release tag. Installed ETHOS's `skills` check now runs in the full
+  proof and on both Forges.
 
 ### Removed
 
@@ -62,6 +66,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   fact, such as "a member below senior does not lead a team", binds like must, unless it continues a
   should or may. The removed work-practice specification stated many such rules at SHALL; the
   topics now say how all of them bind.
+- The [Agent entry](AGENTS.md) only points the way: department work starts at the task map, and a
+  change to this repository starts at `ethos status` and Contributing. The sentences it drops
+  restated the human–AI collaboration topic, the charter and Contributing, which keep them.
 
 ## [10.3.0] - 2026-11-30
 

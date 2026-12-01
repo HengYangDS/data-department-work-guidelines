@@ -13,7 +13,9 @@ The same care applies to expression: you must write with [fidelity, clarity, and
 elegance](docs/communicate.md#write-for-fidelity-clarity-and-elegance).
 
 This is a documentation repository. Members and Agents can read and use the
-guidelines without installing software.
+guidelines without installing software. An Agent working in another project can
+also install the optional [department work Skill](.agents/skills/README.md),
+which leads to the same task map.
 
 To change this repository, read [Contributing](CONTRIBUTING.md); Agents start
 at the [Agent entry](AGENTS.md). Document checks, source acceptance, remote
