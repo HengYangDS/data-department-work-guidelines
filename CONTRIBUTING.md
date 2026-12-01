@@ -61,14 +61,14 @@ source and does not mint repository proof or source acceptance.
 structure: `Unreleased` first, standard categories, strict SemVer headings, real
 dates, and newest-first versions. The Changelog carries no link to a Forge.
 
-For an uncommitted edit, run `mise run check`,
-`ethos prove --host --execute --gate markdown-lint --json`, and
-`ethos prove --host --execute --gate prose --json`. The shared lint gate checks
-Git-selected working Markdown without writing, including non-ignored candidate
-files. `mise run check` also refuses drift between the generated CI files and
-their installed model. Installed ETHOS checks authored-source bytes, the
-repository license grant, and effective Git text and line-ending attributes
-through its repository paradigm; DDWG keeps no second implementation.
+For an uncommitted edit, run `mise run check`. It checks formatting, refuses
+drift between the generated CI files and their installed model, and then runs
+every gate that installed ETHOS plans for this repository, on this host and
+without proof authority. The shared lint gate checks Git-selected working
+Markdown without writing, including non-ignored candidate files. Installed
+ETHOS checks authored-source bytes, the repository license grant, and effective
+Git text and line-ending attributes through its repository paradigm; DDWG keeps
+no second implementation.
 
 The installed prose gate runs the shared provider: Codespell, shipped
 Vale rules, and a temporary repository spelling increment. The increment
@@ -108,21 +108,22 @@ Review the actual page: registry validation does not establish reading order
 or reader understanding. This host check does not establish repository proof
 or source acceptance.
 
-| When you need to                                  | Command                                            |
-| ------------------------------------------------- | -------------------------------------------------- |
-| Preview selected source formatting                | `ethos lane format --json`                         |
-| Check formatting and generated CI without writing | `mise run check`                                   |
-| Apply admitted formatting                         | `mise run fix --expect-head OID`                   |
-| Check Changelog and repository structure          | `ethos status --json`                              |
-| Check spelling, prose, and terms                  | `ethos prove --host --execute --gate prose --json` |
+| When you need to                                              | Command                                            |
+| ------------------------------------------------------------- | -------------------------------------------------- |
+| Preview selected source formatting                            | `ethos lane format --json`                         |
+| Check formatting, generated CI and every gate without writing | `mise run check`                                   |
+| Apply admitted formatting                                     | `mise run fix --expect-head OID`                   |
+| Check Changelog and repository structure                      | `ethos status --json`                              |
+| Check spelling, prose, and terms                              | `ethos prove --host --execute --gate prose --json` |
 
-`check` and `fix` invoke the installed ETHOS formatter directly. Replace `OID`
-with the current `git rev-parse HEAD` result. Preview and check leave source
-unchanged; fix prepares the complete patch and requires current Work Lane
-admission and unchanged source bytes before writing. Pass literal source paths to
-limit either task. Original Prettier and Taplo retain their native configuration
-and byte ownership; locks and official OpenSpec artifacts keep separate owners.
-These maintenance tasks are not repository proof.
+`check` and `fix` invoke the installed ETHOS formatter directly, and `check`
+then runs the planned gates. Replace `OID` with the current `git rev-parse HEAD`
+result. Preview and check leave source unchanged; fix prepares the complete
+patch and requires current Work Lane admission and unchanged source bytes
+before writing. Pass literal source paths to limit `fix`; `check` takes none and
+covers the whole repository. Original Prettier and Taplo retain their native
+configuration and byte ownership; locks and official OpenSpec artifacts keep
+separate owners. These maintenance tasks are not repository proof.
 
 The installed `markdown-lint` gate owns non-spacing checks alongside
 the native formatter. ETHOS includes it in the applicable default and full graphs

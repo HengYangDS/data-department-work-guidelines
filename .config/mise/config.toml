@@ -23,8 +23,8 @@ description = "Install the locked ETHOS release"
 run = "mise install --locked"
 
 [tasks.check]
-description = "Check selected source formatting and generated CI files without writing"
-run = ["ethos lane format --check --json", "ethos lane project --check --json"]
+description = "Check formatting, generated CI files and every planned gate on this host without writing"
+run = ["ethos lane format --check --json", "ethos lane project --check --json", "ethos prove --host --execute --json"]
 
 [tasks.fix]
 description = "Apply native formatting after exact Work Lane admission; pass --expect-head OID"

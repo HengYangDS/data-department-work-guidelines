@@ -40,11 +40,12 @@ scopes ETHOS to its child command. [Making ETHOS available](../../CONTRIBUTING.m
 owns setup and CI isolation. The installed common model generates both Forges'
 pipelines from the verification parameters; `mise run check` refuses drift.
 
-Run `mise run check` and `mise run fix --expect-head OID` on the same Git-selected
-inputs, substituting the current commit OID. Both invoke installed ETHOS's native
-formatter; preview uses `ethos lane format --json`. Fix requires exact Work Lane
-admission before writing. Native formatting preserves literal examples and prose
-wrapping; a style check does not establish factual accuracy or semantic fidelity.
+Run `mise run check` before a commit, and `mise run fix --expect-head OID` with
+the current commit OID to apply formatting. Both invoke installed ETHOS's native
+formatter, and `check` then runs every planned gate; preview uses
+`ethos lane format --json`. Fix requires exact Work Lane admission before
+writing. Native formatting preserves literal examples and prose wrapping; a
+style check does not establish factual accuracy or semantic fidelity.
 For wording and reader judgment, use the [communication guidance](../communicate.md).
 
 Review an input change with its consumers and current findings. Keep each
