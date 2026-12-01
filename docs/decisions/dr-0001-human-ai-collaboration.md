@@ -1,15 +1,15 @@
 ---
-subject: data-department-work-guidelines:DR-0001-human-intelligence-collaboration
+subject: data-department-work-guidelines:decision:human-ai-collaboration
 role: decision
 state: canonical
 decision_id: DR-0001
 decision_status: accepted
-decision_date: 2026-07-12
+date: 2026-07-12
 relations:
-  canonical_for: human–AI collaboration terminology
+  current_owner: ../human-agent.md
 ---
 
-# DR-0001: Human–AI Collaboration (Accepted)
+# DR-0001: Human–AI Collaboration
 
 ## Context
 
@@ -50,7 +50,8 @@ is in the
 [charter](../charter.md) and [human–AI collaboration](../human-agent.md); later
 normalization preserves its scope without certifying the original work under the
 later OpenSpec lifecycle. Revisit the name if actual use weakens human
-accountability or projects cannot apply it accurately.
+accountability or projects cannot apply it accurately. This record does not name
+who decided.
 
 [original-gitlab]: http://4358705e2986f0965a8d07ee6cfb92c7.af4b8a395b3e1851cc5b82d01d654646.private-peer.invalid/-/blob/fad08e7379fd8454d9f92775477e0dc98edcb6c0/docs/decisions/2026-07-12-human-intelligence-collaboration.md
 [original-github]: https://github.com/HengYangDS/data-department-work-guidelines/blob/fad08e7379fd8454d9f92775477e0dc98edcb6c0/docs/decisions/2026-07-12-human-intelligence-collaboration.md

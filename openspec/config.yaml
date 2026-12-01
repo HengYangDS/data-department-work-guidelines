@@ -31,6 +31,9 @@ rules:
     - State what the repository promises its readers, the projects that cite it, and its
       maintainers. Where a requirement needs a work duty of members and Agents, cite the topic
       section that owns it; never restate it.
+    - Before archive, merge only the requirements that the repository implements; a requirement
+      whose implementation or retirement was withdrawn leaves the delta and returns with its new
+      Change (DR-0005).
   tasks:
     - Use official checkboxes under numbered groups in dependency order, with numbering and nesting
       expressing one hierarchy. Each task keeps a stable identity, states one bounded action with
@@ -40,6 +43,13 @@ rules:
       design prose or a parallel ledger.
     - Separate implementation tasks from lifecycle preconditions and effects; a Change never records
       its own landing, archive or Lane retirement as a completed task.
+    - Before archive, judge each open task on current evidence. A delivered task meets its done
+      condition on that evidence and is checked. An environment task waits on what this repository
+      cannot provide now and returns when that can be observed. An in-repo task's work lies here,
+      but current work does not need it; it returns as a new Change. A superseded task was replaced
+      by later work or a decision and does not return. A task that leaves keeps its line, number
+      and nesting without a checkbox, marked `Withdrawn by DR-0005 (environment).`, or the same
+      mark with `(in-repo)` or `(superseded)`, and progress counts only the tasks kept (DR-0005).
   design:
     - Follow the official design template for a non-trivial change. Explain its architecture,
       alternatives, rationale, authority boundaries and migration risks, give each behavior one

@@ -79,11 +79,12 @@ reachability uses the `external-links` gate, which the
 `provider.external-links`, and the selected peer's actual endpoints. A successful local check
 cannot establish remote availability or publication.
 
-The [decision register](../decisions/README.md#add-only-a-decision-worth-keeping) helps reviewers
-decide whether a lasting choice needs a record. Installed `docs-registry` owns its identity,
-metadata, section structure, and command inspection, without executing the input or requiring a
-second DDWG parser. Reviewers assess the rationale and trade-offs; a structural pass cannot
-establish a sound decision or current delivery.
+The [decision register](../decisions/README.md) lists the records. The form of a record, in
+installed ETHOS's `docs/governance/docs-registry.md`, section "Decision records", says when a
+lasting choice needs one. Installed `docs-registry` checks a record's identity, metadata, section
+structure, and command inspection, without executing the input or requiring a second DDWG parser.
+Reviewers read a record against the form where the check does not, and assess its rationale and
+trade-offs; a structural pass cannot establish a sound decision or current delivery.
 
 ## Tool Supply
 
