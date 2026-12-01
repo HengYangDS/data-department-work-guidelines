@@ -30,6 +30,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   to the task map at the release that project names, and states no rule. Installing it is optional;
   install it from GitHub at a release tag. Installed ETHOS's `skills` check now runs in the full
   proof, which both Forges' CI runs.
+- [Security](SECURITY.md) gives a private route for reporting a security or privacy problem:
+  GitHub's **Report a vulnerability**, or, for members, the department head. It lists what to
+  report and the documented limits. The [README](README.md) points to it and tells readers to use
+  or cite an edition by its signed release tag.
 
 ### Removed
 
@@ -82,6 +86,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   plans for the repository, on the working files of the contributor's host and without proof
   authority, so an edit meets the gates of the full proof before it is committed. `check` takes no
   source paths; `fix` still does.
+
+### Security
+
+- The [checks page](docs/governance/checks-and-ci.md#credential-bearing-paths) no longer describes
+  the transport of the internal GitLab; the rule to observe each credential path stays.
 
 ## [10.3.0] - 2026-11-30
 

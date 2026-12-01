@@ -22,5 +22,9 @@ at the [Agent entry](AGENTS.md). Document checks, source acceptance, remote
 publication, and actual team use are different facts and require different
 evidence.
 
+To use or cite an exact edition, name its signed release tag, such as `v10.3.0`;
+the [charter](docs/charter.md#guideline-stewardship) explains why. To report a
+security or privacy problem, use the private route in [Security](SECURITY.md).
+
 The repository source and associated documentation are available under the
 [MIT License](LICENSE).
