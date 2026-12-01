@@ -61,7 +61,8 @@ product or repository state.
 These records explain the choice, not current product behavior or
 remote delivery. [Repository governance](../governance/README.md) and the
 [official OpenSpec workspace](../../openspec/README.md) own the current rules.
-This record does not name who decided.
+The repository owner owns this decision; until 2026-12-01 the record named no
+one.
 
 Revisit the product and adopter boundary if the official mechanism cannot bind
 material changes or completion claims. A defect needs an explicit authorized

@@ -27,7 +27,8 @@ DR-0007, written on 2026-12-01, did.
   `relations.current_owner` naming the file that owns the current rule. Titles lose "(Accepted)".
 - Each record's Evidence and Revisit names who decided, by role, where the record says it: DR-0005
   names the repository owner, whose direction its Context records; DR-0006 and DR-0007 already do.
-  DR-0001 and DR-0004 say that they do not name who decided.
+  DR-0001 and DR-0004 name no one; the repository owner is asked who decided them, and each record
+  names the role given or states the gap.
 - DR-0005 keeps its ruling as the reason. The rule it states for current work, how open tasks are
   judged before archive, how a withdrawn task is marked and which delta requirements merge, becomes
   two rules in `openspec/config.yaml`, its current owner.
