@@ -46,12 +46,12 @@ Citations of the old commit ids, in archived Changes here and in other repositor
 through a map from each replaced commit to its counterpart. Clones made before the rewrite diverge
 from both Forges and must be cloned again or reset. The shared ETHOS product carries out the
 rewrite under its own governance; this record and its requirement set only what the result must
-keep. A later rewrite of any kind needs its own decision record and Change.
+keep and how it is published. A later rewrite of any kind needs its own decision record and Change.
 
 ## Evidence and Revisit
 
-The owner chose "re-sign and remove agent traces, including that line" from three options put to
-the owner on 2026-12-01, and then the recorded exception over a standing rule. The counts come from
-Git at `3f9ee3aa`, the head of `dev` when the owner decided; after the rewrite that id resolves
-through the map. Revisit if another rewrite of published history is proposed, or if the rewrite's
+The owner chose "re-sign and remove agent traces, including that line" from three options put on
+2026-12-01, and then the recorded exception over a standing rule. The counts come from Git at
+`3f9ee3aa`, the head of `dev` when the owner decided; after the rewrite that id resolves through
+the map. Revisit if another rewrite of published history is proposed, or if the rewrite's
 result does not meet the requirement's conditions.

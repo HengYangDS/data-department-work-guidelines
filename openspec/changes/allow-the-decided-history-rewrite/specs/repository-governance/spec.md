@@ -2,13 +2,13 @@
 
 ### Requirement: Published history changes only by the recorded decision
 
-Published commits, signed tags, original Release notes and acceptance evidence
-SHALL NOT be rewritten, recreated or deleted, except in the one rewrite that
-DR-0006 records. It SHALL only delete the line "Generated with Claude Code" and
-the blank line above it, sign each new commit and tag, keep tag names, tag
-messages and Release notes, lift protection only while it runs, and be
-published with the moved pins of repositories that cite a replaced commit by
-full id.
+Commits published on `dev` and `main`, signed tags, original release notes and
+historical acceptance evidence SHALL NOT be rewritten, recreated or deleted,
+except in the one rewrite that DR-0006 records. It SHALL only delete the line
+"Generated with Claude Code" and the blank line above it, re-parent and sign
+each new commit, sign each recreated tag, keep tag names, tag messages and
+release notes, lift protection only while it runs, and ship with the moved
+full-id pins of replaced commits.
 
 #### Scenario: The decided rewrite reaches a peer
 
@@ -24,8 +24,9 @@ full id.
 - **AND THEN** the peer again protects `dev`, `main` and `v*` tags, with force
   pushes and deletions prohibited, as re-read from the peer
 - **AND THEN** each Release of a recreated tag carries its original notes
-- **AND THEN** each repository known to pin a replaced commit by full id has
-  moved that pin to the counterpart in the same batch.
+- **AND THEN** every full-id pin of a replaced commit that the operator's search
+  before the batch finds, including those in `ddwg-film` and
+  `ddwg-essentials-film`, points to the counterpart in the same batch.
 
 #### Scenario: A recreated tag is qualified
 
@@ -33,7 +34,8 @@ full id.
 - **THEN** it is qualified by its commit having the same tree as the commit its
   original named, instead of new source jobs at that commit
 - **AND THEN** the source jobs that the tag push starts, which run the CI
-  definition in that tag's commit, are recorded but not required.
+  definition in that tag's commit, are recorded in the Change that follows the
+  rewrite but not required.
 
 #### Scenario: A replaced commit is cited
 
@@ -45,14 +47,15 @@ full id.
 #### Scenario: The rewrite would change more than the line
 
 - **WHEN** a new commit would differ from its original in anything but that
-  line, the blank line above it and its parents' ids, or a recreated tag in its
-  name or message
+  line, the blank line above it, its parents' ids and its signature, or a
+  recreated tag in its name or message
 - **THEN** the result is outside the exception and is not published.
 
 #### Scenario: Another rewrite is proposed
 
-- **WHEN** a later change would rewrite, recreate or delete a published commit,
-  signed tag, original Release note or acceptance evidence
+- **WHEN** a later change would rewrite, recreate or delete a commit published
+  on `dev` or `main`, a signed tag, original release notes or historical
+  acceptance evidence
 - **THEN** this exception does not cover it
 - **AND THEN** it proceeds only after a new decision record and Change amend
   this requirement.

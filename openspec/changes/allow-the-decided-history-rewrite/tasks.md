@@ -19,5 +19,6 @@
 
 - After this Change lands on `dev`, tell the ETHOS repository work that the rules here now allow
   the rewrite.
-- After the rewrite, a new Change tracks the old-to-new commit map and checks each recreated tag,
-  `dev`, `main` and Release against "Published history changes only by the recorded decision".
+- After the rewrite and before the next edition, a new Change tracks the old-to-new commit map,
+  records the recreated tags' source jobs, and checks each recreated tag, `dev`, `main` and Release
+  against "Published history changes only by the recorded decision".
