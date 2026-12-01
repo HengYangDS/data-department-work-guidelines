@@ -1,6 +1,6 @@
 ---
 name: data-department-work
-description: Use for Data Department work that needs a decision framed, data qualified or changed, work verified or closed, an update or risk escalation written, an incident handled, a member coached or assessed, or an Agent's delegation and stop conditions checked. Routes to the owning section of the department's work guidelines at the release the project names. Not for changing the guidelines repository.
+description: Use when Data Department work needs a decision framed, data qualified or changed, work verified or closed, an update or risk escalation written, an incident handled, a member coached or assessed, or an Agent's delegation and stop conditions checked; routes to the owning section of the department's work guidelines at the project's release. Not for changing the guidelines repository.
 license: MIT
 ---
 
