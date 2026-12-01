@@ -149,5 +149,5 @@ installed. Installing Mise or ETHOS does not establish hosted acceptance.
 ### Credential-Bearing Paths
 
 Observe registration/polling and clone separately. A registration tunnel does not protect clone
-traffic; each unencrypted path needs an authorized, bounded risk decision. Tags, YAML, or older
-green runs prove neither actual execution nor registration and isolation.
+traffic; each unencrypted path needs an authorized risk decision bounded to an isolated network.
+Tags, YAML, or older green runs prove neither actual execution nor registration and isolation.
