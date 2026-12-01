@@ -15,7 +15,7 @@ relations:
 
 On 2026-12-01 the repository owner decided that the commit history of the owner's repositories
 should carry no agent traces: no agent co-authors, no bot identities, and no line
-`Generated with Claude Code` in commit messages. Here the decision reaches only that line, which
+"Generated with Claude Code" in commit messages. Here the decision reaches only that line, which
 ends 73 commit messages on `dev`, written from 2026-10-23 to 2026-11-04. Removing it gives new ids
 to 290 of the 1,008 commits on `dev` and needs 16 signed release tags, `v8.0.0` to `v10.3.0`,
 recreated on the new commits. The repository's rules promised readers that published history and
