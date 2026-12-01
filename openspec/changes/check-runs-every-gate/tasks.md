@@ -20,4 +20,4 @@
 
 ## 3. Verification
 
-- [ ] 3.1 Run the nine gates one by one on the final commit; done when all pass.
+- [x] 3.1 Run the nine gates one by one on the final commit; done when all pass.
