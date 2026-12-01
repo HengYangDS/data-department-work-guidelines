@@ -11,5 +11,5 @@
 
 ## 2. Verification
 
-- [ ] 2.1 `openspec validate retire-archives-before-december --strict` passes, and the fast gates
+- [x] 2.1 `openspec validate retire-archives-before-december --strict` passes, and the fast gates
       pass on the final commit.
