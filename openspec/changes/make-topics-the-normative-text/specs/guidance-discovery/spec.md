@@ -87,9 +87,9 @@ proof.
 Each current general obligation SHALL have one editable normative owner; for a
 work duty of members and Agents, that owner is its section in a declared topic.
 Navigation, examples, methods, decision records, and repository governance MAY
-cite that owner but SHALL NOT independently redefine it; a specification SHALL
-cite it and SHALL NOT restate it. The normative source declaration SHALL resolve
-to those current owners.
+cite that owner but SHALL NOT independently redefine it; a specification that
+needs the duty SHALL cite it and SHALL NOT restate it. The normative source
+declaration SHALL resolve to those current owners.
 
 #### Scenario: One rule is revised
 
@@ -113,8 +113,8 @@ to those current owners.
   elegance
 - **THEN** it links to the communication topic's definition and does not
   restate or paraphrase it
-- **AND** the communication topic quotes the definition word for word from the
-  shared rules that own it, without a reading of its own.
+- **AND** the communication topic quotes the definition word for word, without
+  a reading of its own.
 
 ### Requirement: Reading guidance is independent of tool installation
 
@@ -148,8 +148,9 @@ where the removed text and the topic differ. The scenarios "A compact reading
 form preserves the work", "A work question leads only to a broad topic" and "A
 reader opens a topic or the repository" move to "Task-oriented guidance
 discovery", with two new scenarios that keep the requirement's promise of start,
-stop, and verification cues and the route to a high-risk task's six boundaries. The review of a retired guideline stays with
-"Semantic coverage requires editorial review".
+stop, and verification cues and the route to a high-risk task's six boundaries.
+The review of a retired guideline stays with "Semantic coverage requires
+editorial review".
 
 ### Requirement: New verified facts govern current work
 
