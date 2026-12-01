@@ -8,7 +8,9 @@ context: |
   quoted result and account of another Change or run in it again from its
   source, and name that source: a tracked path, a commit, a CI run or the
   command that produced it. Quote the result, not the log. A value that a
-  requirement sets is a rule, not a report, and needs no source.
+  requirement sets is a rule, not a report, and needs no source. A rule moved
+  or restated from another file starts from its source sentence and changes
+  only what its new place requires.
 rules:
   proposal:
     - Follow the official proposal template. State why the change is needed, what changes, the

@@ -5,8 +5,8 @@ This file follows
 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/), and editions
 follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html).
 
-For release states and publication rules, see the
-[release contract](docs/governance/change-and-release.md#versioned-releases).
+For release states and publication rules, see
+[publishing a release](CONTRIBUTING.md#publish-a-release).
 Earlier branch editions had no versioned release tags; their original records
 remain in Git history rather than being relabeled as formal SemVer releases.
 
@@ -20,7 +20,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   [Published history changes only by the recorded decision](openspec/specs/repository-governance/spec.md),
   allows that rewrite alone: commits keep their content, authors and dates, and the 16 release tags
   from `v8.0.0` to `v10.3.0` keep their names and messages on the new commits. The commit-graph
-  requirement and the [release rules](docs/governance/change-and-release.md) point to it. After the
+  requirement and the [release steps](CONTRIBUTING.md#publish-a-release) point to it. After the
   rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
 - [DR-0007](docs/decisions/dr-0007-topics-are-the-normative-text.md) records the department head's
   decision of 2026-12-01 that the topics are the only text that states a work duty of members and
@@ -45,18 +45,47 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   specification stated. The promises to readers stay in guidance-discovery: three scenarios move
   into its route requirement with two new ones that keep promises of the removed text, and the
   scenario on owning the writing definition moves there from work-practice.
+- The four governance pages, `docs/governance/README.md`, `change-and-release.md`,
+  `checks-and-ci.md` and `configuration.md`, and the OpenSpec indexes `openspec/README.md` and
+  `openspec/specs/README.md`. Their procedures are now in [Contributing](CONTRIBUTING.md), with two
+  steps it lacked. Of the six rules that no repository file but these pages held, three are in
+  Contributing and one is a comment beside the setting it governs; two leave, one because it
+  described another product and one because official OpenSpec already says it. Three rules on
+  maintainers' workspaces, held otherwise only by workstation rules outside the repository, leave. The other rules are held by the specifications,
+  declarations, decision records and installed ETHOS, in some cases in a more general form, and
+  Contributing links each owner.
+  Statements that only said what a check does not prove give way to the charter's
+  [rule on claimed completion](docs/charter.md#four-non-negotiable-boundaries), and accounts of past
+  releases stay in this Changelog and Git. Links to the pages now point to Contributing or to the
+  specification or declaration that owns what they linked for.
 
 ### Fixed
 
 - The release's external link check runs again. Installed ETHOS no longer ships the
   `external-links` gate to every repository, so `system/gates.toml` declares it with installed
   ETHOS's provider, outside both proof sets, and step 5 of
-  [publishing a release](CONTRIBUTING.md#5-verify-the-published-edition) runs it in place of two
+  [publishing a release](CONTRIBUTING.md#publish-a-release) runs it in place of two
   direct Lychee commands. The repository's Lychee file, which rejected GitHub's `503` answers
   online, is removed.
 
 ### Changed
 
+- [Contributing](CONTRIBUTING.md) is the one maintainer entry, in 159 lines instead of 384: set
+  up, make a change, check, prove and land, publish a release, retire superseded downloads, and CI
+  and runners. Its former sections move: "Edit a documentation page" and the commit subject of
+  "Commit and release" to [make a change](CONTRIBUTING.md#make-a-change); "Verify the source", "Run
+  the full source check" and "Inspect Change readiness" to [check](CONTRIBUTING.md#check); "Make
+  ETHOS available" and the commit identity to [set up](CONTRIBUTING.md#set-up); the five numbered
+  release steps stay in [publish a release](CONTRIBUTING.md#publish-a-release) without anchors of
+  their own. Contributor commands change: `ethos --version` leaves the setup; the commands for the
+  `openspec`, `config-quality`, `docs-registry`, `prose` and `markdown-links` gates become one
+  `ethos prove --host --execute --gate GATE` form, with `--expect-head OID` for the commit; the guide
+  adds `openspec new change`, `openspec instructions`, `ethos land` and `ethos lane archive-change`,
+  gives `ethos lane prewrite` its arguments, and says that `ethos publish` previews before its returned command applies. It asks that each
+  Change artifact be written from `openspec instructions`, that a commit message state only what
+  its diff and cited sources show, and that the release steps be read afresh for each release; the
+  [OpenSpec configuration](openspec/config.yaml) asks that a moved rule start from its source
+  sentence.
 - The [OpenSpec configuration](openspec/config.yaml)'s artifact rules and shared context ask a
   proposal to search the specifications for every behavior it touches, name each current
   requirement it contradicts or narrows, and say what it searched when it finds none; and ask every
@@ -81,7 +110,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - How a Change closes on its delivered scope, which tasks leave before archive and how they are
   marked, is stated in the [OpenSpec configuration](openspec/config.yaml).
   [DR-0005](docs/decisions/dr-0005-change-closure-scope.md) keeps it as the reason.
-- [`mise run check`](CONTRIBUTING.md#verify-the-source) also runs every gate that installed ETHOS
+- [`mise run check`](CONTRIBUTING.md#check) also runs every gate that installed ETHOS
   plans for the repository, on the working files of the contributor's host and without proof
   authority, so an edit meets the gates of the full proof before it is committed. `check` takes no
   source paths; `fix` still does.
@@ -169,7 +198,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   hosted `macos-latest` runner, and on GitLab the project-locked ARM macOS guest, whose runners
   carry `macos-latest` with `review` or `protected`. The Linux and Windows jobs, the Linux container
   image and the Mise download from the package registry are retired, and the
-  [checks and CI](docs/governance/checks-and-ci.md) page and the contributing guide say so.
+  `docs/governance/checks-and-ci.md` page and the contributing guide say so.
 
 ## [10.0.3] - 2026-11-25
 
@@ -392,7 +421,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   may adjust for a recorded reason and next review time. Preserve the review purposes
   and useful results; add weekly judgment calibration as a default. Before upgrading,
   recheck work agreements and [review cadence](docs/evolve.md#cadence-and-responsibilities),
-  update links from `docs/governance/ethos.md` to [repository governance](docs/governance/README.md),
+  update links from `docs/governance/ethos.md` to repository governance (`docs/governance/README.md`),
   and update [DR-0001's renamed path](docs/decisions/dr-0001-human-ai-collaboration.md)
   and affected topic anchors. Published v7 editions remain unchanged.
 - Organize the seven-topic task map around direction, data, delivery, and collaboration.

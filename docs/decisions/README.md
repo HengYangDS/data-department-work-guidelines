@@ -12,7 +12,7 @@ Purpose: find the reason for a lasting choice whose alternatives and revisit con
 across Changes, one row for each number.
 
 See also: the [task map](../README.md) for current rules, the
-[official OpenSpec workspace](../../openspec/README.md) for Changes, and the form and rules of a
+[contributor route](../../CONTRIBUTING.md) for Changes, and the form and rules of a
 record in installed ETHOS's `docs/governance/docs-registry.md`, section "Decision records".
 
 | Record                                                                                                                                                                                                | Status                                                                                   | Date       |
