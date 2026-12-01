@@ -19,5 +19,5 @@
 
 ## 2. Verification
 
-- [ ] 2.1 `openspec validate make-topics-the-normative-text --strict` passes, and the fast gates
+- [x] 2.1 `openspec validate make-topics-the-normative-text --strict` passes, and the fast gates
       pass on the final commit.
