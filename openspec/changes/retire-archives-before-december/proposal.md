@@ -7,7 +7,8 @@ repository. They are 81 of the 82 archived Changes, 363 of the 418 tracked files
 1,116,053 tracked bytes at `69c215c4` (counted with `git ls-files` and `wc -c`). Nothing reads them
 after archive: ETHOS selects proof by its bindings, not by scanning the archive, and the release
 link check leaves them out. Git keeps every byte: 79 of the copies are in the tree of `v10.3.0`, and
-the two archived on 2026-11-30 are in commits published on `dev`. ETHOS's registry contract allows a
+`declare-the-external-links-gate` and `trace-proposal-and-design-claims` only in commits published
+on `dev`. ETHOS's registry contract allows a
 current-tree copy to retire once canonical specs, proof bindings, incoming links and Git recovery
 are checked, and says age alone is not a reason. The governance page asks the same before
 completed-Change copies retire; the 2026-10-03 retirement (`c117ab18`) did this for earlier copies.
@@ -18,8 +19,7 @@ completed-Change copies retire; the 2026-10-03 retirement (`c117ab18`) did this 
   December archive stays.
 - DR-0005's evidence section, which pointed to "the archived Change" for the 20 tasks it withdrew,
   links to those `tasks.md` files at the full commit of `v10.3.0`, the last edition that holds
-  them, and names the work among them that no later Change took up: the reader-route review of
-  tasks 2.40 and 3.5. The design accounts for all 20.
+  them. The design accounts for all 20.
 - The Changelog's one mention of an archived Change by name stays: names in the Changelog are
   history, not links.
 - A `Removed` entry in the Changelog.

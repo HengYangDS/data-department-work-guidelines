@@ -6,9 +6,9 @@ See proposal.md for why. Read at `69c215c4`:
 
 - Current files that link into `openspec/changes/archive/` by path: DR-0004, at the full commit
   `c8599ce9`, outside the 81 copies' history; DR-0001 links an earlier decision record at
-  `fad08e73`; `openspec/README.md` names the directory only. Current files that name a removed Change: DR-0005 (by name and as "the
-  archived Change") and one Changelog entry (`rebind-ethos-alpha-21`). Searched with `rg` over the
-  tree outside the archive.
+  `fad08e73`; `openspec/README.md` names the directory only. Current files that name a removed
+  Change: DR-0005 (by name and as "the archived Change") and one Changelog entry
+  (`rebind-ethos-alpha-21`). Searched with `rg` over the tree outside the archive.
 - Other repositories under `~/projects`, searched one root at a time: none links to a DDWG archive
   path.
 - The removed copies hold 20 tasks that DR-0005 withdrew, in three `tasks.md` files whose bytes at
@@ -50,7 +50,7 @@ accounts for all 20, from the later Changes' proposals and task lists:
 
 | Task | Withdrawn for | What happened after |
 | --- | --- | --- |
-| `native-document-quality` 2.8 | ETHOS paradigm migration | Superseded: DDWG binds released ETHOS (beta.12) and `ethos status` passes in this lane |
+| `native-document-quality` 2.8 | ETHOS paradigm migration | Superseded: DDWG binds released ETHOS (beta.12) and `ethos status` passes when run with an actor |
 | 2.33 (in-repo) | Shared quality floor | Delivered by `retire-maintenance-toolkit` (2026-10-29): installed ETHOS runs every check |
 | 2.38, 2.45, 2.45.2 | Public ETHOS supply, peer configuration and per-platform locks | In parts: GitHub's supply and jobs by `hosted-ethos-supply` (2026-10-26); GitLab's Windows ARM64 job by `qualify-gitlab-windows-arm64` (2026-10-31); GitLab's other jobs observed by later rebinds, such as `rebind-ethos-alpha-29` (2026-11-04); the offline consumers superseded when `retire-maintenance-toolkit` removed the offline bundle; Windows dropped by `drop-windows-from-the-supply` (2026-11-25) |
 | 2.46, 2.46.3 | Retiring `tools/` and the Node package | Delivered by `retire-maintenance-toolkit` |
