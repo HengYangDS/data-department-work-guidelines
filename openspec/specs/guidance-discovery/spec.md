@@ -10,8 +10,9 @@ another source of authority.
 
 ### Requirement: Task-oriented guidance discovery
 
-The repository SHALL provide one concise human entry and one bounded Agent
-entry. The human entry SHALL link to a task map, not repeat its topic inventory.
+The repository SHALL provide one concise human entry and bounded Agent entries,
+each leading to the one task map. The human entry SHALL link to the task map, not
+repeat its topic inventory.
 For data qualification, analysis, delivery, communication, delegation, or rule
 revision, the route SHALL identify the applicable normative topic, scope,
 decision owner, and next action without unrelated reading. The map MAY
@@ -29,7 +30,7 @@ proof.
 #### Scenario: Agent prepares a bounded task
 
 - **WHEN** an Agent receives a task to analyze an anomaly
-- **THEN** the Agent entry routes to the relevant decision and evidence rules
+- **THEN** an Agent entry routes to the relevant decision and evidence rules
 - **AND THEN** the Agent can state the missing facts and stop conditions before
   proposing an action.
 
@@ -186,10 +187,12 @@ revisit condition; transient implementation work SHALL NOT require a DR.
 
 ### Requirement: Reading guidance is independent of tool installation
 
-The guidelines SHALL be readable and usable by members and Agents without
-installing software. Maintenance SHALL need only installed ETHOS, a separate
-governance prerequisite. The repository SHALL ship no package, maintenance
-toolkit, or offline bundle of its own.
+Members and Agents SHALL be able to read and apply the guidelines without
+installing software, and maintenance SHALL need only installed ETHOS. The
+repository SHALL ship no maintenance toolkit or offline bundle, and SHALL publish
+one Skill under `.agents/skills/` that routes an Agent to the task map.
+Installing the Skill SHALL stay optional; the Skill SHALL state no rule and carry
+no copy of the guidance, and an Agent without it SHALL reach the same task map.
 
 #### Scenario: A reader needs a work rule rather than maintenance tools
 
@@ -199,7 +202,21 @@ toolkit, or offline bundle of its own.
 
 #### Scenario: A maintenance duty is proposed as repository code
 
-- **WHEN** a candidate adds authored code, a package manifest, or a repository
-  proof gate
+- **WHEN** a candidate adds authored code or a check of its own
 - **THEN** its official Change names the duty that no installed ETHOS check owns
-- **AND** review rejects a duty that an installed check already owns.
+- **AND** review rejects a duty that an installed check already owns
+- **AND** review does not count a declared installed ETHOS check, or a manifest
+  that such a check requires, as repository code.
+
+#### Scenario: An Agent works in another repository
+
+- **WHEN** an Agent with the Skill receives department work in a project that
+  names a release of the guidelines
+- **THEN** the Skill leads it to the task map at that release
+- **AND** an Agent without the Skill reaches the same task map from the
+  project's own link.
+
+#### Scenario: A duty is revised
+
+- **WHEN** a Change alters a work duty in a topic
+- **THEN** the Skill's files stay unchanged.
