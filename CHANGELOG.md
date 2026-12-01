@@ -58,9 +58,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The release's external link check reads the Markdown that installed ETHOS treats as authored,
   which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
   answer as temporary unavailability and does not check fragments on remote pages.
-- The [charter](docs/charter.md#form-follows-risk) says that a rule stated as fact, such as "a tier
-  is never published", binds like must. The removed work-practice specification stated these rules
-  at SHALL; the topics now say how they bind.
+- The [charter](docs/charter.md#form-follows-risk) says that, outside examples, a rule stated as
+  fact, such as "a member below senior does not lead a team", binds like must, unless it continues a
+  should or may. The removed work-practice specification stated many such rules at SHALL; the
+  topics now say how all of them bind.
 
 ## [10.3.0] - 2026-11-30
 

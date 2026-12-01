@@ -34,8 +34,9 @@ promises; DR-0007 records it.
 - The design maps every obligation of the removed text to the topic that states it, and lists
   where the removed text said more (D3) and the rules a topic states without must, should or may
   (D4).
-- The charter's Form Follows Risk section says that a rule stated as fact, such as "a tier is
-  never published", binds like must. This is the department head's disposition of design D4.
+- The charter's Form Follows Risk section says that, outside examples, a rule stated as fact
+  binds like must, unless it continues a should or may. This is the department head's disposition
+  of design D4.
 
 No other topic under `docs/` changes in this Change unless the department head decides to bring a
 difference in design D3 into its topic.
@@ -56,12 +57,13 @@ None.
 ## Impact
 
 - `openspec/specs/work-practice/` is deleted at archive; `openspec/specs/guidance-discovery/spec.md`,
-  `openspec/specs/README.md`, `openspec/config.yaml`, `docs/decisions/` (DR-0007 and the register),
-  `CHANGELOG.md`.
+  `openspec/specs/README.md`, `openspec/config.yaml`, `docs/charter.md`, `docs/decisions/` (DR-0007
+  and the register), `CHANGELOG.md`.
 - No member or Agent route or contributor command changes. The charter's new sentence changes how
-  a rule stated as fact is read: it binds like must, as the removed text already bound it at SHALL.
-  Whether any other duty changes depends on the disposition of D3 (task 1.4). The SemVer increment
-  is judged once the dispositions are known.
+  a rule stated as fact is read: it binds like must. For the rules the removed text stated at SHALL
+  that is no change; a rule stated as fact that no specification stated now binds more firmly,
+  which is a change of duty. Whether any other duty changes depends on the disposition of D3 (task
+  1.4). The SemVer increment is judged once the dispositions are known.
 - Nothing runs the removed scenarios: the repository has no tests (`CONTRIBUTING.md:37-38`).
 - Out of scope: the specifications that restate ETHOS or configuration mechanisms (`quality`,
   `verification`, and parts of `publication` and `repository-governance`), the reader-route repair,

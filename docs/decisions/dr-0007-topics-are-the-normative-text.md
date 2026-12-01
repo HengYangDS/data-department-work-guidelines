@@ -53,8 +53,8 @@ proposal, and records it in the Changelog, with no specification delta for the d
 only a specification stated, or stated more firmly, is either added to its topic or given up by the
 department head before the specification text goes. The duties of contributors to this repository
 stay where repository governance places them. The specifications had stated at SHALL many rules
-that the topics state as fact; so that these keep their strength, the department head also decided
-that the charter says such a rule binds like must. Apart from that sentence, the decision changes
+that the topics state as fact; the department head also decided that the charter says such a rule
+binds like must. Apart from that sentence, the decision changes
 no topic's wording. The specifications that restate shared ETHOS mechanisms rather than duties are
 outside this record;
 they follow the same idea, but each is judged on its own owner.
