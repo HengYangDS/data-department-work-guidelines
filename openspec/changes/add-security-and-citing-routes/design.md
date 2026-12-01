@@ -35,17 +35,21 @@ history rewrite.
 
 ### D3. The tag names the edition
 
-The README sends a reader who cites an edition to its signed release tag and links the charter's
-stewardship paragraph, which owns the sentence that exact released content is the signed tag's. A
-commit ID is not offered: DR-0006's rewrite changes commit IDs and keeps tag names. `CITATION.cff`
-waits for ETHOS request 1.
+The README sends a reader who cites an edition to its signed release tag. It links the charter's
+stewardship paragraph, which owns the sentence that exact released content is the signed tag's,
+and DR-0006, whose rewrite changes commit IDs and keeps tag names; so a commit ID is not offered.
+`CITATION.cff` waits until ETHOS admits it.
 
 ### D4. The audit's findings
 
-The medium finding is answered by dropping the sentence on the checks page that describes the
-internal GitLab's transport; the rule to observe each credential path stays. The specification
-scenario on registration tunnels is a condition, not a description, and stays. The low findings
-stay as `build/evidence/b2-public-surface/audit.md` lists them, each with its reason.
+The medium finding is answered by dropping the sentence on the checks page that stated the
+internal GitLab's transport as a fact; the rule to observe each credential path stays, still bounded
+to an isolated network. Traces remain: the specification scenario on registration tunnels, the
+`http://` scheme of two decision records' placeholder links and the checks page's tunnel sentence.
+Read together they still suggest the transport. Removing them needs a specification delta and
+edits to decision records, which the later Change that shrinks the specifications and retires the
+governance pages makes in one place; this Change does not. The low findings stay as
+`build/evidence/b2-public-surface/audit.md` lists them, each with its reason.
 
 ## Risks / Trade-offs
 

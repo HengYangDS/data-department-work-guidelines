@@ -19,8 +19,9 @@ should not be public (`build/evidence/b2-public-surface/audit.md`).
   Issues are off.
 - README gains two short routes: name the signed release tag to use or cite an exact edition, and
   report security problems through `SECURITY.md`.
-- The checks page drops the sentence that describes the internal GitLab's transport and keeps the
-  rule about observing each credential path.
+- The checks page drops the sentence that stated the internal GitLab's transport as a fact about
+  this deployment, and keeps the rule about observing each credential path, bounded to an isolated
+  network.
 - Changelog entries under `Unreleased`.
 
 Work duties of members and Agents: none is added, altered or removed. `SECURITY.md` describes a
@@ -38,9 +39,12 @@ isolation protects source verification" states its transport scenario as a condi
 description of this deployment, and is left unchanged. None is contradicted or narrowed, so
 `skip_specs` is set.
 
-Out of scope: `CITATION.cff`, which installed ETHOS's root catalogue does not admit yet (ETHOS
-request 1); the licence (decision Q8); Forge description and topics; the archived Changes' wording
-and the `.invalid` placeholder links, which resolve nowhere.
+Out of scope: `CITATION.cff`, which installed ETHOS's root catalogue does not admit yet and which
+DDWG has asked ETHOS to admit; the licence, which waits for the department head's decision; Forge
+description and topics; the archived Changes' wording; the traces of the same transport that
+remain in a specification scenario, two decision records' placeholder links and the checks page's
+tunnel sentence, which a later Change that retires the governance pages and shrinks the
+specifications takes up.
 
 On its own this change would make a minor edition: a new public route.
 

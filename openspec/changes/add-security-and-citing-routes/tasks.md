@@ -12,9 +12,9 @@
 
 ## 3. Public text
 
-- [x] 3.1 Drop the sentence that describes the internal GitLab's transport from
-      `docs/governance/checks-and-ci.md`; done when no tracked text outside the archive describes
-      that deployment's transport.
+- [x] 3.1 Drop the sentence that states the internal GitLab's transport as a fact from
+      `docs/governance/checks-and-ci.md`; done when no tracked text outside the archive states it
+      as a fact, and the remaining traces are listed in design D4.
 
 ## 4. Changelog
 
