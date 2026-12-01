@@ -1,18 +1,21 @@
 # Agent Skills
 
 [`data-department-work`](data-department-work/SKILL.md) routes an Agent doing
-Data Department work in another repository to the task map at the edition that
+Data Department work in another project to the task map at the release that
 project names. It states no rule; the topics do.
 
-Copies under an Agent host's own Skill directory are untracked projections of
-this directory. Install the Skill at a release tag, then reinstall at the next
-tag to upgrade:
+Install it at a release tag, and install it again at the next tag to upgrade.
+Copies that an Agent host keeps in its own Skill folder come from these files
+and are not tracked here.
 
 ```text
 skills-manager-cli skills install https://github.com/HengYangDS/data-department-work-guidelines/tree/vX.Y.Z/.agents/skills/data-department-work
 npx skills add HengYangDS/data-department-work-guidelines@vX.Y.Z --skill data-department-work
 ```
 
-A project names its edition in its own `AGENTS.md`, for example: "For Data
-Department work, follow the [task map](https://github.com/HengYangDS/data-department-work-guidelines/blob/vX.Y.Z/docs/README.md)
-at vX.Y.Z."
+A project names its release in its own `AGENTS.md`, for example:
+
+```text
+For Data Department work, follow the task map of
+https://github.com/HengYangDS/data-department-work-guidelines at vX.Y.Z.
+```

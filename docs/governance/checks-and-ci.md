@@ -31,7 +31,7 @@ host-local observations belong in evidence, never portable configuration.
 
 The [profile](../../.ethos/profile.toml) puts no gate in either proof set; the
 [repository gate registry](../../system/gates.toml) lists installed ETHOS's `skills` check in both
-proof sets, because the installed product does not select it for `.agents/skills/`, and declares the
+proof sets, because the installed full graph does not select it for `.agents/skills/`, and declares the
 release's live link check outside them.
 Installed ETHOS selects the applicable shared checks from the authored Markdown, configuration, and
 OpenSpec artifacts; `source-format` checks selected source once, for byte integrity before native

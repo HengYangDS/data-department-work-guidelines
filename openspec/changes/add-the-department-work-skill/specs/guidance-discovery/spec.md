@@ -5,7 +5,7 @@
 ### Requirement: Task-oriented guidance discovery
 
 The repository SHALL provide one concise human entry and bounded Agent entries,
-each leading to one task map. The human entry SHALL link to the task map, not
+each leading to the one task map. The human entry SHALL link to the task map, not
 repeat its topic inventory.
 For data qualification, analysis, delivery, communication, delegation, or rule
 revision, the route SHALL identify the applicable normative topic, scope,
@@ -24,7 +24,7 @@ proof.
 #### Scenario: Agent prepares a bounded task
 
 - **WHEN** an Agent receives a task to analyze an anomaly
-- **THEN** the Agent entry routes to the relevant decision and evidence rules
+- **THEN** an Agent entry routes to the relevant decision and evidence rules
 - **AND THEN** the Agent can state the missing facts and stop conditions before
   proposing an action.
 
@@ -105,8 +105,8 @@ no copy of the guidance, and an Agent without it SHALL reach the same task map.
 - **WHEN** a candidate adds authored code or a check of its own
 - **THEN** its official Change names the duty that no installed ETHOS check owns
 - **AND** review rejects a duty that an installed check already owns
-- **AND** declaring an installed ETHOS check, or a manifest that such a check
-  requires, is not repository code.
+- **AND** review does not count a declared installed ETHOS check, or a manifest
+  that such a check requires, as repository code.
 
 #### Scenario: An Agent works in another repository
 

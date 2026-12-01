@@ -20,8 +20,12 @@ Skills Manager.
 
 ### D1. One public routing Skill
 
-The Skill routes: it chooses the edition, reaches it, opens the task map and reports what it read.
-It states no rule, threshold, checklist or permission, so a change of duty never changes the Skill.
+The Skill routes: it chooses the release, opens its task map, takes the route and reports what it
+read. For what else to read and when to stop it names the task map's "Follow the Work Through"
+section instead of saying it again, and its trust boundary ends at "grants no permission", so a
+change of duty never changes the Skill. Its triggers follow the task map's routes, the urgent one
+and those for coaching and assessment included; the guidelines themselves say what an Agent may not
+do there.
 Alternatives:
 
 - **Maintainer Skills.** They would repeat ETHOS's packaged `ethos-repository-work` Skill, the
@@ -37,8 +41,8 @@ A second Skill waits for evidence that this one is used and falls short.
 ### D2. The consumer chooses the edition
 
 The Skill names only paths that stay stable across editions (`docs/README.md`, the repository
-address) and asks for the edition the project or the person names, or else the latest release,
-stated as an assumption. It has no relative link: Skills Manager and `npx skills` install the Skill
+address) and asks for the release the project or the person names, or else the newest tag on the
+repository's tag list, stated as an assumption. It has no relative link: Skills Manager and `npx skills` install the Skill
 folder alone, where a link to `../../docs/` would break.
 
 ### D3. The `skills` check joins both proof sets through the repository registry
@@ -53,13 +57,18 @@ The trial ran `ethos prove --host --execute --gate skills` on a throwaway clone 
 `e6085fba`; after the README was added and the package digest filled in, the check passed. Whether
 the full proof selects it is confirmed in this lane by task 1.2.
 
-The copied entry leaves when installed ETHOS selects the `skills` check for `.agents/skills/**`
+The activation record matches only the Skill's own folder, so `ethos plan` does not offer the
+Skill to a maintainer who edits the task map, and its post-check runs the gate rather than
+previewing it.
+
+The declared entry leaves when installed ETHOS selects the `skills` check for `.agents/skills/**`
 itself; that change was requested from ETHOS on 2026-12-01. Until then the registry entry is the
 only place the repository turns the check on.
 
 ### D4. The package digest is copied from the check's report
 
-`package.toml` must carry the SHA-256 digest of the files it includes (`SKILL.md` only). Installed
+`package.toml` must carry the SHA-256 digest of the files it includes (`SKILL.md` only, whose
+front matter also declares MIT; the package manifest's schema has no licence key). Installed
 ETHOS computes it and refuses a mismatch, so a stale digest fails the check rather than passing
 silently. A maintainer who edits `SKILL.md` copies the new digest from the check's report. ETHOS
 filling it in itself was requested on 2026-12-01.
@@ -71,7 +80,9 @@ package; an Agent using the Skill elsewhere runs nothing.
 
 The signed release tag is the Skill's version. Skills Manager installs from a GitHub address at a
 tag (`…/tree/vX.Y.Z/.agents/skills/data-department-work`); from another host it follows the default
-branch, so the README gives the GitHub address. `npx skills add` takes the repository and tag.
+branch, so the README gives the GitHub address. `npx skills add` takes the repository and tag. Both commands come from the tools' source and
+documentation and have not been run: running them needs a released tag, so the first project that
+installs the Skill after the next release records whether they work.
 Copies in an Agent host's own Skill directory are untracked projections of `.agents/skills/`.
 
 ### D6. `AGENTS.md` points, the topics state
@@ -89,6 +100,10 @@ its link to the Agent entry for Agents working in this repository.
   supplies them; both fail closed, since the check refuses a missing gate result and a wrong digest.
 - [Skills Manager cannot pin a tag from GitLab] → The README gives the GitHub address; a request to
   Skills Manager's maintainers is outside this repository.
+- [The walkthrough found gaps in the guidelines, not in the Skill] → The task map has no route for a
+  completion report, and "the person who must decide" in the risk escalation section is defined
+  nowhere a link reaches. Both belong to the content Changes that follow; the Skill does not paper
+  over them.
 
 ## Migration Plan
 
