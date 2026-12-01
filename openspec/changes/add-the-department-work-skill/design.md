@@ -80,10 +80,11 @@ package; an Agent using the Skill elsewhere runs nothing.
 
 The signed release tag is the Skill's version. Skills Manager installs from a GitHub address at a
 tag (`…/tree/vX.Y.Z/.agents/skills/data-department-work`); from another host it follows the default
-branch, so the README gives the GitHub address. `npx skills add` takes the repository and tag. Both commands come from the tools' source and
-documentation and have not been run: running them needs a released tag, so the first project that
-installs the Skill after the next release records whether they work.
-Copies in an Agent host's own Skill directory are untracked projections of `.agents/skills/`.
+branch, so the README gives the GitHub address. `npx skills add` takes the repository and tag. Both commands come from the tools' source and documentation and have not been run: running them
+needs a released tag. The maintainer who installs the Skill in the first project after the next
+release runs both against that tag and records the result with that adoption, before any claim that
+the Skill is in use. Copies in an Agent host's own Skill directory are untracked projections of
+`.agents/skills/`.
 
 ### D6. `AGENTS.md` points, the topics state
 

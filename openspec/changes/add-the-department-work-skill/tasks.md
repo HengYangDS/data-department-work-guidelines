@@ -24,5 +24,6 @@
 - [x] 3.1 Walk the Skill through with fresh Agents given only its folder: three requests that should
       use it, two that should not, and one in Chinese; done when each result names the edition and
       the section applied, or says why the Skill does not apply, and the record is kept under
-      `build/evidence/add-the-department-work-skill/`.
+      `build/evidence/add-the-department-work-skill/` (the walkthrough of the final text is
+      `walkthrough-2.md`).
 - [ ] 3.2 Run the fast gates on the final commit; done when all pass.
