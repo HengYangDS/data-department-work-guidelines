@@ -6,7 +6,7 @@ decision_id: DR-0004
 decision_status: accepted
 date: 2026-09-25
 relations:
-  current_owner: ../../openspec/README.md
+  current_owner: ../../openspec/specs/repository-governance/spec.md
 ---
 
 # DR-0004: Official Change Lifecycle
@@ -43,8 +43,9 @@ substitute for a missing authorization or lifecycle result.
 Source acceptance and delivery to the two Forges require separate observations.
 GitLab remains the organization release plane; GitHub has an independent
 complete repository and CI/CD plane. Candidate and work branches remain local.
-The [current governance contract](../governance/README.md) owns publishable refs;
-it also owns runner boundaries and default gates. The
+The [repository-governance requirements](../../openspec/specs/repository-governance/spec.md)
+own publishable refs, the [publication requirements](../../openspec/specs/publication/spec.md)
+runner boundaries, and the [gate registry](../../system/gates.toml) default gates. The
 [contributor route](../../CONTRIBUTING.md) owns procedures; the native
 [profile](../../.ethos/profile.toml) owns its actual fields. Completed Changes
 explain earlier decisions, not current configuration.
@@ -59,8 +60,8 @@ reaffirms that boundary without claiming the original adoption followed a later
 lifecycle. Both links identify exact historical sources, not the current
 product or repository state.
 These records explain the choice, not current product behavior or
-remote delivery. [Repository governance](../governance/README.md) and the
-[official OpenSpec workspace](../../openspec/README.md) own the current rules.
+remote delivery. The [contributor route](../../CONTRIBUTING.md) leads to the owners of the
+current rules.
 The repository owner owns this decision; until 2026-12-01 the record named no
 one.
 
