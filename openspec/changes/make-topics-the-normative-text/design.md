@@ -78,6 +78,7 @@ same. The class is this Change's reading:
 | Removed text | Difference | Topic | Class |
 | --- | --- | --- | --- |
 | work-practice 31-33 | Problem framing always names scope | `decide.md:47-51` should, L1 and L2; Agents must (`human-agent.md:116`) | Scope |
+| work-practice 164-165 | Values are replaced and the analysis rerun before the result supports use admission | `data.md:73-74` must replace or exclude and rerun, with no point in time; "before requesting use admission" only in the worked decision (`data.md:158-160`) | Edge |
 | work-practice 190-192 | Periodic review inspects samples with the practices' users | `evolve.md:175`, quarterly row only | Edge |
 | work-practice 205-208 | Review addresses mechanisms, not ranking people | `evolve.md:156-157`; no rule on a metric used in individual feedback | Edge |
 | work-practice 222-226 | Prevention kept at its existing owner | `evolve.md:71-73` must choose the lightest form; keeping it at its existing owner is should | Strength |
@@ -87,6 +88,7 @@ same. The class is this Change's reading:
 | guidance-discovery 214-219 | A plan that omits costs or checkpoints misses a duty | as above | Strength |
 | work-practice 359 | Feedback revisits judgments through exploration | `data.md:107-109` must revisit, without "through exploration" | Edge |
 | work-practice 404-405 | The data functions are not every department job | no topic; `data.md:176-177` says they are not an organization chart | Spec only |
+| work-practice 441-442 | A passing local test does not replace an unresolved consumer migration | `data.md:325-326` passing checks cannot grant acceptance or release; consumer migration only in the worked change (`data.md:287-292`) | Edge |
 | work-practice 417 | Data role assignments add no team or approval step | `data.md:195-196`, `226-227` cover records only | Edge |
 | work-practice 493-494 | Confirm the boundary without a recital or extra record | `human-agent.md:114-117` should restate when needed; `deliver.md:73-74` should not | Strength |
 | work-practice 505 | Recurring intervention requires a management-system correction | `evolve.md:208-210` should repair it before blaming the member | Strength |
@@ -109,18 +111,22 @@ same. The class is this Change's reading:
 | guidance-discovery 381 | A scheduled review never delays a correction | `evolve.md:165` containment or a decision | Edge |
 
 Line numbers of removed text are those of `openspec/specs/<capability>/spec.md` at `fb0db667`;
-topic lines are those of `docs/` at the same commit. The department head decides whether any of
-these is brought into its topic; until then each stands as its topic states it. The row for
-guidance-discovery 175-176 over-lists: similar limits elsewhere were counted as covered where a
-topic states its lightest-form rule.
+topic lines are those of `docs/` at the same commit. The rows for work-practice 164-165 and
+441-442 follow from the charter's limit "outside examples" (D4): their fuller statement is only in
+a worked example. The row for guidance-discovery 175-176 over-lists: similar limits elsewhere were
+counted as covered where a topic states its lightest-form rule.
+
+Disposition: on 2026-12-01 the department head chose that every difference stands as its topic
+states it; no topic changes for D3. The two rows that follow from "outside examples" were added
+after that choice was put and are of the same kind; they stand the same way.
 
 ### D4. Rules a topic states without must, should or may
 
 The charter defines how must, should and may bind (`docs/charter.md:104-108`), but not a rule stated
 as fact, such as "A member below senior does not lead a team" (`docs/grow.md:88`) or "Pay follows
-the grade and attainment" (`docs/grow.md:290`). The topics state many rules this way. The removed text stated those it
-covered at SHALL; once it goes, how firmly such a sentence binds rests on the reader. The decision
-concerns the whole kind of sentence, not a list. The mapping found at least these, by removed
+the grade and attainment" (`docs/grow.md:290`). The topics state many rules this way. The removed
+text stated those it covered at SHALL; once it goes, how firmly such a sentence binds rests on the
+reader. The decision concerns the whole kind of sentence, not a list. The mapping found at least these, by removed
 work-practice line, and the review added 613-614, 770, 771, 773 and 786-787:
 
 - `grow.md`: 653-656, 668-673, 687-689, 723-724, 726-727, 752-753, 765-766, 772, 784-785, 800-802,
