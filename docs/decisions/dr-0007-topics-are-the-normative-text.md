@@ -28,8 +28,9 @@ scenarios; the repository has no tests.
 ## Decision
 
 The topics are the only normative text for a duty of members and Agents. A specification states
-only what the repository promises its readers, the projects that cite it, and its maintainers and what can be checked
-about the repository itself: its routes, the ownership of each duty, publication and governance.
+only what the repository promises its readers, the projects that cite it, and its maintainers, and
+what can be checked about the repository itself: its routes, the ownership of each duty,
+publication and governance.
 Where a specification needs a duty, it cites the topic section that owns it. A Change that adds,
 alters or removes a duty edits the topic, names the duty and what happens to it in its proposal,
 and records it in the Changelog; it carries no specification delta for the duty. The department
