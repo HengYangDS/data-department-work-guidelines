@@ -133,6 +133,11 @@ work-practice line, and the review added 613-614, 770, 771, 773 and 786-787:
 The department head decides whether the charter says how such a sentence binds, or each is
 rewritten with a rule word (task 1.4).
 
+Disposition: on 2026-12-01 the department head chose the charter. Its Form Follows Risk section
+says that a rule stated as fact, such as "a tier is never published", binds like must. The removed
+text stated these rules at SHALL, so they bind as firmly as before; the topic now says so itself,
+for every such sentence, including any the mapping missed.
+
 ### D5. Carry the decision to authors through the OpenSpec rules
 
 Two rules in `openspec/config.yaml` apply DR-0007 where artifacts are written: a proposal names each

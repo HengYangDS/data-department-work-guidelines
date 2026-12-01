@@ -27,6 +27,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   Agents; a specification states what the repository promises its readers, the projects that cite
   it, and its maintainers. The OpenSpec rules ask each proposal to name the duties it changes.
 
+### Changed
+
+- The [charter](docs/charter.md#form-follows-risk) says that a rule stated as fact, such as "a tier
+  is never published", binds like must. The removed work-practice specification stated these rules
+  at SHALL; the topics now say how they bind.
+
 ### Removed
 
 - The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each
