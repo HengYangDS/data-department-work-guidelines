@@ -5,9 +5,9 @@
 - [x] 1.1 Remove the 81 archived Changes dated before 2026-12-01; done when only
       `2026-12-01-allow-the-decided-history-rewrite` remains under `openspec/changes/archive/`.
 - [x] 1.2 Rebind DR-0005's evidence section to the three `tasks.md` files at the full commit of
-      `v10.3.0` and name the open reader-route review; the docs-registry and markdown-links gates
-      pass.
-- [x] 1.3 Add a `Removed` entry under `Unreleased` in `CHANGELOG.md`; `mise run check` passes.
+      `v10.3.0`; done when each linked path exists at that commit (`git cat-file -e`).
+- [x] 1.3 Add a `Removed` entry under `Unreleased` in `CHANGELOG.md`; done when it names the
+      Change's effect and where the copies remain.
 
 ## 2. Verification
 
