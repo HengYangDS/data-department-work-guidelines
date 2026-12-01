@@ -24,7 +24,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
 - [DR-0007](docs/decisions/dr-0007-topics-are-the-normative-text.md) records the department head's
   decision of 2026-12-01 that the topics are the only text that states a duty of members and Agents;
-  a specification states what the repository promises its readers, citers and maintainers. The
+  a specification states what the repository promises its readers, the projects that cite it, and its maintainers. The
   OpenSpec rules ask each proposal to name the duties it changes.
 
 ### Removed

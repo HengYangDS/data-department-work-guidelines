@@ -16,7 +16,7 @@ promises; DR-0007 records it.
 ## What Changes
 
 - DR-0007 records the decision: a duty of members and Agents is stated only in its topic; a
-  specification states what the repository promises readers, citers and maintainers, and cites a
+  specification states what the repository promises readers, the projects that cite it, and its maintainers, and cites a
   topic where it needs a duty.
 - The `work-practice` capability is retired: all 19 requirements are removed.
 - In `guidance-discovery`, the requirements "Task routes preserve the work-quality contract" and
