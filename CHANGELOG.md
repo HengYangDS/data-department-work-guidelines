@@ -27,12 +27,6 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   Agents; a specification states what the repository promises its readers, the projects that cite
   it, and its maintainers. The OpenSpec rules ask each proposal to name the duties it changes.
 
-### Changed
-
-- The [charter](docs/charter.md#form-follows-risk) says that a rule stated as fact, such as "a tier
-  is never published", binds like must. The removed work-practice specification stated these rules
-  at SHALL; the topics now say how they bind.
-
 ### Removed
 
 - The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each
@@ -64,6 +58,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The release's external link check reads the Markdown that installed ETHOS treats as authored,
   which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
   answer as temporary unavailability and does not check fragments on remote pages.
+- The [charter](docs/charter.md#form-follows-risk) says that a rule stated as fact, such as "a tier
+  is never published", binds like must. The removed work-practice specification stated these rules
+  at SHALL; the topics now say how they bind.
 
 ## [10.3.0] - 2026-11-30
 
