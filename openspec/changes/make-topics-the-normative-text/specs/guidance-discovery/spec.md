@@ -69,12 +69,18 @@ proof.
 - **AND** a code example, unused reference, hidden label or image without a
   readable destination SHALL NOT substitute for the actual reader route.
 
+#### Scenario: A topic shows when to start, stop and verify
+
+- **WHEN** a member or Agent opens a topic to act on it
+- **THEN** the topic exposes its start, stop, and verification cues
+- **AND** it does so without duplicate cards or a monolith.
+
 ### Requirement: Unique normative owner
 
 Each current general obligation SHALL have one editable normative owner; for a
-duty of members and Agents, that owner is its section in a declared topic.
+work duty of members and Agents, that owner is its section in a declared topic.
 Navigation, examples, methods, specifications, decision records, and repository
-governance MAY cite that owner but SHALL NOT independently redefine it. The
+governance MAY cite that owner but SHALL NOT restate or redefine it. The
 normative source declaration SHALL resolve to those current owners.
 
 #### Scenario: One rule is revised
@@ -87,11 +93,40 @@ normative source declaration SHALL resolve to those current owners.
 
 #### Scenario: A Change alters a duty
 
-- **WHEN** a Change adds, alters or removes a duty of members or Agents
-- **THEN** it edits the topic section that owns the duty, and its proposal names
-  the duty and what happens to it
+- **WHEN** a Change adds, alters or removes a work duty of members or Agents
+- **THEN** it edits the topic section that owns the duty, its proposal names the
+  duty and what happens to it, and its Changelog entry records the change
 - **AND** it adds no specification requirement or scenario that restates the
   duty.
+
+#### Scenario: Another page restates the principle in its own words
+
+- **WHEN** a page outside the communication topic names fidelity, clarity, and
+  elegance
+- **THEN** it links to the communication topic's definition and does not
+  restate or paraphrase it
+- **AND** the communication topic quotes the definition word for word, without
+  a reading of its own.
+
+### Requirement: Reading guidance is independent of tool installation
+
+The guidelines SHALL be readable and usable by members and Agents without
+installing software. Maintenance SHALL need only installed ETHOS, a separate
+governance prerequisite. The repository SHALL ship no package, maintenance
+toolkit, or offline bundle of its own.
+
+#### Scenario: A reader needs a work rule rather than maintenance tools
+
+- **WHEN** a member or Agent follows a work-guidance route
+- **THEN** current documentation is available without any installation
+- **AND** Contributing names installed ETHOS as the only maintenance prerequisite.
+
+#### Scenario: A maintenance duty is proposed as repository code
+
+- **WHEN** a candidate adds authored code, a package manifest, or a repository
+  proof gate
+- **THEN** its official Change names the duty that no installed ETHOS check owns
+- **AND** review rejects a duty that an installed check already owns.
 
 ## REMOVED Requirements
 
@@ -104,8 +139,9 @@ Agents that the topics state; DR-0007 makes the topics their only statement.
 where the removed text and the topic differ. The scenarios "A compact reading
 form preserves the work", "A work question leads only to a broad topic" and "A
 reader opens a topic or the repository" move to "Task-oriented guidance
-discovery". The review of a retired guideline stays with "Semantic coverage
-requires editorial review".
+discovery", with a new scenario that keeps the requirement's promise of start,
+stop, and verification cues. The review of a retired guideline stays with
+"Semantic coverage requires editorial review".
 
 ### Requirement: New verified facts govern current work
 

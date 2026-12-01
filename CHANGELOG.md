@@ -23,9 +23,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   requirement and the [release rules](docs/governance/change-and-release.md) point to it. After the
   rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
 - [DR-0007](docs/decisions/dr-0007-topics-are-the-normative-text.md) records the department head's
-  decision of 2026-12-01 that the topics are the only text that states a duty of members and Agents;
-  a specification states what the repository promises its readers, the projects that cite it, and
-  its maintainers. The OpenSpec rules ask each proposal to name the duties it changes.
+  decision of 2026-12-01 that the topics are the only text that states a work duty of members and
+  Agents; a specification states what the repository promises its readers, the projects that cite
+  it, and its maintainers. The OpenSpec rules ask each proposal to name the duties it changes.
 
 ### Removed
 
@@ -34,8 +34,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   links the task lists that hold the tasks it withdrew at the full commit of 10.3.0.
 - The work-practice specification, and the guidance-discovery requirements "Task routes preserve
   the work-quality contract" and "New verified facts govern current work", which restated duties of
-  the topics. Every duty stays in its topic; three reader-route scenarios move to "Task-oriented
-  guidance discovery".
+  the topics. Each duty stays in its topic as the topic states it; four scenarios that promise
+  routes or the ownership of a definition stay in guidance-discovery.
 
 ### Fixed
 
