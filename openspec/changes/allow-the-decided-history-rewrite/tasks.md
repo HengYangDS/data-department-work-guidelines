@@ -2,12 +2,12 @@
 
 ## 1. Rules
 
-- [ ] 1.1 Add DR-0006 in `docs/decisions/` with its row in the register; the decision-record and
+- [x] 1.1 Add DR-0006 in `docs/decisions/` with its row in the register; the decision-record and
       docs-registry gates pass.
-- [ ] 1.2 Name the exception in `docs/governance/change-and-release.md` and in `CONTRIBUTING.md`'s
+- [x] 1.2 Name the exception in `docs/governance/change-and-release.md` and in `CONTRIBUTING.md`'s
       "Publish a release", each linking to the requirement and DR-0006; markdown-lint, prose and
       markdown-links pass.
-- [ ] 1.3 Record the change under `Unreleased` in `CHANGELOG.md`, with the advice to clone again or
+- [x] 1.3 Record the change under `Unreleased` in `CHANGELOG.md`, with the advice to clone again or
       reset after the rewrite; `mise run check` passes.
 
 ## 2. Verification
