@@ -11,18 +11,19 @@ relations:
 Purpose: find the reason for a lasting choice whose alternatives and revisit condition stay useful
 across Changes, one row for each number.
 
-See also: the [task map](../README.md) for current rules, and the form and rules of a record in
-installed ETHOS's `docs/governance/docs-registry.md`, section "Decision records".
+See also: the [task map](../README.md) for current rules, the
+[official OpenSpec workspace](../../openspec/README.md) for Changes, and the form and rules of a
+record in installed ETHOS's `docs/governance/docs-registry.md`, section "Decision records".
 
-| Record                                                                                                                                                   | Status                                                                  | Date       |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------- |
-| [DR-0001: Human–AI Collaboration](dr-0001-human-ai-collaboration.md)                                                                                     | Accepted                                                                | 2026-07-12 |
-| DR-0002: Reader Entries and the Former Monolith (Git holds it at `25d8a3bdc2df9b5262939e4d7d2f14a2d9ae28af:docs/decisions/dr-0002-reader-experience.md`) | Removed on 2026-09-25; it returns with the engine that reads its status | 2026-07-12 |
-| DR-0003: Local Rollout Readiness (Git holds it at `816309a47002de9528328e75facb8c0e318c6a3f:docs/decisions/accepted/DR-0003-local-rollout-readiness.md`) | Removed on 2026-09-25; it returns with the engine that reads its status | 2026-07-12 |
-| [DR-0004: Official Change Lifecycle](dr-0004-official-lifecycle.md)                                                                                      | Accepted                                                                | 2026-09-25 |
-| [DR-0005: Close a Change on Its Delivered Scope](dr-0005-change-closure-scope.md)                                                                        | Accepted                                                                | 2026-10-24 |
-| [DR-0006: One Rewrite of Published History](dr-0006-decided-history-rewrite.md)                                                                          | Accepted                                                                | 2026-12-01 |
-| [DR-0007: The Topics Are the Normative Text](dr-0007-topics-are-the-normative-text.md)                                                                   | Accepted                                                                | 2026-12-01 |
+| Record                                                                                                                                                                                                | Status                                                                                   | Date       |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------- |
+| [DR-0001: Human–AI Collaboration](dr-0001-human-ai-collaboration.md)                                                                                                                                  | Accepted                                                                                 | 2026-07-12 |
+| DR-0002: Reader Entries and the Former Monolith (Git holds it at `25d8a3bdc2df9b5262939e4d7d2f14a2d9ae28af:docs/decisions/dr-0002-reader-experience.md`)                                              | Superseded, then removed on 2026-09-25; it returns with the engine that reads its status | 2026-07-12 |
+| DR-0003: Local Rollout Readiness, from its file name; its title is in Chinese (Git holds it at `816309a47002de9528328e75facb8c0e318c6a3f:docs/decisions/accepted/DR-0003-local-rollout-readiness.md`) | Removed on 2026-09-25; it returns with the engine that reads its status                  | 2026-07-12 |
+| [DR-0004: Official Change Lifecycle](dr-0004-official-lifecycle.md)                                                                                                                                   | Accepted                                                                                 | 2026-09-25 |
+| [DR-0005: Close a Change on Its Delivered Scope](dr-0005-change-closure-scope.md)                                                                                                                     | Accepted                                                                                 | 2026-10-24 |
+| [DR-0006: One Rewrite of Published History](dr-0006-decided-history-rewrite.md)                                                                                                                       | Accepted                                                                                 | 2026-12-01 |
+| [DR-0007: The Topics Are the Normative Text](dr-0007-topics-are-the-normative-text.md)                                                                                                                | Accepted                                                                                 | 2026-12-01 |
 
 Accepted: in force. Superseded: a later record replaced it whole. Deprecated: no longer in force,
 with no successor. Rejected: a ruling not to adopt, in force. A record that updates another

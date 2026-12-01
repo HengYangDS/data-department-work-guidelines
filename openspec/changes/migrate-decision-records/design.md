@@ -29,8 +29,10 @@ an owner that the form allows.
 The form asks Evidence and Revisit to name who decided, by role. DR-0006 and DR-0007 name the
 repository owner and the department head. DR-0005's Context said the direction came from the user,
 the repository owner who directs the work here; Context now names that role and its Evidence and
-Revisit says so. DR-0001 and DR-0004 name no one, and neither did their earlier carriers; guessing
-would add a fact the records never held, so each says that it does not name who decided.
+Revisit says so. The role rests on an inference: the commit that wrote DR-0005 (`17f3c57c`) says
+only "the user", and the user of the agent sessions in this repository is its owner. DR-0001 and
+DR-0004 name no one, and neither did their earlier carriers; guessing would add a fact the records
+never held, so each says that it does not name who decided.
 
 DR-0004 names the official OpenSpec workspace and repository governance as owners of the current
 rules. Of the two, the workspace page states the decided rule (one active Change carries a material
@@ -48,10 +50,12 @@ record's Decision to a pointer would exceed the one-time change the form allows.
 
 ### D4. The index
 
-Rows for DR-0002 and DR-0003 cite the parent commits of their removals (`056c1b00`, `f4242fb5`,
-both 2026-09-25), which precede the first commit that DR-0006's rewrite changes, so the ids
-survive it. They return with their status, relation and banner once the repository's ETHOS reads
-statuses other than accepted.
+Rows for DR-0002 and DR-0003 cite `25d8a3bd` and `816309a4`, the parents of their removals
+`056c1b00` and `f4242fb5` (both 2026-09-25). Both precede the first commit that DR-0006's rewrite
+changes, so the ids survive it. DR-0003's own title is in Chinese; its row takes the English name
+of its file and says so. DR-0002 was already superseded when it was removed; its row says so.
+They return with their status, relation and banner once the repository's ETHOS reads statuses
+other than accepted.
 
 ## Risks / Trade-offs
 
@@ -60,3 +64,6 @@ statuses other than accepted.
 - [DR-0001 and DR-0004 still name no decider] → The repository owner is asked before this Change
   archives; an answer is written into the record, and without one the gap stays stated. After
   acceptance the form allows no such addition.
+- [The number DR-0004 may have been used twice] → `f4242fb5` removed `DR-0004-ethos-adoption.md`
+  (2026-07-12) and added the current DR-0004 (2026-09-25) in one commit. Whether that rewrote one
+  decision or gave its number to another is not settled here; a later Change takes it up.
