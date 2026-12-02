@@ -61,7 +61,8 @@ decide or escalate, when:
 - instructions materially conflict;
 - another person's unrecognized or uncommitted work, or work of unknown
   ownership, appears;
-- verification contradicts expectation or evidence has expired; or
+- verification contradicts expectation or evidence has expired;
+- it is irreversible and lacks a recovery path; or
 - continuing would hide a failure, pollute a source of truth, enlarge harm, or
   require presenting a guess as fact.
 

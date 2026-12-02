@@ -14,15 +14,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Added
 
-- The charter's [stop rule](docs/charter.md#stop-and-escalate) names four situations from the list
+- The charter's [stop rule](docs/charter.md#stop-and-escalate) names five situations from the list
   for Agents in human–AI collaboration, so that they bind members too: instructions in material
   conflict; another person's unrecognized or uncommitted work, or work of unknown ownership;
-  verification that contradicts expectation, or expired evidence; and continuing that would hide a
-  failure, pollute a source of truth, enlarge harm, or require presenting a guess as fact. The
-  department head decided on 2026-12-02 that these bind everyone. A member now stops the affected
-  action in them and asks an authorized person to decide or escalates. Hiding a failure and
-  presenting a guess as fact already crossed the boundary on truth, whose action, to stop, make it
-  visible and escalate, still applies.
+  verification that contradicts expectation, or expired evidence; an action that is irreversible and
+  lacks a recovery path; and continuing that would hide a failure, pollute a source of truth,
+  enlarge harm, or require presenting a guess as fact. The department head decided on 2026-12-02
+  that these bind everyone. A member now stops the affected action in them and asks an authorized
+  person to decide or escalates. Hiding a failure and presenting a guess as fact already crossed the
+  boundary on truth, whose action, to stop, make it visible and escalate, still applies.
 - [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the owner's decision of
   2026-12-01 to rewrite the history of `dev` once, from its commit of 2026-10-23 onward, removing
   the line `Generated with Claude Code` from 73 commit messages. A new requirement,
@@ -91,10 +91,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - [Stop and handoff](docs/human-agent.md#stop-and-handoff) links the stop rule instead of its own
   list for Agents. In the situations that list named, an Agent that had to stop and escalate now
   stops and asks an authorized person to decide or escalates, and the boundary clause still applies
-  where continuing would also cross a boundary, or one has been breached; an irreversible action
-  that lacks recovery, which the charter does not name, stays an Agent's reason to stop and
-  escalate. The charter's opening, analysis and decisions, execution and delivery, and the task map
-  name the stop rule instead of restating some of its triggers.
+  where continuing would also cross a boundary, or one has been breached. The charter's opening,
+  analysis and decisions, execution and delivery, and the task map name the stop rule instead of
+  restating some of its triggers.
   [Communication](docs/communicate.md#know-what-the-exchange-must-accomplish) now asks you, whenever
   the stop rule applies, to follow it and say what makes it apply before asking anyone to act;
   before, it asked this only when decisive facts or authority were missing, and allowed clarifying
