@@ -111,7 +111,8 @@ boundaries](charter.md#four-non-negotiable-boundaries).
 
 ### Use Scores with Care
 
-This section moved to [grades, tiers, and growth](grow.md#use-scores-with-care).
+This section was removed; a member's work over a period is read through a
+[tier](grow.md#tiers-performance-at-ones-own-grade).
 
 ## Observe the System Without Worshipping Numbers
 
