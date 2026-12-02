@@ -105,6 +105,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [Contributing](CONTRIBUTING.md#prove-and-land) reads the runs of the head on each Forge with
+  installed ETHOS's `ethos publish --observe-hosted` before a change or a release is called
+  delivered there, and says that a GitHub run cancelled with no hosted runner, having tested
+  nothing, is rerun once.
 - [Practice and evolution](docs/evolve.md#admit-practices-and-prevent-recurrence) says who admits
   a practice: the department head or an appointed guideline maintainer decides whether to admit
   it, and must require a bounded trial, a responsible owner and evidence of net benefit. Before,
