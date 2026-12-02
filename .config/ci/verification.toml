@@ -25,5 +25,6 @@ review_tags = ["macos-latest", "review"]
 protected_tags = ["macos-latest", "protected"]
 
 [gitlab.runners.macos.variables]
-# The shell runner's builds directory persists; this sits outside the cloned project, one store per concurrent slot.
+# The shell runner's builds directory persists; this sits outside the cloned project, one store per
+# concurrent slot.
 MISE_CACHE_DIR = "$CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID"
