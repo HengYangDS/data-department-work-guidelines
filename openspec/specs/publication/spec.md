@@ -22,6 +22,13 @@ official Change SHALL review compatibility rather than infer it from formatting.
   release takes a major increment
 - **AND THEN** the migration guidance names the replacing command.
 
+#### Scenario: A section moves
+
+- **WHEN** a Change moves a section that a stable route reaches
+- **THEN** the old heading stays with one line that points to the new place
+- **AND** the Changelog lists the moved anchor
+- **AND THEN** the move alone does not take a major increment.
+
 ### Requirement: Published history changes only by the recorded decision
 
 Both Forges SHALL carry the same signed commit graph, merges included, and SHALL
