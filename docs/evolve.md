@@ -8,16 +8,16 @@ relations:
 
 # Practice and Evolution
 
-**When to use:** A problem repeats, coaching or review is needed, a template,
+**When to use:** A problem repeats, a review is needed, a template,
 tool, or rule is proposed, or an existing mechanism has become a burden.
+
+For an urgent failure or breach, go directly to
+[emergencies and exceptions](deliver.md#emergencies-and-exceptions). For routine work,
+use [practice admission](#admit-practices-and-prevent-recurrence) or the
+[review cadence](#cadence-and-responsibilities).
 
 The aim of learning is to find the next failure earlier, judge it more easily,
 and need less manual rescue.
-
-For an urgent failure or breach, go directly to
-[emergencies and exceptions](#emergencies-and-exceptions). For routine work,
-use [practice admission](#admit-practices-and-prevent-recurrence) or the
-[review cadence](#cadence-and-responsibilities).
 
 ## Admit Practices and Prevent Recurrence
 
@@ -75,24 +75,13 @@ For repeated failures, or failures in [L1 or L2
 work](charter.md#form-follows-risk), you should distinguish containment, direct
 correction, and prevention of recurrence.
 
+Specific rule changes still follow
+[Contributing](../CONTRIBUTING.md). Team adoption must be shown
+through real work, not inferred from publication.
+
 ## Grow Capability Through Real Work
 
-1. **Confirm the boundary.** The responsible member confirms the subject,
-   boundary, and success criteria with the existing task owner. In
-   capability-building work, a supervisor coaches that reasoning and checks the
-   shared understanding. Routine work within an established mandate does not
-   need another supervisor approval.
-2. **Review the reasoning.** At important decisions, you should examine facts,
-   hypotheses, options, and risks.
-3. **Agree on the next improvement.** After delivery, you should choose the most
-   consequential gap in reasoning or expression and agree on an observable
-   improvement for the next task. You should keep a few successful and failed
-   examples with reasons. You should move gradually from guided execution to
-   independent judgment, method-building, and coaching.
-
-Coaching tests the member's reasoning without making the judgment for them.
-Feedback names a proposition, evidence, behavior, and consequence; a label such
-as “weak logic” gives no actionable direction.
+This section moved to [grades, tiers, and growth](grow.md#grow-capability-through-real-work).
 
 ## Review Critical Risks
 
@@ -125,19 +114,7 @@ boundaries](charter.md#four-non-negotiable-boundaries).
 
 ### Use Scores with Care
 
-If scoring is used, you should define its levels, observable behavior, and
-purpose. A score expresses delivery risk. It judges one piece of work; a member's
-work over a period is judged by a [tier at their
-grade](grow.md#tiers-performance-at-ones-own-grade). If a five-level review is
-used, you should keep its meaning stable:
-
-| Level             | Observable delivery risk                                                                         |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| 1: unacceptable   | The subject, facts, or responsibility are confused enough to invite a wrong action.              |
-| 2: below standard | Useful fragments exist, but reasoning, evidence, or delivery has a material gap.                 |
-| 3: borderline     | The work is usable with guidance, not yet reliable independently.                                |
-| 4: meets standard | The work demonstrates independent bounded judgment, executable choices, and reliable acceptance. |
-| 5: strong         | The result also leaves a transferable method or system improvement.                              |
+This section moved to [grades, tiers, and growth](grow.md#use-scores-with-care).
 
 ## Observe the System Without Worshipping Numbers
 
@@ -225,28 +202,4 @@ system-design defects.
 
 ## Emergencies and Exceptions
 
-When a data error, production failure, or permission or compliance breach
-threatens data, production, downstream use, or compliance:
-
-1. **Whoever discovers it** takes containment steps within their existing
-   authority and notifies the responsible data or production owner.
-2. **The person responsible for the affected work**, usually the task lead, owns
-   the response and follow-through. They must preserve the inputs and versions
-   needed to establish the impact and verify a correction. If the response needs
-   further permission, they must escalate to the decision owner.
-
-The [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries)
-still apply: you must report known facts and uncertainty honestly, keep
-responsibility explicit, and observe permission and compliance limits. Urgency
-does not make an uncertain result reliable or grant authority to act.
-
-You must contain the impact before completing the record when recording first
-would delay the response. You must record who decided what, the facts and
-authority they used, the measure's expiry, takeover owner, and rollback
-condition. Once risk is controlled, you must verify the correction on affected
-data and dependent uses, complete the record, and review the cause. Repeated
-emergency exceptions of the same kind must be handled as a mechanism problem.
-
-Specific rule changes still follow
-[Contributing](../CONTRIBUTING.md). Team adoption must be shown
-through real work, not inferred from publication.
+This section moved to [execution and delivery](deliver.md#emergencies-and-exceptions).

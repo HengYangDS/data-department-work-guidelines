@@ -11,14 +11,14 @@ relations:
 **When to use:** When a member delegates search, analysis, drafting, changes,
 tests, or review to an Agent.
 
-Agents extend people's capacity to investigate, reason, and act within a
-delegated boundary.
-
 To assign work, [set the delegation
 boundary](#delegate-a-boundary-not-a-pile-of-context). Before acceptance, [check
 the actual output](#check-agent-output). If work stops, [preserve a usable
 handoff](#report-and-preserve-a-handoff). What an Agent checks before acting is
 in [Agent execution](#agent-execution).
+
+Agents extend people's capacity to investigate, reason, and act within a
+delegated boundary.
 
 ## Delegate a Boundary, Not a Pile of Context
 

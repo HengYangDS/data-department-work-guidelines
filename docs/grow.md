@@ -3,19 +3,21 @@ subject: data-department-work-guidelines:grow
 role: policy
 state: canonical
 relations:
-  canonical_for: grades, tiers, and promotion
+  canonical_for: grades, tiers, coaching, work scores, and promotion
 ---
 
 # Grades, Tiers, and Growth
 
-**When to use:** You coach a member toward the next grade, set what a grade
+**When to use:** You coach a member, score a piece of work, set what a grade
 expects, review a member's work over a period, decide a promotion, or set a
 hiring bar.
 
 To see how one piece of work, a period, and a grade are each judged, read the
 [three scales](#three-scales-one-line-of-evidence). The [professional
-sequence](#the-professional-sequence) sets what each grade expects, and [the next
-step](#the-next-step) guides coaching toward it. A period is read through
+sequence](#the-professional-sequence) sets what each grade expects, [growing
+capability through real work](#grow-capability-through-real-work) is the coaching
+path at every grade, and [the next step](#the-next-step) guides coaching toward
+the next grade. A period is read through
 [tiers](#tiers-performance-at-ones-own-grade) and [fair
 assessment](#assess-fairly); [promotion](#promotion) and [hiring](#hiring) set a
 grade.
@@ -35,7 +37,7 @@ behind reaches only as far as the member's own work.
 
 The department judges one piece of work, and a member's professional competence
 and work performance over a period, separately, each by its own standard. A
-[work score](evolve.md#use-scores-with-care), where scoring is used, judges the
+[work score](#use-scores-with-care), where scoring is used, judges the
 delivery risk of one piece of work. A tier judges a member's work over one
 period, at the member's own grade. A grade states the responsibility a member
 has shown they can reliably carry. All three rest only on work the member did:
@@ -57,6 +59,23 @@ You must not set a tier from one piece of work in place of the period's records,
 or a grade from one period. A tier does not change a work score, and a grade does
 not change a tier.
 
+### Use Scores with Care
+
+If scoring is used, you should define its levels, observable behavior, and
+purpose. A score expresses [delivery
+risk](evolve.md#review-critical-risks). It judges one piece of work; a member's
+work over a period is judged by a [tier at their
+grade](#tiers-performance-at-ones-own-grade). If a five-level review is
+used, you should keep its meaning stable:
+
+| Level             | Observable delivery risk                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------ |
+| 1: unacceptable   | The subject, facts, or responsibility are confused enough to invite a wrong action.              |
+| 2: below standard | Useful fragments exist, but reasoning, evidence, or delivery has a material gap.                 |
+| 3: borderline     | The work is usable with guidance, not yet reliable independently.                                |
+| 4: meets standard | The work demonstrates independent bounded judgment, executable choices, and reliable acceptance. |
+| 5: strong         | The result also leaves a transferable method or system improvement.                              |
+
 ## The Professional Sequence
 
 Every member is on one professional sequence. A grade is not a management
@@ -68,7 +87,7 @@ the kind of responsibility: the tools band uses tools and norms correctly, the
 craft band gets work done with a method, the method band owns problems and
 builds methods, and the direction band defines direction and the standards of
 judgment. At every grade a member grows along the [capability
-path](evolve.md#grow-capability-through-real-work).
+path](#grow-capability-through-real-work).
 
 | Band         | Grade             | What the grade shows                                                                                                                           | Responsibility it can carry                                                                                  |
 | ------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
@@ -94,6 +113,25 @@ boundary](human-agent.md#delegate-a-boundary-not-a-pile-of-context)). Years in a
 grade are not a requirement. A member below senior does not lead a team; a senior,
 staff, or expert member may lead one while still delivering first-line work under
 their own name.
+
+## Grow Capability Through Real Work
+
+1. **Confirm the boundary.** The responsible member confirms the subject,
+   boundary, and success criteria with the existing task owner. In
+   capability-building work, a supervisor coaches that reasoning and checks the
+   shared understanding. Routine work within an established mandate does not
+   need another supervisor approval.
+2. **Review the reasoning.** At important decisions, you should examine facts,
+   hypotheses, options, and risks.
+3. **Agree on the next improvement.** After delivery, you should choose the most
+   consequential gap in reasoning or expression and agree on an observable
+   improvement for the next task. You should keep a few successful and failed
+   examples with reasons. You should move gradually from guided execution to
+   independent judgment, method-building, and coaching.
+
+Coaching tests the member's reasoning without making the judgment for them.
+Feedback names a proposition, evidence, behavior, and consequence; a label such
+as “weak logic” gives no actionable direction.
 
 ## Tiers: Performance at One's Own Grade
 

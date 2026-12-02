@@ -3,18 +3,18 @@ subject: data-department-work-guidelines:deliver
 role: policy
 state: canonical
 relations:
-  canonical_for: execution validation and completion claims
+  canonical_for: execution validation completion claims and emergency response
 ---
 
 # Execution and Delivery
 
 **When to use:** Before acting, reporting progress, accepting work, or claiming
-completion.
+completion, and when an urgent failure or breach needs containment.
 
-Before changing anything, [check the commitment](#before-acting). To report or
-accept a result, [apply the completion conditions](#close-the-work). For urgent
-containment, go to [emergencies and
-exceptions](evolve.md#emergencies-and-exceptions).
+For urgent containment, go to [emergencies and
+exceptions](#emergencies-and-exceptions). Before changing anything, [check the
+commitment](#before-acting). To report or accept a result, [apply the completion
+conditions](#close-the-work).
 
 ## Before Acting
 
@@ -132,3 +132,31 @@ inflate the wording.
 | A change is merged                               | It was published at the agreed destination.                                   |
 | A revision is published                          | It took effect, was adopted, or produced the intended outcome.                |
 | An Agent reports completion                      | The work is complete or a member verified and accepted responsibility for it. |
+
+## Emergencies and Exceptions
+
+When a data error, production failure, or permission or compliance breach
+threatens data, production, downstream use, or compliance:
+
+1. **Whoever discovers it** takes containment steps within their existing
+   authority and notifies the responsible data or production owner.
+2. **The person responsible for the affected work**, usually the task lead, owns
+   the response and follow-through. They must preserve the inputs and versions
+   needed to establish the impact and verify a correction. If the response needs
+   further permission, they must escalate to the decision owner.
+
+The [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries)
+still apply: you must report known facts and uncertainty honestly, keep
+responsibility explicit, and observe permission and compliance limits. Urgency
+does not make an uncertain result reliable or grant authority to act.
+
+You must contain the impact before completing the record when recording first
+would delay the response. You must record who decided what, the facts and
+authority they used, the measure's expiry, takeover owner, and rollback
+condition. Once risk is controlled, you must verify the correction on affected
+data and dependent uses, complete the record, and review the cause. Repeated
+emergency exceptions of the same kind must be handled as a [mechanism
+problem](evolve.md#improve-the-existing-mechanism).
+
+Restoring shared or production data follows the requirements for [changing shared
+or production data](data.md#change-shared-or-production-data).
