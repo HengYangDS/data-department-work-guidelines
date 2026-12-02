@@ -50,13 +50,13 @@ established, the Agent must stop and ask.
 > verified. Stop if the earlier snapshot is missing or a production write would
 > be needed; do not approve the data for use.”
 
-| Role             | May do                                                                    | Retained duty or limit                                                                 |
-| ---------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Task lead        | Clarify the goal and boundary; coordinate work, resources, and decisions. | Goal, boundary, risk, final judgment, end-to-end result, and escalation.               |
-| Executing member | Decompose, delegate, implement, integrate, and verify.                    | Must understand and check Agent output before submission.                              |
-| Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not grant itself organizational authority or make commitments on people's behalf. |
-| Reviewer         | Independently check facts, changes, and evidence.                         | Should state findings and limits; review alone does not authorize action.              |
-| Acceptor         | Confirm agreed completion when authorized.                                | Must make the acceptance decision after examining the actual work.                     |
+| Role             | May do                                                                    | Retained duty or limit                                                                                                            |
+| ---------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Task lead        | Clarify the goal and boundary; coordinate work, resources, and decisions. | Goal, boundary, risk, final judgment, end-to-end result, and escalation.                                                          |
+| Executing member | Decompose, delegate, implement, integrate, and verify.                    | Must understand and check Agent output before submission.                                                                         |
+| Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not make commitments on people's behalf; for its authority, see [two kinds of authority](charter.md#two-kinds-of-authority). |
+| Reviewer         | Independently check facts, changes, and evidence.                         | Should state findings and limits; review alone does not authorize action.                                                         |
+| Acceptor         | Confirm agreed completion when authorized.                                | Must make the acceptance decision after examining the actual work.                                                                |
 
 The task lead remains responsible for the judgment submitted with delegated work
 and its end-to-end result. That judgment does not replace the [professional and
