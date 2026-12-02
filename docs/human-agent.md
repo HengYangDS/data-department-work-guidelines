@@ -157,19 +157,9 @@ ownership.
 
 ## Stop and Handoff
 
-An Agent must stop the affected action and escalate if any of these conditions
-holds:
-
-- Instructions materially conflict, or the target, fact source, or responsible
-  person cannot be identified.
-- Authority is insufficient, the action would cross a permission, compliance,
-  security, or data boundary, or an irreversible action lacks authorization or
-  recovery.
-- Another person's unrecognized or uncommitted work, or work of unknown
-  ownership, appears.
-- Verification contradicts expectation or evidence has expired.
-- Continuing would hide a failure, pollute a source of truth, enlarge harm, or
-  require presenting a guess as fact.
+The [stop rule](charter.md#stop-and-escalate) binds an Agent as it binds a
+member. An Agent must also stop and escalate before an irreversible action that
+lacks recovery.
 
 Independent authorized work may continue when it does not depend on the
 stopped action.

@@ -91,13 +91,10 @@ trade-offs, execution and acceptance, oral and written communication, and
 delegation and verification of Agents. Fluency, effort, or Agent efficiency
 cannot offset these hard risks:
 
-- Fabricated, selectively hidden, or unverified facts and evidence presented
-  as established.
-- Known uncertainty presented as certainty to drive a decision.
-- Completion claimed without current verification.
-- Agent output treated as fact, authorization, or a substitute for responsibility.
-- High-risk or irreversible action beyond authorization.
-- Concealed blockers, delays, failures, or scope changes.
+- A breach of any of the [four non-negotiable
+  boundaries](charter.md#four-non-negotiable-boundaries), or Agent output taken
+  as fact or as authority, contrary to the [two kinds of
+  authority](charter.md#two-kinds-of-authority).
 - Rhetoric or activity counts in place of reasoning and results.
 - Repeated manual rescue without a mechanism to prevent recurrence.
 
