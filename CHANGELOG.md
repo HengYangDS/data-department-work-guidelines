@@ -105,6 +105,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [Execution and delivery](docs/deliver.md#before-acting) and [data quality and
+  adoption](docs/data.md#ownership-and-change-boundaries) say "the existing work record", which the
+  charter's [roles and records](docs/charter.md#roles-and-records) defines, instead of their own
+  lists of tickets, reviews, project documents or product records. [Analysis and
+  decisions](docs/decide.md#frame-the-right-problem) no longer names a ticket, discussion or
+  proposal for the framing questions; its next paragraph already says where the answers go.
 - The [task map](docs/README.md) says only what each linked section holds: four entries were cut
   back and gain sub-entries for the rest. Assessing a period and deciding a promotion are separate
   entries, and new routes reach what a grade expects, hiring, a decision document, a meeting,

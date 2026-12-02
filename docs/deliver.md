@@ -46,9 +46,9 @@ must record the change and the decision that resolves it in the existing work
 record so collaborators work from the same commitment.
 
 These duties can share one work record. [L0 work](charter.md#form-follows-risk)
-may close in one exchange. For L1 and L2 work, you must follow the [charter's
-risk levels](charter.md#form-follows-risk) for the required record and
-safeguards, using the existing ticket, review, or project document.
+may close in one exchange. For L1 and L2 work, you must keep the record that the
+[charter's risk levels](charter.md#form-follows-risk) require in the existing
+work record, and follow their safeguards.
 
 ## Close the Work
 
