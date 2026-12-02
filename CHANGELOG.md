@@ -105,6 +105,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [Practice and evolution](docs/evolve.md#admit-practices-and-prevent-recurrence) says who admits
+  a practice: the department head or an appointed guideline maintainer decides whether to admit
+  it, and must require a bounded trial, a responsible owner and evidence of net benefit. Before,
+  no text said who decided, and "you" had to require them. The department head decided this on
+  2026-12-02.
 - [Execution and delivery](docs/deliver.md#before-acting) and [data quality and
   adoption](docs/data.md#ownership-and-change-boundaries) say "the existing work record", which the
   charter's [roles and records](docs/charter.md#roles-and-records) defines, instead of their own
