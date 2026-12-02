@@ -33,8 +33,9 @@ as department practice, you must establish:
 - **Ownership and exit:** Who maintains it, when it is reviewed, and what
   triggers revision or retirement.
 
-You must require a bounded trial, a responsible owner, and evidence of net
-benefit from the proposed practice.
+The department head or an appointed guideline maintainer decides whether to
+admit a practice, and must require a bounded trial, a responsible owner, and
+evidence of net benefit from the proposed practice.
 
 Necessary safeguards must not wait for an incident or practice admission. You
 must meet the applicable obligation within existing authority; you must use the
