@@ -105,12 +105,19 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Follow-ups of the department head's decisions of 2026-12-02 and 2026-12-03. In an
+  [emergency](docs/deliver.md#emergencies-and-exceptions), whoever discovers it also notifies the
+  person responsible for the affected work, who alone must follow it through; before, the
+  discoverer notified only the data or production owner. A new sentence after the charter's
+  [keep-or-retire sentence](docs/charter.md#form-follows-risk) says that retiring an admitted
+  department practice follows [practice and evolution](docs/evolve.md); before, the keep-or-retire
+  sentence asked every member to retire it.
 - Three duties name whom they bind, and one condition is stated once, as the department head
   decided on 2026-12-02. After an [emergency](docs/deliver.md#emergencies-and-exceptions), the
   person responsible for the affected work must verify the correction, complete the record and
   review the cause; before, "you" must, which bound the discoverer too. Step 1 says that the
   responsible data or production owner is the domain or production owner of the affected data,
-  which can differ from that person. In [admitting a
+  who can differ from that person. In [admitting a
   practice](docs/evolve.md#admit-practices-and-prevent-recurrence), whoever proposes it must
   establish need and cost, trial and evidence, and ownership and exit; before, "you" must. The
   department head or an appointed guideline maintainer should retire a rule, and anyone may propose

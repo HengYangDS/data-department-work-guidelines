@@ -140,7 +140,8 @@ threatens data, production, downstream use, or compliance:
 1. **Whoever discovers it** takes containment steps within their existing
    authority and notifies the responsible data or production owner: the [domain
    or production owner](data.md#ownership-and-change-boundaries) of the affected
-   data, which can differ from the person in step 2.
+   data, who can differ from the person in step 2. Whoever discovers it also
+   notifies the person in step 2.
 2. **The person responsible for the affected work**, usually the task lead, owns
    the response and follow-through. They must preserve the inputs and versions
    needed to establish the impact and verify a correction. If the response needs
