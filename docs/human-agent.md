@@ -158,8 +158,7 @@ ownership.
 ## Stop and Handoff
 
 The [stop rule](charter.md#stop-and-escalate) binds an Agent as it binds a
-member. An Agent must also stop and escalate before an irreversible action that
-lacks recovery.
+member.
 
 Independent authorized work may continue when it does not depend on the
 stopped action.
