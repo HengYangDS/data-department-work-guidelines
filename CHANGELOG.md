@@ -66,9 +66,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   sixteen requirements of the other three. Their statements are now held by installed ETHOS, a
   declaration, [Contributing](CONTRIBUTING.md), a topic or a remaining requirement, or leave, each
   with its reason in the Change's design.
-- The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each
-  remains in Git history, and 79 of them are in the tree of 10.3.0. [DR-0005](docs/decisions/dr-0005-change-closure-scope.md)
-  links the task lists that hold the tasks it withdrew at the full commit of 10.3.0.
+- The 81 archived Changes from before December 2026 leave `openspec/changes/archive/`. Each remains
+  in Git history, and 79 of them are in the tree of 10.3.0.
+  [DR-0005](docs/decisions/dr-0005-change-closure-scope.md) links the task lists that hold the tasks
+  it withdrew at the full commit of 10.3.0.
 - The work-practice specification, and the guidance-discovery requirements "Task routes preserve
   the work-quality contract" and "New verified facts govern current work", which restated duties of
   the topics. Each duty stays in its topic as the topic states it, apart from two that only the
@@ -81,10 +82,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   steps it lacked. Of the six rules that no repository file but these pages held, three are in
   Contributing and one is a comment beside the setting it governs; two leave, one because it
   described another product and one because official OpenSpec already says it. Three rules on
-  maintainers' workspaces, held otherwise only by workstation rules outside the repository, leave. The other rules are held by the specifications,
-  declarations, decision records and installed ETHOS, in some cases in a more general form, and
-  Contributing links each owner.
-  Statements that only said what a check does not prove give way to the charter's
+  maintainers' workspaces, held otherwise only by workstation rules outside the repository, leave.
+  The other rules are held by the specifications, declarations, decision records and installed
+  ETHOS, in some cases in a more general form, and Contributing links each owner. Statements that
+  only said what a check does not prove give way to the charter's
   [rule on claimed completion](docs/charter.md#four-non-negotiable-boundaries), and accounts of past
   releases stay in this Changelog and Git. Links to the pages now point to Contributing or to the
   specification or declaration that owns what they linked for.
@@ -105,6 +106,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Lines of the repository's own text wider than the 100 columns that `.editorconfig` declares are
+  wrapped again, in this Changelog's `Unreleased` section, Contributing, the task map, the
+  department work Skill and two configuration files; no word or value changes, apart from the
+  Skill's digest in its `package.toml`. These keep their width: tables, fenced code, a line whose
+  only long part is one literal command or URL, two description strings (the `check` task's and the
+  Skill's), generated files, the license, released sections and archived Changes.
 - [Contributing](CONTRIBUTING.md#prove-and-land), and step 3 of
   [publishing a release](CONTRIBUTING.md#publish-a-release), follow the run of the branch just
   published, found with the Forge's CLI, before they read ETHOS's observation of the head: the
@@ -214,20 +221,20 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   a tier follows: the member and those who assess them. The [task map](docs/README.md) and the
   charter's example of a rule that binds a role follow. The department head decided this on
   2026-12-02.
-- Two sections move to the topic of their subject: [emergencies and
-  exceptions](docs/deliver.md#emergencies-and-exceptions) from `docs/evolve.md#emergencies-and-exceptions`
-  to execution and delivery, and [growing capability through real
-  work](docs/grow.md#grow-capability-through-real-work) from `docs/evolve.md#grow-capability-through-real-work`
-  to grades, tiers, and growth. Their words are unchanged apart from one added sentence and one link.
-  The emergency section gains a sentence that links restoring shared or production data to the
-  requirements for [changing it](docs/data.md#change-shared-or-production-data), and its repeated
-  exception links to [improving the mechanism](docs/evolve.md#improve-the-existing-mechanism). Each old
-  heading keeps one line that points to the new place. The paragraph on rule changes and team
-  adoption, which closed the old emergency section, stays in practice and evolution at the end of
-  improving the mechanism. The openings follow: execution and delivery names an urgent failure and
-  routes to it first, grades, tiers, and growth names coaching, and every
-  topic opening now gives its route before its purpose. An
-  [escalation](docs/communicate.md#escalate-risk-in-four-parts) names the
+- Two sections move to the topic of their subject:
+  [emergencies and exceptions](docs/deliver.md#emergencies-and-exceptions) from
+  `docs/evolve.md#emergencies-and-exceptions` to execution and delivery, and
+  [growing capability through real work](docs/grow.md#grow-capability-through-real-work) from
+  `docs/evolve.md#grow-capability-through-real-work` to grades, tiers, and growth. Their words are
+  unchanged apart from one added sentence and one link. The emergency section gains a sentence that
+  links restoring shared or production data to the requirements for
+  [changing it](docs/data.md#change-shared-or-production-data), and its repeated exception links to
+  [improving the mechanism](docs/evolve.md#improve-the-existing-mechanism). Each old heading keeps
+  one line that points to the new place. The paragraph on rule changes and team adoption, which
+  closed the old emergency section, stays in practice and evolution at the end of improving the
+  mechanism. The openings follow: execution and delivery names an urgent failure and routes to it
+  first, grades, tiers, and growth names coaching, and every topic opening now gives its route
+  before its purpose. An [escalation](docs/communicate.md#escalate-risk-in-four-parts) names the
   [decision owner](docs/charter.md#roles-and-records) where it said "the person who must decide".
 - The [charter](docs/charter.md) gives each rule that the topics share its own section:
   [how to read a rule](docs/charter.md#how-to-read-a-rule),
@@ -238,19 +245,20 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   topic list groups the topics in three layers and adds grades, tiers, and growth. The stop rule
   moved from `charter.md#purpose`, which keeps a heading that points to it. The department head
   decided on 2026-12-02 how the topics are read; two duties change in reach:
-  - Only a topic's body sections bind. Its opening, terms, labelled examples, link lists and
-    pointer sections state no rule, and a rule stated as fact binds like must only in a body
-    section. Each rule that stood in a topic's opening moved, unchanged apart from a named subject, to
-    a body section of the same topic, or left where a body section already stated it whole. The charter's writing duty
-    moved to [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance).
+  - Only a topic's body sections bind. Its opening, terms, labelled examples, link lists and pointer
+    sections state no rule, and a rule stated as fact binds like must only in a body section. Each
+    rule that stood in a topic's opening moved, unchanged apart from a named subject, to a body
+    section of the same topic, or left where a body section already stated it whole. The charter's
+    writing duty moved to
+    [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance).
   - A rule that says "you" binds every member and their Agents; a rule that binds only a role names
     that role. Three sentences that said "you" now name the decision owner (the use of a tier), the
     authorized owner (delegating a responsibility of the next grade) or managers (repairing the
     management system).
 
   The [README](README.md) and the [task map](docs/README.md) link the duties they stated, and
-  [Contributing](CONTRIBUTING.md#make-a-change) says that when the charter or a topic of its own or a
-  higher layer holds a rule, a topic states it only by linking to it. The guidance-discovery
+  [Contributing](CONTRIBUTING.md#make-a-change) says that when the charter or a topic of its own or
+  a higher layer holds a rule, a topic states it only by linking to it. The guidance-discovery
   requirement [A reader can tell what binds and whom](openspec/specs/guidance-discovery/spec.md)
   states what the charter and each topic's opening give the reader.
 

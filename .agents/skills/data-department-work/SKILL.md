@@ -30,7 +30,8 @@ guidelines repository and the tools that check it.
    <https://github.com/HengYangDS/data-department-work-guidelines/tags> and say
    that you assumed it.
 2. Open that release's task map: `git show <tag>:docs/README.md` in a local
-   clone, or `https://github.com/HengYangDS/data-department-work-guidelines/blob/<tag>/docs/README.md`.
+   clone, or
+   `https://github.com/HengYangDS/data-department-work-guidelines/blob/<tag>/docs/README.md`.
    If neither can be reached, say that the guidelines could not be read.
 3. In the task map, take the route for the question.
 4. Read the section the route reaches; when it is a subsection, read the section

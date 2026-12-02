@@ -106,8 +106,8 @@ the system that produced them; [practice
 admission](evolve.md#admit-practices-and-prevent-recurrence) says when a method
 becomes a department rule and to link to a source rather than copy it.
 
-OpenSpec and ETHOS own repository change authority and historical-source recovery
-and retirement; [Contributing](../CONTRIBUTING.md) leads to them. [Decision records](decisions/README.md)
-keep choices that current rules alone cannot explain. Historical sources provide
-context, not current rules or proof.
+OpenSpec and ETHOS own repository change authority and historical-source
+recovery and retirement; [Contributing](../CONTRIBUTING.md) leads to them.
+[Decision records](decisions/README.md) keep choices that current rules alone
+cannot explain. Historical sources provide context, not current rules or proof.
 A readable route and passing repository checks do not prove team adoption.

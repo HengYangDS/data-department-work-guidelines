@@ -39,7 +39,8 @@ commit's trusted signature and attribution before acceptance.
 1. Run `ethos status --json` in the intended worktree and follow it to an owned Work Lane.
 2. Before writing any tracked file, the Change's own included, obtain passing
    `ethos lane prewrite PATHS --editor-root WORKTREE --require-editor-root --json` admission; paths
-   outside the Change also take `--change CHANGE_ID`. The installed Git-common hooks enforce commit and push admission.
+   outside the Change also take `--change CHANGE_ID`. The installed Git-common hooks enforce commit
+   and push admission.
 3. Create the Change with `openspec new change CHANGE_ID`, write each artifact from
    `openspec instructions ARTIFACT --change CHANGE_ID`, and keep progress only in its `tasks.md`.
 4. Edit. A `docs/` page copies a current page's YAML front matter and leaves one blank line before
@@ -94,26 +95,26 @@ keep it with the producing Change and evidence. An approval for one artifact can
 
 ## Prove and land
 
-Prove the exact commit with `ethos prove --execute --full --change CHANGE_ID --expect-head OID --json`
-and follow its candidate and accepted-root results. Then land it with `ethos land` and publish it
-with `ethos publish --peer PEER`, one Forge at a time; each previews, and the `next` command it
-returns applies.
-Before calling a Forge delivered, observe its ref at the head and follow that ref's own run at the
-head until it ends. `gh run list --branch BRANCH --commit OID` or
+Prove the exact commit with
+`ethos prove --execute --full --change CHANGE_ID --expect-head OID --json` and follow its candidate
+and accepted-root results. Then land it with `ethos land` and publish it with
+`ethos publish --peer PEER`, one Forge at a time; each previews, and the `next` command it returns
+applies. Before calling a Forge delivered, observe its ref at the head and follow that ref's own run
+at the head until it ends. `gh run list --branch BRANCH --commit OID` or
 `glab ci list --ref BRANCH --sha OID` finds it, with the branch's short name and the full commit
 OID; an abbreviated OID finds nothing, and a run not listed yet is looked for again. Then read the
 runs of the head with `ethos publish --observe-hosted --expect-head OID --json` from a checkout at
-that commit; that Forge's own state must be `passed`, and if it reads `running`, read it again
-once the run it reports as running ends. The observation reads every CI peer by commit, not by
-ref, so an earlier ref's run of the same head, such as the proposal branch's, can make that Forge
-read `passed` before the published ref's run is listed. A peer not yet published shows `no_run`,
-and one that could not be read, such as when its Forge gave no usable answer, shows `unknown`.
-Never push around a refusal. A GitHub run cancelled because no hosted runner took it tested
-nothing, though the observation reports it as `failed`: rerun it once with `gh run rerun RUN_ID`.
-Archive the Change with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`,
-applied as its result says, once every obligation it declares has evidence: a source-only Change
-may archive before it lands, and one that still owes delivery, such as to a Forge that is down,
-stays active until it has it. The [task rules](openspec/config.yaml) say how a task leaves, and
+that commit; that Forge's own state must be `passed`, and if it reads `running`, read it again once
+the run it reports as running ends. The observation reads every CI peer by commit, not by ref, so an
+earlier ref's run of the same head, such as the proposal branch's, can make that Forge read `passed`
+before the published ref's run is listed. A peer not yet published shows `no_run`, and one that
+could not be read, such as when its Forge gave no usable answer, shows `unknown`. Never push around
+a refusal. A GitHub run cancelled because no hosted runner took it tested nothing, though the
+observation reports it as `failed`: rerun it once with `gh run rerun RUN_ID`. Archive the Change
+with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`, applied as its result
+says, once every obligation it declares has evidence: a source-only Change may archive before it
+lands, and one that still owes delivery, such as to a Forge that is down, stays active until it has
+it. The [task rules](openspec/config.yaml) say how a task leaves, and
 [DR-0005](docs/decisions/dr-0005-change-closure-scope.md) why. The archive is a new commit: check
 its signature, prove it, and land it the same way. Installed ETHOS sets the refs that each peer of
 the [release declaration](.ethos/release.toml) receives, and the
