@@ -93,13 +93,18 @@ Prove the exact commit with `ethos prove --execute --full --change CHANGE_ID --e
 and follow its candidate and accepted-root results. Then land it with `ethos land` and publish it
 with `ethos publish --peer PEER`, one Forge at a time; each previews, and the `next` command it
 returns applies.
-Before calling a Forge delivered, observe its ref at the head and read the runs of the head with
-`ethos publish --observe-hosted --expect-head OID --json` from a checkout at that commit. It reads
-every CI peer: a peer not yet published shows `no_run`, and one that could not be read, such as
-when its Forge gave no usable answer, shows `unknown`; that Forge's own state must be `passed`.
-Read again while a run is still going, and never push around a refusal. A GitHub run cancelled
-because no hosted runner took it tested nothing, though the observation reports it as `failed`:
-rerun it once with `gh run rerun RUN_ID`.
+Before calling a Forge delivered, observe its ref at the head and follow that ref's own run at the
+head until it ends. `gh run list --branch BRANCH --commit OID` or
+`glab ci list --ref BRANCH --sha OID` finds it, with the branch's short name and the full commit
+OID; an abbreviated OID finds nothing, and a run not listed yet is looked for again. Then read the
+runs of the head with `ethos publish --observe-hosted --expect-head OID --json` from a checkout at
+that commit; that Forge's own state must be `passed`, and if it reads `running`, read it again
+once the run it reports as running ends. The observation reads every CI peer by commit, not by
+ref, so an earlier ref's run of the same head, such as the proposal branch's, can make that Forge
+read `passed` before the published ref's run is listed. A peer not yet published shows `no_run`,
+and one that could not be read, such as when its Forge gave no usable answer, shows `unknown`.
+Never push around a refusal. A GitHub run cancelled because no hosted runner took it tested
+nothing, though the observation reports it as `failed`: rerun it once with `gh run rerun RUN_ID`.
 Archive the Change with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`,
 applied as its result says, once every obligation it declares has evidence: a source-only Change
 may archive before it lands, and one that still owes delivery, such as to a Forge that is down,
@@ -126,11 +131,12 @@ and the next edition waits until the accepted branch tracks its commit map.
    Prove again, preview the publication of the accepted and release branches to the selected peer
    with
    `ethos publish --peer PEER --ref refs/heads/ACCEPTED --ref refs/heads/RELEASE --probe-remote --expect-head OID --json`,
-   and run the `next` command it returns. Once both branches on that peer are at this commit and
+   and run the `next` command it returns. Once both branches on that peer are at this commit, each
+   branch's own run at this commit has ended, and
    `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
-   sign an annotated `vX.Y.Z` tag on it, run `git tag -v vX.Y.Z`, and publish it the same way with
-   `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same commit before it receives that same
-   tag.
+   sign an annotated `vX.Y.Z` tag on that commit, run `git tag -v vX.Y.Z`, and publish it the
+   same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same commit before it
+   receives that same tag.
 4. **Release.** Copy the version's Changelog section to a temporary `RELEASE_NOTES_FILE`, re-read
    the peer's tag and its commit, and create the Release on that peer's Forge only, with
    `gh release create vX.Y.Z --verify-tag --notes-file RELEASE_NOTES_FILE --repo OWNER/REPO` or

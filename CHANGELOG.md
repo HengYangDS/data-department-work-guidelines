@@ -105,6 +105,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [Contributing](CONTRIBUTING.md#prove-and-land), and step 3 of
+  [publishing a release](CONTRIBUTING.md#publish-a-release), follow the run of the branch just
+  published, found with the Forge's CLI, before they read ETHOS's observation of the head: the
+  observation reads runs by commit, so the proposal branch's run could make the peer read `passed`
+  before the `dev` run was listed.
 - Follow-ups of the department head's decisions of 2026-12-02 and 2026-12-03. In an
   [emergency](docs/deliver.md#emergencies-and-exceptions), whoever discovers it also notifies the
   person responsible for the affected work, who alone must follow it through; before, the
