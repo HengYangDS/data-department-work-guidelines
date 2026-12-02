@@ -22,7 +22,8 @@ the same guidance; each topic owns its rules and points to the related work.
     [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries).
   - Work record: Apply the [risk levels](charter.md#form-follows-risk).
 - [Frame a decision](decide.md#frame-the-right-problem): Name who must decide
-  what, by when, and the problem to solve.
+  what, by when, the problem to solve, who owns and accepts the work, and its
+  constraints.
   - Facts and hypotheses: [Keep six meanings
     distinct](decide.md#keep-six-meanings-distinct).
   - Options and revisit conditions: [Make the choice
@@ -64,21 +65,24 @@ the same guidance; each topic owns its rules and points to the related work.
   - Before execution: [Check the preconditions](deliver.md#before-acting).
   - Before acceptance: [Check the actual
     output](human-agent.md#check-agent-output).
-  - Stop or hand over: [Stop and handoff](human-agent.md#stop-and-handoff).
+  - Stop or hand over: [Stop](charter.md#stop-and-escalate), or [report and
+    preserve a handoff](human-agent.md#report-and-preserve-a-handoff).
 - [Coach a member](grow.md#grow-capability-through-real-work): Review the reasoning
   at important decisions and agree on an observable improvement for the next task.
 - [Know what a grade expects](grow.md#the-professional-sequence): Read what each
   grade shows and the responsibility it can carry.
 - [Assess a period](grow.md#assess-fairly): Judge a member's work at their own
-  grade from records, without a quota; the department head assesses, together
-  with the team lead for the other members of a team in a vertical function.
+  grade from records, without a quota. The department head alone assesses a
+  member of a horizontal function and each vertical team's lead; the department
+  head and the team lead assess the other members of a vertical team.
 - [Decide a promotion](grow.md#promotion): Recognize a responsibility of the
   next grade that the member already carries.
 - [Set a hiring bar](grow.md#hiring): A grade's description is the bar for
   hiring at that grade.
 - [Improve a practice](evolve.md#admit-practices-and-prevent-recurrence):
-  Admit a practice after a bounded trial, with an owner and evidence of net
-  benefit; retire one that costs more than it returns.
+  Propose a practice with its need, cost, trial, and owner; the department head
+  or an appointed guideline maintainer admits it on evidence of net benefit and
+  retires a rule that costs more than it returns.
   - Critical risks: [Review them](evolve.md#review-critical-risks).
   - Review rhythm: Adjust the
     [review cadence](evolve.md#cadence-and-responsibilities).
