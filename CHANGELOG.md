@@ -151,10 +151,13 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   lists of tickets, reviews, project documents or product records. [Analysis and
   decisions](docs/decide.md#frame-the-right-problem) no longer names a ticket, discussion or
   proposal for the framing questions; its next paragraph already says where the answers go.
-- The [task map](docs/README.md) says only what each linked section holds: four entries were cut
-  back and gain sub-entries for the rest. Assessing a period and deciding a promotion are separate
-  entries, and new routes reach what a grade expects, hiring, a decision document, a meeting,
-  review before sending, and stop and handoff.
+- The [task map](docs/README.md) says only what each linked section holds: four entries
+  (establishing authority, framing a decision, assessing a period or a promotion, and improving a
+  practice) were cut back and gain sub-entries for the rest. Assessing a period and deciding a
+  promotion are separate entries, and new routes reach what a grade expects, hiring, a decision
+  document, a meeting, review before sending, and stopping or handing over. Improving a practice
+  starts from proposing one, which the department head or an appointed guideline maintainer
+  admits.
 - Rules that only one role can carry name that role, as the charter's [reading of
   rules](docs/charter.md#how-to-read-a-rule) asks; before, they said "you", which binds every member
   and Agent. In [grades, tiers, and growth](docs/grow.md), those who assess a tier must not set it

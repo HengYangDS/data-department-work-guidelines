@@ -95,9 +95,11 @@ with `ethos publish --peer PEER`, one Forge at a time; each previews, and the `n
 returns applies.
 Before calling a Forge delivered, observe its ref at the head and read the runs of the head with
 `ethos publish --observe-hosted --expect-head OID --json` from a checkout at that commit. It reads
-every CI peer, and a peer not yet published shows `no_run`; that Forge's own state must be
-`passed`. Read again while a run is still going, and never push around a refusal. A GitHub run
-cancelled because no hosted runner took it tested nothing: rerun it once with `gh run rerun RUN_ID`.
+every CI peer: a peer not yet published shows `no_run`, and one that could not be read, such as
+when its Forge gave no usable answer, shows `unknown`; that Forge's own state must be `passed`.
+Read again while a run is still going, and never push around a refusal. A GitHub run cancelled
+because no hosted runner took it tested nothing, though the observation reports it as `failed`:
+rerun it once with `gh run rerun RUN_ID`.
 Archive the Change with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`,
 applied as its result says, once every obligation it declares has evidence: a source-only Change
 may archive before it lands, and one that still owes delivery, such as to a Forge that is down,
