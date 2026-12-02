@@ -138,7 +138,9 @@ When a data error, production failure, or permission or compliance breach
 threatens data, production, downstream use, or compliance:
 
 1. **Whoever discovers it** takes containment steps within their existing
-   authority and notifies the responsible data or production owner.
+   authority and notifies the responsible data or production owner: the [domain
+   or production owner](data.md#ownership-and-change-boundaries) of the affected
+   data, which can differ from the person in step 2.
 2. **The person responsible for the affected work**, usually the task lead, owns
    the response and follow-through. They must preserve the inputs and versions
    needed to establish the impact and verify a correction. If the response needs
@@ -152,9 +154,10 @@ does not make an uncertain result reliable or grant authority to act.
 You must contain the impact before completing the record when recording first
 would delay the response. You must record who decided what, the facts and
 authority they used, the measure's expiry, takeover owner, and rollback
-condition. Once risk is controlled, you must verify the correction on affected
-data and dependent uses, complete the record, and review the cause. Repeated
-emergency exceptions of the same kind must be handled as a [mechanism
+condition. Once risk is controlled, the person responsible for the affected work
+must verify the correction on affected data and dependent uses, complete the
+record, and review the cause. Repeated emergency exceptions of the same kind
+must be handled as a [mechanism
 problem](evolve.md#improve-the-existing-mechanism).
 
 Restoring shared or production data follows the requirements for [changing shared

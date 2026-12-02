@@ -61,7 +61,8 @@ established, the Agent must stop and ask.
 The task lead remains responsible for the judgment submitted with delegated work
 and its end-to-end result. That judgment does not replace the [professional and
 use decisions](data.md#assign-modeling-and-lifecycle-decisions) owned by others.
-A task lead may also decide or accept when authorized.
+A task lead may also decide or accept under the conditions in [roles and
+records](charter.md#roles-and-records).
 
 Review and acceptance require examination of facts, reasoning, changes, and
 evidence. The author's or Agent's own account must not substitute for that
@@ -86,9 +87,10 @@ result and accepts responsibility for its consequences.
 | Unmet      | The acceptor must return the work to the member for revision within the delegation boundary. |
 | Met        | The acceptor must accept the work, record acceptance, and hand off the result.               |
 
-These roles may belong to the same person. People retain direction,
-authority, and responsibility; delegation and acceptance do not expand permission
-or transfer responsibility.
+These roles may belong to the same person under the conditions in [roles and
+records](charter.md#roles-and-records). People retain direction, authority, and
+responsibility; delegation and acceptance do not expand permission or transfer
+responsibility.
 
 ### Check Agent Output
 
