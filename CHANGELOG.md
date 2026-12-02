@@ -105,6 +105,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Three sentences no longer repeat a charter rule that binds the same people with the same force.
+  [Data quality and adoption](docs/data.md#move-from-a-signal-to-controlled-use) drops "the duties
+  under each bind with the force they state", which the charter's [reading of
+  rules](docs/charter.md#how-to-read-a-rule) says of every rule; [practice and
+  evolution](docs/evolve.md#review-critical-risks) drops "Every task must meet the hard
+  boundaries", and the same section still links those boundaries twice; and the Agent's row in
+  [human–AI collaboration](docs/human-agent.md#delegate-a-boundary-not-a-pile-of-context) links
+  the [two kinds of authority](docs/charter.md#two-kinds-of-authority) for its self-grant limit. No
+  duty changes.
 - [Contributing](CONTRIBUTING.md#prove-and-land) reads the runs of the head on each Forge with
   installed ETHOS's `ethos publish --observe-hosted` before a change or a release is called
   delivered there, and says that a GitHub run cancelled with no hosted runner, having tested

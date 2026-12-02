@@ -99,10 +99,9 @@ cannot offset these hard risks:
 - Rhetoric or activity counts in place of reasoning and results.
 - Repeated manual rescue without a mechanism to prevent recurrence.
 
-Every task must meet the [hard
-boundaries](charter.md#four-non-negotiable-boundaries). A member should reliably
-carry critical responsibilities within their competence and authority, without
-depending on repeated rescue. Required review and acceptance still apply.
+A member should reliably carry critical responsibilities within their competence
+and authority, without depending on repeated rescue. Required review and
+acceptance still apply.
 
 You must not call a result exceptional unless it produces evidenced net benefit,
 transfers a method, reduces long-term complexity, and improves others' capacity.
