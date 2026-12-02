@@ -190,9 +190,10 @@ nine.
 | Product governance         | 产品治理 | Horizontal | Data services and products: their value, admission, permissions, and exit.                                                                                                                                         |
 | Operations and delivery    | 运营交付 | Horizontal | Department operations, priorities, resources and dependencies, and the delivery of projects.                                                                                                                       |
 
-You must assign responsibility for the actual work. You must distinguish its
-output, the activities that produce or support it, and who decides and accepts
-it. The following responsibilities may overlap in one person or team. You must
+The [decision owner](charter.md#roles-and-records) must assign responsibility
+for the actual work. You must distinguish its output, the activities that
+produce or support it, and who decides and accepts it. The following
+responsibilities may overlap in one person or team. The decision owner must
 assign them through the department's current role and authority arrangements.
 
 | Responsibility | Work that must be owned                                                                                                                 |
@@ -222,9 +223,9 @@ absorb another.
 
 The charter's [interface rule](charter.md#form-follows-risk) governs the
 accountable ownership and professional interfaces of cross-domain work. By
-default, such work should have one accountable task lead; you should explain any
-different arrangement. For each result or decision of [L1 or L2
-work](charter.md#form-follows-risk), you must name its accountable owner,
+default, such work should have one accountable task lead; the decision owner
+should explain any different arrangement. For each result or decision of [L1 or
+L2 work](charter.md#form-follows-risk), you must name its accountable owner,
 decision mandate, and acceptor in the existing work or product record. These
 assignments may be held by the same person where authority and risk permit. A
 shared interface does not transfer responsibility or grant authority over

@@ -49,9 +49,10 @@ not redefine them.
 
 Evidence flows one way: the records of the member's work support a tier; tiers
 over several periods, with the responsibility actually carried, support a change
-of grade. The entry grade is set at hiring against the grade's description. You
-must not set a tier from one piece of work in place of the period's records, or
-a grade from one period. A grade does not change a tier.
+of grade. The entry grade is set at hiring against the grade's description.
+Those who assess a tier must not set it from one piece of work in place of the
+period's records, and the department head must not set a grade from one period.
+A grade does not change a tier.
 
 ## The Professional Sequence
 
@@ -168,14 +169,14 @@ otherwise it is read like any other work of the period.
 ## Assess Fairly
 
 The same grade and the same evidence must lead to the same tier. A tier is read
-against the member's own grade, never against other people. You must not set a
-quota or a forced distribution; a tier left empty in a period means no one
-reached it then. The department head is the decision owner for tiers and
-promotions. The department head alone assesses each member of a horizontal
-[function](data.md#ownership-and-change-boundaries) and the lead of each team in
-a vertical function; every other member of such a team is assessed by the
-department head and the team lead together. Only the member and those who assess
-them see a tier; no one else does, Agents included.
+against the member's own grade, never against other people. The department head
+must not set a quota or a forced distribution; a tier left empty in a period
+means no one reached it then. The department head is the decision owner for
+tiers and promotions. The department head alone assesses each member of a
+horizontal [function](data.md#ownership-and-change-boundaries) and the lead of
+each team in a vertical function; every other member of such a team is assessed
+by the department head and the team lead together. Only the member and those who
+assess them see a tier; no one else does, Agents included.
 
 ## Promotion
 

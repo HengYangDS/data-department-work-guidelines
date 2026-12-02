@@ -105,6 +105,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Rules that only one role can carry name that role, as the charter's [reading of
+  rules](docs/charter.md#how-to-read-a-rule) asks; before, they said "you", which binds every member
+  and Agent. In [grades, tiers, and growth](docs/grow.md), those who assess a tier must not set it
+  from one piece of work in place of the period's records, and the department head must not set a
+  grade from one period, or a quota or a forced distribution. In [data quality and
+  adoption](docs/data.md#ownership-and-change-boundaries), the decision owner must assign
+  responsibility for the actual work and the responsibilities listed there, and should explain any
+  arrangement of cross-domain work other than one accountable task lead. In the charter's [form
+  follows risk](docs/charter.md#form-follows-risk), a method must pass the practice-admission test
+  before it becomes a department rule, instead of "you" having to use the test.
 - This file now follows [Keep a Changelog 2.0.0](https://keepachangelog.com/en/2.0.0/) instead of
   1.1.0. The format is unchanged, so no existing entry needs rewriting.
 - [Stop and handoff](docs/human-agent.md#stop-and-handoff) links the stop rule instead of its own

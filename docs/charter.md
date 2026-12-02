@@ -178,8 +178,8 @@ default lead arrangement for cross-domain work.
 You should keep a concept, role, process, tool, or document when it serves a
 current obligation or produces evidenced net benefit. You should combine or
 retire it when another owner can carry the same duty more clearly at lower cost.
-You must use the [practice-admission
-test](evolve.md#admit-practices-and-prevent-recurrence) before making a method a
+A method must pass the [practice-admission
+test](evolve.md#admit-practices-and-prevent-recurrence) before it becomes a
 department rule. You should prefer one clear interface or automatic check to
 recurring meetings and reminders when they control the same risk. You should not
 build a large platform for a low-risk, occasional problem.
