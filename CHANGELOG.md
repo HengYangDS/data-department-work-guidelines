@@ -105,6 +105,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The [task map](docs/README.md) says only what each linked section holds: four entries were cut
+  back and gain sub-entries for the rest. Assessing a period and deciding a promotion are separate
+  entries, and new routes reach what a grade expects, hiring, a decision document, a meeting,
+  review before sending, and stop and handoff.
 - Rules that only one role can carry name that role, as the charter's [reading of
   rules](docs/charter.md#how-to-read-a-rule) asks; before, they said "you", which binds every member
   and Agent. In [grades, tiers, and growth](docs/grow.md), those who assess a tier must not set it

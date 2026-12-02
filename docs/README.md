@@ -16,12 +16,16 @@ the same guidance; each topic owns its rules and points to the related work.
 
 ## Direction and Decisions
 
-- [Establish authority](charter.md#two-kinds-of-authority): Identify the
-  subject, who may act, which facts are authoritative, and what must be protected.
+- [Establish authority](charter.md#two-kinds-of-authority): Identify who may act
+  and which facts are authoritative.
+  - What must be protected: The
+    [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries).
   - Work record: Apply the [risk levels](charter.md#form-follows-risk).
-- [Frame a decision](decide.md#frame-the-right-problem): Separate facts from
-  hypotheses and name the decision owner and revisit conditions.
-  - Options: [Make the choice
+- [Frame a decision](decide.md#frame-the-right-problem): Name who must decide
+  what, by when, and the problem to solve.
+  - Facts and hypotheses: [Keep six meanings
+    distinct](decide.md#keep-six-meanings-distinct).
+  - Options and revisit conditions: [Make the choice
     comparable](decide.md#make-the-choice-comparable-and-actionable).
 - [Diagnose a failure](decide.md#diagnose-a-failure-and-its-prevention-gap):
   Explain the cause, why it escaped prevention or detection, and how to verify
@@ -49,6 +53,10 @@ the same guidance; each topic owns its rules and points to the related work.
 
 - [Prepare an update or request](communicate.md#structure-an-important-update):
   Give the recipient a clear conclusion, basis, impact, request, and next step.
+  - Decision document: [Structure it](communicate.md#structure-a-decision-document).
+  - Meeting: [Make it produce
+    decisions](communicate.md#make-meetings-produce-decisions-not-transcripts).
+  - Before sending: [Review it](communicate.md#review-before-sending).
 - [Escalate a risk](communicate.md#escalate-risk-in-four-parts) before it
   causes harm.
 - [Delegate to an Agent](human-agent.md#delegate-a-boundary-not-a-pile-of-context):
@@ -56,14 +64,22 @@ the same guidance; each topic owns its rules and points to the related work.
   - Before execution: [Check the preconditions](deliver.md#before-acting).
   - Before acceptance: [Check the actual
     output](human-agent.md#check-agent-output).
+  - Stop or hand over: [Stop and handoff](human-agent.md#stop-and-handoff).
 - [Coach a member](grow.md#grow-capability-through-real-work): Review the reasoning
   at important decisions and agree on an observable improvement for the next task.
-- [Assess a period or a promotion](grow.md#assess-fairly): Judge a member's work
-  at their own grade from records, without a quota; the department head
-  assesses, together with the team lead for the other members of a team in a
-  vertical function.
+- [Know what a grade expects](grow.md#the-professional-sequence): Read what each
+  grade shows and the responsibility it can carry.
+- [Assess a period](grow.md#assess-fairly): Judge a member's work at their own
+  grade from records, without a quota; the department head assesses, together
+  with the team lead for the other members of a team in a vertical function.
+- [Decide a promotion](grow.md#promotion): Recognize a responsibility of the
+  next grade that the member already carries.
+- [Set a hiring bar](grow.md#hiring): A grade's description is the bar for
+  hiring at that grade.
 - [Improve a practice](evolve.md#admit-practices-and-prevent-recurrence):
-  Review risks and feedback, and keep or retire practices from net benefit.
+  Admit a practice after a bounded trial, with an owner and evidence of net
+  benefit; retire one that costs more than it returns.
+  - Critical risks: [Review them](evolve.md#review-critical-risks).
   - Review rhythm: Adjust the
     [review cadence](evolve.md#cadence-and-responsibilities).
 
