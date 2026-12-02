@@ -11,11 +11,6 @@ relations:
 **When to use:** The task is unclear, an anomaly needs explanation, or a choice
 must be made.
 
-You should identify the decision the analysis must support before choosing its
-depth. If the decision owner or subject is unknown, you must follow the [stop
-rule](charter.md#purpose); you should test a proposed answer against shared
-criteria, counterexamples, and stated limits.
-
 For an unclear task, [frame the problem](#frame-the-right-problem). For an
 anomaly or failed result, [diagnose the cause and prevention
 gap](#diagnose-a-failure-and-its-prevention-gap). For a clear choice,
@@ -24,6 +19,11 @@ gap](#diagnose-a-failure-and-its-prevention-gap). For a clear choice,
 an authorized decision.
 
 ## Frame the Right Problem
+
+You should identify the decision the analysis must support before choosing its
+depth. If the decision owner or subject is unknown, you must follow the [stop
+rule](charter.md#stop-and-escalate); you should test a proposed answer against
+shared criteria, counterexamples, and stated limits.
 
 In the existing ticket, discussion, or proposal, you must answer:
 
@@ -41,8 +41,8 @@ record under the [charter's risk levels](charter.md#form-follows-risk).
 You must name the time, cost, compliance, technical, and resource constraints.
 
 If the subject, authority, or consequences are unclear, you must follow the
-[stop rule](charter.md#purpose). **Collecting information is not the goal; you
-should explain which judgment it could change.**
+[stop rule](charter.md#stop-and-escalate). **Collecting information is not the
+goal; you should explain which judgment it could change.**
 
 For [L1 and L2 work](charter.md#form-follows-risk), you should make six
 boundaries explicit:

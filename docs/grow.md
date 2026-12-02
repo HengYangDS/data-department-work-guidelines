@@ -12,10 +12,15 @@ relations:
 expects, review a member's work over a period, decide a promotion, or set a
 hiring bar.
 
-Grades and tiers exist to help each member grow, and what they ask is declared
-before each period starts. You should use a tier to show each member where they
-stand at their grade and where to go next, to recognize and reward good work, to
-plan development, as evidence for promotion, and in selection.
+To see how one piece of work, a period, and a grade are each judged, read the
+[three scales](#three-scales-one-line-of-evidence). The [professional
+sequence](#the-professional-sequence) sets what each grade expects, and [the next
+step](#the-next-step) guides coaching toward it. A period is read through
+[tiers](#tiers-performance-at-ones-own-grade) and [fair
+assessment](#assess-fairly); [promotion](#promotion) and [hiring](#hiring) set a
+grade.
+
+Grades and tiers exist to help each member grow.
 
 A member grows by widening how far others can rely on their work. Delivery gives
 others a result they can rely on. Building methods and mechanisms leaves methods,
@@ -25,6 +30,8 @@ ties the three together: who can now rely on what the member did. The same
 question shows how far each reaches alone: methods or coaching that no one takes
 into their own work reach no one, and delivery that leaves no method or skill
 behind reaches only as far as the member's own work.
+
+## Three Scales, One Line of Evidence
 
 The department judges one piece of work, and a member's professional competence
 and work performance over a period, separately, each by its own standard. A
@@ -36,17 +43,16 @@ the professional understanding, capability, and quality of delivered work it
 shows. Projects and other documents use these grades and tiers as written and do
 not redefine them.
 
-## Three Scales, One Line of Evidence
-
 | Scale      | What it judges                                                  | Range         | When                                  |
 | ---------- | --------------------------------------------------------------- | ------------- | ------------------------------------- |
 | Work score | One piece of work: its delivery risk                            | 1 to 5        | When the deliverable is reviewed      |
 | Tier       | A member's work over one period, at their own grade             | S, A, B, C, D | Once per period                       |
 | Grade      | The responsibility the member has shown they can reliably carry | Eight grades  | At hiring, then at a promotion review |
 
-Evidence flows one way: work records, and work scores where used, support a tier;
-tiers over several periods, with the responsibility actually carried, support a
-change of grade. The entry grade is set at hiring against the grade's description.
+Evidence flows one way: the records of the member's work, and work scores where
+used, support a tier; tiers over several periods, with the responsibility
+actually carried, support a change of grade. The entry grade is set at hiring
+against the grade's description.
 You must not set a tier from one piece of work in place of the period's records,
 or a grade from one period. A tier does not change a work score, and a grade does
 not change a tier.
@@ -91,6 +97,10 @@ their own name.
 
 ## Tiers: Performance at One's Own Grade
 
+The decision owner should use a tier to show each member where they stand at
+their grade and where to go next, to recognize and reward good work, to plan
+development, as evidence for promotion, and in selection.
+
 A tier describes a member's work in one period at their own grade. Each tier has
 one definition across the department, read at the height the grade sets: an
 apprentice's B and a staff member's B describe different absolute levels, and
@@ -128,8 +138,8 @@ set out below.
 
 A responsibility given to a member who cannot carry it hangs in the air, and
 those who rely on it have nothing to rely on; one pressed on a member who does
-not want it puts pressure in place of coaching. You must therefore delegate a
-responsibility that the next grade's "Responsibility it can carry" adds (for a
+not want it puts pressure in place of coaching. The authorized owner must
+therefore delegate a responsibility that the next grade's "Responsibility it can carry" adds (for a
 chief member, one beyond the chief row) only to a member who has shown both
 willingness and ability to carry it. Willingness means the member agrees to take
 it and, of their own accord, has asked for it or taken up work of that kind,
@@ -214,8 +224,8 @@ owner records the value. A tier not stated before the period cannot be read.
 The non-negotiable boundaries are the conditions under which others can rely on
 the member, so two crossings of the same boundary in a period read D; one event
 counts as one crossing, however many records show it. A single boundary crossing
-follows the charter's [breach rule](charter.md#four-non-negotiable-boundaries)
-and does not by itself set the tier.
+follows the charter's [breach
+rule](charter.md#stop-and-escalate) and does not by itself set the tier.
 
 After the first two periods, the department reviews whether assessors agree on
 where each pair of adjacent tiers divides, and rewrites the wording that divides
@@ -261,9 +271,9 @@ reached it then. The department head is the decision owner for tiers and
 promotions, unless they designate a team lead for a team; the decision owner
 chooses two assessors who know the work, neither of them the member.
 
-1. **Declare first.** Before a period starts, you must publish its length,
-   each grade's requirements, the tier definitions, the evidence rules, and this
-   procedure.
+1. **Declare first.** Before a period starts, the decision owner must publish
+   its length, each grade's requirements, the tier definitions, the evidence
+   rules, and this procedure.
 2. **Judge separately.** Two assessors each judge in writing from the original
    records, not from summaries. When either assessor reads S, the decision owner
    adds an assessor from another domain, who judges in the same way; step 3 then
@@ -291,8 +301,8 @@ reward, promotion, and selection decisions it informs. Pay follows the grade and
 attainment, meaning how far the member reached the goals agreed for the period;
 rewards and sanctions take the tier as one of their grounds. A tier is never
 published with a name, placed in a file an Agent reads, or computed
-automatically. Each period, you should publish the assessors' agreement rate
-and the share of "insufficient evidence" as counts.
+automatically. Each period, the decision owner should publish the assessors'
+agreement rate and the share of "insufficient evidence" as counts.
 
 A tier is assessed and read against the grade requirements and tier definitions
 declared for its period; a later revision of either does not reopen it.

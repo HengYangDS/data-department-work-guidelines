@@ -47,9 +47,11 @@ commit's trusted signature and attribution before acceptance.
    historical text, and literals, and keep generated output out of Git. Cite a file no longer in
    the tree by its full commit and exact path, and check its bytes there. Read the changed page as
    rendered at the desktop reading width, in its reading order, and its meaning against
-   [communication](docs/communicate.md) and the topic that owns it. Review a change to a check's
-   input with its consumers and current findings, and check each command the change adds or alters
-   against its installed `--help`. After editing the [Skill](.agents/skills/README.md)'s `SKILL.md`,
+   [communication](docs/communicate.md) and the topic that owns it. When the
+   [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states it
+   only by linking to it and states only what differs; its route may link to any page. Review a
+   change to a check's input with its consumers and current findings, and check each command the change adds or
+   alters against its installed `--help`. After editing the [Skill](.agents/skills/README.md)'s `SKILL.md`,
    run `mise run check`, copy the `digest` that the `skills` gate reports into `package.toml`, and
    run it again.
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer

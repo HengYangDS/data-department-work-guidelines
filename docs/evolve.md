@@ -12,11 +12,7 @@ relations:
 tool, or rule is proposed, or an existing mechanism has become a burden.
 
 The aim of learning is to find the next failure earlier, judge it more easily,
-and need less manual rescue. Before admitting a rule, template, tool, Agent
-workflow, or platform mechanism as department practice, you must establish an
-observed problem, substantiated material risk, or applicable obligation. You
-must require a bounded trial, a responsible owner, and evidence of net benefit
-from the proposed practice.
+and need less manual rescue.
 
 For an urgent failure or breach, go directly to
 [emergencies and exceptions](#emergencies-and-exceptions). For routine work,
@@ -25,7 +21,8 @@ use [practice admission](#admit-practices-and-prevent-recurrence) or the
 
 ## Admit Practices and Prevent Recurrence
 
-Before admitting a practice, you must establish:
+Before admitting a rule, template, tool, Agent workflow, or platform mechanism
+as department practice, you must establish:
 
 - **Need and cost:** The observed problem, substantiated material risk, or
   applicable obligation it addresses; why the existing boundary, interface,
@@ -35,6 +32,9 @@ Before admitting a practice, you must establish:
   observation would justify keeping it.
 - **Ownership and exit:** Who maintains it, when it is reviewed, and what
   triggers revision or retirement.
+
+You must require a bounded trial, a responsible owner, and evidence of net
+benefit from the proposed practice.
 
 Necessary safeguards must not wait for an incident or practice admission. You
 must meet the applicable obligation within existing authority; you must use the
@@ -206,8 +206,8 @@ operating. They must not use these guidelines for retrospective fault-finding,
 ceremonial review, or micromanagement.
 
 When goals conflict, priorities drift, resources are short, decisions stall, or
-interfaces mislead, you should repair the management system before blaming a
-member's capability. Within the stated decision boundaries, the responsible
+interfaces mislead, managers should repair the management system before blaming
+a member's capability. Within the stated decision boundaries, the responsible
 person closest to the facts chooses the method, tools, and implementation path;
 the [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries)
 still apply.
