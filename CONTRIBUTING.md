@@ -93,7 +93,11 @@ Prove the exact commit with `ethos prove --execute --full --change CHANGE_ID --e
 and follow its candidate and accepted-root results. Then land it with `ethos land` and publish it
 with `ethos publish --peer PEER`, one Forge at a time; each previews, and the `next` command it
 returns applies.
-Observe that Forge's ref and source jobs before calling it delivered; never push around a refusal.
+Before calling a Forge delivered, observe its ref at the head and read the runs of the head with
+`ethos publish --observe-hosted --expect-head OID --json` from a checkout at that commit. It reads
+every CI peer, and a peer not yet published shows `no_run`; that Forge's own state must be
+`passed`. Read again while a run is still going, and never push around a refusal. A GitHub run
+cancelled because no hosted runner took it tested nothing: rerun it once with `gh run rerun RUN_ID`.
 Archive the Change with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`,
 applied as its result says, once every obligation it declares has evidence: a source-only Change
 may archive before it lands, and one that still owes delivery, such as to a Forge that is down,
@@ -121,9 +125,10 @@ and the next edition waits until the accepted branch tracks its commit map.
    with
    `ethos publish --peer PEER --ref refs/heads/ACCEPTED --ref refs/heads/RELEASE --probe-remote --expect-head OID --json`,
    and run the `next` command it returns. Once both branches on that peer are at this commit and
-   every declared source job at this commit has passed, sign an annotated `vX.Y.Z` tag on it, run
-   `git tag -v vX.Y.Z`, and publish it the same way with `--ref refs/tags/vX.Y.Z`. A later peer
-   qualifies the same commit before it receives that same tag.
+   `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
+   sign an annotated `vX.Y.Z` tag on it, run `git tag -v vX.Y.Z`, and publish it the same way with
+   `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same commit before it receives that same
+   tag.
 4. **Release.** Copy the version's Changelog section to a temporary `RELEASE_NOTES_FILE`, re-read
    the peer's tag and its commit, and create the Release on that peer's Forge only, with
    `gh release create vX.Y.Z --verify-tag --notes-file RELEASE_NOTES_FILE --repo OWNER/REPO` or
