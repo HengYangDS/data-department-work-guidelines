@@ -194,9 +194,9 @@ authorized owner or the authorized decision owner.
 The **work record** is the record the team already keeps for the work, such as
 its ticket, review, project document, or product record.
 
-A task lead, decision owner, and acceptor may be the same person when policy
-permits; you must not infer one role's authority from another. The roles in
-delegated work are set out in [human–AI
+A task lead, decision owner, and acceptor may be the same person when policy,
+authority, and risk permit; you must not infer one role's authority from
+another. The roles in delegated work are set out in [human–AI
 collaboration](human-agent.md#delegate-a-boundary-not-a-pile-of-context).
 
 ## From Principle to Action

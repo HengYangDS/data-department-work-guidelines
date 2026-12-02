@@ -21,8 +21,8 @@ and need less manual rescue.
 
 ## Admit Practices and Prevent Recurrence
 
-Before admitting a rule, template, tool, Agent workflow, or platform mechanism
-as department practice, you must establish:
+Whoever proposes a rule, template, tool, Agent workflow, or platform mechanism
+as department practice must establish, before it is admitted:
 
 - **Need and cost:** The observed problem, substantiated material risk, or
   applicable obligation it addresses; why the existing boundary, interface,
@@ -42,8 +42,9 @@ must meet the applicable obligation within existing authority; you must use the
 trial to choose and verify a proportionate implementation, not to decide whether
 the obligation applies.
 
-You should retire a rule that has lost its subject, has no user, duplicates a
-source of truth, or costs more than it returns.
+The department head or an appointed guideline maintainer should retire a rule
+that has lost its subject, has no user, duplicates a source of truth, or costs
+more than it returns; anyone may propose its retirement.
 
 ### Detect Drift Before Failure
 

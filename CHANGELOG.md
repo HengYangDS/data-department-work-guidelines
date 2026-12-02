@@ -105,6 +105,21 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Three duties name whom they bind, and one condition is stated once, as the department head
+  decided on 2026-12-02. After an [emergency](docs/deliver.md#emergencies-and-exceptions), the
+  person responsible for the affected work must verify the correction, complete the record and
+  review the cause; before, "you" must, which bound the discoverer too. Step 1 says that the
+  responsible data or production owner is the domain or production owner of the affected data,
+  which can differ from that person. In [admitting a
+  practice](docs/evolve.md#admit-practices-and-prevent-recurrence), whoever proposes it must
+  establish need and cost, trial and evidence, and ownership and exit; before, "you" must. The
+  department head or an appointed guideline maintainer should retire a rule, and anyone may propose
+  its retirement; before, "you" should retire it. Roles may be held by one person only when policy,
+  authority and risk permit: the charter's [roles and records](docs/charter.md#roles-and-records)
+  adds authority and risk to policy, and [human–AI collaboration](docs/human-agent.md) links it in
+  two places instead of stating its own condition (before, a task lead could also decide or accept
+  when authorized, and the roles of delegated work had no condition), as does [data quality and
+  adoption](docs/data.md#ownership-and-change-boundaries) (before, authority and risk).
 - Three sentences no longer repeat a charter rule that binds the same people with the same force.
   [Data quality and adoption](docs/data.md#move-from-a-signal-to-controlled-use) drops "the duties
   under each bind with the force they state", which the charter's [reading of
