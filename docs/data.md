@@ -220,16 +220,15 @@ delivery provide the governance and delivery interfaces. One function may hold
 several of these responsibilities for an item, but no responsibility may
 absorb another.
 
-Cross-domain work should have one accountable task lead and clear professional
-interfaces. You should explain any different arrangement; accountability remains
-mandatory. For each result or decision of [L1 or L2
+The charter's [interface rule](charter.md#form-follows-risk) governs the
+accountable ownership and professional interfaces of cross-domain work. By
+default, such work should have one accountable task lead; you should explain any
+different arrangement. For each result or decision of [L1 or L2
 work](charter.md#form-follows-risk), you must name its accountable owner,
 decision mandate, and acceptor in the existing work or product record. These
 assignments may be held by the same person where authority and risk permit. A
 shared interface does not transfer responsibility or grant authority over
-another owner's judgment. You must use the [charter's interface
-contract](charter.md#form-follows-risk) to make each side's needs and delivery
-evidence explicit.
+another owner's judgment.
 
 ### Assign Modeling and Lifecycle Decisions
 

@@ -69,8 +69,7 @@ the same guidance; each topic owns its rules and points to the related work.
 
 Open only the topic needed for the next decision. [Before
 acting](deliver.md#before-acting) asks for the decision owner and what must be
-known; when authority, target, or critical facts are missing, [stop and
-escalate](charter.md#stop-and-escalate).
+known, and [stop and escalate](charter.md#stop-and-escalate) says when to stop.
 Before reporting a result, follow its verification and acceptance link.
 
 For a concrete path from research to permitted use, follow the

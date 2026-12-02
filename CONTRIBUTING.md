@@ -55,7 +55,8 @@ commit's trusted signature and attribution before acceptance.
    run `mise run check`, copy the `digest` that the `skills` gate reports into `package.toml`, and
    run it again.
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer
-   receives the same file. [Check](#check) the edit, then commit with a scoped
+   receives the same file. Update every statement the change makes untrue, an earlier `Unreleased`
+   entry included. [Check](#check) the edit, then commit with a scoped
    [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as
    `docs(guidance): clarify data-use boundaries`. A commit message states only what its diff and
    the sources it cites show, and a rule moved between files starts from its source sentence.

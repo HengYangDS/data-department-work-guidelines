@@ -14,9 +14,8 @@ guidelines.
 
 **Applies to:** Data Department members and Agents acting under their delegation.
 
-Read [how to read a rule](#how-to-read-a-rule) before relying on any rule. When
-the subject, authority, facts, or consequences of an action are unclear, go to
-[stop and escalate](#stop-and-escalate). [From principle to
+Read [how to read a rule](#how-to-read-a-rule) before relying on any rule.
+[Stop and escalate](#stop-and-escalate) says when to stop. [From principle to
 action](#from-principle-to-action) leads to the topic for the work at hand, and
 [execution and delivery](deliver.md) to verifying a later result.
 
@@ -54,9 +53,20 @@ not lead a team", binds like must, unless it continues a should or may.
 
 ## Stop and Escalate
 
-You must stop the affected action when its subject or target, the authority or
-decision owner, the critical facts, or its consequences are unclear, and either
-ask an authorized person to decide or escalate.
+You must stop the affected action, and either ask an authorized person to
+decide or escalate, when:
+
+- its subject or target, the authority or decision owner, the critical facts, or
+  its consequences are unclear;
+- instructions materially conflict;
+- another person's unrecognized or uncommitted work, or work of unknown
+  ownership, appears;
+- verification contradicts expectation or evidence has expired; or
+- continuing would hide a failure, pollute a source of truth, enlarge harm, or
+  require presenting a guess as fact.
+
+Where continuing would also cross a boundary, or one has been breached, the
+boundary rule below applies as well.
 
 When one of the [four non-negotiable boundaries](#four-non-negotiable-boundaries)
 would be crossed, you must stop, make it visible, and escalate. If one has been

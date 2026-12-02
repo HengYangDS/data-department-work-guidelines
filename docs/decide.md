@@ -21,9 +21,8 @@ an authorized decision.
 ## Frame the Right Problem
 
 You should identify the decision the analysis must support before choosing its
-depth. If the decision owner or subject is unknown, you must follow the [stop
-rule](charter.md#stop-and-escalate); you should test a proposed answer against
-shared criteria, counterexamples, and stated limits.
+depth; you should test a proposed answer against shared criteria,
+counterexamples, and stated limits.
 
 In the existing ticket, discussion, or proposal, you must answer:
 
@@ -40,9 +39,9 @@ record under the [charter's risk levels](charter.md#form-follows-risk).
 
 You must name the time, cost, compliance, technical, and resource constraints.
 
-If the subject, authority, or consequences are unclear, you must follow the
-[stop rule](charter.md#stop-and-escalate). **Collecting information is not the
-goal; you should explain which judgment it could change.**
+[Stop and escalate](charter.md#stop-and-escalate) says when to stop.
+**Collecting information is not the goal; you should explain which judgment it
+could change.**
 
 For [L1 and L2 work](charter.md#form-follows-risk), you should make six
 boundaries explicit:

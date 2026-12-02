@@ -18,11 +18,10 @@ proposal, and [escalation](#escalate-risk-in-four-parts) for an unresolved risk.
 ## Know What the Exchange Must Accomplish
 
 You should answer the reader's actual need before recounting the entire process.
-If decisive facts or authority are missing, you must state the gap and clarify
-or escalate before asking anyone to act ([stop
-rule](charter.md#stop-and-escalate)). You must not request action beyond your
-authority. You should test whether an independent reader can identify the
-basis, limits, and request.
+When the [stop rule](charter.md#stop-and-escalate) applies, you must follow it
+and say what makes it apply before asking anyone to act. You must not request
+action beyond your authority. You should test whether an independent reader can
+identify the basis, limits, and request.
 
 You must state the purpose of the exchange before presenting the detail.
 

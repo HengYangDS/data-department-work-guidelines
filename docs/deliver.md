@@ -19,9 +19,8 @@ conditions](#close-the-work).
 ## Before Acting
 
 You must make the commitment, owner, and completion condition visible first. The
-form may shrink with risk; the chain of trust must not skip a link. When
-authority, the target, or critical facts are missing, you must follow the [stop
-rule](charter.md#stop-and-escalate).
+form may shrink with risk; the chain of trust must not skip a link. [Stop and
+escalate](charter.md#stop-and-escalate) says when to stop.
 
 > Authorized person and subject → commitment and boundary → bounded action →
 > current evidence → bounded claim → acceptance and learning.
