@@ -177,7 +177,8 @@ standard.
 2. **Impact:** You should give the facts, impact, and latest safe decision time.
 3. **Containment:** You should state what has been attempted and its result.
 4. **Decision:** You should give the options, costs, and recommendation, and
-   must name the person who must decide, and by when.
+   must name the [decision owner](charter.md#roles-and-records) and by when they
+   must decide.
 
 > **Illustrative escalation:** “Do not admit the revised price history for this
 > historical simulation yet. The vendor changed earlier values, but we have not

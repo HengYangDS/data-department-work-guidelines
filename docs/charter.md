@@ -154,7 +154,7 @@ reviewer, the author cannot fill that role; otherwise, you must not add a person
 or team merely to label the review independent. Technical checks support this
 review; they do not replace judgment, authorization, or human acceptance.
 
-For urgent containment, follow [emergencies and exceptions](evolve.md#emergencies-and-exceptions).
+For urgent containment, follow [emergencies and exceptions](deliver.md#emergencies-and-exceptions).
 
 You must not call a task L0 merely to avoid a necessary record. Within every
 level, facts, scope, ownership, evidence, and acceptance must remain clear. For
@@ -195,8 +195,8 @@ the stages of any work:
 
 - For a judgment, use [analysis and decisions](decide.md) to separate
   observation, interpretation, choice, and authorization.
-- For a result, use [execution and delivery](deliver.md) to bind the completion
-  claim to evidence.
+- For a result or an emergency, use [execution and delivery](deliver.md) to bind
+  the completion claim to evidence and to respond to the emergency.
 - For conveying judgment, use [communication](communicate.md), including how to
   write with [fidelity, clarity, and
   elegance](communicate.md#write-for-fidelity-clarity-and-elegance).
@@ -207,8 +207,8 @@ Four topics each cover a subject with its own owner and lifecycle:
   examine source, meaning, time, quality, and permission.
 - For intelligent tools, use [human–AI collaboration](human-agent.md) to extend
   capability without transferring human responsibility.
-- For grades, tiers, promotion, and hiring, use [grades, tiers, and
-  growth](grow.md).
+- For grades, tiers, coaching, work scores, promotion, and hiring, use [grades,
+  tiers, and growth](grow.md).
 - For team practices, use [practice and evolution](evolve.md) to judge net
   benefit from real cases.
 

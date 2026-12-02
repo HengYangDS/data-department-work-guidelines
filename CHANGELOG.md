@@ -79,6 +79,24 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Three sections move to the topic of their subject: [emergencies and
+  exceptions](docs/deliver.md#emergencies-and-exceptions) from `docs/evolve.md#emergencies-and-exceptions`
+  to execution and delivery; [growing capability through real
+  work](docs/grow.md#grow-capability-through-real-work) from `docs/evolve.md#grow-capability-through-real-work`
+  and [using scores with care](docs/grow.md#use-scores-with-care) from
+  `docs/evolve.md#use-scores-with-care` to grades, tiers, and growth. Their words are unchanged apart
+  from one added sentence and two links. The emergency section gains a sentence that links restoring
+  shared or production data to the requirements for
+  [changing it](docs/data.md#change-shared-or-production-data); its repeated exception links to
+  [improving the mechanism](docs/evolve.md#improve-the-existing-mechanism), and the delivery risk of
+  the scores section to [the review of critical risks](docs/evolve.md#review-critical-risks). Each old
+  heading keeps one line that points to the new place. The paragraph on rule changes and team
+  adoption, which closed the old emergency section, stays in practice and evolution at the end of
+  improving the mechanism. The openings follow: execution and delivery names an urgent failure and
+  routes to it first, grades, tiers, and growth names coaching and scoring a piece of work, and every
+  topic opening now gives its route before its purpose. An
+  [escalation](docs/communicate.md#escalate-risk-in-four-parts) names the
+  [decision owner](docs/charter.md#roles-and-records) where it said "the person who must decide".
 - The [charter](docs/charter.md) gives each rule that the topics share its own section:
   [how to read a rule](docs/charter.md#how-to-read-a-rule),
   [stop and escalate](docs/charter.md#stop-and-escalate),
