@@ -44,22 +44,27 @@ commit's trusted signature and attribution before acceptance.
    `openspec instructions ARTIFACT --change CHANGE_ID`, and keep progress only in its `tasks.md`.
 4. Edit. A `docs/` page copies a current page's YAML front matter and leaves one blank line before
    its H1 title. Write new text in English with the department's terms; keep quoted originals,
-   historical text, and literals, and keep generated output out of Git. Cite a file no longer in
-   the tree by its full commit and exact path, and check its bytes there. Read the changed page as
+   historical text, and literals, and keep generated output out of Git. Cite a file no longer in the
+   tree by its full commit and exact path, and check its bytes there. Read the changed page as
    rendered at the desktop reading width, in its reading order, and its meaning against
    [communication](docs/communicate.md) and the topic that owns it. When the
-   [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states it
-   only by linking to it and states only what differs; its route may link to any page. Review a
-   change to a check's input with its consumers and current findings, and check each command the change adds or
-   alters against its installed `--help`. After editing the [Skill](.agents/skills/README.md)'s `SKILL.md`,
-   run `mise run check`, copy the `digest` that the `skills` gate reports into `package.toml`, and
-   run it again.
+   [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states
+   it only by linking to it and states only what differs; its route may link to any page. When a
+   rule is moved, rewritten in place, or restated where that is allowed, as when a spec delta
+   restates a requirement it modifies, or in the Changelog, the new text starts from the source
+   sentence and keeps each of that sentence's actors, conditions, responsibilities, and limits, as
+   [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance) asks; it changes
+   only what its new place requires or what its Change's proposal names. Review a change to a
+   check's input with its consumers and current findings, and check each command the change adds or
+   alters against its installed `--help`. After editing the [Skill](.agents/skills/README.md)'s
+   `SKILL.md`, run `mise run check`, copy the `digest` that the `skills` gate reports into
+   `package.toml`, and run it again.
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer
    receives the same file. Update every statement the change makes untrue, an earlier `Unreleased`
    entry included. [Check](#check) the edit, then commit with a scoped
    [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as
    `docs(guidance): clarify data-use boundaries`. A commit message states only what its diff and
-   the sources it cites show, and a rule moved between files starts from its source sentence.
+   the sources it cites show.
 
 ## Check
 

@@ -268,21 +268,25 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   Changelog record for a withdrawn download, no download or bundle on a Release, a check of each
   changed command against its `--help`, and reading a changed page at the desktop width.
 - [Contributing](CONTRIBUTING.md) is the one maintainer entry, in under half its former 384 lines:
-  set up, make a change, check, prove and land, publish a release, retire superseded downloads, and CI
-  and runners. Its former sections move: "Edit a documentation page" and the commit subject of
+  set up, make a change, check, prove and land, publish a release, retire superseded downloads, and
+  CI and runners. Its former sections move: "Edit a documentation page" and the commit subject of
   "Commit and release" to [make a change](CONTRIBUTING.md#make-a-change); "Verify the source", "Run
   the full source check" and "Inspect Change readiness" to [check](CONTRIBUTING.md#check); "Make
   ETHOS available" and the commit identity to [set up](CONTRIBUTING.md#set-up); the five numbered
   release steps stay in [publish a release](CONTRIBUTING.md#publish-a-release) without anchors of
   their own. Contributor commands change: `ethos --version` leaves the setup; the commands for the
   `openspec`, `config-quality`, `docs-registry`, `prose` and `markdown-links` gates become one
-  `ethos prove --host --execute --gate GATE` form, with `--expect-head OID` for the commit; the guide
-  adds `openspec new change`, `openspec instructions`, `ethos land` and `ethos lane archive-change`,
-  gives `ethos lane prewrite` its arguments, and says that `ethos publish` previews before its returned command applies. It asks that each
-  Change artifact be written from `openspec instructions`, that a commit message state only what
-  its diff and cited sources show, and that the release steps be read afresh for each release; the
-  [OpenSpec configuration](openspec/config.yaml) asks that a moved rule start from its source
-  sentence.
+  `ethos prove --host --execute --gate GATE` form, with `--expect-head OID` for the commit; the
+  guide adds `openspec new change`, `openspec instructions`, `ethos land` and
+  `ethos lane archive-change`, gives `ethos lane prewrite` its arguments, and says that
+  `ethos publish` previews before its returned command applies. It asks that each Change artifact be
+  written from `openspec instructions`; that a rule moved, rewritten in place or restated where that
+  is allowed start from its source sentence and keep each of its actors, conditions,
+  responsibilities and limits, changing only what its new place requires or what its Change's
+  proposal names; that a commit message state only what its diff and cited sources show; and that
+  the release steps be read afresh for each release. The shared context of the
+  [OpenSpec configuration](openspec/config.yaml) points the instructions for every artifact to that
+  rule.
 - The [OpenSpec configuration](openspec/config.yaml)'s artifact rules and shared context ask a
   proposal to search the specifications for every behavior it touches, name each current
   requirement it contradicts or narrows, and say what it searched when it finds none; and ask every
