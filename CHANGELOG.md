@@ -45,6 +45,22 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Removed
 
+- The work score and the measuring rules for tiers. [Grades, tiers, and growth](docs/grow.md) no
+  longer offers a five-level score for one piece of work, and `docs/evolve.md#use-scores-with-care`
+  points to the [tiers](docs/grow.md#tiers-performance-at-ones-own-grade); the three scales become
+  [two](docs/grow.md#two-scales-one-line-of-evidence) (formerly
+  `docs/grow.md#three-scales-one-line-of-evidence`). How a period is read (formerly
+  `docs/grow.md#how-a-period-is-read`), with its two further conditions for D, and the evidence for
+  a tier (formerly `docs/grow.md#evidence-for-a-tier`) leave the page. [Assessing
+  fairly](docs/grow.md#assess-fairly) keeps its principles and drops its procedure: what is declared
+  before a period, the five steps, the review on request, a period without a tier, citing a tier
+  only with its period, scope and record, assessing each period afresh, how pay uses a tier, the
+  ban on computing a tier automatically, the published agreement rate, and reading a tier against
+  the definitions of its period. The coaching after a C, the statement that the member keeps the
+  grade after a C, and the terms of an improvement period go; [the
+  next step](docs/grow.md#the-next-step) says that C and D lead to coaching and an improvement
+  period. The page states what each tier means and the principles of assessing it, not the means of
+  measuring it; promotion's evidence is unchanged. The department head decided this on 2026-12-02.
 - The `quality` and `repository-governance` specifications with their eleven requirements, and
   sixteen requirements of the other three. Their statements are now held by installed ETHOS, a
   declaration, [Contributing](CONTRIBUTING.md), a topic or a remaining requirement, or leave, each
@@ -105,21 +121,31 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   risks](docs/evolve.md#review-critical-risks) become one item that links the four non-negotiable
   boundaries and the two kinds of authority. [Contributing](CONTRIBUTING.md#make-a-change) step 5
   asks a Change to update every statement it makes untrue, an earlier `Unreleased` entry included.
-- Three sections move to the topic of their subject: [emergencies and
+- Each [tier](docs/grow.md#tiers-performance-at-ones-own-grade) states its essence in one line: S
+  already fully shows the capability of the grade above, and A already partly shows it; B is largely
+  competent at the member's own grade, C partly competent, and D not competent. The old tests go:
+  counted requirements, accepted and used results and the member's own key judgment for B, C and D;
+  for A, an item of the next grade shown in two pieces of work with its users' record of value; for
+  S, one delegated responsibility carried for a full cycle with that record; and "S does not require
+  A". The next step from B or A is the capability of the grade above not yet shown, and from S a
+  responsibility of the grade above on the way to promotion. An attempt before a delegation no
+  longer rules out S, the delegation record is relied on when a promotion is read, no longer when S
+  is, and ability for a delegation no longer refers to A's evidence rules. The definition of a full
+  cycle moves to [promotion](docs/grow.md#promotion), without the cycle of a responsibility, and
+  promotion no longer names a single high score. The charter's example of a rule that binds a role
+  quotes a sentence that remains. The department head decided this on 2026-12-02.
+- Two sections move to the topic of their subject: [emergencies and
   exceptions](docs/deliver.md#emergencies-and-exceptions) from `docs/evolve.md#emergencies-and-exceptions`
-  to execution and delivery; [growing capability through real
+  to execution and delivery, and [growing capability through real
   work](docs/grow.md#grow-capability-through-real-work) from `docs/evolve.md#grow-capability-through-real-work`
-  and [using scores with care](docs/grow.md#use-scores-with-care) from
-  `docs/evolve.md#use-scores-with-care` to grades, tiers, and growth. Their words are unchanged apart
-  from one added sentence and two links. The emergency section gains a sentence that links restoring
-  shared or production data to the requirements for
-  [changing it](docs/data.md#change-shared-or-production-data); its repeated exception links to
-  [improving the mechanism](docs/evolve.md#improve-the-existing-mechanism), and the delivery risk of
-  the scores section to [the review of critical risks](docs/evolve.md#review-critical-risks). Each old
+  to grades, tiers, and growth. Their words are unchanged apart from one added sentence and one link.
+  The emergency section gains a sentence that links restoring shared or production data to the
+  requirements for [changing it](docs/data.md#change-shared-or-production-data), and its repeated
+  exception links to [improving the mechanism](docs/evolve.md#improve-the-existing-mechanism). Each old
   heading keeps one line that points to the new place. The paragraph on rule changes and team
   adoption, which closed the old emergency section, stays in practice and evolution at the end of
   improving the mechanism. The openings follow: execution and delivery names an urgent failure and
-  routes to it first, grades, tiers, and growth names coaching and scoring a piece of work, and every
+  routes to it first, grades, tiers, and growth names coaching, and every
   topic opening now gives its route before its purpose. An
   [escalation](docs/communicate.md#escalate-risk-in-four-parts) names the
   [decision owner](docs/charter.md#roles-and-records) where it said "the person who must decide".
@@ -138,9 +164,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
     a body section of the same topic, or left where a body section already stated it whole. The charter's writing duty
     moved to [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance).
   - A rule that says "you" binds every member and their Agents; a rule that binds only a role names
-    that role. Five sentences that said "you" now name the decision owner (the use of a tier, a
-    period's published terms and the assessors' agreement rate), the authorized owner (delegating a
-    responsibility of the next grade) or managers (repairing the management system).
+    that role. Three sentences that said "you" now name the decision owner (the use of a tier), the
+    authorized owner (delegating a responsibility of the next grade) or managers (repairing the
+    management system).
 
   The [README](README.md) and the [task map](docs/README.md) link the duties they stated, and
   [Contributing](CONTRIBUTING.md#make-a-change) says that when the charter or a topic of its own or a

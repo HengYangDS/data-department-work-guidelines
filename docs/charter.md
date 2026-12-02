@@ -39,7 +39,7 @@ choice to the responsible person.
 The same rule words bind members and their Agents unless a rule names a narrower
 subject. A rule that says "you" binds every member and the Agents acting under
 their delegation. A rule that binds only a role names that role as its subject,
-such as "the decision owner must confirm the tier".
+such as "the decision owner chooses two assessors who know the work".
 
 Only a topic's body sections bind. A topic opens with when to use it, whom it
 applies to where that is narrower than this charter, and a route to the sections
@@ -218,8 +218,8 @@ Four topics each cover a subject with its own owner and lifecycle:
   examine source, meaning, time, quality, and permission.
 - For intelligent tools, use [human–AI collaboration](human-agent.md) to extend
   capability without transferring human responsibility.
-- For grades, tiers, coaching, work scores, promotion, and hiring, use [grades,
-  tiers, and growth](grow.md).
+- For grades, tiers, coaching, promotion, and hiring, use [grades, tiers, and
+  growth](grow.md).
 - For team practices, use [practice and evolution](evolve.md) to judge net
   benefit from real cases.
 
