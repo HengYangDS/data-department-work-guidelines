@@ -59,7 +59,9 @@ the same guidance; each topic owns its rules and points to the related work.
 - [Coach a member](grow.md#grow-capability-through-real-work): Review the reasoning
   at important decisions and agree on an observable improvement for the next task.
 - [Assess a period or a promotion](grow.md#assess-fairly): Judge a member's work
-  at their own grade from records, with two assessors and no quota.
+  at their own grade from records, without a quota; the department head
+  assesses, together with the team lead for the other members of a team in a
+  vertical function.
 - [Improve a practice](evolve.md#admit-practices-and-prevent-recurrence):
   Review risks and feedback, and keep or retire practices from net benefit.
   - Review rhythm: Adjust the

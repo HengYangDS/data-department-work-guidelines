@@ -39,7 +39,7 @@ choice to the responsible person.
 The same rule words bind members and their Agents unless a rule names a narrower
 subject. A rule that says "you" binds every member and the Agents acting under
 their delegation. A rule that binds only a role names that role as its subject,
-such as "the decision owner chooses two assessors who know the work".
+such as "the department head is the decision owner for tiers and promotions".
 
 Only a topic's body sections bind. A topic opens with when to use it, whom it
 applies to where that is narrower than this charter, and a route to the sections

@@ -171,10 +171,11 @@ The same grade and the same evidence must lead to the same tier. A tier is read
 against the member's own grade, never against other people. You must not set a
 quota or a forced distribution; a tier left empty in a period means no one
 reached it then. The department head is the decision owner for tiers and
-promotions, unless they designate a team lead for a team; the decision owner
-chooses two assessors who know the work, neither of them the member. Only the
-member, the assessors, and the decision owner see a tier; no one else does,
-Agents included.
+promotions. The department head alone assesses each member of a horizontal
+[function](data.md#ownership-and-change-boundaries) and the lead of each team in
+a vertical function; every other member of such a team is assessed by the
+department head and the team lead together. Only the member and those who assess
+them see a tier; no one else does, Agents included.
 
 ## Promotion
 

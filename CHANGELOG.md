@@ -52,15 +52,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   `docs/grow.md#three-scales-one-line-of-evidence`). How a period is read (formerly
   `docs/grow.md#how-a-period-is-read`), with its two further conditions for D, and the evidence for
   a tier (formerly `docs/grow.md#evidence-for-a-tier`) leave the page. [Assessing
-  fairly](docs/grow.md#assess-fairly) keeps its principles and drops its procedure: what is declared
-  before a period, the five steps, the review on request, a period without a tier, citing a tier
-  only with its period, scope and record, assessing each period afresh, how pay uses a tier, the
-  ban on computing a tier automatically, the published agreement rate, and reading a tier against
-  the definitions of its period. The coaching after a C, the statement that the member keeps the
-  grade after a C, and the terms of an improvement period go; [the
-  next step](docs/grow.md#the-next-step) says that C and D lead to coaching and an improvement
-  period. The page states what each tier means and the principles of assessing it, not the means of
-  measuring it; promotion's evidence is unchanged. The department head decided this on 2026-12-02.
+  fairly](docs/grow.md#assess-fairly) keeps its principles, apart from who assesses (see Changed),
+  and drops its procedure: what is declared before a period, the five steps, the review on request,
+  a period without a tier, citing a tier only with its period, scope and record, assessing each
+  period afresh, how pay uses a tier, the ban on computing a tier automatically, the published
+  agreement rate, and reading a tier against the definitions of its period. The coaching after a C,
+  the statement that the member keeps the grade after a C, and the terms of an improvement period
+  go; [the next step](docs/grow.md#the-next-step) says that C and D lead to coaching and an
+  improvement period. The page states what each tier means and the principles of assessing it, not
+  the means of measuring it; promotion's evidence is unchanged. The department head decided this on
+  2026-12-02.
 - The `quality` and `repository-governance` specifications with their eleven requirements, and
   sixteen requirements of the other three. Their statements are now held by installed ETHOS, a
   declaration, [Contributing](CONTRIBUTING.md), a topic or a remaining requirement, or leave, each
@@ -134,6 +135,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   cycle moves to [promotion](docs/grow.md#promotion), without the cycle of a responsibility, and
   promotion no longer names a single high score. The charter's example of a rule that binds a role
   quotes a sentence that remains. The department head decided this on 2026-12-02.
+- [Assessing fairly](docs/grow.md#assess-fairly) names who assesses a tier: the department head
+  alone assesses each member of a horizontal
+  [function](docs/data.md#ownership-and-change-boundaries) and the lead of each team in a vertical
+  function, and every other member of such a team is assessed by the department head and the team
+  lead together. This replaces two assessors who know the work, chosen by the decision owner, and
+  the department head no longer designates a team lead as the decision owner for a team. Who may see
+  a tier follows: the member and those who assess them. The [task map](docs/README.md) and the
+  charter's example of a rule that binds a role follow. The department head decided this on
+  2026-12-02.
 - Two sections move to the topic of their subject: [emergencies and
   exceptions](docs/deliver.md#emergencies-and-exceptions) from `docs/evolve.md#emergencies-and-exceptions`
   to execution and delivery, and [growing capability through real
