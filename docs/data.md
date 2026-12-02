@@ -11,25 +11,21 @@ relations:
 **When to use:** Acquiring data, defining a metric, studying history, deploying
 a production pipeline, or allowing a business use.
 
+| Your work question                                   | Read next                                                                     |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Is the asset ready for lasting use?                  | [The eight asset-admission conditions](#admit-a-durable-data-asset).          |
+| What was knowable at an earlier decision?            | [The historical point of view](#preserve-the-historical-point-of-view).       |
+| Who decides a shared definition or model change?     | [Modeling and lifecycle decisions](#assign-modeling-and-lifecycle-decisions). |
+| May the result serve this use?                       | [Evidence and use admission](#move-from-a-signal-to-controlled-use).          |
+| What must hold before a shared or production change? | [Operational checks and recovery](#change-shared-or-production-data).         |
+
+## Answer Six Questions First
+
 You must qualify data for a specific use before treating it as trusted. A
 readable file, attractive chart, or promising model signal does not by itself
 establish its meaning, quality, permission, or reproducibility. You must keep
 the proposed use exploratory within its authorized scope until the evidence
 supports it.
-
-Before relying on a result, you must recheck key findings, reproducibility, and
-permission for the intended use. You must stop the proposed controlled use and
-escalate if its meaning or quality is unverified or permission is insufficient.
-
-| Your work question                                   | Read next                                                                        |
-| ---------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Is the asset ready for lasting use?                  | [All eight asset-admission conditions](#admit-a-durable-data-asset) must hold.   |
-| What was knowable at an earlier decision?            | Preserve the [historical point of view](#preserve-the-historical-point-of-view). |
-| Who decides a shared definition or model change?     | [Modeling and lifecycle decisions](#assign-modeling-and-lifecycle-decisions).    |
-| May the result serve this use?                       | [Evidence and use admission](#move-from-a-signal-to-controlled-use).             |
-| What must hold before a shared or production change? | Require [operational checks and recovery](#change-shared-or-production-data).    |
-
-## Answer Six Questions First
 
 | Question                | What must be known                                                              |
 | ----------------------- | ------------------------------------------------------------------------------- |
@@ -100,6 +96,10 @@ delivery](deliver.md). An admitted asset may serve the uses its last condition
 lists; any other use needs its own use admission.
 
 ## Move from a Signal to Controlled Use
+
+Before relying on a result, you must recheck key findings, reproducibility, and
+permission for the intended use. You must stop the proposed controlled use and
+escalate if its meaning or quality is unverified or permission is insufficient.
 
 The questions below apply as the proposed use requires, and the duties under
 each bind with the force they state. Operational deployment requires production

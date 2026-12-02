@@ -79,6 +79,29 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The [charter](docs/charter.md) gives each rule that the topics share its own section:
+  [how to read a rule](docs/charter.md#how-to-read-a-rule),
+  [stop and escalate](docs/charter.md#stop-and-escalate),
+  [work from evidence](docs/charter.md#work-from-evidence), and
+  [roles and records](docs/charter.md#roles-and-records), which defines the decision owner and the
+  work record. It opens with when to use it, a route and the purpose of the guidelines, and its
+  topic list groups the topics in three layers and adds grades, tiers, and growth. The stop rule
+  moved from `charter.md#purpose`, which keeps a heading that points to it. The department head
+  decided on 2026-12-02 how the topics are read; two duties change in reach:
+  - Only a topic's body sections bind. Its opening, terms, labelled examples, link lists and
+    pointer sections state no rule, and a rule stated as fact binds like must only in a body
+    section. Each rule that stood in a topic's opening moved, unchanged apart from a named subject, to
+    a body section of the same topic, or left where a body section already stated it whole. The charter's writing duty
+    moved to [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance).
+  - A rule that says "you" binds every member and their Agents; a rule that binds only a role names
+    that role. Five sentences that said "you" now name the decision owner (the use of a tier, a
+    period's published terms and the assessors' agreement rate), the authorized owner (delegating a
+    responsibility of the next grade) or managers (repairing the management system).
+
+  The [README](README.md) and the [task map](docs/README.md) link the duties they stated, and
+  [Contributing](CONTRIBUTING.md#make-a-change) says that when the charter or a topic of its own or a
+  higher layer holds a rule, a topic states it only by linking to it.
+
 - The [specifications](openspec/specs) hold eleven requirements in three:
   [guidance-discovery](openspec/specs/guidance-discovery/spec.md) for readers,
   [publication](openspec/specs/publication/spec.md) for citing projects, and
@@ -116,10 +139,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The release's external link check reads the Markdown that installed ETHOS treats as authored,
   which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
   answer as temporary unavailability and does not check fragments on remote pages.
-- The [charter](docs/charter.md#form-follows-risk) says that, outside examples, a rule stated as
-  fact, such as "a member below senior does not lead a team", binds like must, unless it continues a
-  should or may. The removed work-practice specification stated many such rules at SHALL; the
-  topics now say how all of them bind.
+- The [charter](docs/charter.md#how-to-read-a-rule) says that, in a topic's body sections and
+  outside labelled examples, a rule stated as fact, such as "a member below senior does not lead a
+  team", binds like must, unless it continues a should or may. The removed work-practice
+  specification stated many such rules at SHALL; the topics now say how all of them bind.
 - The [Agent entry](AGENTS.md) only points the way: department work starts at the task map, and a
   change to this repository starts at `ethos status` and Contributing. The sentences it drops
   restated the human–AI collaboration topic, the charter and Contributing, which keep them.

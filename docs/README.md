@@ -67,21 +67,23 @@ the same guidance; each topic owns its rules and points to the related work.
 
 ## Follow the Work Through
 
-Open only the topic needed for the next decision. You must identify the decision
-owner and what must be known before acting; you must follow the [stop
-rule](charter.md#purpose) when authority, target, or critical facts are missing.
+Open only the topic needed for the next decision. [Before
+acting](deliver.md#before-acting) asks for the decision owner and what must be
+known; when authority, target, or critical facts are missing, [stop and
+escalate](charter.md#stop-and-escalate).
 Before reporting a result, follow its verification and acceptance link.
 
 For a concrete path from research to permitted use, follow the
 [revised-market-history example](data.md#worked-decision-revised-market-history).
-An Agent must also stay within the delegation in
+An Agent's delegation and execution limits are in
 [human–AI collaboration](human-agent.md).
 
 ## Maintain This Repository
 
 Temporary methods, project-specific facts, and records of actual work stay in
-the system that produced them. You should link to those sources; you should not
-copy them into a second set of general guidelines.
+the system that produced them; [practice
+admission](evolve.md#admit-practices-and-prevent-recurrence) says when a method
+becomes a department rule and to link to a source rather than copy it.
 
 OpenSpec and ETHOS own repository change authority and historical-source recovery
 and retirement; [Contributing](../CONTRIBUTING.md) leads to them. [Decision records](decisions/README.md)

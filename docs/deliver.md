@@ -11,25 +11,22 @@ relations:
 **When to use:** Before acting, reporting progress, accepting work, or claiming
 completion.
 
+Before changing anything, [check the commitment](#before-acting). To report or
+accept a result, [apply the completion conditions](#close-the-work). For urgent
+containment, go to [emergencies and
+exceptions](evolve.md#emergencies-and-exceptions).
+
+## Before Acting
+
 You must make the commitment, owner, and completion condition visible first. The
 form may shrink with risk; the chain of trust must not skip a link. When
 authority, the target, or critical facts are missing, you must follow the [stop
-rule](charter.md#purpose).
-
-Before changing anything, [check the commitment](#before-acting). To report or
-accept a result, [apply the completion conditions](#close-the-work).
+rule](charter.md#stop-and-escalate).
 
 > Authorized person and subject → commitment and boundary → bounded action →
 > current evidence → bounded claim → acceptance and learning.
 
-These duties can share one work record. [L0 work](charter.md#form-follows-risk)
-may close in one exchange. For L1 and L2 work, you must follow the [charter's
-risk levels](charter.md#form-follows-risk) for the required record and
-safeguards, using the existing ticket, review, or project document. Urgent
-containment follows [emergencies and
-exceptions](evolve.md#emergencies-and-exceptions).
-
-## Before Acting
+These questions make the commitment visible:
 
 - **What is being done, and why now?** Deliverable, purpose, target, success
   criteria, scope, and non-goals.
@@ -48,6 +45,11 @@ fail. Activity volume and “active progress” are not state changes. If scope 
 risk materially changes, you must return to the authorized decision owner. You
 must record the change and the decision that resolves it in the existing work
 record so collaborators work from the same commitment.
+
+These duties can share one work record. [L0 work](charter.md#form-follows-risk)
+may close in one exchange. For L1 and L2 work, you must follow the [charter's
+risk levels](charter.md#form-follows-risk) for the required record and
+safeguards, using the existing ticket, review, or project document.
 
 ## Close the Work
 

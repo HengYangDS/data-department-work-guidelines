@@ -12,19 +12,19 @@ relations:
 tests, or review to an Agent.
 
 Agents extend people's capacity to investigate, reason, and act within a
-delegated boundary. People retain direction, authorization, decisions, and
-responsibility for consequences. An Agent is an executing or reasoning entity,
-not a source of organizational authorization. It must stop when the target, fact
-source, responsible person, authority, or consequence cannot be established; a
-person checks the actual work and evidence before accepting an Agent's result.
+delegated boundary.
 
 To assign work, [set the delegation
 boundary](#delegate-a-boundary-not-a-pile-of-context). Before acceptance, [check
 the actual output](#check-agent-output). If work stops, [preserve a usable
-handoff](#report-and-preserve-a-handoff). Agents follow the [execution
-boundaries](#agent-execution) before acting.
+handoff](#report-and-preserve-a-handoff). What an Agent checks before acting is
+in [Agent execution](#agent-execution).
 
 ## Delegate a Boundary, Not a Pile of Context
+
+People retain direction, authorization, decisions, and responsibility for
+consequences. An Agent is an executing or reasoning entity, not a source of
+organizational authorization.
 
 A delegation of [L1 or L2 work](charter.md#form-follows-risk) states:
 

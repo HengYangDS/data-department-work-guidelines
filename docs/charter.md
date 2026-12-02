@@ -3,24 +3,27 @@ subject: data-department-work-guidelines:charter
 role: policy
 state: canonical
 relations:
-  canonical_for: purpose authority and non-negotiable work boundaries
+  canonical_for: purpose authority boundaries and the rules every topic shares
 ---
 
 # Charter
 
+**When to use:** The question is who may decide, which facts may be trusted,
+which boundary must hold, when to stop, or how to read a rule in these
+guidelines.
+
 **Applies to:** Data Department members and Agents acting under their delegation.
 
-## Purpose
-
-Start here when the question is who may decide, which facts may be trusted, or
-which boundary must hold. Members and their Agents must stop the affected action
-when its subject or target, the authority or decision owner, the critical facts,
-or its consequences are unclear, and either ask an authorized person to decide
-or escalate. Use [execution and delivery](deliver.md) to verify a later result.
+Read [how to read a rule](#how-to-read-a-rule) before relying on any rule. When
+the subject, authority, facts, or consequences of an action are unclear, go to
+[stop and escalate](#stop-and-escalate). [From principle to
+action](#from-principle-to-action) leads to the topic for the work at hand, and
+[execution and delivery](deliver.md) to verifying a later result.
 
 The value of data work is not a file acquired, a table produced, a report
-written, or a process started. These guidelines are a work-quality contract
-against four failures:
+written, or a process started. Data work converts real-world signals into
+reliable judgments, data assets, and actions. These guidelines are a
+work-quality contract against four failures:
 
 - Disordered reasoning that confuses facts with choices.
 - Quick fixes that leave the underlying mechanism untouched.
@@ -28,17 +31,37 @@ against four failures:
 - AI that produces more material without making judgment or outcomes more
   reliable.
 
-A task should resolve the problem, test the judgment and its limits, and leave
-the system better able to recognize or handle the next occurrence. Data work
-converts real-world signals into reliable judgments, data assets, and actions.
-Before a result enters a lasting work system, you must apply the
-[asset-admission conditions](data.md#admit-a-durable-data-asset).
+## How to Read a Rule
 
-You should understand the situation and reason from evidence. You must use the
-minimum structure needed for a sound decision and a reliable result, without
-forcing reality into a single model. You must revise it when the evidence
-changes. Old approaches, tools, identities, documents, and sunk costs do not
-outrank new facts.
+**Must** and **must not** allow no departure; **should** and **should not** set
+the default, from which a stated reason allows departure; **may** leaves a
+choice to the responsible person.
+
+The same rule words bind members and their Agents unless a rule names a narrower
+subject. A rule that says "you" binds every member and the Agents acting under
+their delegation. A rule that binds only a role names that role as its subject,
+such as "the decision owner must confirm the tier".
+
+Only a topic's body sections bind. A topic opens with when to use it, whom it
+applies to where that is narrower than this charter, and a route to the sections
+where its work starts, stops, and is verified, and it may state its purpose.
+That opening, a block headed **Terms**, an example labelled as such with all of
+its paragraphs and lists, a list of links, and a section that only points
+elsewhere state no rule.
+
+In a body section, a rule stated as fact, such as "a member below senior does
+not lead a team", binds like must, unless it continues a should or may.
+
+## Stop and Escalate
+
+You must stop the affected action when its subject or target, the authority or
+decision owner, the critical facts, or its consequences are unclear, and either
+ask an authorized person to decide or escalate.
+
+When one of the [four non-negotiable boundaries](#four-non-negotiable-boundaries)
+would be crossed, you must stop, make it visible, and escalate. If one has been
+breached, you must stop the affected action, disclose it, correct it within
+your authority, and escalate according to risk.
 
 ## Two Kinds of Authority
 
@@ -91,23 +114,32 @@ another.
    correct, usable, or adopted without current evidence matching that claim.
 
 Within these boundaries, autonomy, exploration, and creative work are welcome.
-When a boundary would be crossed, you must stop, make it visible, and escalate.
-If a breach has occurred, you must stop the affected action, disclose it,
-correct it within your authority, and escalate according to risk.
+When a boundary would be crossed or has been breached, [stop and
+escalate](#stop-and-escalate).
 
 Professional judgment belongs with people who have relevant competence and
 access to the facts. You should bring in the appropriate domain owner when
 either is missing; expertise does not itself grant authority to decide or act.
 
+## Work from Evidence
+
+A task should resolve the problem, test the judgment and its limits, and leave
+the system better able to recognize or handle the next occurrence. Before a
+result enters a lasting work system, you must apply the [asset-admission
+conditions](data.md#admit-a-durable-data-asset).
+
+You should understand the situation and reason from evidence. You must use the
+minimum structure needed for a sound decision and a reliable result, without
+forcing reality into a single model. You must revise it when the evidence
+changes. Old approaches, tools, identities, documents, and sunk costs do not
+outrank new facts.
+
+Rules serve judgment. Forms, diagrams, meeting counts, and tool runs do not
+replace outcomes.
+
 ## Form Follows Risk
 
-The same rule words bind members and their Agents unless a rule names a narrower
-subject. **Must** and **must not** allow no departure; **should** and **should
-not** set the default, from which a stated reason allows departure; **may**
-leaves a choice to the responsible person. Outside examples, a rule stated as
-fact, such as "a member below senior does not lead a team", binds like must,
-unless it continues a should or may. Risk determines the form, not whether the
-underlying duty exists.
+Risk determines the form, not whether the underlying duty exists.
 
 | Level         | When it applies                                                                                                               | Minimum response                                                                                                                         |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -141,33 +173,56 @@ department rule. You should prefer one clear interface or automatic check to
 recurring meetings and reminders when they control the same risk. You should not
 build a large platform for a low-risk, occasional problem.
 
+## Roles and Records
+
+The **decision owner** is the person whose authority, in the order under [two
+kinds of authority](#two-kinds-of-authority), covers the decision at hand: the
+authorized owner for the current matter. The topics also call this person the
+authorized owner or the authorized decision owner.
+
+The **work record** is the record the team already keeps for the work, such as
+its ticket, review, project document, or product record.
+
+A task lead, decision owner, and acceptor may be the same person when policy
+permits; you must not infer one role's authority from another. The roles in
+delegated work are set out in [human–AI
+collaboration](human-agent.md#delegate-a-boundary-not-a-pile-of-context).
+
 ## From Principle to Action
+
+The guidelines form three layers. This charter is the core. Three topics cover
+the stages of any work:
 
 - For a judgment, use [analysis and decisions](decide.md) to separate
   observation, interpretation, choice, and authorization.
 - For a result, use [execution and delivery](deliver.md) to bind the completion
   claim to evidence.
-- For data use or production, use [data quality and adoption](data.md) to
-  examine source, meaning, time, quality, and permission.
-- For conveying judgment, use [communication](communicate.md), and you must
+- For conveying judgment, use [communication](communicate.md), including how to
   write with [fidelity, clarity, and
   elegance](communicate.md#write-for-fidelity-clarity-and-elegance).
+
+Four topics each cover a subject with its own owner and lifecycle:
+
+- For data use or production, use [data quality and adoption](data.md) to
+  examine source, meaning, time, quality, and permission.
 - For intelligent tools, use [human–AI collaboration](human-agent.md) to extend
   capability without transferring human responsibility.
+- For grades, tiers, promotion, and hiring, use [grades, tiers, and
+  growth](grow.md).
 - For team practices, use [practice and evolution](evolve.md) to judge net
   benefit from real cases.
-
-Rules serve judgment. Forms, diagrams, meeting counts, and tool runs do not
-replace outcomes.
 
 ## Guideline Stewardship
 
 **Accountability:** The department head owns these guidelines and may appoint
-maintainers to organize calibration and revisions. A task lead, authorized
-decision owner, and acceptor may be the same person when policy permits; you
-must not infer one role's authority from another.
+maintainers to organize calibration and revisions.
 
 [`VERSION`](../VERSION) identifies the edition in preparation or the last
 release. Working branches may include [Unreleased
 changes](../CHANGELOG.md#unreleased); you should use the signed tag for exact
 released content.
+
+## Purpose
+
+This section's content moved: the purpose of these guidelines opens this
+charter, and the stop rule is [stop and escalate](#stop-and-escalate).
