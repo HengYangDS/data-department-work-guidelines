@@ -226,10 +226,10 @@ accountable ownership and professional interfaces of cross-domain work. By
 default, such work should have one accountable task lead; the decision owner
 should explain any different arrangement. For each result or decision of [L1 or
 L2 work](charter.md#form-follows-risk), you must name its accountable owner,
-decision mandate, and acceptor in the existing work or product record. These
-assignments may be held by the same person where authority and risk permit. A
-shared interface does not transfer responsibility or grant authority over
-another owner's judgment.
+decision mandate, and acceptor in the existing work record. These assignments
+may be held by the same person where authority and risk permit. A shared
+interface does not transfer responsibility or grant authority over another
+owner's judgment.
 
 ### Assign Modeling and Lifecycle Decisions
 

@@ -24,7 +24,7 @@ You should identify the decision the analysis must support before choosing its
 depth; you should test a proposed answer against shared criteria,
 counterexamples, and stated limits.
 
-In the existing ticket, discussion, or proposal, you must answer:
+You must answer:
 
 - **Decision:** Who must decide what, and by when?
 - **Problem:** What is the subject, who is affected, and what are the present
