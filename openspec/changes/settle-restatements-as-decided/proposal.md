@@ -10,12 +10,13 @@ adopted every recommendation. Two further questions on the same list were decide
 quarterly review names the admitted practices instead of four kinds, and the lists of roles stay as
 each page has them. Every line number is at `1410f263`.
 
-Of the 49 places, 19 stay as they are, because each states a rule of its own for its own object,
-moment or scope; 24 yield to their owner by a link or are deleted; and in 6 the owner itself changes
-or is settled. The three that settle an owner are: the six-meanings table of analysis and decisions,
-whose imperative heading and column header leave its force open; the rule on keeping a discussion's
-terms, held in two peer topics with different force; and the charter's stop for a boundary that
-would be crossed, which does not say what stops.
+Of the 49 places, 19 keep their text, because each states a rule of its own for its own object,
+moment or scope, and one of them, the completion report, gains a link sentence; 24 yield to their
+owner by a link or are deleted; and in 6 the owner itself changes or is settled. The three that
+settle an owner are: the six-meanings table of analysis and decisions, whose imperative heading and
+column header leave its force open; the rule on keeping a discussion's terms, held in two peer
+topics with different force; and the charter's stop for a boundary that would be crossed, which does
+not say what stops.
 
 ## What Changes
 
@@ -39,7 +40,7 @@ would be crossed, which does not say what stops.
     hypotheses" (line 97), and the Hypothesis row states what could refute each hypothesis.
   - The record sentence (lines 158 to 162) records the decision and its first action with what their
     rows list, the date the decision was made and the reason for it, in the existing work record,
-    except that L0 work states them in one clear exchange as the charter's L0 row requires.
+    except that L0 work states them in one clear exchange, the form of the charter's L0 row.
 - **Execution and delivery:** the emergency section's boundary sentence keeps only "The four
   non-negotiable boundaries still apply" (lines 150 to 152); Before Acting keeps the record and
   safeguards that the charter's risk levels require, without its own L0 sentence or its placement of
@@ -109,8 +110,8 @@ match nothing. No requirement is contradicted or narrowed.
   - A decision document's action and the next action at the end of a completion report or handoff
     must also name the completion condition.
   - A recorded decision must also name its trade-off, and a recorded first action its deadline.
-    Through their links to the record sentence, these contents and its L0 exception reach the
-    records of meetings, review intervals and reviews.
+    Meetings, review intervals and reviews link the record sentence, so their records gain these
+    contents.
   - Within a discussion and its follow-ups, the subject, definitions, criteria and time cutoff must
     stay unchanged unless a change is necessary, and the change and its reason must be stated before
     answering. Before, a follow-up kept the first three (must) and should give a change and its
@@ -130,7 +131,8 @@ match nothing. No requirement is contradicted or narrowed.
     actual work" stays.
   - An L0 choice, including one made in a meeting or a review and a change of review interval, is
     stated with the same contents in one clear exchange instead of being recorded in the existing
-    work record.
+    work record; a meeting still keeps its decisions and actions (`docs/communicate.md` lines 70 to
+    71).
   - A prevention asset takes the lightest form sufficient for the risk, not necessarily one that
     prevents the failure or its recurrence.
   - When a boundary would be crossed, the affected action stops, not every action. Apart from a
