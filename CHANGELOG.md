@@ -22,7 +22,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   enlarge harm, or require presenting a guess as fact. The department head decided on 2026-12-02
   that these bind everyone. A member now stops the affected action in them and asks an authorized
   person to decide or escalates. Hiding a failure and presenting a guess as fact already crossed the
-  boundary on truth, whose action, to stop, make it visible and escalate, still applies.
+  boundary on truth, whose rule still applies: stop the affected action, make it visible and
+  escalate.
 - [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the owner's decision of
   2026-12-01 to rewrite the history of `dev` once, from its commit of 2026-10-23 onward, removing
   the line `Generated with Claude Code` from 73 commit messages. A new requirement,
@@ -106,6 +107,38 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- As the department head decided on 2026-12-03, places that restated a rule held elsewhere, with a
+  different force, subject, condition or list, now link the rule or are removed, and three owners
+  are settled. Stricter: [analysis and decisions](docs/decide.md#keep-six-meanings-distinct) says
+  that you must keep the six meanings distinct and should state with each what its row lists, and
+  communication and human–AI collaboration link it (before, communication said should, the table
+  gave no force, and an Agent must). It also holds the one rule on a discussion's terms: within a
+  discussion and its follow-ups, you must keep the subject, definitions, criteria and time cutoff
+  unchanged, and if a change is necessary, say what changed and why before answering; communication
+  links it (before, a follow-up kept the first three and should explain a change, and a discussion
+  had only to say that one occurred). The [record
+  sentence](docs/decide.md#record-the-choice-and-next-action) records the decision and its first
+  action with what their rows list, which adds a trade-off and a deadline, and meetings, review
+  intervals and reviews record their decisions as it requires. A decision document's action and the
+  next action that ends a completion report or handoff must also name a completion condition. The
+  [quarterly review](docs/evolve.md#cadence-and-responsibilities) assesses the admitted practices, a
+  platform mechanism included. Looser: an L0 choice is stated in one clear exchange instead of being
+  recorded in the existing work record; an Agent's output no longer must lead with the conclusion
+  and evidence, then limits and next steps, and follows communication as a member's does; [before
+  acting](docs/deliver.md#before-acting), the record and safeguards follow the charter's risk
+  levels, which name no place for an L2 written decision; acceptance no longer lists what it
+  examines or states that the author's or Agent's own account cannot replace that examination; a
+  prevention asset takes the lightest form sufficient for the risk; at delegation, an Agent stops
+  under the stop rule, which lets it ask or escalate, and a fact source or responsible person that
+  cannot be established no longer stops it by itself; one meaning for each concept within a
+  discussion allows a necessary change that is stated; an Agent checks the execution preconditions
+  before making a change, not before every write; Test the hypotheses no longer says that you should
+  offer hypotheses; and the [boundary stop](docs/charter.md#stop-and-escalate) stops the affected
+  action, so human–AI collaboration no longer states that independent authorized work may continue
+  after a stop. The other edits replace a narrower copy with a link and change no duty: the four
+  boundaries in an emergency, leads, independent review, sources of facts, falsifiable hypotheses,
+  deferral, completion claims, adoption, the layers of a fix, combining repetition, and where the
+  framing questions' answers are recorded.
 - Lines of the repository's own text wider than the 100 columns that `.editorconfig` declares are
   wrapped again, in this Changelog's `Unreleased` section, Contributing, the task map, the
   department work Skill and two configuration files; no word or value changes, apart from the

@@ -34,8 +34,8 @@ You must answer:
 - **Ownership:** Who owns the work, who has authority to decide, and who
   accepts it?
 
-A low-risk matter may need one conversation; L1 and L2 work needs a reviewable
-record under the [charter's risk levels](charter.md#form-follows-risk).
+The [charter's risk levels](charter.md#form-follows-risk) set where these
+answers are recorded.
 
 You must name the time, cost, compliance, technical, and resource constraints.
 
@@ -56,6 +56,9 @@ boundaries explicit:
 
 ## Keep Six Meanings Distinct
 
+You must keep these six meanings distinct, and you should state with each what
+its row lists.
+
 | Statement  | Question it answers                         | State with it                                     |
 | ---------- | ------------------------------------------- | ------------------------------------------------- |
 | Fact       | What was observed?                          | Source, subject, time, and scope.                 |
@@ -65,10 +68,10 @@ boundaries explicit:
 | Decision   | What did the authorized person choose?      | Decision owner, trade-off, and revisit condition. |
 | Action     | Who will do what?                           | Owner, deadline, and completion condition.        |
 
-A retelling, cache, Agent analysis, or “this is usually true” may provide a
-lead; it does not become a fact without verification. If the subject,
-definition, comparison criterion, or time cutoff changes during discussion, you
-must say so explicitly.
+“This is usually true” is also a [lead](charter.md#two-kinds-of-authority), not
+a verified fact. Within a discussion and its follow-ups, you must keep the
+subject, definitions, criteria, and time cutoff unchanged; if a change is
+necessary, you must say what changed and why before answering.
 
 For example, a pipeline log records 4 timeouts in 12 runs of the same revision
 in one test environment. This is an illustrative observation about those runs,
@@ -80,8 +83,7 @@ when checking a repair; a later success does not erase them.
 ## Use the Smallest Sufficient Model
 
 1. **Model the relationships.** You should define the central concepts and
-   subjects. You must keep one meaning for each concept within the same
-   discussion, then identify causal, dependency, constraint, and feedback
+   subjects. You must then identify causal, dependency, constraint, and feedback
    relationships.
 
    You must use one consistent basis to divide the problem at each level. You
@@ -91,12 +93,11 @@ when checking a repair; a later success does not erase them.
    or count the same effect twice. A long list or polished prose cannot
    substitute for that model.
 
-2. **Bind the observations.** You should attach source and time to important
-   facts; you should state how each unknown affects the decision. You should
-   separate observation from explanation.
-3. **Test the hypotheses.** You should offer falsifiable hypotheses. You should
-   check counterexamples, the baseline, and the option of not acting. You should
-   prefer the smallest experiment that distinguishes plausible explanations.
+2. **Bind the observations.** You should state how each unknown affects the
+   decision. You should separate observation from explanation.
+3. **Test the hypotheses.** You should check counterexamples, the baseline, and
+   the option of not acting. You should prefer the smallest experiment that
+   distinguishes plausible explanations.
 
    You should rank candidates by explanatory power, likelihood under the known
    facts, and the cost of a decisive test.
@@ -156,11 +157,13 @@ The authorized person decides; a long analysis cannot stand in for authorization
 ### Record the Choice and Next Action
 
 Once a choice is made, you should use the [decision-document
-order](communicate.md#structure-a-decision-document) and must record what was
-decided, by whom, on what date, and why, with its revisit trigger in the
-existing work record. You must record the first action, its owner, and its
-completion condition there too. A deadline says when a decision is needed; it
-does not establish when approval occurred.
+order](communicate.md#structure-a-decision-document) and must record the
+decision and its first action, each with what its row of the [six
+meanings](#keep-six-meanings-distinct) lists, together with the date and the
+reason for the decision. You must keep that record in the existing work record;
+for [L0 work](charter.md#form-follows-risk), you must state it in one clear
+exchange instead. A deadline says when a decision is needed; it does not
+establish when approval occurred.
 
 ### Decision Readiness
 

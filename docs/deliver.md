@@ -45,10 +45,9 @@ risk materially changes, you must return to the authorized decision owner. You
 must record the change and the decision that resolves it in the existing work
 record so collaborators work from the same commitment.
 
-These duties can share one work record. [L0 work](charter.md#form-follows-risk)
-may close in one exchange. For L1 and L2 work, you must keep the record that the
-[charter's risk levels](charter.md#form-follows-risk) require in the existing
-work record, and follow their safeguards.
+These duties can share one work record. You must keep the record and follow the
+safeguards that the [charter's risk levels](charter.md#form-follows-risk)
+require.
 
 ## Close the Work
 
@@ -148,9 +147,8 @@ threatens data, production, downstream use, or compliance:
    further permission, they must escalate to the decision owner.
 
 The [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries)
-still apply: you must report known facts and uncertainty honestly, keep
-responsibility explicit, and observe permission and compliance limits. Urgency
-does not make an uncertain result reliable or grant authority to act.
+still apply. Urgency does not make an uncertain result reliable or grant
+authority to act.
 
 You must contain the impact before completing the record when recording first
 would delay the response. You must record who decided what, the facts and

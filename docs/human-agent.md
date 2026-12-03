@@ -40,9 +40,8 @@ A low-risk task can be stated briefly. A high-risk one names the owner, recovery
 path, and who approves irreversible actions.
 
 If missing context does not materially affect direction, safety, or authority,
-the Agent should continue with reasonable stated assumptions. If the target,
-fact source, responsible person, authority, or consequence cannot be
-established, the Agent must stop and ask.
+the Agent should continue with reasonable stated assumptions; the [stop
+rule](charter.md#stop-and-escalate) says when it must stop instead.
 
 > **Illustrative delegation:** “Compare the vendor's earlier and revised price
 > snapshots for the stated research cutoff. Work read-only. Report the source
@@ -55,7 +54,7 @@ established, the Agent must stop and ask.
 | Task lead        | Clarify the goal and boundary; coordinate work, resources, and decisions. | Goal, boundary, risk, final judgment, end-to-end result, and escalation.                                                          |
 | Executing member | Decompose, delegate, implement, integrate, and verify.                    | Must understand and check Agent output before submission.                                                                         |
 | Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not make commitments on people's behalf; for its authority, see [two kinds of authority](charter.md#two-kinds-of-authority). |
-| Reviewer         | Independently check facts, changes, and evidence.                         | Should state findings and limits; review alone does not authorize action.                                                         |
+| Reviewer         | Carry out [independent review](charter.md#form-follows-risk).             | Should state findings and limits; review alone does not authorize action.                                                         |
 | Acceptor         | Confirm agreed completion when authorized.                                | Must make the acceptance decision after examining the actual work.                                                                |
 
 The task lead remains responsible for the judgment submitted with delegated work
@@ -63,10 +62,6 @@ and its end-to-end result. That judgment does not replace the [professional and
 use decisions](data.md#assign-modeling-and-lifecycle-decisions) owned by others.
 A task lead may also decide or accept under the conditions in [roles and
 records](charter.md#roles-and-records).
-
-Review and acceptance require examination of facts, reasoning, changes, and
-evidence. The author's or Agent's own account must not substitute for that
-examination.
 
 **The person who calls an Agent owns its context, permissions, verification, and
 result.**
@@ -118,23 +113,19 @@ and applicable local rules; repository work also requires the exact root. It
 must make the goal, scope, non-goals, and completion condition clear. It should
 restate them when needed to resolve ambiguity or keep collaborators aligned.
 
-It must distinguish fact, hypothesis, inference, judgment, decision, and action;
-build the [smallest sufficient model](decide.md#use-the-smallest-sufficient-model)
-before expanding detail; load only relevant material; and advance in reversible,
-verifiable steps within its authority and agreed scope, without incidental
-changes.
+It keeps the [six meanings](decide.md#keep-six-meanings-distinct) distinct as
+analysis and decisions requires. It must build the [smallest sufficient
+model](decide.md#use-the-smallest-sufficient-model) before expanding detail;
+load only relevant material; and advance in reversible, verifiable steps within
+its authority and agreed scope, without incidental changes.
 
-Before writing, it must check the
-[execution preconditions](deliver.md#before-acting). For extended or interrupted
-work, it must keep the state needed to continue in the existing work record.
-A low-risk task may close in one exchange under the
-[charter](charter.md#form-follows-risk). Its output must lead with the conclusion
-and evidence, then limits and next steps.
+Before making a change, it must check the [execution
+preconditions](deliver.md#before-acting). For extended or interrupted work, it
+must keep the state needed to continue in the existing work record.
 
-Agent memory, summaries, guesses, and generated content are candidate
-material. The Agent must check a source against the original, version, time,
-and applicable scope, and check whether the inputs are complete enough for the
-decision.
+Agent memory and output are [leads](charter.md#two-kinds-of-authority). The
+Agent must check a source against the original, version, time, and applicable
+scope, and check whether the inputs are complete enough for the decision.
 
 It must run current checks that match the claim and read their complete results
 before summarizing. It must keep the command, target, exit status, and decisive
@@ -162,9 +153,6 @@ ownership.
 The [stop rule](charter.md#stop-and-escalate) binds an Agent as it binds a
 member.
 
-Independent authorized work may continue when it does not depend on the
-stopped action.
-
 ### Report and Preserve a Handoff
 
 A completion report names the [delivery state](deliver.md#name-the-state-not-the-effort)
@@ -176,14 +164,17 @@ reached and gives:
 - **Limits:** Risks, limits, assumptions, unresolved questions, and any
   acceptance still needed.
 
-Partial work names its affected scope and the delivery state reached.
-[Deferral](decide.md#decision-readiness) is a decision state; you must record
-its resolving action and revisit time as that topic requires. Neither label
-replaces a completion check. You must state what remains incomplete and should
-state why; you should distinguish a missing dependency from work that has not
-been attempted.
+A report that claims completion also answers what [every completion
+claim](deliver.md#evidence-sets-the-limit-of-the-claim) must answer.
 
-You must end with the next responsible person, action, and due time.
+Partial work names its affected scope and the delivery state reached.
+[Deferral](decide.md#decision-readiness) is a decision state; you must record it
+as that topic requires. Neither label replaces a completion check. You must
+state what remains incomplete and should state why; you should distinguish a
+missing dependency from work that has not been attempted.
+
+You must end with the next action, stated with what [the six
+meanings](decide.md#keep-six-meanings-distinct) list for an action.
 
 On interruption, you must preserve state, uncommitted work, attempts and
 failures, the recovery entry, and retries known to be ineffective. Repository

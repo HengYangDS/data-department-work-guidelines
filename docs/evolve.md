@@ -70,16 +70,14 @@ A reusable asset may be a test, monitor, checklist, decision record, example,
 rule, platform capability, or clearer ownership interface. You must improve or
 link an existing asset before creating another. A task-specific prevention asset
 need not become department practice; if it does, the admission conditions above
-still apply. You must choose the lightest form sufficient to prevent the failure
-or its recurrence. You should keep it findable, usable, and maintained at its
-existing owner. You should link to an existing authority rather than copying it.
-For repeated failures, or failures in [L1 or L2
-work](charter.md#form-follows-risk), you should distinguish containment, direct
-correction, and prevention of recurrence.
+still apply. You must choose the [lightest form sufficient for the
+risk](decide.md#diagnose-a-failure-and-its-prevention-gap). You should keep it
+findable, usable, and maintained at its existing owner. You should link to an
+existing authority rather than copying it.
 
-Specific rule changes still follow
-[Contributing](../CONTRIBUTING.md). Team adoption must be shown
-through real work, not inferred from publication.
+Specific rule changes still follow [Contributing](../CONTRIBUTING.md), and their
+adoption is claimed as [execution and
+delivery](deliver.md#name-the-state-not-the-effort) requires.
 
 ## Grow Capability Through Real Work
 
@@ -144,18 +142,19 @@ The department head or appointed guideline maintainer owns a regular review
 rhythm and must maintain it. The owner should use these defaults during active
 work:
 
-| Review                          | Default interval | Required result                                                                                                                                                                      |
-| ------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Calibrate judgment              | Weekly           | Must compare real work samples against evidence and criteria; must correct a misunderstanding or identify a coaching need.                                                           |
-| Review mechanisms               | Monthly          | Must examine recurring failures, weak signals, escaped quality issues, Agent misuse, and needless coordination; must decide the correction, owner, and next action.                  |
-| Review practices and capability | Quarterly        | With the people using the practices, must assess rules, templates, tools, and Agent workflows for net benefit; must keep, revise, or retire them and identify capability priorities. |
+| Review                          | Default interval | Required result                                                                                                                                                     |
+| ------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Calibrate judgment              | Weekly           | Must compare real work samples against evidence and criteria; must correct a misunderstanding or identify a coaching need.                                          |
+| Review mechanisms               | Monthly          | Must examine recurring failures, weak signals, escaped quality issues, Agent misuse, and needless coordination; must decide the correction, owner, and next action. |
+| Review practices and capability | Quarterly        | Must assess the admitted practices for net benefit with the people using them; must keep, revise, or retire them and identify capability priorities.                |
 
 The owner may adjust an interval for work volume, risk, the speed of change, and
-the quality of existing feedback. The owner must record the reason and next
-review time in an existing work record and must revisit the choice when those
-conditions change. The owner must preserve all three review purposes. A trial or
-high-risk task needs a review point before its evidence or authorization
-expires; an urgent signal must not wait for it.
+the quality of existing feedback. The owner must record the choice as [analysis
+and decisions](decide.md#record-the-choice-and-next-action) requires, with the
+next review time, and must revisit it when those conditions change. The owner
+must preserve all three review purposes. A trial or high-risk task needs a
+review point before its evidence or authorization expires; an urgent signal must
+not wait for it.
 
 The owner must use enough real samples and time to resolve the review question,
 not a fixed sample count or meeting length. The owner may combine reviews when
@@ -163,10 +162,11 @@ useful, but must distinguish whether the decision concerns judgment, a failing
 mechanism, or a practice that no longer earns its cost. A stricter applicable
 review requirement still holds.
 
-The owner must use existing meetings, tickets, and reviews and must record each
-material decision and its owner there. The owner must not create a form or
-meeting unless existing carriers cannot hold the necessary review. No routine
-“nothing happened” activity report is required.
+The owner must use existing meetings, tickets, and reviews, and must record each
+material decision as [analysis and
+decisions](decide.md#record-the-choice-and-next-action) requires. The owner must
+not create a form or meeting unless existing carriers cannot hold the necessary
+review. No routine “nothing happened” activity report is required.
 
 ## Management Responsibilities
 
