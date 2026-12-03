@@ -33,14 +33,24 @@ affected.
 None change. How to Read a Rule (`docs/charter.md`) gives force to must, should and may, and to a
 rule stated as fact in a body section. A step's label has no rule word and states no fact, and each
 label heads sentences that carry their own force, as step 1's heads a should and a must (lines 86
-and 87). "Weigh the unknowns" names no act beyond the should at line 97. The other rules on unknowns
-keep their text and force: the must to answer which unknowns matter (lines 27 and 33), the should to
-present unknowns (`docs/communicate.md` line 146), members' disclosure of unknowns (`docs/evolve.md`
-lines 193 to 195), and an Agent's must to build the smallest sufficient model (`docs/human-agent.md`
+and 87). Read as naming acts, "Weigh the unknowns" names none beyond the should at line 97. Read the
+same way, "Bind the observations" named what step 2 asked in `v10.3.0` besides the unknowns:
+attaching source and time to important facts, and separating observation from explanation. Line 59
+and the Fact row at line 64 now hold both, as the archived proposal of
+`settle-restatements-as-decided` (line 38) and the archived design of `settle-the-analysis-steps`
+(Decision 1) record. The Change edits no other line of `docs/`, so every other rule on unknowns
+keeps its text and force. Among them: on this page, the must to answer which unknowns matter (lines
+27 and 33) and the should to explain which judgment information could change (lines 43 and 44); the
+must to explain how missingness, delay, conflict and anomalies affect the conclusion (`docs/data.md`
+lines 64 and 65); the should to present unknowns (`docs/communicate.md` line 146) and the should to
+say which unknowns matter (lines 201 and 210); members' disclosure of unknowns (`docs/evolve.md`
+lines 193 to 195); and an Agent's must to build the smallest sufficient model (`docs/human-agent.md`
 lines 117 and 118), which links the section's anchor, not the label.
 
 ## Impact
 
 - `docs/decide.md`, `CHANGELOG.md`.
-- Version: the next release is major because of `state-each-tier-plainly`, so this Change does not
+- Version: the release that carries `state-each-tier-plainly` takes a major increment
+  (`openspec/changes/archive/2026-12-02-state-each-tier-plainly/proposal.md`, Impact), and no
+  release carries it yet (no tag contains its archive commit `566bc7d5`), so this Change does not
   set the increment.
