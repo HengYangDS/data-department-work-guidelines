@@ -82,7 +82,7 @@ the same guidance; each topic owns its rules and points to the related work.
 - [Improve a practice](evolve.md#admit-practices-and-prevent-recurrence):
   Propose a practice with its need, cost, trial, and owner; the department head
   or an appointed guideline maintainer admits it on evidence of net benefit and
-  retires a rule that costs more than it returns.
+  retires a practice that costs more than it returns.
   - Critical risks: [Review them](evolve.md#review-critical-risks).
   - Review rhythm: Adjust the
     [review cadence](evolve.md#cadence-and-responsibilities).
