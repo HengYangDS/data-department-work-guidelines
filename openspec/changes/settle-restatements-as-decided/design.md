@@ -73,11 +73,11 @@ The places that name what an action must carry state it "with what the Action ro
 meanings lists": the next action of an important update, a meeting's actions, a decision document's
 action (which keeps its acceptance condition), and the end of a completion report or handoff. Each
 keeps its own must, so the force does not depend on the table's should. The record sentence requires
-recording the decision and its first action, each with what its row lists, together with the date it
-was made and the reason for it. A meeting's decisions, an interval change in the review rhythm, and
-a review's material decisions are recorded as that sentence requires; the review rhythm keeps the
-next review time and the duty to revisit, and a review keeps using existing meetings, tickets and
-reviews. A deferral is recorded as decision readiness requires.
+recording the decision and its first action, each with what its row lists, together with the date
+the decision was made and the reason for it. A meeting's decisions, an interval change in the review
+rhythm, and a review's material decisions are recorded as that sentence requires; the review rhythm
+keeps the next review time and the duty to revisit, and a review keeps using existing meetings,
+tickets and reviews. A deferral is recorded as decision readiness requires.
 
 ### Decision 3: One rule keeps a discussion's terms
 

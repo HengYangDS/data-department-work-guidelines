@@ -160,8 +160,8 @@ The authorized person decides; a long analysis cannot stand in for authorization
 Once a choice is made, you should use the [decision-document
 order](communicate.md#structure-a-decision-document) and must record the
 decision and its first action, each with what its row of the [six
-meanings](#keep-six-meanings-distinct) lists, together with the date it was made
-and the reason for it, in the existing work record; for [L0
+meanings](#keep-six-meanings-distinct) lists, together with the date the
+decision was made and the reason for it, in the existing work record; for [L0
 work](charter.md#form-follows-risk), you must instead state them in one clear
 exchange. A deadline says when a decision is needed; it does not establish when
 approval occurred.
