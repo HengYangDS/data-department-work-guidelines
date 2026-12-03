@@ -107,6 +107,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Step 2 of [using the smallest sufficient model](docs/decide.md#use-the-smallest-sufficient-model)
+  is labelled "Weigh the unknowns" instead of "Bind the observations", since it now asks only how
+  each unknown affects the decision. No duty changes. The department head decided this on
+  2026-12-03.
 - As the department head decided on 2026-12-03, places that restated a rule held elsewhere, with a
   different force, subject, condition or list, now link the rule or are removed, and three owners
   are settled. Stricter: [analysis and decisions](docs/decide.md#keep-six-meanings-distinct) says

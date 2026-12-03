@@ -94,7 +94,7 @@ when checking a repair; a later success does not erase them.
    or count the same effect twice. A long list or polished prose cannot
    substitute for that model.
 
-2. **Bind the observations.** You should state how each unknown affects the
+2. **Weigh the unknowns.** You should state how each unknown affects the
    decision.
 3. **Test the hypotheses.** You should offer hypotheses. You should check
    counterexamples, the baseline, and the option of not acting. You should
