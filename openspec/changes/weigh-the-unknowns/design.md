@@ -16,8 +16,8 @@ keep it. The department head chose the first.
 ### Decision 1: "Weigh the unknowns"
 
 The label keeps the form of the other three, a verb and its object: Model the relationships, Test
-the hypotheses, Bound the conclusion. "Weigh" says what stating how each unknown affects the
-decision does: it judges how much each one matters.
+the hypotheses, Bound the conclusion. "Weigh" names the judgment the sentence asks for: how each
+unknown bears on the decision.
 
 ## Risks / Trade-offs
 
