@@ -22,8 +22,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   enlarge harm, or require presenting a guess as fact. The department head decided on 2026-12-02
   that these bind everyone. A member now stops the affected action in them and asks an authorized
   person to decide or escalates. Hiding a failure and presenting a guess as fact already crossed the
-  boundary on truth, whose rule still applies: stop the affected action, make it visible and
-  escalate.
+  boundary on truth, whose rule still applies: stop the affected action, make the threatened
+  crossing visible and escalate.
 - [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the owner's decision of
   2026-12-01 to rewrite the history of `dev` once, from its commit of 2026-10-23 onward, removing
   the line `Generated with Claude Code` from 73 commit messages. A new requirement,
@@ -124,24 +124,24 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   [quarterly review](docs/evolve.md#cadence-and-responsibilities) assesses the admitted practices, a
   platform mechanism included. Looser: an L0 choice is stated in one clear exchange instead of being
   recorded in the existing work record; an Agent's output no longer must lead with the conclusion
-  and evidence, then limits and next steps, and follows communication as a member's does; [before
-  acting](docs/deliver.md#before-acting), the record and safeguards follow the charter's risk
-  levels, which name no place for an L2 authorization, rollback or degradation path, review or
-  acceptance, while the written decision stays in the existing work record; acceptance no longer
-  lists what it examines or states that the author's or Agent's own account cannot replace that
-  examination; a prevention asset takes the lightest form sufficient for the risk; at delegation, an
-  Agent stops only the affected action, under the stop rule, which lets it ask or escalate, and a
-  responsible person or fact source that cannot be established no longer stops it by itself; one
-  meaning for each concept within a discussion allows a necessary change that is stated; an Agent
-  checks the execution preconditions before making a change, not before every write; Test the
-  hypotheses no longer says that you should offer hypotheses; and the [boundary
+  and evidence, then limits and next steps, and follows communication as a member's does, while
+  delegated work still returns its sources, results and limits; acceptance no longer lists what it
+  examines or states that the author's or Agent's own account cannot replace that examination; a
+  prevention asset takes the lightest form sufficient for the risk; at delegation, an Agent stops
+  only the affected action, under the stop rule, which lets it ask or escalate, and a responsible
+  person or fact source that cannot be established no longer stops it by itself; one meaning for
+  each concept within a discussion allows a necessary change that is stated; an Agent checks the
+  execution preconditions before making a change, not before every write; Test the hypotheses no
+  longer says that you should offer hypotheses; and the [boundary
   stop](docs/charter.md#stop-and-escalate) stops the affected action, so human–AI collaboration no
   longer states that independent authorized work may continue after a stop. The other edits remove
   or link a narrower copy of a rule and change no duty: the four boundaries in an emergency, where
-  the framing questions' answers are recorded, leads, independent review, the sources of facts and
-  falsifiable hypotheses, the record sentence for meetings, review intervals and reviews, deferral,
-  the next action of an update, completion claims, adoption, combining repetition, and the layers of
-  a fix, which practice and evolution reaches through its link to analysis and decisions' diagnosis.
+  the framing questions' answers are recorded, the record and safeguards of [before
+  acting](docs/deliver.md#before-acting), an Agent's L0 task closing in one exchange, leads,
+  independent review, the sources of facts and the falsifiability of hypotheses, linking the record
+  sentence from meetings, review intervals and reviews, a meeting's actions, deferral, the next
+  action of an update, completion claims, adoption, combining repetition, and the layers of a fix,
+  which practice and evolution reaches through its link to analysis and decisions' diagnosis.
 - Lines of the repository's own text wider than the 100 columns that `.editorconfig` declares are
   wrapped again, in this Changelog's `Unreleased` section, Contributing, the task map, the
   department work Skill and two configuration files; no word or value changes, apart from the

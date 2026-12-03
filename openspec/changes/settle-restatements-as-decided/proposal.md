@@ -19,9 +19,9 @@ would be crossed, which does not say what stops.
 
 ## What Changes
 
-- **Charter:** when a boundary would be crossed, you must stop the affected action, make the risk
-  visible, and escalate (lines 72 to 73); the stop rule (line 56) and the breach sentence (lines 74
-  to 75) already stop only the affected action.
+- **Charter:** when a boundary would be crossed, you must stop the affected action, make the
+  threatened crossing visible, and escalate (lines 72 to 73); the stop rule (line 56) and the breach
+  sentence (lines 74 to 75) already stop only the affected action.
 - **Analysis and decisions:**
   - Keep Six Meanings Distinct opens with "You must keep these six meanings distinct, and you
     should state with each what its row lists."
@@ -71,7 +71,7 @@ would be crossed, which does not say what stops.
   - A prevention asset takes the lightest form sufficient for the risk, by a link to analysis and
     decisions (lines 73 to 74), and the sentence on containment, correction and prevention for
     repeated or L1 and L2 failures goes (lines 76 to 78).
-  - Team adoption of a rule change is claimed as execution and delivery requires (lines 81 to 82).
+  - A claim that a rule change is adopted follows execution and delivery (lines 81 to 82).
   - The quarterly review assesses the admitted practices (line 151).
   - The review owner records an interval change and each material decision as analysis and
     decisions requires (lines 154 to 156, 166 to 167); the duty to revisit an interval and to use
@@ -119,17 +119,13 @@ terms match nothing. No requirement is contradicted or narrowed.
     steps. Delegated work still returns the work, sources, results and limits (human–AI
     collaboration, Execute and Verify step 2), and a completion report keeps its Limits list. What
     loosens is the order, which follows communication (lead with the answer, should); evidence
-    beyond sources and results; and next steps outside an important update or a completion report,
-    where they stay a must.
-  - Before Acting no longer places the L2 authorization, rollback or degradation path, independent
-    review and human acceptance in the existing work record, and the charter names no place for
-    them. The written decision still goes there, under the record sentence and Close the Work
-    (`docs/deliver.md` lines 67 to 68).
+    beyond sources and results; and next steps outside an important update or a completion report
+    (in those two they stay a must).
   - Acceptance no longer lists facts, reasoning, changes and evidence, or states that the author's
     or Agent's own account cannot replace examination; the Acceptor row's "after examining the
     actual work" stays.
-  - An L0 choice, a review's or an interval change's included, is stated with the same contents in
-    one clear exchange instead of being recorded in the existing work record.
+  - An L0 choice, including a review's decisions and a change of review interval, is stated with the
+    same contents in one clear exchange instead of being recorded in the existing work record.
   - A prevention asset takes the lightest form sufficient for the risk, not necessarily one that
     prevents the failure or its recurrence.
   - When a boundary would be crossed, the affected action stops, not every action. No text now
@@ -145,11 +141,14 @@ terms match nothing. No requirement is contradicted or narrowed.
   - Test the hypotheses no longer says that you should offer hypotheses.
 - Every other edit removes or links a narrower or weaker copy of a rule that its owner already
   states, and changes no duty: the four boundaries in an emergency; where the framing questions'
-  answers are recorded; the charter's leads; independent review examining reasoning; the sources of
-  facts and falsifiable hypotheses; the record sentence for meetings, review intervals and reviews;
-  deferral; the next action of an update; completion claims; adoption; combining repetition; and the
-  layers of a fix, which practice and evolution no longer states and reaches through its link to
-  analysis and decisions' diagnosis.
+  answers are recorded; Before Acting's own L0 sentence and its placement of the L1 and L2 record,
+  which the charter's L1 row, the record sentence and Close the Work (`docs/deliver.md` lines 67 to
+  68) still keep in the existing work record; an Agent's L0 task closing in one exchange; the
+  charter's leads; independent review examining reasoning; the sources of facts and the
+  falsifiability of hypotheses; linking the record sentence from meetings, review intervals and
+  reviews; a meeting's actions; deferral; the next action of an update; completion claims; adoption;
+  combining repetition; and the layers of a fix, which practice and evolution no longer states and
+  reaches through its link to analysis and decisions' diagnosis.
 
 ## Impact
 

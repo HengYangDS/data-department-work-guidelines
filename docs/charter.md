@@ -70,9 +70,10 @@ Where continuing would also cross a boundary, or one has been breached, the
 boundary rule below applies as well.
 
 When one of the [four non-negotiable boundaries](#four-non-negotiable-boundaries)
-would be crossed, you must stop the affected action, make the risk visible, and
-escalate. If one has been breached, you must stop the affected action, disclose
-it, correct it within your authority, and escalate according to risk.
+would be crossed, you must stop the affected action, make the threatened
+crossing visible, and escalate. If one has been breached, you must stop the
+affected action, disclose it, correct it within your authority, and escalate
+according to risk.
 
 ## Two Kinds of Authority
 
