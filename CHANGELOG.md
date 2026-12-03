@@ -2,8 +2,8 @@
 
 All notable changes to the Data Department work guidelines are recorded here.
 This file follows
-[Keep a Changelog 2.0.0](https://keepachangelog.com/en/2.0.0/), and editions
-follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html).
+[Keep a Changelog](https://keepachangelog.com/), and editions
+follow [Semantic Versioning](https://semver.org/).
 
 For release states and publication rules, see
 [publishing a release](CONTRIBUTING.md#publish-a-release).
@@ -36,9 +36,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   decision of 2026-12-01 that the topics are the only text that states a work duty of members and
   Agents; a specification states what the repository promises its readers, the projects that cite
   it, and its maintainers. The OpenSpec rules ask each proposal to name the duties its Change
-  alters, and to judge what happens to each against the text before the Change and every other rule
-  on the same act in the charter and the topics, naming all of those rules or marking those named as
-  examples.
+  adds, alters or removes (added 2026-12-03), and to judge what happens to each against the text
+  before the Change and every other rule on the same act in the charter and the topics, naming all
+  of those rules, or marking those named as examples.
 - The [department work Skill](.agents/skills/README.md) leads an Agent working in another project
   to the task map at the release that project names, and states no rule. Installing it is optional;
   install it from GitHub at a release tag. Installed ETHOS's `skills` check now runs in the full
