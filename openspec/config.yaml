@@ -21,9 +21,10 @@ rules:
       path. Set `skip_specs` in `.openspec.yaml` only when the search finds none, and then say what
       was searched.
     - Name each work duty of members and Agents that the change adds, alters or removes, with the
-      topic section that owns it and what happens to it. Judge each against the text it replaces and
-      every rule on the same act, and name other rules either completely or as examples. The topic
-      is the duty's only statement (DR-0007).
+      topic section that owns it and what happens to it. Judge what happens to each against the text
+      before the Change and every other rule on the same act in the charter and the topics; name all
+      of those rules, or mark those named as examples. The topic is the duty's only statement
+      (DR-0007).
   specs:
     - Use the native delta operations ADDED, MODIFIED, REMOVED and RENAMED at exact capability
       paths. A MODIFIED requirement restates its complete block with every retained scenario; main
