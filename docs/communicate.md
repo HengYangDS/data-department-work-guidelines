@@ -51,7 +51,7 @@ You should answer a question first, then explain. You must say â€œI don't knowâ€
 when that is true. You must revise a position immediately when new evidence
 overturns it; you must not hide the point behind jargon or background.
 
-In a follow-up, you keep its terms as [analysis and
+In a follow-up, you keep the discussion's terms as [analysis and
 decisions](decide.md#keep-six-meanings-distinct) requires.
 
 ## Make Meetings Produce Decisions, Not Transcripts
