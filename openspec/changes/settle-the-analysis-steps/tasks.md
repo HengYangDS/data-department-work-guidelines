@@ -9,5 +9,5 @@
 
 - [x] 2.1 Update the `Unreleased` entry of `settle-restatements-as-decided` to the steps as they now
       read
-- [ ] 2.2 `mise run check` and `openspec validate settle-the-analysis-steps --strict` pass on the
+- [x] 2.2 `mise run check` and `openspec validate settle-the-analysis-steps --strict` pass on the
       committed head
