@@ -40,8 +40,9 @@ None. `skip_specs` is set. `openspec/specs` was searched for "observation", "hyp
   (should).
 - **No change:** separating observation from explanation stays bound by the must to keep the six
   meanings distinct (line 59), so dropping the should in step 2 loses nothing.
-- No duty that either step held at `1410f263` is weaker now: what they no longer state is held by
-  the must at line 59 and by the Fact and Hypothesis rows (lines 64 and 65).
+- No duty that either step held at 10.3.0, which they kept until `settle-restatements-as-decided`,
+  is weaker now: what they no longer state is held by the must at line 59 and by the Fact and
+  Hypothesis rows (lines 64 and 65).
 
 ## Impact
 
