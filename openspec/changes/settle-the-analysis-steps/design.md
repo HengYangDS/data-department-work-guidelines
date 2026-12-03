@@ -2,19 +2,20 @@
 
 ## Context
 
-See `proposal.md` (Why). Every line number here is at `d156e8ab`. The question put to the department
+See `proposal.md` (Why). The question put to the department
 head on 2026-12-03 gave two options: option 1 removes the step 2 sentence and restores "You should
 offer hypotheses" in step 3; option 2 keeps both steps as they landed. He chose option 1.
 
 ## Goals / Non-Goals
 
-**Goals:** step 2 no longer restates, with a weaker force, the six meanings' must; step 3 asks again
-that hypotheses be offered.
+**Goals:** step 2 no longer restates, with a weaker force, the must at line 59 that keeps the six
+meanings distinct; step 3 asks again that hypotheses be offered.
 
 **Non-Goals:**
 
-- Step 2's label, "Bind the observations", stays: the decision covered only the two sentences, and
-  the step still ties what is known and unknown to the decision.
+- Step 2's label, "Bind the observations", stays, although it now fits its one sentence, on
+  unknowns, only loosely: the decision covered only the two sentences, so renaming the label is a
+  separate question for the department head.
 - "Falsifiable" is not restored: the Hypothesis row asks, for every hypothesis, what observation
   could refute it.
 - No new Changelog entry: the `Unreleased` entry of `settle-restatements-as-decided` is updated, so
@@ -35,6 +36,6 @@ first because the step tests what it offers; the duty stays should, as it was.
 
 ## Risks / Trade-offs
 
-- [Step 2 now has one sentence under a label about observations] → The label names tying the
-  observations to the decision, which stating how each unknown affects it still does; changing it
-  was outside the decision.
+- [Step 2's label speaks of observations while its sentence is about unknowns] → Renaming it was
+  outside the decision; it goes to the department head as a separate question, and this Change
+  leaves the label as it is.

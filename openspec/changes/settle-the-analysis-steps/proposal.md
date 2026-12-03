@@ -35,13 +35,13 @@ None. `skip_specs` is set. `openspec/specs` was searched for "observation", "hyp
 
 ## Duties
 
-- **Stricter, against the current `dev`:** you should offer hypotheses when testing them, as before
+- **Stricter, against `d156e8ab`:** step 3 again says you should offer hypotheses, as before
   `settle-restatements-as-decided`; whether each can be refuted stays with the Hypothesis row
   (should).
 - **No change:** separating observation from explanation stays bound by the must to keep the six
   meanings distinct (line 59), so dropping the should in step 2 loses nothing.
-- Together with `settle-restatements-as-decided`, neither step now holds less than it did at
-  `1410f263`.
+- No duty that either step held at `1410f263` is weaker now: what they no longer state is held by
+  the must at line 59 and by the Fact and Hypothesis rows (lines 64 and 65).
 
 ## Impact
 
