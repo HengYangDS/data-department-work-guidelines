@@ -68,10 +68,11 @@ its row lists.
 | Decision   | What did the authorized person choose?      | Decision owner, trade-off, and revisit condition. |
 | Action     | Who will do what?                           | Owner, deadline, and completion condition.        |
 
-“This is usually true” is also a [lead](charter.md#two-kinds-of-authority), not
-a verified fact. Within a discussion and its follow-ups, you must keep the
-subject, definitions, criteria, and time cutoff unchanged; if a change is
-necessary, you must say what changed and why before answering.
+Besides the [leads](charter.md#two-kinds-of-authority) that the charter lists,
+“this is usually true” is a lead, not a verified fact. Within a discussion and
+its follow-ups, you must keep the subject, definitions, criteria, and time
+cutoff unchanged; if a change is necessary, you must say what changed and why
+before answering.
 
 For example, a pipeline log records 4 timeouts in 12 runs of the same revision
 in one test environment. This is an illustrative observation about those runs,
@@ -160,10 +161,10 @@ Once a choice is made, you should use the [decision-document
 order](communicate.md#structure-a-decision-document) and must record the
 decision and its first action, each with what its row of the [six
 meanings](#keep-six-meanings-distinct) lists, together with the date and the
-reason for the decision. You must keep that record in the existing work record;
-for [L0 work](charter.md#form-follows-risk), you must state it in one clear
-exchange instead. A deadline says when a decision is needed; it does not
-establish when approval occurred.
+reason for the decision, in the existing work record; for [L0
+work](charter.md#form-follows-risk), you must instead state them in one clear
+exchange. A deadline says when a decision is needed; it does not establish when
+approval occurred.
 
 ### Decision Readiness
 

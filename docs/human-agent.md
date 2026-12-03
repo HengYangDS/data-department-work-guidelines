@@ -173,8 +173,8 @@ as that topic requires. Neither label replaces a completion check. You must
 state what remains incomplete and should state why; you should distinguish a
 missing dependency from work that has not been attempted.
 
-You must end with the next action, stated with what [the six
-meanings](decide.md#keep-six-meanings-distinct) list for an action.
+You must end with the next action, stated with what the Action row of the [six
+meanings](decide.md#keep-six-meanings-distinct) lists.
 
 On interruption, you must preserve state, uncommitted work, attempts and
 failures, the recovery entry, and retries known to be ineffective. Repository

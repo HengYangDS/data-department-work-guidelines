@@ -19,9 +19,9 @@ would be crossed, which does not say what stops.
 
 ## What Changes
 
-- **Charter:** when a boundary would be crossed, you must stop the affected action, make it visible,
-  and escalate (lines 72 to 73), as the stop rule (line 56) and the breach sentence (lines 74 to 75)
-  already say.
+- **Charter:** when a boundary would be crossed, you must stop the affected action, make the risk
+  visible, and escalate (lines 72 to 73); the stop rule (line 56) and the breach sentence (lines 74
+  to 75) already stop only the affected action.
 - **Analysis and decisions:**
   - Keep Six Meanings Distinct opens with "You must keep these six meanings distinct, and you
     should state with each what its row lists."
@@ -47,9 +47,9 @@ would be crossed, which does not say what stops.
   - The fidelity practice keeps the six meanings distinct as analysis and decisions requires, and no
     longer says "give facts their sources" (lines 118 to 121).
   - The update's next action, a meeting's actions, and a decision document's action are stated with
-    what the six meanings list for an action (lines 47 to 48, 72 to 73, 150 to 151); the decision
-    document keeps its acceptance condition, and a meeting's decisions are recorded as analysis and
-    decisions requires.
+    what the Action row of the six meanings lists (lines 47 to 48, 72 to 73, 150 to 151); the
+    decision document keeps its acceptance condition, and a meeting's decisions are recorded as
+    analysis and decisions requires.
   - A follow-up keeps its terms as analysis and decisions requires (lines 54 to 56).
   - Review Before Sending no longer says "combine repetition and remove filler" (line 167), which
     the writing practice at line 130 already requires; its counterweight stays.
@@ -66,8 +66,7 @@ would be crossed, which does not say what stops.
   - "Independent authorized work may continue" after a stop goes (lines 165 to 166).
   - A report that claims completion also answers the completion claim's questions in execution and
     delivery (after line 177); a deferral is recorded as analysis and decisions requires (lines 180
-    to 181); the report ends with the next action stated as the six meanings list for an action
-    (line 186).
+    to 181); the report ends with the next action stated with what the Action row lists (line 186).
 - **Practice and evolution:**
   - A prevention asset takes the lightest form sufficient for the risk, by a link to analysis and
     decisions (lines 73 to 74), and the sentence on containment, correction and prevention for
@@ -110,18 +109,22 @@ terms match nothing. No requirement is contradicted or narrowed.
   - A recorded decision must also name its trade-off, and a recorded first action its deadline.
   - Within a discussion and its follow-ups, the subject, definitions, criteria and time cutoff must
     stay unchanged unless a change is necessary, and the change and its reason must be stated before
-    answering. Before, a follow-up kept the first three (must) and should give the change and its
-    reason, and a discussion had to name a change (must) without keeping the terms or giving a
-    reason.
+    answering. Before, a follow-up kept the first three (must) and should give a change and its
+    reason before answering; a discussion kept one meaning for each concept (must) and had to say
+    when a term changed (must), but did not have to keep the subject, criteria or time cutoff, or
+    give a reason.
   - The quarterly review assesses every admitted practice, a platform mechanism included.
 - **Looser:**
   - An Agent's output no longer must lead with the conclusion and evidence, then limits and next
-    steps. An important update follows communication's structure: lead with the answer (should),
-    and a next action with its owner, deadline and completion condition (must). Other output
-    follows communication's opening rule (should) and no longer must give evidence or next steps.
-    Limits fall under "must not hide", which does not ask that they be stated.
-  - The written decision of L2 work is no longer placed in the existing work record by execution and
-    delivery; the charter names no place for it.
+    steps. Delegated work still returns the work, sources, results and limits (human–AI
+    collaboration, Execute and Verify step 2), and a completion report keeps its Limits list. What
+    loosens is the order, which follows communication (lead with the answer, should); evidence
+    beyond sources and results; and next steps outside an important update or a completion report,
+    where they stay a must.
+  - Before Acting no longer places the L2 authorization, rollback or degradation path, independent
+    review and human acceptance in the existing work record, and the charter names no place for
+    them. The written decision still goes there, under the record sentence and Close the Work
+    (`docs/deliver.md` lines 67 to 68).
   - Acceptance no longer lists facts, reasoning, changes and evidence, or states that the author's
     or Agent's own account cannot replace examination; the Acceptor row's "after examining the
     actual work" stays.
@@ -132,18 +135,21 @@ terms match nothing. No requirement is contradicted or narrowed.
   - When a boundary would be crossed, the affected action stops, not every action. No text now
     states that independent authorized work may continue after a stop, or that it must be
     authorized; continuing follows from the stop rules stopping only the affected action.
-  - At delegation, an Agent that cannot establish the responsible person or the fact source stops
-    only when the stop rule's own triggers hold, and when the target, authority or consequence is
-    unclear it may ask an authorized person to decide or escalate, where before it had to ask.
+  - At delegation, an Agent stops only the affected action, under the stop rule, where before it
+    stopped without that limit; it may ask an authorized person to decide or escalate, where before
+    it had to ask; and a responsible person or fact source that cannot be established no longer
+    stops it by itself.
   - One meaning for each concept within a discussion now allows a necessary change that is stated.
-    - Human–AI collaboration no longer asks an Agent to check the execution preconditions before a
-      write that changes no work object.
+  - Human–AI collaboration no longer asks an Agent to check the execution preconditions before a
+    write that changes no work object.
   - Test the hypotheses no longer says that you should offer hypotheses.
 - Every other edit removes or links a narrower or weaker copy of a rule that its owner already
-  states, and changes no duty: the four boundaries in an emergency; the charter's L0 and L1 rows;
-  the charter's leads; independent review examining reasoning; the record sentence for meetings and
-  reviews; Deferred; the next action of an update; completion claims; adoption; layers of a fix;
-  combining repetition.
+  states, and changes no duty: the four boundaries in an emergency; where the framing questions'
+  answers are recorded; the charter's leads; independent review examining reasoning; the sources of
+  facts and falsifiable hypotheses; the record sentence for meetings, review intervals and reviews;
+  deferral; the next action of an update; completion claims; adoption; combining repetition; and the
+  layers of a fix, which practice and evolution no longer states and reaches through its link to
+  analysis and decisions' diagnosis.
 
 ## Impact
 
