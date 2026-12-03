@@ -21,5 +21,5 @@
 
 - [x] 2.1 Add one `Changed` entry to `CHANGELOG.md` and update the `Unreleased` entry on the stop
       rule to the boundary sentence as it now reads
-- [ ] 2.2 `mise run check` and `openspec validate settle-restatements-as-decided --strict` pass on
+- [x] 2.2 `mise run check` and `openspec validate settle-restatements-as-decided --strict` pass on
       the committed head
