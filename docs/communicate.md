@@ -44,16 +44,15 @@ You must state the purpose of the exchange before presenting the detail.
   obtained.
 - **Decision needed:** You should give the recommendation and must give any
   decision needed, from whom and by when.
-- **Next action:** You must name its owner and due time, and the condition that
-  shows completion.
+- **Next action:** You must state it with what [the six
+  meanings](decide.md#keep-six-meanings-distinct) list for an action.
 
 You should answer a question first, then explain. You must say “I don't know”
 when that is true. You must revise a position immediately when new evidence
 overturns it; you must not hide the point behind jargon or background.
 
-In a follow-up, you must keep the subject, definitions, and evaluation criteria
-unchanged. If a change is necessary, you should identify it and explain why
-before answering.
+In a follow-up, you keep the subject, definitions, criteria, and time cutoff as
+[analysis and decisions](decide.md#keep-six-meanings-distinct) requires.
 
 ## Make Meetings Produce Decisions, Not Transcripts
 
@@ -69,11 +68,13 @@ or authority.
 
 Afterward, you should keep the conclusion and basis, must keep the decisions and
 actions, and should keep the open points and risks. You must record each
-decision with its authorized owner, actual date, and basis; you must give each
-action an owner, deadline, and completion criterion. A discussion may improve
-the shared model without reaching a decision; you must name that change and the
-remaining question. You must not present understanding as approval or activity
-as resolution.
+decision as [analysis and
+decisions](decide.md#record-the-choice-and-next-action) requires, and you must
+state each action with what [the six
+meanings](decide.md#keep-six-meanings-distinct) list for an action. A discussion
+may improve the shared model without reaching a decision; you must name that
+change and the remaining question. You must not present understanding as
+approval or activity as resolution.
 
 You should challenge propositions, evidence, and costs, not personalities or
 motives. You should distinguish disagreement about a fact from disagreement
@@ -116,9 +117,9 @@ You must write with fidelity, clarity, and elegance.
 In practice:
 
 - You must keep actors, conditions, responsibilities, and limits intact; you
-  should give facts their sources; you should keep the [six
-  meanings](decide.md#keep-six-meanings-distinct) distinct; and you must not
-  hide counterexamples, uncertainty, failure, or limits.
+  keep the [six meanings](decide.md#keep-six-meanings-distinct) distinct as
+  analysis and decisions requires; and you must not hide counterexamples,
+  uncertainty, failure, or limits.
 - You should let the title name the subject and purpose; for an analysis,
   proposal, or decision document, [Structure a Decision
   Document](#structure-a-decision-document) states what the title must give. You
@@ -147,8 +148,9 @@ Analysis, proposal, and decision documents should follow this order by default:
 4. You should state the recommendation or decision. You should pair each
    material risk with the chosen mitigation, then explain remaining risks,
    limits, and revisit triggers.
-5. You must name the action, responsible person, deadline, and acceptance
-   condition.
+5. You must state the action with what [the six
+   meanings](decide.md#keep-six-meanings-distinct) list for an action, and its
+   acceptance condition.
 
 Appendices hold only supporting detail. You may combine or reorder these parts
 when the reader's decision needs it; you should keep the conclusion, basis,
@@ -164,11 +166,10 @@ work can restate the conclusion, basis, limits, and next action without filling
 gaps. You should link to an existing source of truth rather than copying it.
 
 You must revise every sentence that does not help the reader understand, judge,
-or act. You must combine repetition and remove filler; you must keep examples,
-qualifications, and transitions that carry meaning. You must not keep a shorter
-version unless it preserves the facts, reasoning, limits, responsibilities, and
-expressive quality. No deletion fraction or fixed document shape is a writing
-standard.
+or act. You must keep examples, qualifications, and transitions that carry
+meaning. You must not keep a shorter version unless it preserves the facts,
+reasoning, limits, responsibilities, and expressive quality. No deletion
+fraction or fixed document shape is a writing standard.
 
 ## Escalate Risk in Four Parts
 
