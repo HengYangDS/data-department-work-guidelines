@@ -53,7 +53,7 @@ this Change's proposal.
 
 ### Decision 4: The Changelog entry that already records the rule says the new part
 
-The proposal rule entered after 10.3.0 (`e2e4a9ff`; `git show v10.3.0:openspec/config.yaml` has no
+The proposal rule entered after 10.3.0 (`ce38a777`; `git show v10.3.0:openspec/config.yaml` has no
 such rule), and the `Unreleased` entry for DR-0007 already records it. That entry now says what the
 rule asks, so the section states the change from 10.3.0 once.
 
@@ -61,7 +61,7 @@ rule asks, so the section states the change from 10.3.0 once.
 
 - [The sentence asks more work of every proposal that changes a duty] → It asks before review what
   reviews asked afterwards on 2026-12-03; whether it saves review rounds is unmeasured.
-- [Whether the rule prevents the class is unmeasured] → Only the next Changes that alter a duty can
-  show it; their reviews are read for the same finding.
+- [Whether the rule prevents such misjudgments is unmeasured] → Only the next Changes that alter a
+  duty can show it; their reviews are read for the same finding.
 - [Whether `openspec instructions proposal` shows the new sentence is unproved until the edit] →
   Task 2.2 reads the instruction after the edit.

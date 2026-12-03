@@ -6,11 +6,12 @@ Two Changes landed on 2026-12-03 misjudged what they did to duties, and each mis
 only by review. In `settle-restatements-as-decided`, effects listed when its options were chosen
 were found during implementation to be overstated or not named, for Before Acting's record, an
 Agent's output and an Agent's stop at delegation
-(`openspec/changes/archive/2026-12-03-settle-restatements-as-decided/design.md`, lines 10 to 12).
-In `weigh-the-unknowns`, the Duties section was first shown by its review to need why no duty
-changes (`d83ed458`), and then by its re-check to need the other rules on unknowns named as examples
-rather than as a full list (`116bad50`). In both, an effect was judged against the first text read,
-not against the text before the Change and every other rule on the same act.
+(`openspec/changes/archive/2026-12-03-settle-restatements-as-decided/design.md`, lines 10 to 14).
+In `weigh-the-unknowns`, the Duties section's claim that no duty changes was shown by its review to
+need judgment against the charter's rule-reading text (commit `d83ed458`), and its list of the other
+rules on unknowns was shown by its re-check to read as complete when it was not (commit `116bad50`).
+In both, an effect was judged against the first text read, not against the text before the Change
+and every other rule on the same act.
 
 The proposal rule in `openspec/config.yaml` asks each proposal to name the duties it changes; it
 does not say what to judge their change against. `openspec instructions proposal` shows that rule to
