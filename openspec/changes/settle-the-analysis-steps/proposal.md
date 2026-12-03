@@ -28,8 +28,8 @@ None.
 
 ### Modified Capabilities
 
-None. `skip_specs` is set. `openspec/specs` was searched for "observation", "hypothes" and
-"explanation": "observation" matches the requirement "Evidence-bounded use claim"
+None. `skip_specs` is set. `openspec/specs` was searched for "observation", "hypothesis",
+"hypotheses" and "explanation": "observation" matches the requirement "Evidence-bounded use claim"
 (`guidance-discovery`), which concerns observations of a guideline's use, and a scenario in
 `publication`; neither concerns analysis steps. No requirement is contradicted or narrowed.
 
