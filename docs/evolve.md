@@ -42,9 +42,9 @@ must meet the applicable obligation within existing authority; you must use the
 trial to choose and verify a proportionate implementation, not to decide whether
 the obligation applies.
 
-The department head or an appointed guideline maintainer should retire a rule
-that has lost its subject, has no user, duplicates a source of truth, or costs
-more than it returns; anyone may propose its retirement.
+The department head or an appointed guideline maintainer should retire a
+practice that has lost its subject, has no user, duplicates a source of truth,
+or costs more than it returns; anyone may propose its retirement.
 
 ### Detect Drift Before Failure
 

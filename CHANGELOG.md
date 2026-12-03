@@ -119,25 +119,28 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   before the `dev` run was listed.
 - Follow-ups of the department head's decisions of 2026-12-02 and 2026-12-03. In an
   [emergency](docs/deliver.md#emergencies-and-exceptions), whoever discovers it also notifies the
-  person responsible for the affected work, who alone must follow it through; before, the
-  discoverer notified only the data or production owner. A new sentence after the charter's
-  [keep-or-retire sentence](docs/charter.md#form-follows-risk) says that retiring an admitted
-  department practice follows [practice and evolution](docs/evolve.md); before, the keep-or-retire
-  sentence asked every member to retire it.
-- Three duties name whom they bind, and one condition is stated once, as the department head
-  decided on 2026-12-02. After an [emergency](docs/deliver.md#emergencies-and-exceptions), the
-  person responsible for the affected work must verify the correction, complete the record and
-  review the cause; before, "you" must, which bound the discoverer too. Step 1 says that the
-  responsible data or production owner is the domain or production owner of the affected data,
-  who can differ from that person. In [admitting a
-  practice](docs/evolve.md#admit-practices-and-prevent-recurrence), whoever proposes it must
-  establish need and cost, trial and evidence, and ownership and exit; before, "you" must. The
-  department head or an appointed guideline maintainer should retire a rule, and anyone may propose
-  its retirement; before, "you" should retire it. Roles may be held by one person only when policy,
-  authority and risk permit: the charter's [roles and records](docs/charter.md#roles-and-records)
-  adds authority and risk to policy, and [human–AI collaboration](docs/human-agent.md) links it in
-  two places instead of stating its own condition (before, a task lead could also decide or accept
-  when authorized, and the roles of delegated work had no condition), as does [data quality and
+  person responsible for the affected work, who alone must follow it through; before, the discoverer
+  notified only the data or production owner. A new sentence after the charter's [keep-or-retire
+  sentences](docs/charter.md#form-follows-risk) says that keeping, combining or retiring an admitted
+  department practice follows [practice and evolution](docs/evolve.md); before, every member and
+  Agent should keep, combine or retire it as the keep-or-retire sentences say.
+- Three duties name whom they bind, and one condition is stated once, as the department head decided
+  on 2026-12-02. After an [emergency](docs/deliver.md#emergencies-and-exceptions), the person
+  responsible for the affected work must verify the correction, complete the record and review the
+  cause; before, "you" must, which bound the discoverer too. Step 1 says that the responsible data
+  or production owner is the domain or production owner of the affected data, who can differ from
+  that person. In [admitting a practice](docs/evolve.md#admit-practices-and-prevent-recurrence),
+  whoever proposes it must establish need and cost, trial and evidence, and ownership and exit;
+  before, "you" must. The department head or an appointed guideline maintainer should retire a
+  practice that has lost its subject, has no user, duplicates a source of truth, or costs more than
+  it returns, and anyone may propose its retirement; before, "you" should retire a rule under the
+  same conditions. As the department head decided on 2026-12-03, that sentence covers any admitted
+  practice: a template, tool, Agent workflow or platform mechanism as well as a rule. Roles may be
+  held by one person only when policy, authority and risk permit: the charter's [roles and
+  records](docs/charter.md#roles-and-records) adds authority and risk to policy, and [human–AI
+  collaboration](docs/human-agent.md) links it in two places instead of stating its own condition
+  (before, a task lead could also decide or accept when authorized, and the roles of delegated work
+  had no condition), as does [data quality and
   adoption](docs/data.md#ownership-and-change-boundaries) (before, authority and risk).
 - Three sentences no longer repeat a charter rule that binds the same people with the same force.
   [Data quality and adoption](docs/data.md#move-from-a-signal-to-controlled-use) drops "the duties
@@ -168,8 +171,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   practice) were cut back and gain sub-entries for the rest. Assessing a period and deciding a
   promotion are separate entries, and new routes reach what a grade expects, hiring, a decision
   document, a meeting, review before sending, and stopping or handing over. Improving a practice
-  starts from proposing one, which the department head or an appointed guideline maintainer
-  admits.
+  starts from proposing one, which the department head or an appointed guideline maintainer admits
+  on evidence of net benefit, and retires when it costs more than it returns.
 - Rules that only one role can carry name that role, as the charter's [reading of
   rules](docs/charter.md#how-to-read-a-rule) asks; before, they said "you", which binds every member
   and Agent. In [grades, tiers, and growth](docs/grow.md), those who assess a tier must not set it
