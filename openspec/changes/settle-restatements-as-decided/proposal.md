@@ -37,12 +37,13 @@ would be crossed, which does not say what stops.
   - Bind the observations drops "attach source and time to important facts" (lines 94 to 95), which
     the table's Fact row states for every fact; Test the hypotheses drops "offer falsifiable
     hypotheses" (line 97), and the Hypothesis row states what could refute each hypothesis.
-  - The record sentence (lines 158 to 162) records the decision and its first action with what
-    their rows list, the date and the reason, in the existing work record, except that L0 work
-    states them in one clear exchange as the charter's L0 row requires.
-- **Execution and delivery:** the emergency section keeps only "The four non-negotiable boundaries
-  still apply" (lines 150 to 152); Before Acting keeps the record and safeguards that the charter's
-  risk levels require, without its own L0 and L2 wording (lines 48 to 51).
+  - The record sentence (lines 158 to 162) records the decision and its first action with what their
+    rows list, the date it was made and the reason for it, in the existing work record, except that
+    L0 work states them in one clear exchange as the charter's L0 row requires.
+- **Execution and delivery:** the emergency section's boundary sentence keeps only "The four
+  non-negotiable boundaries still apply" (lines 150 to 152); Before Acting keeps the record and
+  safeguards that the charter's risk levels require, without its own L0 sentence or its placement of
+  the L1 and L2 record (lines 48 to 51).
 - **Communication:**
   - The fidelity practice keeps the six meanings distinct as analysis and decisions requires, and no
     longer says "give facts their sources" (lines 118 to 121).
@@ -90,11 +91,12 @@ None.
 None. `skip_specs` is set. `openspec/specs` was searched for "six meanings", "lead with", "restate",
 "stop rule", "follow-up", "quarterly", "lightest", "adoption", "Deferral" and "completion report".
 "restate" matches the requirement "Unique normative owner" (`guidance-discovery`), which this Change
-follows: each duty is edited in its owning section and the other places link it. "stop rule"
-matches "A reader can tell what binds and whom", which asks the charter to give the stop rule a
-section; it keeps one. "adoption" matches "Evidence-bounded use claim"; practice and evolution
-still separates adoption from publication, now through execution and delivery's rule. The other
-terms match nothing. No requirement is contradicted or narrowed.
+follows: each duty is edited in its owning section and the other places link it. "stop rule" matches
+"A reader can tell what binds and whom", which asks the charter to give the stop rule a section; it
+keeps one. "adoption" matches "Evidence-bounded use claim" and "Reader interpretation is reviewed
+without staged adoption theater", which this Change does not touch; practice and evolution still
+separates adoption from publication, now through execution and delivery's rule. The other terms
+match nothing. No requirement is contradicted or narrowed.
 
 ## Duties
 
@@ -107,6 +109,8 @@ terms match nothing. No requirement is contradicted or narrowed.
   - A decision document's action and the next action at the end of a completion report or handoff
     must also name the completion condition.
   - A recorded decision must also name its trade-off, and a recorded first action its deadline.
+    Through their links to the record sentence, these contents and its L0 exception reach the
+    records of meetings, review intervals and reviews.
   - Within a discussion and its follow-ups, the subject, definitions, criteria and time cutoff must
     stay unchanged unless a change is necessary, and the change and its reason must be stated before
     answering. Before, a follow-up kept the first three (must) and should give a change and its
@@ -124,13 +128,15 @@ terms match nothing. No requirement is contradicted or narrowed.
   - Acceptance no longer lists facts, reasoning, changes and evidence, or states that the author's
     or Agent's own account cannot replace examination; the Acceptor row's "after examining the
     actual work" stays.
-  - An L0 choice, including a review's decisions and a change of review interval, is stated with the
-    same contents in one clear exchange instead of being recorded in the existing work record.
+  - An L0 choice, including one made in a meeting or a review and a change of review interval, is
+    stated with the same contents in one clear exchange instead of being recorded in the existing
+    work record.
   - A prevention asset takes the lightest form sufficient for the risk, not necessarily one that
     prevents the failure or its recurrence.
-  - When a boundary would be crossed, the affected action stops, not every action. No text now
-    states that independent authorized work may continue after a stop, or that it must be
-    authorized; continuing follows from the stop rules stopping only the affected action.
+  - When a boundary would be crossed, the affected action stops, not every action. Apart from a
+    blocked task in execution and delivery, no text now states that independent authorized work may
+    continue after a stop, or that it must be authorized; continuing follows from the stop rules
+    stopping only the affected action.
   - At delegation, an Agent stops only the affected action, under the stop rule, where before it
     stopped without that limit; it may ask an authorized person to decide or escalate, where before
     it had to ask; and a responsible person or fact source that cannot be established no longer
@@ -145,10 +151,9 @@ terms match nothing. No requirement is contradicted or narrowed.
   which the charter's L1 row, the record sentence and Close the Work (`docs/deliver.md` lines 67 to
   68) still keep in the existing work record; an Agent's L0 task closing in one exchange; the
   charter's leads; independent review examining reasoning; the sources of facts and the
-  falsifiability of hypotheses; linking the record sentence from meetings, review intervals and
-  reviews; a meeting's actions; deferral; the next action of an update; completion claims; adoption;
-  combining repetition; and the layers of a fix, which practice and evolution no longer states and
-  reaches through its link to analysis and decisions' diagnosis.
+  falsifiability of hypotheses; a meeting's actions; deferral; the next action of an update;
+  completion claims; adoption; combining repetition; and the layers of a fix, which practice and
+  evolution no longer states and reaches through its link to analysis and decisions' diagnosis.
 
 ## Impact
 

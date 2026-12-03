@@ -70,9 +70,9 @@ its row lists.
 
 Besides the [leads](charter.md#two-kinds-of-authority) that the charter lists,
 “this is usually true” is a lead, not a verified fact. Within a discussion and
-its follow-ups, you must keep the subject, definitions, criteria, and time
-cutoff unchanged; if a change is necessary, you must say what changed and why
-before answering.
+its follow-ups, you must keep its terms unchanged: the subject, definitions,
+criteria, and time cutoff; if a change is necessary, you must say what changed
+and why before answering.
 
 For example, a pipeline log records 4 timeouts in 12 runs of the same revision
 in one test environment. This is an illustrative observation about those runs,
@@ -160,8 +160,8 @@ The authorized person decides; a long analysis cannot stand in for authorization
 Once a choice is made, you should use the [decision-document
 order](communicate.md#structure-a-decision-document) and must record the
 decision and its first action, each with what its row of the [six
-meanings](#keep-six-meanings-distinct) lists, together with the date and the
-reason for the decision, in the existing work record; for [L0
+meanings](#keep-six-meanings-distinct) lists, together with the date it was made
+and the reason for it, in the existing work record; for [L0
 work](charter.md#form-follows-risk), you must instead state them in one clear
 exchange. A deadline says when a decision is needed; it does not establish when
 approval occurred.

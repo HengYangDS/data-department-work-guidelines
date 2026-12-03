@@ -21,9 +21,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   lacks a recovery path; and continuing that would hide a failure, pollute a source of truth,
   enlarge harm, or require presenting a guess as fact. The department head decided on 2026-12-02
   that these bind everyone. A member now stops the affected action in them and asks an authorized
-  person to decide or escalates. Hiding a failure and presenting a guess as fact already crossed the
-  boundary on truth, whose rule still applies: stop the affected action, make the threatened
-  crossing visible and escalate.
+  person to decide or escalates. Hiding a failure and presenting a guess as fact already fell under
+  the boundary on truth, so the boundary rule still applies to them: stop the affected action, make
+  the threatened crossing visible and escalate.
 - [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the owner's decision of
   2026-12-01 to rewrite the history of `dev` once, from its commit of 2026-10-23 onward, removing
   the line `Generated with Claude Code` from 73 commit messages. A new requirement,
@@ -117,31 +117,32 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   unchanged, and if a change is necessary, say what changed and why before answering; communication
   links it (before, a follow-up kept the first three and should explain a change, and a discussion
   kept one meaning for each concept and had to say when a term changed). The [record
-  sentence](docs/decide.md#record-the-choice-and-next-action) records the decision and its first
-  action with what their rows list, which adds a trade-off and a deadline, and meetings, review
-  intervals and reviews record their decisions as it requires. A decision document's action and the
-  next action that ends a completion report or handoff must also name a completion condition. The
-  [quarterly review](docs/evolve.md#cadence-and-responsibilities) assesses the admitted practices, a
-  platform mechanism included. Looser: an L0 choice is stated in one clear exchange instead of being
-  recorded in the existing work record; an Agent's output no longer must lead with the conclusion
-  and evidence, then limits and next steps, and follows communication as a member's does, while
+  sentence](docs/decide.md#record-the-choice-and-next-action) requires recording the decision and
+  its first action with what their rows list, which adds a trade-off and a deadline; through their
+  links, these contents and its L0 exception reach the records of meetings, review intervals and
+  reviews. A decision document's action and the next action that ends a completion report or handoff
+  must also name a completion condition. The [quarterly
+  review](docs/evolve.md#cadence-and-responsibilities) assesses the admitted practices, a platform
+  mechanism included. Looser: an L0 choice is stated in one clear exchange instead of being recorded
+  in the existing work record; an Agent's output no longer must lead with the conclusion and
+  evidence, then limits and next steps, and follows communication as a member's does, while
   delegated work still returns its sources, results and limits; acceptance no longer lists what it
   examines or states that the author's or Agent's own account cannot replace that examination; a
-  prevention asset takes the lightest form sufficient for the risk; at delegation, an Agent stops
-  only the affected action, under the stop rule, which lets it ask or escalate, and a responsible
-  person or fact source that cannot be established no longer stops it by itself; one meaning for
-  each concept within a discussion allows a necessary change that is stated; an Agent checks the
-  execution preconditions before making a change, not before every write; Test the hypotheses no
-  longer says that you should offer hypotheses; and the [boundary
-  stop](docs/charter.md#stop-and-escalate) stops the affected action, so human–AI collaboration no
-  longer states that independent authorized work may continue after a stop. The other edits remove
-  or link a narrower copy of a rule and change no duty: the four boundaries in an emergency, where
-  the framing questions' answers are recorded, the record and safeguards of [before
-  acting](docs/deliver.md#before-acting), an Agent's L0 task closing in one exchange, leads,
-  independent review, the sources of facts and the falsifiability of hypotheses, linking the record
-  sentence from meetings, review intervals and reviews, a meeting's actions, deferral, the next
-  action of an update, completion claims, adoption, combining repetition, and the layers of a fix,
-  which practice and evolution reaches through its link to analysis and decisions' diagnosis.
+  prevention asset takes the lightest form sufficient for the risk (before, sufficient to prevent
+  the failure or its recurrence); at delegation, an Agent stops only the affected action, under the
+  stop rule, which lets it ask or escalate, and a responsible person or fact source that cannot be
+  established no longer stops it by itself; one meaning for each concept within a discussion allows
+  a necessary change that is stated; an Agent checks the execution preconditions before making a
+  change, not before every write; Test the hypotheses no longer says that you should offer
+  hypotheses; and the [boundary stop](docs/charter.md#stop-and-escalate) stops the affected action,
+  so human–AI collaboration no longer states that independent authorized work may continue after a
+  stop. The other edits remove or link a narrower copy of a rule and change no duty: the four
+  boundaries in an emergency, where the framing questions' answers are recorded, the record and
+  safeguards of [before acting](docs/deliver.md#before-acting), an Agent's L0 task closing in one
+  exchange, leads, independent review, the sources of facts and the falsifiability of hypotheses, a
+  meeting's actions, deferral, the next action of an update, completion claims, adoption, combining
+  repetition, and the layers of a fix, which practice and evolution reaches through its link to
+  analysis and decisions' diagnosis.
 - Lines of the repository's own text wider than the 100 columns that `.editorconfig` declares are
   wrapped again, in this Changelog's `Unreleased` section, Contributing, the task map, the
   department work Skill and two configuration files; no word or value changes, apart from the

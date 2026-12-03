@@ -146,7 +146,7 @@ work:
 | ------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Calibrate judgment              | Weekly           | Must compare real work samples against evidence and criteria; must correct a misunderstanding or identify a coaching need.                                          |
 | Review mechanisms               | Monthly          | Must examine recurring failures, weak signals, escaped quality issues, Agent misuse, and needless coordination; must decide the correction, owner, and next action. |
-| Review practices and capability | Quarterly        | Must assess the admitted practices for net benefit with the people using them; must keep, revise, or retire them and identify capability priorities.                |
+| Review practices and capability | Quarterly        | With the people using the practices, must assess the admitted practices for net benefit; must keep, revise, or retire them and identify capability priorities.      |
 
 The owner may adjust an interval for work volume, risk, the speed of change, and
 the quality of existing feedback. The owner must record the choice as [analysis

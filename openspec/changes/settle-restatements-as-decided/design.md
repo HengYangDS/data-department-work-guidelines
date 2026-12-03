@@ -8,7 +8,8 @@ options, a recommendation and its effect on duties, and two further questions. H
 recommendation the same day. Where an option's effect named a duty made stricter or looser, that
 effect is part of what he chose, and the Duties section of the proposal lists each. Where the
 implementation found a listed effect overstated, as for Before Acting's record and an Agent's
-output, the Duties section states the actual effect, and the report to the department head says so.
+output, the Duties section states the actual effect, and the closing report to the department head
+will say so.
 
 The charter's reading of rules applies throughout: "you" binds every member and Agent, and a rule
 stated as fact in a body section binds like must unless it continues a should or may. It does not
@@ -40,8 +41,8 @@ admitted practice.
     first, the first screen, and revising a stated position immediately.
 - Places of the same kind that were looked at and stay, because each states its own rule:
   communication's decision-document item 4 and analysis and decisions' Recommend item, which ask for
-  revisit triggers and trade-offs in a proposal; a bounded conclusion; the emergency record;
-  practice and evolution's monthly review row; communication's replacement for "as soon as
+  revisit triggers, and a first step if chosen, in a proposal; a bounded conclusion; the emergency
+  record; practice and evolution's monthly review row; communication's replacement for "as soon as
   possible"; execution and delivery's record of a material change of scope or risk and the decision
   that resolves it, which stays in the existing work record at every level so that collaborators
   work from one commitment; and the member's check of Agent output for separated assumptions,
@@ -71,12 +72,12 @@ step no longer says, as a should, that hypotheses are offered.
 The places that name what an action must carry state it "with what the Action row of the six
 meanings lists": the next action of an important update, a meeting's actions, a decision document's
 action (which keeps its acceptance condition), and the end of a completion report or handoff. Each
-keeps its own must, so the force does not depend on the table's should. The record sentence records
-the decision and its first action, each with what its row lists, together with the date and the
-reason. A meeting's decisions, an interval change in the review rhythm, and a review's material
-decisions are recorded as that sentence requires; the review rhythm keeps the next review time and
-the duty to revisit, and a review keeps using existing meetings, tickets and reviews. A deferral is
-recorded as decision readiness requires.
+keeps its own must, so the force does not depend on the table's should. The record sentence requires
+recording the decision and its first action, each with what its row lists, together with the date it
+was made and the reason for it. A meeting's decisions, an interval change in the review rhythm, and
+a review's material decisions are recorded as that sentence requires; the review rhythm keeps the
+next review time and the duty to revisit, and a review keeps using existing meetings, tickets and
+reviews. A deferral is recorded as decision readiness requires.
 
 ### Decision 3: One rule keeps a discussion's terms
 
@@ -164,6 +165,6 @@ now assessed there too, and the row no longer needs to follow the list of kinds.
 - [A prevention asset may be lighter than one that prevents recurrence] → The charter's own rule:
   risk determines the form (line 153), and no large platform for a low-risk, occasional problem
   (lines 185 to 186).
-- [No text now states that independent authorized work may continue after a stop] → Both charter
-  stop sentences stop only the affected action; execution and delivery still states it for a blocked
-  task (lines 113 to 114).
+- [Apart from a blocked task, no text now states that independent authorized work may continue after
+  a stop] → Both charter stop sentences stop only the affected action; execution and delivery still
+  states it for a blocked task (lines 113 to 114).
