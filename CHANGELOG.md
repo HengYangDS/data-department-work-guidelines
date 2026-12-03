@@ -133,16 +133,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   stop rule, which lets it ask or escalate, and a responsible person or fact source that cannot be
   established no longer stops it by itself; one meaning for each concept within a discussion allows
   a necessary change that is stated; an Agent checks the execution preconditions before making a
-  change, not before every write; Test the hypotheses no longer says that you should offer
-  hypotheses; and the [boundary stop](docs/charter.md#stop-and-escalate) stops the affected action,
-  so human–AI collaboration no longer states that independent authorized work may continue after a
-  stop. The other edits remove or link a narrower copy of a rule and change no duty: the four
-  boundaries in an emergency, where the framing questions' answers are recorded, the record and
-  safeguards of [before acting](docs/deliver.md#before-acting), an Agent's L0 task closing in one
-  exchange, leads, independent review, the sources of facts and the falsifiability of hypotheses, a
-  meeting's actions, deferral, the next action of an update, completion claims, adoption, combining
-  repetition, and the layers of a fix, which practice and evolution reaches through its link to
-  analysis and decisions' diagnosis.
+  change, not before every write; and the [boundary stop](docs/charter.md#stop-and-escalate) stops
+  the affected action, so human–AI collaboration no longer states that independent authorized work
+  may continue after a stop. The other edits remove or link a narrower copy of a rule and change no
+  duty: the four boundaries in an emergency, where the framing questions' answers are recorded, the
+  record and safeguards of [before acting](docs/deliver.md#before-acting), an Agent's L0 task
+  closing in one exchange, leads, independent review, the sources of facts, separating observation
+  from explanation, the falsifiability of hypotheses, a meeting's actions, deferral, the next action
+  of an update, completion claims, adoption, combining repetition, and the layers of a fix, which
+  practice and evolution reaches through its link to analysis and decisions' diagnosis.
 - Lines of the repository's own text wider than the 100 columns that `.editorconfig` declares are
   wrapped again, in this Changelog's `Unreleased` section, Contributing, the task map, the
   department work Skill and two configuration files; no word or value changes, apart from the
