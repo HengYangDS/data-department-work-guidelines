@@ -7,5 +7,5 @@
 ## 2. Record and verify
 
 - [x] 2.1 Add one `Changed` entry to `CHANGELOG.md`
-- [ ] 2.2 `mise run check` and `openspec validate weigh-the-unknowns --strict` pass on the committed
+- [x] 2.2 `mise run check` and `openspec validate weigh-the-unknowns --strict` pass on the committed
       head
