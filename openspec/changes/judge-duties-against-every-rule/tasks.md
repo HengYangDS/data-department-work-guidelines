@@ -13,5 +13,5 @@
       (Decision 4)
 - [x] 2.2 `openspec instructions proposal --change judge-duties-against-every-rule` shows the added
       sentence among its rules
-- [ ] 2.3 `mise run check` and `openspec validate judge-duties-against-every-rule --strict` pass on
+- [x] 2.3 `mise run check` and `openspec validate judge-duties-against-every-rule --strict` pass on
       the committed head
