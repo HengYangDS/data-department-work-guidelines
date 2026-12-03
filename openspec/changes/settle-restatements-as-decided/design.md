@@ -31,7 +31,7 @@ admitted practice.
     data, and the charter applied to its own use and publication decisions;
   - human–AI collaboration: people keeping direction, authorization, decisions and responsibility,
     the Agent's confirmation when it takes on a task, and the completion-report list, which gains
-    one link (D6);
+    one link (Decision 6);
   - execution and delivery: the evidence a completion claim needs, and the gate before calling L1,
     L2 or repeated work complete;
   - communication: its fidelity clauses on actors and limits, its opening rule, answering a question
@@ -49,7 +49,7 @@ admitted practice.
 
 ## Decisions
 
-### D1: The six-meanings table says its force
+### Decision 1: The six-meanings table says its force
 
 Keep Six Meanings Distinct opens with one sentence: "You must keep these six meanings distinct, and
 you should state with each what its row lists." Distinguishing them is must, close to the boundary
@@ -62,7 +62,7 @@ sources": the Fact row states both for every fact, at the same should. Test the 
 "offer falsifiable hypotheses": the Hypothesis row states what could refute each hypothesis, and the
 step no longer says, as a should, that hypotheses are offered.
 
-### D2: What an action or a recorded decision carries comes from its row
+### Decision 2: What an action or a recorded decision carries comes from its row
 
 The places that name what an action must carry state it "with what the six meanings list for an
 action": the next action of an important update, a meeting's actions, a decision document's action
@@ -74,7 +74,7 @@ are recorded as that sentence requires; the review rhythm keeps the next review 
 revisit, and a review keeps using existing meetings, tickets and reviews. A deferral is recorded as
 decision readiness requires.
 
-### D3: One rule keeps a discussion's terms
+### Decision 3: One rule keeps a discussion's terms
 
 The sentence after the leads in analysis and decisions becomes the one rule: within a discussion and
 its follow-ups, you must keep the subject, definitions, criteria and time cutoff unchanged; if a
@@ -85,28 +85,31 @@ because its terms are terms of analysis. Communication's follow-up paragraph lin
 relationships drops "keep one meaning for each concept within the same discussion" and keeps
 "identify ... relationships" as a must.
 
-### D4: The record goes where the charter's risk level puts it
+### Decision 4: The record goes where the charter's risk level puts it
 
 The record sentence keeps its must, the decision-document order and the deadline sentence. It
 records the same contents at every level, and keeps the existing work record as their place, except
 that L0 work states them in one clear exchange, the form of the charter's L0 row. L1 and L2 choices
 stay in the existing work record, so only L0 changes; this reaches every choice that the sentence
-governs, a review's and an interval change's included. The framing questions' paragraph and Before
-Acting link the charter's risk levels instead of their own weaker words ("may need one
-conversation", "a reviewable record"), and Before Acting keeps "These duties can share one work
-record". Human–AI collaboration drops "A low-risk task may close in one exchange" and the must on
-leading an Agent's output with the conclusion and evidence: the charter's L0 row and communication's
-update structure apply to Agents as to members.
+governs, a review's and an interval change's included. The framing questions' paragraph links the
+charter's risk levels instead of its own weaker words ("may need one conversation", "a reviewable
+record"). Before Acting links them instead of "may close in one exchange" and its own placement of
+the L1 and L2 record, and keeps "These duties can share one work record"; the written decision of L1
+and L2 work still goes in the existing work record under the record sentence and Close the Work.
+Human–AI collaboration drops "A low-risk task may close in one exchange" and the must on leading an
+Agent's output with the conclusion and evidence: the charter's L0 row and communication's update
+structure apply to Agents as to members.
 
-### D5: A boundary stop stops the affected action
+### Decision 5: A boundary stop stops the affected action
 
-The charter's boundary sentence says "stop the affected action, make it visible, and escalate", as
-the stop rule (line 56) and the breach sentence (lines 74 to 75) already say. Human–AI
-collaboration's "Independent authorized work may continue" goes; that work continuing follows from
-both charter rules stopping only the affected action. The `Unreleased` entry on the stop rule states
-the boundary action as it now reads.
+The charter's boundary sentence says "stop the affected action, make the risk visible, and
+escalate". It stops the affected action, as the stop rule (line 56) and the breach sentence (lines
+74 to 75) already do, and "the risk" names what "it" referred to before, now that "it" could be read
+as the action. Human–AI collaboration's "Independent authorized work may continue" goes; that work
+continuing follows from both charter rules stopping only the affected action. The `Unreleased` entry
+on the stop rule states the boundary action as it now reads.
 
-### D6: Narrower copies of a higher rule go or link
+### Decision 6: Narrower copies of a higher rule go or link
 
 Where a place restated a higher rule in fewer words, with a narrower list or a weaker force, it now
 links the rule or is removed:
@@ -134,7 +137,7 @@ links the rule or is removed:
   incident, anomaly, delay, quality problem or recurring dispute; practice and evolution's narrower
   sentence on that, for repeated or L1 and L2 failures, goes.
 
-### D7: The quarterly review assesses the admitted practices
+### Decision 7: The quarterly review assesses the admitted practices
 
 The quarterly row says "the admitted practices" instead of rules, templates, tools and Agent
 workflows, as the retire sentence does since `leave-practices-to-evolution`. A platform mechanism is
@@ -146,8 +149,9 @@ now assessed there too, and the row no longer needs to follow the list of kinds.
   carry its row] → The department head's decision. Risk sets how much is written; the places that
   need every item keep their own must.
 - [An Agent's output no longer must lead with the conclusion and evidence, then limits and next
-  steps] → Communication binds Agents as it binds members; an important update still has a next
-  action with its owner, deadline and completion condition (must), and limits may not be hidden.
+  steps] → Communication binds Agents as it binds members; delegated work still returns the work,
+  sources, results and limits (Execute and Verify step 2); an important update still has a next
+  action with its owner, deadline and completion condition (must).
 - [An L0 choice is no longer recorded in the existing work record] → The charter's L0 row requires
   the conclusion, basis and action in one clear exchange, and no task may be called L0 merely to
   avoid a necessary record (charter lines 170 to 171).

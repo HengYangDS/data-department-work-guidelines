@@ -116,7 +116,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   discussion and its follow-ups, you must keep the subject, definitions, criteria and time cutoff
   unchanged, and if a change is necessary, say what changed and why before answering; communication
   links it (before, a follow-up kept the first three and should explain a change, and a discussion
-  had only to say that one occurred). The [record
+  kept one meaning for each concept and had to say when a term changed). The [record
   sentence](docs/decide.md#record-the-choice-and-next-action) records the decision and its first
   action with what their rows list, which adds a trade-off and a deadline, and meetings, review
   intervals and reviews record their decisions as it requires. A decision document's action and the
@@ -126,19 +126,22 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   recorded in the existing work record; an Agent's output no longer must lead with the conclusion
   and evidence, then limits and next steps, and follows communication as a member's does; [before
   acting](docs/deliver.md#before-acting), the record and safeguards follow the charter's risk
-  levels, which name no place for an L2 written decision; acceptance no longer lists what it
-  examines or states that the author's or Agent's own account cannot replace that examination; a
-  prevention asset takes the lightest form sufficient for the risk; at delegation, an Agent stops
-  under the stop rule, which lets it ask or escalate, and a fact source or responsible person that
-  cannot be established no longer stops it by itself; one meaning for each concept within a
-  discussion allows a necessary change that is stated; an Agent checks the execution preconditions
-  before making a change, not before every write; Test the hypotheses no longer says that you should
-  offer hypotheses; and the [boundary stop](docs/charter.md#stop-and-escalate) stops the affected
-  action, so human–AI collaboration no longer states that independent authorized work may continue
-  after a stop. The other edits replace a narrower copy with a link and change no duty: the four
-  boundaries in an emergency, leads, independent review, sources of facts, falsifiable hypotheses,
-  deferral, completion claims, adoption, the layers of a fix, combining repetition, and where the
-  framing questions' answers are recorded.
+  levels, which name no place for an L2 authorization, rollback or degradation path, review or
+  acceptance, while the written decision stays in the existing work record; acceptance no longer
+  lists what it examines or states that the author's or Agent's own account cannot replace that
+  examination; a prevention asset takes the lightest form sufficient for the risk; at delegation, an
+  Agent stops only the affected action, under the stop rule, which lets it ask or escalate, and a
+  responsible person or fact source that cannot be established no longer stops it by itself; one
+  meaning for each concept within a discussion allows a necessary change that is stated; an Agent
+  checks the execution preconditions before making a change, not before every write; Test the
+  hypotheses no longer says that you should offer hypotheses; and the [boundary
+  stop](docs/charter.md#stop-and-escalate) stops the affected action, so human–AI collaboration no
+  longer states that independent authorized work may continue after a stop. The other edits remove
+  or link a narrower copy of a rule and change no duty: the four boundaries in an emergency, where
+  the framing questions' answers are recorded, leads, independent review, the sources of facts and
+  falsifiable hypotheses, the record sentence for meetings, review intervals and reviews, deferral,
+  the next action of an update, completion claims, adoption, combining repetition, and the layers of
+  a fix, which practice and evolution reaches through its link to analysis and decisions' diagnosis.
 - Lines of the repository's own text wider than the 100 columns that `.editorconfig` declares are
   wrapped again, in this Changelog's `Unreleased` section, Contributing, the task map, the
   department work Skill and two configuration files; no word or value changes, apart from the

@@ -44,8 +44,8 @@ You must state the purpose of the exchange before presenting the detail.
   obtained.
 - **Decision needed:** You should give the recommendation and must give any
   decision needed, from whom and by when.
-- **Next action:** You must state it with what [the six
-  meanings](decide.md#keep-six-meanings-distinct) list for an action.
+- **Next action:** You must state it with what the Action row of the [six
+  meanings](decide.md#keep-six-meanings-distinct) lists.
 
 You should answer a question first, then explain. You must say “I don't know”
 when that is true. You must revise a position immediately when new evidence
@@ -70,11 +70,11 @@ Afterward, you should keep the conclusion and basis, must keep the decisions and
 actions, and should keep the open points and risks. You must record each
 decision as [analysis and
 decisions](decide.md#record-the-choice-and-next-action) requires, and you must
-state each action with what [the six
-meanings](decide.md#keep-six-meanings-distinct) list for an action. A discussion
-may improve the shared model without reaching a decision; you must name that
-change and the remaining question. You must not present understanding as
-approval or activity as resolution.
+state each action with what the Action row of the [six
+meanings](decide.md#keep-six-meanings-distinct) lists. A discussion may improve
+the shared model without reaching a decision; you must name that change and the
+remaining question. You must not present understanding as approval or activity
+as resolution.
 
 You should challenge propositions, evidence, and costs, not personalities or
 motives. You should distinguish disagreement about a fact from disagreement
@@ -148,9 +148,9 @@ Analysis, proposal, and decision documents should follow this order by default:
 4. You should state the recommendation or decision. You should pair each
    material risk with the chosen mitigation, then explain remaining risks,
    limits, and revisit triggers.
-5. You must state the action with what [the six
-   meanings](decide.md#keep-six-meanings-distinct) list for an action, and its
-   acceptance condition.
+5. You must state the action with what the Action row of the [six
+   meanings](decide.md#keep-six-meanings-distinct) lists, and its acceptance
+   condition.
 
 Appendices hold only supporting detail. You may combine or reorder these parts
 when the reader's decision needs it; you should keep the conclusion, basis,
