@@ -343,6 +343,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   requirement it contradicts or narrows, and say what it searched when it finds none; and ask every
   artifact to read each reported figure and each account of another Change or run again from its
   source whenever it is written or revised, and name that source.
+- The [OpenSpec configuration](openspec/config.yaml)'s proposal rule asks a proposal to judge each
+  work duty it adds, alters or removes against the text it replaces and every rule on the same act,
+  and to name other rules either completely or as examples.
 - The release's external link check reads the Markdown that installed ETHOS treats as authored,
   which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
   answer as temporary unavailability and does not check fragments on remote pages.
