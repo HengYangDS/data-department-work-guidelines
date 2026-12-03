@@ -95,10 +95,10 @@ when checking a repair; a later success does not erase them.
    substitute for that model.
 
 2. **Bind the observations.** You should state how each unknown affects the
-   decision. You should separate observation from explanation.
-3. **Test the hypotheses.** You should check counterexamples, the baseline, and
-   the option of not acting. You should prefer the smallest experiment that
-   distinguishes plausible explanations.
+   decision.
+3. **Test the hypotheses.** You should offer hypotheses. You should check
+   counterexamples, the baseline, and the option of not acting. You should
+   prefer the smallest experiment that distinguishes plausible explanations.
 
    You should rank candidates by explanatory power, likelihood under the known
    facts, and the cost of a decisive test.
