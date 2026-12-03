@@ -7,9 +7,9 @@ was given the 49 places, each with the text of the place and of its owner, how t
 options, a recommendation and its effect on duties, and two further questions. He adopted every
 recommendation the same day. Where an option's effect named a duty made stricter or looser, that
 effect is part of what he chose, and the Duties section of the proposal lists each. Where the
-implementation found a listed effect overstated, as for Before Acting's record and an Agent's
-output, the Duties section states the actual effect, and the closing report to the department head
-will say so.
+implementation found a listed effect overstated or not named, as for Before Acting's record, an
+Agent's output and an Agent's stop at delegation, the Duties section states the actual effect, and
+the closing report to the department head will say so.
 
 The charter's reading of rules applies throughout: "you" binds every member and Agent, and a rule
 stated as fact in a body section binds like must unless it continues a should or may. It does not
@@ -18,10 +18,10 @@ needed a sentence of its own.
 
 ## Goals / Non-Goals
 
-**Goals:** each of the 30 places that the decision changes states its rule once, at its owner, and
-the other places link that owner instead of restating it with a different force, subject, condition
-or list; the force of the six-meanings table is written down; the quarterly review covers every
-admitted practice.
+**Goals:** each of the 30 places that yield or settle an owner states its rule once, at its owner,
+and the other places link that owner instead of restating it with a different force, subject,
+condition or list; the force of the six-meanings table is written down; the quarterly review covers
+every admitted practice.
 
 **Non-Goals:**
 

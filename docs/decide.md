@@ -163,8 +163,8 @@ decision and its first action, each with what its row of the [six
 meanings](#keep-six-meanings-distinct) lists, together with the date the
 decision was made and the reason for it, in the existing work record; for [L0
 work](charter.md#form-follows-risk), you must instead state them in one clear
-exchange. A deadline says when a decision is needed; it does not establish when
-approval occurred.
+exchange. A decision's deadline says when it is needed; it does not establish
+when approval occurred.
 
 ### Decision Readiness
 

@@ -118,14 +118,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   links it (before, a follow-up kept the first three and should explain a change, and a discussion
   kept one meaning for each concept and had to say when a term changed). The [record
   sentence](docs/decide.md#record-the-choice-and-next-action) requires recording the decision and
-  its first action with what their rows list, which adds a trade-off and a deadline; through their
-  links, these contents and its L0 exception reach the records of meetings, review intervals and
-  reviews. A decision document's action and the next action that ends a completion report or handoff
-  must also name a completion condition. The [quarterly
-  review](docs/evolve.md#cadence-and-responsibilities) assesses the admitted practices, a platform
-  mechanism included. Looser: an L0 choice is stated in one clear exchange instead of being recorded
-  in the existing work record; an Agent's output no longer must lead with the conclusion and
-  evidence, then limits and next steps, and follows communication as a member's does, while
+  its first action with what their rows list, which adds a trade-off and a deadline; meetings,
+  review intervals and reviews link the record sentence, so their records gain these contents. A
+  decision document's action and the next action that ends a completion report or handoff must also
+  name a completion condition. The [quarterly review](docs/evolve.md#cadence-and-responsibilities)
+  assesses the admitted practices, a platform mechanism included. Looser: an L0 choice, one in a
+  meeting, review or interval change included, is stated in one clear exchange instead of being
+  recorded in the existing work record; an Agent's output no longer must lead with the conclusion
+  and evidence, then limits and next steps, and follows communication as a member's does, while
   delegated work still returns its sources, results and limits; acceptance no longer lists what it
   examines or states that the author's or Agent's own account cannot replace that examination; a
   prevention asset takes the lightest form sufficient for the risk (before, sufficient to prevent
