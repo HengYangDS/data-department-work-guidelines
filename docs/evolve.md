@@ -75,9 +75,9 @@ risk](decide.md#diagnose-a-failure-and-its-prevention-gap). You should keep it
 findable, usable, and maintained at its existing owner. You should link to an
 existing authority rather than copying it.
 
-Specific rule changes still follow [Contributing](../CONTRIBUTING.md), and their
-adoption is claimed as [execution and
-delivery](deliver.md#name-the-state-not-the-effort) requires.
+Specific rule changes still follow [Contributing](../CONTRIBUTING.md), and a
+claim that they are adopted follows [execution and
+delivery](deliver.md#name-the-state-not-the-effort).
 
 ## Grow Capability Through Real Work
 
