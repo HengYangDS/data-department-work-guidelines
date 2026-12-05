@@ -14,5 +14,8 @@
 
 ## 2. Verification
 
-- [ ] 2.1 Prove the lane head with the full proof and land it on `dev`; done when `dev` carries it
-      on both peers and `ethos publish --observe-hosted` reads `passed` for both.
+- [x] 2.1 Prove the lane head with the full proof and land it on `dev`; done when `dev` carries it
+      on both peers and `ethos publish --observe-hosted` reads `passed` for both. Result on
+      `73ab48f9`: the full proof passed (9 gates, attestation `1a7cbf6e…`, 23:05:43), `dev` carries
+      it on GitLab and GitHub, and the observation reads `passed` for both at 23:18:47 — GitLab
+      pipeline 21367, GitHub runs 47535324320 and 47534781758.
