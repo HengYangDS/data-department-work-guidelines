@@ -15,5 +15,6 @@
 
 ## 2. Verification
 
-- [ ] 2.1 Run the `external-links` gate once on the lane's head; done when its result is recorded
-      here.
+- [x] 2.1 Run the `external-links` gate once on the lane's head; done when its result is recorded
+      here. Result on `fe685aa1`: pass, one gate, no diagnostics, 2026-12-05 21:28:44 to 21:28:50
+      (`ethos prove --host --execute --gate external-links --expect-head …`).
