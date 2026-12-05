@@ -18,7 +18,7 @@ The maintainer recovered by publishing the same head to
 `refs/heads/proposal/20261205-work-20261205-rebind-ethos-beta-13`, which ran the workflow on that
 commit; once `verify (macos-latest)` had passed there, the identical `refs/heads/dev` publication
 succeeded. Both pushes are ETHOS's own operations, and no refusal was pushed around.
-[Prove and land](CONTRIBUTING.md) already says a Forge must read `passed` and that an earlier ref's
+[Prove and land](../../../CONTRIBUTING.md) already says a Forge must read `passed` and that an earlier ref's
 run of the same head can make the observation read early, but it does not say that the check is per
 commit, that the first publish of a new commit is refused, or how the check comes to exist.
 
