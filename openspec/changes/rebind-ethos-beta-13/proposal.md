@@ -18,9 +18,10 @@ Changelog entry is the full list):
   where it pinned v5.2.7. The GitHub workflow still pins v5.2.7's commit `b44d12e7`
   (`.github/workflows/ci.yml` line 31; `gh api repos/jdx/mise-action/commits/v5.2.7`), so the
   projection check under the new release is expected to report that one line as drift.
-- The OpenSpec that ETHOS bundles moves from 2.0.0 to 2.2.0. A Change whose MODIFIED requirement
-  passes 500 characters, which the full proof already refused, is now refused by OpenSpec's own
-  validation before the proof. The skills change that 2.2.0 brings applies only where
+- The OpenSpec that ETHOS bundles moves from 2.0.0 to 2.3.0 (`package.json` at `v0.2.0-beta.13`;
+  the locked console reports OpenSpec 2.3.0). Since 2.2.0, a Change whose MODIFIED requirement
+  passes 500 characters, which the full proof already refused, is refused by OpenSpec's own
+  validation before the proof. The skills change that 2.2.0 brought applies only where
   `.agents/skills/.openspec-target` exists, and this repository holds none.
 - Each governed repository declares its own Python version, and the format check lays Python out
   at the repository's own Ruff target. The repository holds no Python and no Ruff carrier.

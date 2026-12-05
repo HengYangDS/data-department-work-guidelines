@@ -4,12 +4,12 @@ min_version = "2026.10.14"
 # release's own Mise declaration, unchanged; mise.lock pins the archive of each declared platform.
 # ETHOS is the only declared tool and supplies its own Node and native checks.
 [tools."http:ethos"]
-version = "0.2.0-beta.12"
+version = "0.2.0-beta.13"
 
 [tools."http:ethos".platforms]
-linux-arm64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.12/ethos-0.2.0-beta.12-linux-arm64.tar.gz", checksum = "sha256:b7eb93ada12f82f9c755562429367a5e2792a1a2c96013598382fc08a16c873d", bin_path = "ethos/bin" }
-linux-x64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.12/ethos-0.2.0-beta.12-linux-x64.tar.gz", checksum = "sha256:e5e4a390c9a7616067522606160dc0cc63ee8725acd54b30ab3df89b6cf286f0", bin_path = "ethos/bin" }
-macos-arm64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.12/ethos-0.2.0-beta.12-macos-arm64.tar.gz", checksum = "sha256:71929b950100188c39a76026e4ff6a6d2d7a35a8fda608483e1e9b2a18729f59", bin_path = "ethos/bin" }
+linux-arm64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.13/ethos-0.2.0-beta.13-linux-arm64.tar.gz", checksum = "sha256:10282300a97ab2c337e36fd4ecfbfa5980064f1eaa84dfc4f34b12fd638b50b6", bin_path = "ethos/bin" }
+linux-x64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.13/ethos-0.2.0-beta.13-linux-x64.tar.gz", checksum = "sha256:3d417fa474da8b6e658e240e665c1c7fd141415948f5eb7cd621fe1e3ee72e8f", bin_path = "ethos/bin" }
+macos-arm64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.13/ethos-0.2.0-beta.13-macos-arm64.tar.gz", checksum = "sha256:0c1b61b09aa453912acae3c9c7315aa1063d98210f314662c90218d49fb51efa", bin_path = "ethos/bin" }
 
 [settings]
 locked = true
