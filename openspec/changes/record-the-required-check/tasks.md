@@ -9,8 +9,8 @@
       no manual push answers it.
 - [x] 1.2 Record the change under Changed in the Changelog, naming `skip_specs` because no
       requirement changes. Done when the repository check passes. Result on `74f2508e`:
-      `mise run check` passed, format and projection clean, the proof's gates gapped none,
-      2026-12-05 23:00:25 CST under a host-admission ticket queued 22:59:35.
+      `mise run check` passed, format and projection clean, and the host proof's gates reported
+      no gap, 2026-12-05 23:00:25 CST under a host-admission ticket queued 22:59:35.
 
 ## 2. Verification
 
