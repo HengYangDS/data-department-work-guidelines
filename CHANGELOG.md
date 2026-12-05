@@ -369,6 +369,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   plans for the repository, on the working files of the contributor's host and without proof
   authority, so an edit meets the gates of the full proof before it is committed. `check` takes no
   source paths; `fix` still does.
+- The repository runs ETHOS 0.2.0-beta.13: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.12, and native `mise lock` holds it with the same three platforms. The release moves
+  the common CI model's `jdx/mise-action` pin to v5.3.0, so the GitHub workflow follows the
+  projection on that one line. The guidelines, the gates and the declared commands do not change.
 
 ### Security
 

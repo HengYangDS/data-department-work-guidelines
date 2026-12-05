@@ -33,6 +33,11 @@ probe and apply after a pause of seconds resolves.
   holds, and lock it with native `mise lock`. The release declares exactly the three platforms of
   `lockfile_platforms` (linux-arm64, linux-x64, macos-arm64), and each checksum equals the
   release's `SHA256SUMS` and its published asset digest. The lock keeps `lockfile_version = 3`.
+- Bind the release although it was published less than a day ago (2026-12-04 16:27 UTC). The
+  configuration's `minimum_release_age` governs what Mise resolves for a declared tool; the ETHOS
+  declaration names one version by its URL and checksum and resolves nothing. The two earlier binds
+  took their release within an hour of its publication: 0.2.0-beta.11 in commit `0f598817`, which
+  declared the release age, and 0.2.0-beta.12 in `f20d0749`.
 - Bind the runtime with the locked console's `hook install`, which keeps the selection it replaces
   as the rollback. Reason: one installed runtime decides every lane of the family, and a rollback is
   an activation of the held runtime, not a second declaration.
