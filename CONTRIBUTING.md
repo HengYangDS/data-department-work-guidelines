@@ -106,8 +106,9 @@ the run that push would have started never begins. Publish the same head to the 
 `ethos publish --peer github --ref refs/heads/proposal/LANE --expect-head OID --json`, read that
 run of the head until it ends, and then publish the accepted ref; both pushes are `ethos
 publish`'s, and a manual one answers no refusal. The check's name is the workflow's own, so read it
-from `.github/workflows/ci.yml` when the job or its matrix changes. Before calling a Forge delivered, observe its ref at the head and follow that ref's own run
-at the head until it ends. `gh run list --branch BRANCH --commit OID` or
+from `.github/workflows/ci.yml` when the job or its matrix changes. Before calling a Forge
+delivered, observe its ref at the head and follow that ref's own run at the head until it ends.
+`gh run list --branch BRANCH --commit OID` or
 `glab ci list --ref BRANCH --sha OID` finds it, with the branch's short name and the full commit
 OID; an abbreviated OID finds nothing, and a run not listed yet is looked for again. Then read the
 runs of the head with `ethos publish --observe-hosted --expect-head OID --json` from a checkout at
