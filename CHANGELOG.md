@@ -373,6 +373,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   0.2.0-beta.12, and native `mise lock` holds it with the same three platforms. The release moves
   the common CI model's `jdx/mise-action` pin to v5.3.0, so the GitHub workflow follows the
   projection on that one line. The guidelines, the gates and the declared commands do not change.
+- [Prove and land](CONTRIBUTING.md#prove-and-land) states what its per-commit run rule implies for
+  publishing: GitHub's accepted branch requires the workflow's check on the exact commit, so the
+  first publication of a new commit there is refused with `GH006` and the run never starts. The
+  same head goes to the proposal ref first, and both pushes are `ethos publish`'s. No requirement
+  of the publication or verification specifications changes (`skip_specs`).
 
 ### Security
 
