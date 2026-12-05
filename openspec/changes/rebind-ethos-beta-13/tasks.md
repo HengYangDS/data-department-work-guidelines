@@ -11,7 +11,7 @@
 - [x] 1.3 Check both pipelines with `ethos lane project --check --json` under the 0.2.0-beta.13
       runtime, applying the previewed projection only for the drift it reports; done when the check
       reports both projections conforming.
-- [ ] 1.4 Record the move under Changed in the Changelog; done when the repository check passes.
+- [x] 1.4 Record the move under Changed in the Changelog; done when the repository check passes.
 
 ## 2. Verification
 
