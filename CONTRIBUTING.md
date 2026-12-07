@@ -116,7 +116,14 @@ that commit; that Forge's own state must be `passed`, and if it reads `running`,
 the run it reports as running ends. The observation reads every CI peer by commit, not by ref, so an
 earlier ref's run of the same head, such as the proposal branch's, can make that Forge read `passed`
 before the published ref's run is listed. A peer not yet published shows `no_run`, and one that
-could not be read, such as when its Forge gave no usable answer, shows `unknown`. Never push around
+could not be read, such as when its Forge gave no usable answer, shows `unknown`. Once the accepted
+ref is delivered, retire the proposal ref the same head was published to: `ethos publish --retire
+--ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json` derives the request from the
+live peers and writes a receipt that names each peer's expected value; read those values, then apply
+it with `ethos publish --retire --receipt PATH --receipt-sha256 sha256:DIGEST --apply --authorize
+--json` and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
+accepted branch contains its content, and a peer that never had the ref shows an absent-to-absent
+entry rather than a failure. Never push around
 a refusal. A GitHub run cancelled because no hosted runner took it tested nothing, though the
 observation reports it as `failed`: rerun it once with `gh run rerun RUN_ID`. Archive the Change
 with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`, applied as its result

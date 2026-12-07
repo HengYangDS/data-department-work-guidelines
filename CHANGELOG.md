@@ -378,6 +378,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   first publication of a new commit there is refused with `GH006` and the run never starts. The
   same head goes to the proposal ref first, and both pushes are `ethos publish`'s. No requirement
   of the publication or verification specifications changes (`skip_specs`).
+- [Prove and land](CONTRIBUTING.md#prove-and-land) retires the proposal ref once the accepted ref is
+  delivered: `ethos publish --retire` derives the request from the live peers, its receipt names each
+  peer's expected value, and the ref is removed only while the accepted branch contains its content.
+  The three refs the 2026-12-05 publications left open were retired on 2026-12-07. No requirement of
+  the publication or verification specifications changes (`skip_specs`).
 
 ### Security
 
