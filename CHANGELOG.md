@@ -1,8 +1,8 @@
 # Changelog
 
 All notable changes to the Data Department work guidelines are recorded here.
-This file follows
-[Keep a Changelog](https://keepachangelog.com/), and editions
+The format follows
+[Keep a Changelog](https://keepachangelog.com/), and versions
 follow [Semantic Versioning](https://semver.org/).
 
 For release states and publication rules, see
