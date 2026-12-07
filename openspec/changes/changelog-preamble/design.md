@@ -39,7 +39,18 @@ wondering which binds, and the check would still report the paraphrase as no dec
 
 The preamble already links the unversioned sites, so replacing the sentence keeps those addresses.
 
-### 3. Leave released entries as written
+### 3. Remove the unreleased entry that records the format switch
+
+`[Unreleased]` holds one entry from an earlier edit: "This file now follows [Keep a Changelog
+2.0.0](https://keepachangelog.com/en/2.0.0/) instead of 1.1.0. The format is unchanged, so no
+existing entry needs rewriting." The owner's decision of 2 December 2026 says no entry records a
+switch of format version, so the entry is removed rather than restated without the version: it says
+nothing a reader of this file needs.
+
+Alternative considered: keep the entry and drop the version from its link. Rejected because the
+entry's only content is the switch it would then no longer name.
+
+### 4. Leave released entries as written
 
 `preamble_errors` reads the opening alone. Released entries are history and stay as written.
 

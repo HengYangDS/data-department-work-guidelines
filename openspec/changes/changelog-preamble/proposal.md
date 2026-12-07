@@ -14,7 +14,8 @@ follow …"), so the report names the gap on every head.
   [Semantic Versioning](https://semver.org/).` — in place of "This file follows … and editions
   follow …". The repository's own paragraphs about release states, branch editions and SemVer stay
   as they are; the requirement keeps local sentences around the declared one.
-- No released entry is rewritten.
+- The unreleased entry that says the file now follows Keep a Changelog 2.0.0 goes: the owner's
+  decision says no entry records a switch of format version. No released entry is rewritten.
 
 ## Capabilities
 
