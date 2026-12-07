@@ -226,8 +226,6 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   arrangement of cross-domain work other than one accountable task lead. In the charter's [form
   follows risk](docs/charter.md#form-follows-risk), a method must pass the practice-admission test
   before it becomes a department rule, instead of "you" having to use the test.
-- This file now follows [Keep a Changelog 2.0.0](https://keepachangelog.com/en/2.0.0/) instead of
-  1.1.0. The format is unchanged, so no existing entry needs rewriting.
 - [Stop and handoff](docs/human-agent.md#stop-and-handoff) links the stop rule instead of its own
   list for Agents. In the situations that list named, an Agent that had to stop and escalate now
   stops and asks an authorized person to decide or escalates, and the boundary clause still applies
