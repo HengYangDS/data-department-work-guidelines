@@ -4,7 +4,7 @@ release_branch = "main"
 timeout_minutes = 20
 
 [supply]
-mise_version = "2026.11.14"
+mise_version = "2026.12.4"
 
 # CI runs only on ARM macOS, and both Forges select it by the one label below: GitHub's hosted
 # runner, and on GitLab the project-locked macOS guest's runners, which carry it beside their review
