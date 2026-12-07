@@ -169,7 +169,9 @@ and the next edition waits until the accepted branch tracks its commit map.
    checkout and keep its full report. The shipped policy counts a `503` as temporary; any other
    broken link fails that peer's release, except on the unselected peer's URL, whose failures stay
    pending in the Change. Observe the peer's refs, Release, and source jobs at the tag, then retire
-   only the landed Work Lane and temporary refs through ETHOS.
+   only the landed Work Lane and temporary refs through ETHOS, and read `git ls-remote --heads PEER`
+   and `git ls-remote --tags PEER` once it is done: the peer then shows only the accepted and
+   release branches and the edition's tags.
 
 For GitLab, set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that
 `glab auth status` shows the API scheme and port and that

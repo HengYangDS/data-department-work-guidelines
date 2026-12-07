@@ -383,6 +383,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   peer's expected value, and the ref is removed only while the accepted branch contains its content.
   The three refs the 2026-12-05 publications left open were retired on 2026-12-07. No requirement of
   the publication or verification specifications changes (`skip_specs`).
+- [Publishing a release](CONTRIBUTING.md#publish-a-release) reads the peer's branch and tag lists
+  back once the landed lane and temporary refs are retired, so the step ends in a state rather than
+  an act: the peer shows only the accepted and release branches and the edition's tags. A survey of
+  every step in `CONTRIBUTING.md` on 2026-12-07 found this the only one whose end state no gate and
+  no read checked. No requirement of the publication or verification specifications changes
+  (`skip_specs`).
 
 ### Security
 
