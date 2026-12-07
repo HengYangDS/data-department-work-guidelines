@@ -1,6 +1,6 @@
 ## Why
 
-On 2 December 2026 the owner decided that every governed changelog's preamble names Keep a
+On 2 December 2026 the owner decided that the preamble of every governed changelog names Keep a
 Changelog and Semantic Versioning by name with unversioned links, in one sentence ETHOS declares
 once, and that no entry records a switch of format version. ETHOS 0.2.0-beta.14 holds that sentence
 in its repository paradigm and reports a `changelog-preamble` gap. This repository's preamble names
@@ -25,8 +25,8 @@ None.
 
 ### Modified Capabilities
 
-None. The changelog's structure, its entries and the guidelines' content stay as they are; only the
-preamble's wording changes, so `.openspec.yaml` sets `skip_specs: true`.
+None. The structure of the changelog, its entries and the content of the guidelines stay as they
+are; only the preamble's wording changes, so `.openspec.yaml` sets `skip_specs: true`.
 
 ## Impact
 
