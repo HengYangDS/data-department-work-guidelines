@@ -3,7 +3,7 @@
 ## Context
 
 ETHOS declares one changelog preamble sentence in its repository paradigm and reports
-`changelog-preamble` when a governed changelog's opening does not carry it. The check compares the
+`changelog-preamble` when the opening of a governed changelog does not carry it. The check compares the
 declared sentence as words, so a paraphrase in the repository's own voice does not satisfy it. The
 obligation reports and does not block: the accepted requirement in `repository-paradigm` keeps a
 changelog report-only, so rewording one is the repository's own act. See `proposal.md` for why.
