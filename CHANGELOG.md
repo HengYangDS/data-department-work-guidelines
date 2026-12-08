@@ -107,6 +107,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   [publishing a release](CONTRIBUTING.md#publish-a-release) runs it in place of two
   direct Lychee commands. The repository's Lychee file, which rejected GitHub's `503` answers
   online, is removed.
+- The [publication example](CONTRIBUTING.md#prove-and-land) for the GitHub proposal ref carries
+  `--probe-remote`, which `ethos publish` requires of that read: run as written on 2026-12-08, it
+  refused with `publication_remote_probe_required`. The page's retirement and release examples
+  already carried the flag. No requirement of the publication or verification specifications
+  changes (`skip_specs`).
 
 ### Changed
 
