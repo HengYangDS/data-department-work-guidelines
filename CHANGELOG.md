@@ -392,10 +392,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   every step in `CONTRIBUTING.md` on 2026-12-07 found this the only one whose end state no gate and
   no read checked. No requirement of the publication or verification specifications changes
   (`skip_specs`).
-- The hosted CI installs Mise 2026.12.4 in place of 2026.11.14, on the department head's instruction
+- The hosted CI installs Mise 2026.12.5 in place of 2026.11.14, on the department head's instruction
   of 2026-12-08 that every ETHOS-managed repository move to the latest stable release under a
-  24-hour cooldown. `2026.12.5` was published less than 24 hours before this change and becomes
-  eligible at 2026-12-08T11:23Z; the workflow's `version:` line follows from the declaration. The
+  24-hour cooldown. It moved in two steps that day: `2026.12.4` first, because `2026.12.5` was then
+  less than 24 hours old, then `2026.12.5` at 14:40 on his further instruction 「把 12.5 也升上去」,
+  inside that cooldown. The workflow's `version:` line follows from the declaration. The
   `jdx/mise-action` pin is unchanged because it belongs to installed ETHOS's CI model, which still
   names v5.3.0. No requirement of the verification or publication specifications changes
   (`skip_specs`).
