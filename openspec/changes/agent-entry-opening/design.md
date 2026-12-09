@@ -13,7 +13,8 @@ compares an entry's opening with it word for word, ignoring only how whitespace 
 
 **Non-Goals:**
 
-- Changing what an Agent must do to change the repository: Contributing's steps stay as they are.
+- Changing what an Agent must do to change the repository: the steps in Contributing stay as they
+  are.
 - Adding a section heading to widen the opening. A heading only to move the checker's boundary would
   give the short entry a structure its content does not need.
 
@@ -26,8 +27,8 @@ compares an entry's opening with it word for word, ignoring only how whitespace 
   `v0.2.0-beta.14`, wrapped at the entry's existing line width. A later release that changes the
   declaration reports the entry again, and the rebind that takes that release updates it.
 - **The entry's own sentence keeps only what the paragraph does not say.** "Run `ethos status
-  --json` from the intended worktree, follow its result" is in the declared paragraph; the pointer to
-  Contributing is not, and stays.
+  --json` from the intended worktree, follow its result" is in the declared paragraph; the pointer
+  to Contributing is not, and stays.
 - **The earlier `Unreleased` entry changes instead of a second one.** It describes the entry of the
   edition in preparation, which this Change alters.
 
@@ -41,5 +42,5 @@ compares an entry's opening with it word for word, ignoring only how whitespace 
 ## Migration Plan
 
 Edit, check the paradigm report locally, run the repository's check and the full proof, then
-propose, read both Forges' runs, land and publish `dev`. To roll back, restore the earlier entry in a
-new Change; the obligation then reports again and blocks nothing.
+propose, read both Forges' runs, land and publish `dev`. To roll back, restore the earlier entry in
+a new Change; the obligation then reports again and blocks nothing.

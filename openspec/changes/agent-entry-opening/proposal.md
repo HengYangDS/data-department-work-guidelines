@@ -26,7 +26,8 @@ must be the entry's first paragraph.
   what the entry now holds, as Contributing asks of a statement a change makes untrue.
 
 Out of scope: the README's sentence that Agents start at the Agent entry, and the human–AI
-collaboration topic's, which stay true; Contributing's steps; and any other paradigm obligation.
+collaboration topic's, which stay true; the steps in Contributing; and any other paradigm
+obligation.
 
 ## Capabilities
 
