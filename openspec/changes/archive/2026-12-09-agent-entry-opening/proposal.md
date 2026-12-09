@@ -46,15 +46,16 @@ of its own, and points maintainers to Contributing, so the requirement holds unc
 
 ## Duties
 
-None of members or Agents doing Data Department work. The act the paragraph governs is changing
-this repository. The rules on that act are these, all of them: Make a change in `CONTRIBUTING.md`,
-whose steps 1 and 2 already ask for `ethos status --json` and a passing `ethos lane prewrite`
-decision; the README's sentence that a change to this repository reads Contributing and that Agents
-start at the Agent entry; and the human–AI collaboration topic's sentence that repository Agents
-also start at the Agent entry (`docs/human-agent.md`). The charter and the other topics hold no
-rule on changing the repository (searched for `prewrite`, `ethos status`, the Agent entry and
-`AGENTS.md`). The declared paragraph adds no step those rules do not already ask, and it is
-installed ETHOS's text, not a restatement composed here.
+None of members or Agents doing Data Department work. The act whose rules it shares is changing this
+repository; a reader who changes nothing is not bound by it. The rules on that act are these, all of
+them: Make a change in `CONTRIBUTING.md`, whose steps 1 and 2 already ask for `ethos status --json`
+and a passing `ethos lane prewrite` decision; the README's sentence that a change to this repository
+reads Contributing and that Agents start at the Agent entry; the human–AI collaboration topic's
+sentence that repository Agents also start at the Agent entry (`docs/human-agent.md`); and the task
+map's sentence that OpenSpec and ETHOS own repository change authority (`docs/README.md`). The
+charter and the other topics hold no rule on changing the repository (searched for `prewrite`,
+`ethos status`, the Agent entry and `AGENTS.md`). The declared paragraph adds no step those rules do
+not already ask, and it is installed ETHOS's text, not a restatement composed here.
 
 ## Impact
 

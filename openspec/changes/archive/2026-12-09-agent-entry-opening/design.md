@@ -34,8 +34,9 @@ compares an entry's opening with it word for word, ignoring only how whitespace 
 
 ## Risks / Trade-offs
 
-- [An Agent doing Data Department work reads the ETHOS paragraph first] → The paragraph speaks only
-  to changing tracked files; the task-map pointer follows it in the same short file.
+- [An Agent doing Data Department work reads the ETHOS paragraph first] → Its first sentences bind
+  whoever changes this repository, not a reader of the guidelines, who needs nothing installed; the
+  task-map pointer follows it in the same short file.
 - [The declaration changes in a later release] → The paradigm reports the entry again, so the drift
   is visible, not silent.
 

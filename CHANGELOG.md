@@ -359,10 +359,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The [Agent entry](AGENTS.md) opens with the paragraph that installed ETHOS declares for every
   governed entry: use the installed ETHOS product, follow `ethos status --json` and the guidance it
   reports, leave Change intent to OpenSpec, and obtain a passing `ethos lane prewrite` decision
-  before changing tracked files. Then it points the way: department work starts at the task map,
-  and a change to this repository reads Contributing. The sentences it dropped restated the
-  human–AI collaboration topic, the charter and Contributing, which keep them; the opening paragraph
-  is ETHOS's text, not a restatement composed here, and asks no step Contributing does not.
+  before changing tracked files. Those sentences bind whoever changes this repository; a reader of
+  the guidelines needs nothing installed. Then the entry points the way: department work starts at
+  the task map, and a change to this repository reads Contributing. The sentences it dropped
+  restated the human–AI collaboration topic, the charter and Contributing, which keep them; the
+  opening paragraph is ETHOS's text, not a restatement composed here, and asks no step Contributing
+  does not.
 - The five [decision records](docs/decisions/README.md) and their index follow installed ETHOS's
   form of a decision record, with no change of ruling. Each record's front matter gives its subject
   as a decision, its date and the current owner of what it decided, and no title carries a status.
@@ -377,7 +379,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   authority, so an edit meets the gates of the full proof before it is committed. `check` takes no
   source paths; `fix` still does.
 - The repository runs ETHOS 0.2.0-beta.14: `.config/mise/config.toml` declares it in place of
-  0.2.0-beta.12, and native `mise lock` holds it with the same three platforms. 0.2.0-beta.13
+  0.2.0-beta.13, the release this edition had bound, and native `mise lock` holds it with the same
+  three platforms.
+  0.2.0-beta.13 0.2.0-beta.13
   moved the common CI model's `jdx/mise-action` pin to v5.3.0, so the GitHub workflow follows the
   projection on that one line; 0.2.0-beta.14 changes nothing in the generated pipelines. The
   guidelines, the gates and the declared commands do not change.

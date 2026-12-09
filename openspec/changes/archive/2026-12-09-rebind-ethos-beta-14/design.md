@@ -35,16 +35,19 @@ paradigm obligations report on its files and whether its pipelines drift from th
   `SHA256SUMS` and that archive's published digest. Alternative considered: the rows another
   governed repository already binds; used only as a cross-check, since a copy of a copy carries its
   errors.
-- Bind the release 48 hours after its publication (2026-12-07 06:06 UTC to 2026-12-09 14:07 CST),
-  outside the 24-hour cooldown that the hosted jobs' Mise moved under on 2026-12-08. The
-  configuration's `minimum_release_age` governs only what Mise resolves; the declaration names one
-  version by URL and checksum and resolves nothing.
+- Bind the release 48 hours after its publication (2026-12-07 14:06 CST to 2026-12-09 14:07 CST).
+  The 24-hour cooldown that the 12-08 Change recorded governed the Mise the hosted jobs install,
+  which that change moved on 2026-12-08; it does not govern this declaration. The configuration's
+  `minimum_release_age` governs only what Mise resolves; the declaration names one version by URL
+  and checksum and resolves nothing.
 - Install with byte-code writing off and check the installed runtime's files against its manifest
   before binding. `hook install` refuses with `hook_runtime_payload_mismatch` when the installed
   runtime holds a file its manifest does not list, which an interpreter run that writes byte code
-  can leave; the sibling governed repository `ddwg-essentials-film` met this in its own
-  0.2.0-beta.14 bind. Only files outside the manifest's inventory, `.pyc` files and
-  `__pycache__` directories, may be removed, and the inventory is compared again before binding.
+  can leave; the sibling governed repository `ddwg-essentials-film` records it as a known open
+  defect at that tag, `installed-image-bytecode-refuses-hook-install`, in its archived 0.2.0-beta.12
+  Change, which keeps that interpreter under `-B`, and its 0.2.0-beta.14 bind applies that
+  workaround. Only files outside the manifest's inventory, `.pyc` files and `__pycache__`
+  directories, may be removed, and the inventory is compared again before binding.
 - Bind the runtime with the locked console's `hook install`, which keeps the selection it replaces
   as the rollback. Reason: one installed runtime decides every lane of the family, and a rollback is
   an activation of the held runtime, not a second declaration.
