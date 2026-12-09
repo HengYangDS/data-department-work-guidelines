@@ -356,9 +356,13 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   outside labelled examples, a rule stated as fact, such as "a member below senior does not lead a
   team", binds like must, unless it continues a should or may. The removed work-practice
   specification stated many such rules at SHALL; the topics now say how all of them bind.
-- The [Agent entry](AGENTS.md) only points the way: department work starts at the task map, and a
-  change to this repository starts at `ethos status` and Contributing. The sentences it drops
-  restated the human–AI collaboration topic, the charter and Contributing, which keep them.
+- The [Agent entry](AGENTS.md) opens with the paragraph that installed ETHOS declares for every
+  governed entry: use the installed ETHOS product, follow `ethos status --json` and the guidance it
+  reports, leave Change intent to OpenSpec, and obtain a passing `ethos lane prewrite` decision
+  before changing tracked files. Then it points the way: department work starts at the task map,
+  and a change to this repository reads Contributing. The sentences it dropped restated the
+  human–AI collaboration topic, the charter and Contributing, which keep them; the opening paragraph
+  is ETHOS's text, not a restatement composed here, and asks no step Contributing does not.
 - The five [decision records](docs/decisions/README.md) and their index follow installed ETHOS's
   form of a decision record, with no change of ruling. Each record's front matter gives its subject
   as a decision, its date and the current owner of what it decided, and no title carries a status.
