@@ -13,5 +13,7 @@ runs as the child of one host ticket. No task changes a check, gate, specificati
 
 ## 2. Verify
 
-- [ ] 2.1 Run the repository's check on the lane head. Done when `mise run check` passes.
-- [ ] 2.2 Run the full proof on the lane head. Done when it reports `proven`.
+- [x] 2.1 Run the repository's check on the lane head. Done when `mise run check` passes. Met on
+      `992a54be`, 2026-12-09 15:39:14 to 15:39:29, exit 0, nine gates.
+- [x] 2.2 Run the full proof on the lane head. Done when it reports `proven`. Met on `992a54be`,
+      2026-12-09 15:40:15 to 15:40:38: `proven`, nine gates.
