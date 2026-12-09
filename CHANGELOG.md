@@ -372,10 +372,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   plans for the repository, on the working files of the contributor's host and without proof
   authority, so an edit meets the gates of the full proof before it is committed. `check` takes no
   source paths; `fix` still does.
-- The repository runs ETHOS 0.2.0-beta.13: `.config/mise/config.toml` declares it in place of
-  0.2.0-beta.12, and native `mise lock` holds it with the same three platforms. The release moves
-  the common CI model's `jdx/mise-action` pin to v5.3.0, so the GitHub workflow follows the
-  projection on that one line. The guidelines, the gates and the declared commands do not change.
+- The repository runs ETHOS 0.2.0-beta.14: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.12, and native `mise lock` holds it with the same three platforms. 0.2.0-beta.13
+  moved the common CI model's `jdx/mise-action` pin to v5.3.0, so the GitHub workflow follows the
+  projection on that one line; 0.2.0-beta.14 changes nothing in the generated pipelines. The
+  guidelines, the gates and the declared commands do not change.
 - [Prove and land](CONTRIBUTING.md#prove-and-land) states what its per-commit run rule implies for
   publishing: GitHub's accepted branch requires the workflow's check on the exact commit, so the
   first publication of a new commit there is refused with `GH006` and the run never starts. The
