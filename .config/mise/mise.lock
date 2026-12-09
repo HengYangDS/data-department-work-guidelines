@@ -3,18 +3,18 @@
 lockfile_version = 3
 
 [[tools."http:ethos"]]
-version = "0.2.0-beta.13"
+version = "0.2.0-beta.14"
 backend = "http:ethos"
-specifiers = ["0.2.0-beta.13"]
+specifiers = ["0.2.0-beta.14"]
 
 [tools."http:ethos"."platforms.linux-arm64"]
-checksum = "sha256:10282300a97ab2c337e36fd4ecfbfa5980064f1eaa84dfc4f34b12fd638b50b6"
-url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.13/ethos-0.2.0-beta.13-linux-arm64.tar.gz"
+checksum = "sha256:e8f7d48de447a61a5a8275944fcf1198241168101d36399e844e5c9d909d750a"
+url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.14/ethos-0.2.0-beta.14-linux-arm64.tar.gz"
 
 [tools."http:ethos"."platforms.linux-x64"]
-checksum = "sha256:3d417fa474da8b6e658e240e665c1c7fd141415948f5eb7cd621fe1e3ee72e8f"
-url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.13/ethos-0.2.0-beta.13-linux-x64.tar.gz"
+checksum = "sha256:1519aa556329560f935b3396d8e478aa6ee98f13733e1b0fbafcf46b4c778aac"
+url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.14/ethos-0.2.0-beta.14-linux-x64.tar.gz"
 
 [tools."http:ethos"."platforms.macos-arm64"]
-checksum = "sha256:0c1b61b09aa453912acae3c9c7315aa1063d98210f314662c90218d49fb51efa"
-url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.13/ethos-0.2.0-beta.13-macos-arm64.tar.gz"
+checksum = "sha256:50da652009625bafc9fc942bac1039783d76c9e4db90972ee301996bd1ff2aee"
+url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.14/ethos-0.2.0-beta.14-macos-arm64.tar.gz"
