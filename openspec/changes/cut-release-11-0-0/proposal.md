@@ -21,15 +21,14 @@ increment.
 
 ## What Changes
 
-- `VERSION` moves from 10.3.0 to 11.0.0.
-- `Unreleased` stays as it is. Step 3 of
-  [publishing a release](../../../CONTRIBUTING.md#publish-a-release) moves it under a dated heading when
-  the source is cut.
+- `VERSION` moves from 10.3.0 to 11.0.0, and the prepared source lands on `dev`.
+- `Unreleased` stays as it is until the cut. After DR-0006's rewrite, steps 3 to 5 of
+  [publishing a release](../../../CONTRIBUTING.md#publish-a-release) move it under a dated
+  heading, sign the tag, create the Release on each peer and check the links.
 - No specification, topic, check or contributor command changes for this release.
 
-Out of scope: the one rewrite of published history that DR-0006 records and that precedes this
-edition; the tag, the Forge Release and the checks after publication, which steps 3 to 5 of
-publishing a release cover.
+Out of scope: the one rewrite of published history that DR-0006 records and that precedes the
+cut.
 
 ## Capabilities
 
@@ -45,15 +44,17 @@ so `.openspec.yaml` sets `skip_specs: true`.
 
 ## Duties
 
-None of members or Agents doing Data Department work. Setting a version and keeping the notes
-tied to `dev` binds no one who reads or cites the guidelines, so no topic changes.
+None of members or Agents doing Data Department work. Setting the edition's number binds no one
+who reads or cites the guidelines, so no topic changes.
 
 ## Impact
 
-- DR-0006's rewrite must land first. The requirement
-  [Published history changes only by the recorded decision](../../../openspec/specs/publication/spec.md)
+- DR-0006's rewrite must land first. The scenario "A replaced commit is cited", under the
+  requirement
+  [Published history changes only by the recorded decision](../../../openspec/specs/publication/spec.md),
   says that before the next edition is released, the accepted branch tracks a map from each
   replaced commit to its counterpart.
+- The Change stays active on `dev` from its landing until step 5 has its evidence.
 - Both Forges receive the edition through the steps in [Contributing](../../../CONTRIBUTING.md); source
   jobs, the signed tag and the Release are observed per peer, and neither peer's evidence
   substitutes for the other's.
