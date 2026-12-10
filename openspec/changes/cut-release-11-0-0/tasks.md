@@ -16,19 +16,29 @@ runs as the child of one host ticket. That ticket's START and DONE lines are rec
 
 ## 2. Verify and land
 
-- [ ] 2.1 Run the repository's check on the lane head. Done when `mise run check` passes, with all
-      nine gates passing on the commit it names.
-- [ ] 2.2 Run the full proof of this Change on the lane head. Done when
+- [x] 2.1 Run the repository's check on the lane head. Done when `mise run check` passes, with all
+      nine gates passing on the commit it names. Evidence: the check at `e97884f3` passed, nine
+      gates passing and none failing, released 23:08:15 CST on 2026-12-10 (ticket 1 in
+      `build/evidence/cut-release-11-0-0/host-ticket-lines.md`).
+- [x] 2.2 Run the full proof of this Change on the lane head. Done when
       `ethos prove --execute --full --change cut-release-11-0-0` reports `proven` and its
-      Attestation names the lane head given to `--expect-head`.
-- [ ] 2.3 Publish this head to a proposal ref and read that ref's run at it until it ends, as
+      Attestation names the lane head given to `--expect-head`. Evidence: the proof at `12bc2d6b`
+      reported `pass proven` and issued Attestation `2d698c13…` at 16:22:59Z on 2026-12-10; the
+      same Change had been proven at `e97884f3` and `158828d7` before it.
+- [x] 2.3 Publish this head to a proposal ref and read that ref's run at it until it ends, as
       [Prove and land](../../../CONTRIBUTING.md#prove-and-land) says. Done when the proposal ref
-      holds the head on the peer and its run has ended.
-- [ ] 2.4 Land the proven Change on `dev`, publish the accepted and release branches to both
+      holds the head on the peer and its run has ended. Evidence: GitHub run 48593859365 for
+      `proposal/20261210-release-11-0-0` concluded `success` at 02:29:07 CST on 2026-12-11.
+- [x] 2.4 Land the proven Change on `dev`, publish the accepted and release branches to both
       peers, and read each peer's own runs. Done when each peer's accepted ref holds the head and
       `ethos publish --observe-hosted --expect-head OID --json` reports that peer as `passed`.
-- [ ] 2.5 Retire the proposal ref. Done when each peer's heads, read back, hold no
-      `refs/heads/proposal/20261210-release-11-0-0`.
+      Evidence: GitLab pipelines 22979 and 22980 succeeded; GitHub runs 48617597857 (`dev`) and
+      48617624201 (`main`) concluded `success`; the observation at 02:45:19 CST on 2026-12-11
+      reported both peers `passed` with no observation gaps.
+- [x] 2.5 Retire the proposal ref. Done when each peer's heads, read back, hold no
+      `refs/heads/proposal/20261210-release-11-0-0`. Evidence: the retirement applied at 02:34:53
+      CST on 2026-12-11, and `git ls-remote` against both peers at 02:46:29 CST listed `dev` and
+      `main` only.
 
 ## 3. Publish
 
