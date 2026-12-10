@@ -13,11 +13,11 @@ routes, and contributor commands.
   Changelog entry that support it named.
 - `VERSION` reads 11.0.0 before the source is cut, and `Unreleased` keeps its notes until step 3
   of [publishing a release](../../../CONTRIBUTING.md#publish-a-release) moves them.
+- After DR-0006's rewrite, the edition is cut, tagged and released on each peer by steps 3 to 5.
 
 **Non-Goals:**
 
-- Rewriting published history, signing the tag, creating the Forge Release or running the
-  post-publication checks. DR-0006 covers the rewrite and precedes this edition.
+- Rewriting published history. DR-0006 covers the rewrite, and it precedes this edition's cut.
 - Changing any specification, topic, check or contributor command for the release.
 
 ## Decisions
@@ -30,27 +30,38 @@ routes, and contributor commands.
   because a reader who followed the old procedure can no longer find it, and the Changelog records
   the department head's decisions that removed it.
 - **The 27 removed specification requirements support the judgement but do not carry it alone.**
-  DR-0007 settles that the topics, not the specifications, state duties; a specification states
-  what the repository promises its readers and maintainers. The major increment therefore rests on
+  DR-0007 settles that the topics are the only normative text for a work duty; a specification
+  states what the repository promises its readers, the projects that cite it, and its maintainers.
+  The major increment therefore rests on
   the growth page and the two work-practice duties, not on the specification removals.
 - **`VERSION` moves inside this Change.** Step 1 of publishing a release sets it under the Change,
   so the number and the Change that justifies it land together.
-- **Publication waits for DR-0006.** The requirement "A replaced commit is cited" says that before
-  the next edition is released, the accepted branch tracks a map from each replaced commit to its
+- **Publication waits for DR-0006.** The scenario "A replaced commit is cited", under the
+  requirement "Published history changes only by the recorded decision", says that before the next
+  edition is released, the accepted branch tracks a map from each replaced commit to its
   counterpart, and Contributing says the next edition waits until it does. Preparing the source
   now does not order that rewrite or date it.
+- **The Change lands active.** Step 2 accepts the prepared source on `dev`; steps 3 to 5 still owe
+  the cut, the tag, the Release and their observation. Prove and land in Contributing keeps a
+  Change that still owes delivery active until it has it, so this Change archives after step 5.
+  Alternative considered: hold the source in the Work Lane until the rewrite is dated; rejected,
+  because the lane would have to follow every Change that lands on `dev` in the meantime, and the
+  number would reach the accepted branch only on the day of the release.
 
 ## Risks / Trade-offs
 
-- [The rewrite is delayed, so 11.0.0 stays tagged off] → The edition remains prepared but
-  untagged, which the requirement "A release is prepared but not yet tagged" allows; `Unreleased`
-  keeps growing and step 3 moves all of it under the dated heading when the source is cut.
+- [The rewrite is delayed, so `dev` names 11.0.0 for weeks without a tag] → Step 1 of publishing
+  a release leaves exactly this state: the number set and the notes under `Unreleased`. Nothing
+  is claimed as released from it; the scenario "A release is prepared but not yet tagged" says
+  that even a dated heading claims no tag or Release. `Unreleased` keeps growing, and step 3
+  moves all of it under the dated heading when the source is cut.
 - [`VERSION` reaches a check that reads it before the edition is published] → The checks read
   whichever number the checkout carries; a failure there names the reader and is fixed in this
   Change rather than by moving the number back.
 
 ## Migration Plan
 
-Set `VERSION`, run the repository's check and the full proof on the lane head, then land the
-accepted Change through ETHOS. The tag, the Release and the post-publication checks run after
-DR-0006's rewrite has landed and been published.
+Set `VERSION`, run the repository's check and the full proof of the Change on the lane head, then
+land it on `dev` and publish it to both peers through ETHOS. The cut, the tag, the Release and the
+checks after publication run after DR-0006's rewrite has landed and been published; the Change
+archives once they have their evidence.
