@@ -1,6 +1,6 @@
 ## Why
 
-Steps 3 and 4 of the [release steps](../../../CONTRIBUTING.md#publish-a-release) did not produce
+Steps 3 and 4 of the [release steps](../../../../CONTRIBUTING.md#publish-a-release) did not produce
 11.0.0 as written, on 2026-12-11 (`build/evidence/cut-release-11-0-0/delivery-0ca79943.md`; every
 `build/evidence/` path here is in the main checkout and ignored by Git). Step 3 asks to "sign an
 annotated `vX.Y.Z` tag"; a plain `git tag -s v11.0.0` was refused by the reference-transaction hook
@@ -72,17 +72,17 @@ narrowed.
 No duty of members and Agents doing the department's work changes. Publishing an edition is a
 maintainer act, and these are all the rules on it in the charter and the topics, found by searching
 both for tag, release, edition, publish and publication:
-[guideline stewardship](../../../docs/charter.md#guideline-stewardship), on what `VERSION` names
+[guideline stewardship](../../../../docs/charter.md#guideline-stewardship), on what `VERSION` names
 and on using the signed tag for exact released content; the
-[fourth non-negotiable boundary](../../../docs/charter.md#four-non-negotiable-boundaries), on
-claimed completion; and, in [delivery](../../../docs/deliver.md),
-[naming the state](../../../docs/deliver.md#name-the-state-not-the-effort), whose "Published"
+[fourth non-negotiable boundary](../../../../docs/charter.md#four-non-negotiable-boundaries), on
+claimed completion; and, in [delivery](../../../../docs/deliver.md),
+[naming the state](../../../../docs/deliver.md#name-the-state-not-the-effort), whose "Published"
 state may not be inferred from verification, and
-[evidence setting the limit of the claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim),
+[evidence setting the limit of the claim](../../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim),
 whose rows say a merged change is not yet published and a published revision not yet in effect. The
 other matches govern other acts, for example data production releases in
-[data](../../../docs/data.md), release readiness and the release of a blocked state in
-[decisions](../../../docs/decide.md), and, in [growth](../../../docs/grow.md), a rule on delegations
+[data](../../../../docs/data.md), release readiness and the release of a blocked state in
+[decisions](../../../../docs/decide.md), and, in [growth](../../../../docs/grow.md), a rule on delegations
 that applies from the first period after the edition that publishes it. None changes; the tag stays
 signed and each Forge's release still needs its own evidence.
 
