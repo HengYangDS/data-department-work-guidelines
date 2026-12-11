@@ -1,0 +1,33 @@
+Every command named here is light, except the repository's check and the full proof: each of those
+runs as the child of its own host ticket. Their START and DONE lines are recorded in
+`build/evidence/correct-the-release-steps/host-ticket-lines.md`, which records the tickets, not the
+tasks.
+
+## 1. Correct the steps
+
+- [x] 1.1 Rewrite step 3 to release the cut commit with `ethos land --release`. Done when the step
+      names `ethos land --release --expect-head OID --release-head OID --tag vX.Y.Z --json` and its
+      `next` command, says that a release tag `git tag` makes is refused, keeps `git tag -v` and the
+      tag's publication, and each flag reads in installed `ethos land --help`.
+      Met 2026-12-11 22:18: the four flags read in `ethos land --help` of 0.2.0-beta.14; `prose`,
+      `markdown-lint` and `markdown-links` passing on the working files.
+- [x] 1.2 Rewrite step 4's notes and title. Done when the step states the `History:` line with
+      GitLab's link to GitHub's comparison, the section without its heading and links absolute on
+      that Forge at the tag, both commands carry the `vX.Y.Z` title, `--title` and `--name` read in
+      the installed `--help` of `gh` and `glab`, and the page defines `OWNER/REPO`.
+      Met 2026-12-11 22:18: `--title` in `gh` 2.107.0 and `--name` in `glab` 1.138.0 read in their
+      `--help`; `gh repo view --json nameWithOwner` reads
+      `HengYangDS/data-department-work-guidelines`.
+- [x] 1.3 Record the change under `Unreleased`. Done when the Changelog holds one entry for both
+      steps and `ethos lane format --check --json` passes.
+      Met 2026-12-11 22:18: one `Fixed` entry under `Unreleased`; `lane format --check` passing.
+
+## 2. Verify
+
+- [ ] 2.1 Have the change reviewed by a reader who has not seen it. Done when every finding is
+      answered in the text or in this Change's design.
+- [ ] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes and all
+      nine gates pass on the commit it names.
+- [ ] 2.3 Run the full proof of this Change on the lane head. Done when
+      `ethos prove --execute --full --change correct-the-release-steps --expect-head OID --json`
+      reports `proven`.

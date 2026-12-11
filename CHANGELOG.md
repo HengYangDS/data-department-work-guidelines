@@ -12,6 +12,20 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Fixed
+
+- Steps 3 and 4 of [publishing a release](CONTRIBUTING.md#publish-a-release), followed as written,
+  now give a signed tag and Releases like the earlier ones. Step 3 releases the cut commit with
+  `ethos land --release`, which signs the annotated tag: when the old step 3 was followed for 11.0.0
+  on 2026-12-11, installed ETHOS's hook refused a plain `git tag -s`. Step 4 titles each Release
+  with its tag, through `--title` for `gh` and `--name` for `glab`, and states the notes that every
+  Release since `v7.0.12` carries: a `History:` line linking that Forge's comparison of the previous
+  tag with the new one, and on GitLab GitHub's as well, then the version's Changelog section without
+  its heading, each relative link made absolute on that Forge at the tag. The old step 4's GitHub
+  command had left 11.0.0's Release without a title until it was set by hand. The page now defines
+  that command's `OWNER/REPO`. No requirement of the publication specification changes
+  (`skip_specs`).
+
 ## [11.0.0] - 2026-12-11
 
 ### Added
