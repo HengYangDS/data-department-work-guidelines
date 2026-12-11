@@ -35,8 +35,10 @@ tickets, not the tasks.
       Met 2026-12-11 22:26: round 1, on the uncommitted change, found eleven, answered in
       `755d71d3`; round 2 found ten fixed, one partly fixed and four new problems, all answered in
       the next commit (`review-1.md` and `review-2.md` in the evidence folder).
-- [ ] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes and all
-      nine gates pass on the commit it names.
+- [x] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes and all
+      nine gates pass on the commit it names. Met at `5a651697`: the ticket released at 22:29:11 CST
+      on 2026-12-11, exit 0, `passing_count` 9, none failing (ticket 1 in
+      `host-ticket-lines.md`).
 - [ ] 2.3 Run the full proof of this Change on the lane head. Done when
       `ethos prove --execute --full --change correct-the-release-steps --expect-head OID --json`
       reports `proven`.
