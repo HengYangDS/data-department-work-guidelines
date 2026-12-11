@@ -14,50 +14,62 @@ relations:
 
 ## Context
 
-On 2026-12-03 the department head chose that 11.0.0 waits for the rewrite DR-0006 records. That
-rewrite is carried out by ETHOS, and its rebuild landing is not built: ETHOS's `dev` at
-`f7426e47`, read on 2026-12-11, holds no active Change for it, and ETHOS estimated on 2026-12-03
-that it comes after 0.2.0, earliest 2027-01-02. This repository had already set `VERSION` to
-11.0.0 and left its notes under `Unreleased`, and its release steps said the next edition waits
-until the accepted branch tracks the rewrite's commit map. DR-0006 named the sixteen tags
-`v8.0.0` to `v10.3.0` as the ones the rewrite recreates, and an edition released before the
-rewrite adds a seventeenth that the record did not name.
+On 2026-12-03 the department head chose that 11.0.0 waits for the rewrite DR-0006 records, and
+the release steps said that the next edition waits until the accepted branch tracks the rewrite's
+commit map. ETHOS carries out that rewrite with its history rebuild, whose second landing applies
+a rewrite and is not built: ETHOS's `dev` at `66d22b66`, read on 2026-12-11, holds no active Change
+for it. On 2026-12-03 the department head placed that landing in ETHOS's first batch after 0.2.0,
+as the ETHOS product session relayed his word, and that session estimated the earliest date as
+2027-01-02. This repository had set `VERSION` to 11.0.0 with its notes under `Unreleased`, and
+`dev` on both Forges has carried that number since 2026-12-11.
+
+DR-0006 counted the release tags the rewrite recreates when the department head decided: sixteen,
+`v8.0.0` to `v10.3.0`. Removing the line from the oldest commit it ends gives new ids to that
+commit and every later one, so an edition released before the rewrite adds a tag that the rewrite
+also recreates.
 
 On 2026-12-11 the department head chose, among four routes put to him, to release 11.0.0 before
 the rewrite rather than wait.
 
 ## Decision
 
-The edition 11.0.0 is released before the rewrite. The rewrite's tag set is every release tag
-published on the accepted branch before it runs: the sixteen from `v8.0.0` to `v10.3.0`, and
-`v11.0.0`, which this decision places before the rewrite. The map from each replaced commit to its
-counterpart is due before the first edition released after the rewrite; an edition released before
-the rewrite waits for nothing. Everything else DR-0006 says stands.
+The edition 11.0.0 is released before the rewrite. The rewrite therefore recreates every release
+tag on a commit it replaces and published before it runs: the sixteen DR-0006 counted, `v11.0.0`,
+and any later edition released before the run. The commit map is due before the first edition
+released after the rewrite; an edition released before the rewrite needs no commit map. Everything
+else DR-0006 says stands.
 
 ## Alternatives Rejected
 
-- Waiting for ETHOS's rebuild landing, as the choice of 2026-12-03 did, keeps the order DR-0006
-  assumed, but leaves `dev` naming an untagged edition for weeks under a date this repository does
-  not control.
+- Waiting for ETHOS's second landing, the order chosen on 2026-12-03, leaves `dev` naming an
+  untagged edition for weeks, under a date this repository does not control.
 - Rewriting the history here, outside ETHOS, would finish now, but DR-0006 names ETHOS as the
-  executor, and the publication requirement allows no history move outside the recorded decision.
-- Asking ETHOS to bring its second landing forward was put to the owner as a route. It displaces
-  the work planned before 0.2.0's freeze, and the owner did not take it.
+  executor, and the publication requirement allows no history change outside the recorded
+  decision.
+- Asking ETHOS to bring its second landing forward displaces the work planned before its 0.2.0
+  release, and the department head did not take it.
 
 ## Consequences and Boundary
 
-The rewrite recreates one more tag and one more Release than DR-0006 named at acceptance, with the
-same name, message and notes, and under the same signature conditions. A reader who pins
-`v11.0.0`'s commit by id resolves it through the map once the rewrite publishes. Everything else
-stands: the rewrite changes only the line "Generated with Claude Code" and the blank line above
-it, commits keep their trees, authors, committers and dates, both Forges lift protection only
-while it runs, and a later rewrite needs its own record. This record decides an order and a tag
-set; the release steps stay with [Contributing](../../CONTRIBUTING.md#publish-a-release).
+The rewrite recreates `v11.0.0` and its Release, and any later edition released before it runs,
+under the conditions of the publication requirement
+[Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md).
+
+The edition gives up one thing the earlier order kept: 11.0.0's tree cites commits that the
+rewrite replaces, among them DR-0005's three links at `019e53b9`, DR-0006's `3f9ee3aa`, DR-0007's
+`69c215c4` and ids in archived Changes. A recreated commit keeps its original's tree, so
+`v11.0.0` carries those citations for good. They resolve through the commit map, and the files
+that DR-0005 links stay readable at the recreated `v10.3.0`, whose tree is unchanged. Correcting
+the live citations on `dev` stays with the Change that follows the rewrite.
+
+This record decides an order and its consequence for the tag set. The release steps stay with
+[Contributing](../../CONTRIBUTING.md#publish-a-release), and a later rewrite of any kind still needs
+its own decision record and Change.
 
 ## Evidence and Revisit
 
-The department head decided on 2026-12-11, answering the four routes put to him. The in-scope tags
-were read on 2026-12-11 at `3049e147`, where Git listed sixteen tags from `v8.0.0` to `v10.3.0`;
-`v11.0.0` enters the set when this decision's Change tags it. Revisit if the rewrite is abandoned
-or replaced, or if an edition other than the first after the rewrite is released before its map
-lands.
+The department head decided on 2026-12-11, answering the four routes put to him. Git at
+`3049e147` holds 52 release tags; sixteen of them, `v8.0.0` to `v10.3.0`, name commits that
+descend from `65b59dcc`, the oldest commit the rewrite replaces. `v11.0.0` enters the set when the
+Change `cut-release-11-0-0` tags it. Revisit if the rewrite is abandoned or replaced, or if an
+edition is released after the rewrite before its commit map lands.

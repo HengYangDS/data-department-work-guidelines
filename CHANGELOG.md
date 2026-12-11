@@ -28,17 +28,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   2026-12-01 to rewrite the history of `dev` once, from its commit of 2026-10-23 onward, removing
   the line `Generated with Claude Code` from 73 commit messages. A new requirement,
   [Published history changes only by the recorded decision](openspec/specs/publication/spec.md),
-  allows that rewrite alone: commits keep their content, authors and dates, and the release tags,
-  from `v8.0.0` onward, keep their names and messages on the new commits;
-  [DR-0008](docs/decisions/dr-0008-release-before-the-rewrite.md) adds every edition released
-  before the rewrite to that set, `v11.0.0` first. The
+  allows that rewrite alone: commits keep their content, authors and dates, and the release tags
+  from `v8.0.0` onward keep their names and messages on the new commits. The
   [release steps](CONTRIBUTING.md#publish-a-release) point to it. After the
   rewrite, a clone made before it must be cloned again or reset to a Forge's `dev`.
 - [DR-0008](docs/decisions/dr-0008-release-before-the-rewrite.md) records the department head's
   decision of 2026-12-11 that 11.0.0 is released before DR-0006's rewrite, which ETHOS carries out
-  when its rebuild lands, and that the rewrite then recreates every tag published before it,
-  `v11.0.0` included. The map from replaced commits to their counterparts is due before the first
-  edition released after the rewrite; an edition released before it waits for nothing.
+  later, so that the rewrite also recreates `v11.0.0`. The commit map is due before the first
+  edition released after the rewrite; an edition released before it needs no commit map.
 - [DR-0007](docs/decisions/dr-0007-topics-are-the-normative-text.md) records the department head's
   decision of 2026-12-01 that the topics are the only text that states a work duty of members and
   Agents; a specification states what the repository promises its readers, the projects that cite

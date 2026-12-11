@@ -3,74 +3,73 @@
 See [proposal.md](proposal.md) — Why. The constraints that shape the approach:
 
 - The record form fixes a record at acceptance and gives `updates` and `updated_by` for a part
-  another record changes (installed ETHOS's `docs-registry.md`, "The life of a record"), so
-  DR-0006 is not rewritten and not superseded.
-- The publication requirement "Published history changes only by the recorded decision" allows
-  "the one rewrite DR-0006 records" and makes the map due before the next edition is released.
-  Its scenario "The decided rewrite reaches a peer" already says each recreated tag keeps its name
-  and message and each Release carries its original notes.
-- The Change `cut-release-11-0-0` is active on `dev` at `3049e147` and its task 3.1 waits for the
+  another record changes (installed ETHOS's `docs-registry.md`, "The life of a record").
+- The publication requirement "Published history changes only by the recorded decision" sets what
+  the rewrite keeps; its scenario "A replaced commit is cited" makes the map due once the rewrite
+  has been published.
+- The Change `cut-release-11-0-0` is active on `dev` at `3049e147`, and its task 3.1 waited for the
   rewrite.
-- The pre-rewrite baseline is kept in `build/evidence/history-rewrite-baseline/`, read on
-  2026-12-01.
+- The pre-rewrite baseline in `build/evidence/history-rewrite-baseline/` was read on 2026-12-01 and
+  holds neither `v11.0.0` nor the commits since.
 
 ## Goals / Non-Goals
 
 **Goals:**
 
 - 11.0.0 is released without waiting for a landing this repository does not own.
-- The rewrite still covers every release tag published before it, `v11.0.0` included.
-- Each fact has one owner: the record states the scope and reason, the release steps state the
-  order, and the Changelog points at them.
-- Every sentence the change makes untrue is corrected, the earlier `Unreleased` entry included.
+- Each fact has one owner: DR-0008 the decision and its reason, the release steps the order a
+  maintainer follows, the Changelog the record of the change.
+- Every sentence the change makes untrue is corrected, the earlier `Unreleased` entry and the text
+  of `cut-release-11-0-0` included.
 
 **Non-Goals:**
 
-- Running, dating or ordering the rewrite. ETHOS carries it out; this Change only places the
-  edition before it.
-- Changing the rewrite's executor, its transformation, or the requirement's text.
-- Changing any release step, any check or gate.
-- A second edition before the rewrite. The tag set is a range, so one could ship, but nothing here
-  prepares it.
+- Running, dating or scoping the rewrite, or changing its executor, its transformation or the
+  requirement's text.
+- Changing any release step, check or gate.
+- Preparing a second edition before the rewrite. The tag set is open-ended, so one could ship, but
+  nothing here prepares it.
 
 ## Decisions
 
-- **A new record updates DR-0006; the accepted record is not rewritten.** The form fixes a record
-  at acceptance, and DR-0006's ruling stands apart from the tag count. Alternative considered:
-  rewriting DR-0006 in place; rejected, because the form forbids it. Alternative considered:
-  superseding DR-0006; rejected, because most of it still governs and a superseding record must
-  restate what it keeps, copying the rewrite's whole condition set.
-- **The tag set is a range that ends at the run, not a fixed count.** "Every release tag from
-  `v8.0.0` to the last edition released before the rewrite", sixteen tags at the decision and
-  seventeen once `v11.0.0` is tagged. A fixed number would be wrong the moment another edition
-  shipped first, and the requirement speaks of every published tag; the Change that checks the
-  rewrite derives the set from Git at its head.
-- **The order is stated once, in the release steps, and the reason once, in DR-0008.** A
-  maintainer reads the steps; a reader asking why reads the record. `11.0.0` is named in the
-  record, not in the steps, where a value that every edition changes would go stale.
+- **A new record updates DR-0006; DR-0006 is neither rewritten nor superseded.** DR-0006's ruling,
+  its alternatives and its boundary all still govern, and DR-0008 adds an order and the tag it
+  brings into the rewrite. Alternative considered: rewriting DR-0006 in place; the record form
+  forbids it. Alternative considered: superseding DR-0006; a superseding record must restate what
+  it keeps, and here that is almost all of DR-0006.
+- **The tag set follows DR-0006's definition, not a count.** DR-0006 defines the rewrite by its
+  oldest replaced commit, so every release tag on a later commit is in it: sixteen when the
+  department head decided, seventeen once `v11.0.0` is tagged. Writing a number would be wrong the
+  moment another edition shipped first; the Change that checks the rewrite derives the set from Git
+  at the run's head.
+- **The release steps carry the order, and DR-0008 the reason.** The Changelog records both, as it
+  records every change; no other place states the order. `11.0.0` is named in the record, not in
+  the steps, where a value that every edition changes would go stale.
 - **The map is due before the first edition released after the rewrite, not before 11.0.0.** The
-  scenario sits under the rewrite's requirement and speaks of the edition that follows it; 11.0.0
-  cites no replaced commit and precedes it.
+  scenario sits under the rewrite's requirement and applies once the rewrite has been published.
+  The earlier sentence in the release steps was stricter than the scenario, and this Change aligns
+  it.
 - **The Change `cut-release-11-0-0` changes in place.** It is active and only its precondition
-  moved; a second Change restating its tasks would duplicate them (DR-0005).
-- **The Changelog states the tag scope by pointing at the record.** One owner, and no count to
-  correct again when the set moves.
+  moved; a second Change restating its tasks would give them two owners.
 
 ## Risks / Trade-offs
 
-- [The rewrite recreates one more tag and Release than DR-0006 named at acceptance] → DR-0008
-  records it before the first tag moves, and the requirement's scenario already covers recreating
-  a tag and a Release with their original names, messages and notes.
-- [A reader pins `v11.0.0`'s commit by id, and the rewrite replaces it] → the map translates it;
-  the requirement already tells readers that a clone made before the rewrite must be reset.
-- [ETHOS never builds its rebuild landing] → the exception stays unused. Nothing here depends on
-  the rewrite happening.
-- [Another edition ships before the rewrite] → the range's end moves with it, and DR-0008's
-  decision covers every tag published before the rewrite rather than a list.
+- [11.0.0's tree cites commits the rewrite replaces, so `v11.0.0` keeps those citations once it is
+  recreated] → DR-0008 states it. They resolve through the map, the files DR-0005 links stay
+  readable at the recreated `v10.3.0`, whose tree is unchanged, and correcting the live citations
+  on `dev` stays with the Change that follows the rewrite.
+- [The rewrite recreates `v11.0.0` and its Release, which DR-0006 did not count] → the
+  requirement's scenario "The decided rewrite reaches a peer" already covers recreating any tag and
+  Release with its original name, message and notes.
+- [ETHOS plans the rewrite from the sixteen tags that the scope approved on 2026-12-05 named] → the maintainer who lands this Change tells the ETHOS product session once DR-0008 is on
+  `dev`, naming the record and the added tag.
+- [The 2026-12-01 baseline lacks `v11.0.0` and its Release] → the Change that checks the rewrite
+  reads Git and both Forges again at the run's head; the Release's notes are the edition's
+  Changelog section, which Git keeps.
+- [ETHOS never builds its second landing] → the exception stays unused; nothing here depends on it.
 
 ## Migration Plan
 
 Land this Change on `dev` and publish it to both peers, then run the steps of
-`cut-release-11-0-0` from task 3.1. When ETHOS ships its rebuild landing, the rewrite reads
-DR-0006 as DR-0008 updates it, and the Change that checks the rewrite derives the tag set from Git
-at the run's head.
+`cut-release-11-0-0` from task 3.1. When ETHOS's second landing ships, the rewrite reads DR-0006 as
+DR-0008 updates it.
