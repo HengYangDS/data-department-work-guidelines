@@ -7,6 +7,7 @@ decision_status: accepted
 date: 2026-12-01
 relations:
   current_owner: ../../openspec/specs/publication/spec.md
+  updated_by: DR-0008
 ---
 
 # DR-0006: One Rewrite of Published History
@@ -20,7 +21,9 @@ commit on `dev` already has the owner as author and committer and a good signatu
 co-author line; the line ends 73 commit messages, written from 2026-10-23 to 2026-11-04. Removing
 it from the oldest gives new ids to that commit and every later one: 290 of the 1,008 commits on
 `dev` when the owner decided, and the 16 signed release tags from `v8.0.0` to `v10.3.0`, which must
-be recreated on the new commits. The repository's rules promised readers that published history and
+be recreated on the new commits. (Added to by
+[DR-0008](dr-0008-release-before-the-rewrite.md).) The repository's rules promised readers that
+published history and
 release tags never change, and the film repositories rely on that promise by pinning a release
 commit by its full id. The owner had to choose whether to break the promise once or to change it.
 
