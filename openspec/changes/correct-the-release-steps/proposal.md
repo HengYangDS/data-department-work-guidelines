@@ -1,19 +1,19 @@
 ## Why
 
 Steps 3 and 4 of the [release steps](../../../CONTRIBUTING.md#publish-a-release) did not produce
-11.0.0 as written, on 2026-12-11 (`build/evidence/cut-release-11-0-0/delivery-0ca79943.md`). Step 3
-asks to "sign an annotated `vX.Y.Z` tag"; a plain `git tag -s v11.0.0` was refused by the
-reference-transaction hook that installed ETHOS 0.2.0-beta.14 arms
-(`release_ref_move_not_admitted`), and the command the refusal named, `ethos land --release`,
-created the signed tag. Step 4's
-`gh release create` command left the GitHub Release without a title until it was set by hand, and
-every Release since `v7.0.12` on both Forges is titled with its tag. Step 4 also says to copy the
-Changelog section and that a later peer gets the same notes, but every Release since `v7.0.12` opens
-with a `History:` line, linking that Forge's comparison with the previous tag and, on GitLab,
-GitHub's as well, and carries the section with its relative links made absolute on that Forge at the
-tag, as the Changelog's relative links do not resolve in a Release. Those Releases were read from
-the 2026-12-01 baseline `build/evidence/history-rewrite-baseline/github-releases.json` and
-`gitlab-releases.json`, and `v10.2.0`, `v10.3.0` and `v11.0.0` again from each Forge on 2026-12-11
+11.0.0 as written, on 2026-12-11 (`build/evidence/cut-release-11-0-0/delivery-0ca79943.md`; every
+`build/evidence/` path here is in the main checkout and ignored by Git). Step 3 asks to "sign an
+annotated `vX.Y.Z` tag"; a plain `git tag -s v11.0.0` was refused by the reference-transaction hook
+that installed ETHOS 0.2.0-beta.14 arms (`release_ref_move_not_admitted`), and the command the
+refusal named, `ethos land --release`, created the signed tag. Step 4's `gh release create` command
+left the GitHub Release without a title until it was set by hand, and every Release since `v7.0.12`
+on both Forges is titled with its tag. Step 4 also says to copy the Changelog section and that a
+later peer gets the same notes, but every Release since `v7.0.12` opens with a `History:` line,
+linking that Forge's comparison with the previous tag and, on GitLab, GitHub's as well, and carries
+the section with its relative links made absolute on that Forge at the tag, as the Changelog's
+relative links do not resolve in a Release. Those Releases were read from the 2026-12-01 baseline
+`build/evidence/history-rewrite-baseline/github-releases.json` and `gitlab-releases.json`, and
+`v10.2.0`, `v10.3.0` and `v11.0.0` again from each Forge on 2026-12-11
 (`build/evidence/correct-the-release-steps/releases-read-20261211.json`). The department head chose
 on 2026-12-11 to correct step 3 (`build/evidence/correct-the-release-steps/owner-approval.md`); step
 4's two gaps are the same kind, a step whose literal instruction does not give the edition the steps
@@ -30,6 +30,8 @@ publish.
   Changelog section without its heading, its relative links made absolute on that Forge at the tag.
   It titles the Release `vX.Y.Z` through `gh release create --title` and
   `glab release create --name`, and defines the `OWNER/REPO` its GitHub command uses.
+- The paragraph under the Check table defines `PEER`, which steps 3 and 5 use, from the release
+  declaration.
 - One `Unreleased` Changelog entry records both.
 
 Out of scope: any other step, gate or check; a tool that writes the notes, which stays outside the
@@ -45,7 +47,8 @@ None.
 ### Modified Capabilities
 
 None. `openspec/specs` was searched for tag, signed, Release, notes, title, History, contributor
-and command, and four requirements govern the act; none is contradicted or narrowed.
+and command, and three requirements and one scenario govern the act; none is contradicted or
+narrowed.
 
 - "Versions follow the compatibility of the public surface" in `publication` counts contributor
   commands in the public surface. The steps named no command for signing the tag, and the one they
@@ -85,7 +88,7 @@ signed and each Forge's release still needs its own evidence.
 
 ## Impact
 
-- `CONTRIBUTING.md` steps 3 and 4 of "Publish a release" and the paragraph after them change; no
-  other section does.
+- In `CONTRIBUTING.md`, steps 3 and 4 of "Publish a release", the paragraph after them and the
+  paragraph under the Check table change; nothing else does.
 - The next edition takes at least a patch increment for the corrected contributor commands.
 - `tasks.md` is the sole progress ledger.

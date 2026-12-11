@@ -1,7 +1,7 @@
 Every command named here is light, except the repository's check and the full proof: each of those
-runs as the child of its own host ticket. Their START and DONE lines are recorded in
-`build/evidence/correct-the-release-steps/host-ticket-lines.md`, which records the tickets, not the
-tasks.
+runs as the child of its own host ticket. Their START and DONE lines are recorded in the main
+checkout's `build/evidence/correct-the-release-steps/host-ticket-lines.md`, which records the
+tickets, not the tasks.
 
 ## 1. Correct the steps
 
@@ -13,19 +13,28 @@ tasks.
       `markdown-lint` and `markdown-links` passing on the working files.
 - [x] 1.2 Rewrite step 4's notes and title. Done when the step states the `History:` line with
       GitLab's link to GitHub's comparison, the section without its heading and links absolute on
-      that Forge at the tag, both commands carry the `vX.Y.Z` title, `--title` and `--name` read in
-      the installed `--help` of `gh` and `glab`, and the page defines `OWNER/REPO`.
+      that Forge at the tag, both commands carry the `vX.Y.Z` title, and `--title` and `--name` read
+      in the installed `--help` of `gh` and `glab`.
       Met 2026-12-11 22:18: `--title` in `gh` 2.107.0 and `--name` in `glab` 1.138.0 read in their
-      `--help`; `gh repo view --json nameWithOwner` reads
-      `HengYangDS/data-department-work-guidelines`.
+      `--help`.
 - [x] 1.3 Record the change under `Unreleased`. Done when the Changelog holds one entry for both
       steps and `ethos lane format --check --json` passes.
       Met 2026-12-11 22:18: one `Fixed` entry under `Unreleased`; `lane format --check` passing.
+- [x] 1.4 Define the placeholders steps 3 and 4 use that the page left undefined. Done when the
+      paragraph under the Check table defines `PEER` as read in `.ethos/release.toml`, and the
+      paragraph after the release steps defines `OWNER/REPO` by the name
+      `gh repo view --json nameWithOwner` reads.
+      Met 2026-12-11 22:26: `.ethos/release.toml` lists the peers `gitlab` and `github`, each `id`
+      equal to its `git_remote`; `gh repo view --json nameWithOwner` reads
+      `HengYangDS/data-department-work-guidelines`.
 
 ## 2. Verify
 
-- [ ] 2.1 Have the change reviewed by a reader who has not seen it. Done when every finding is
+- [x] 2.1 Have the change reviewed by a reader who has not seen it. Done when every finding is
       answered in the text or in this Change's design.
+      Met 2026-12-11 22:26: round 1, on the uncommitted change, found eleven, answered in
+      `755d71d3`; round 2 found ten fixed, one partly fixed and four new problems, all answered in
+      the next commit (`review-1.md` and `review-2.md` in the evidence folder).
 - [ ] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes and all
       nine gates pass on the commit it names.
 - [ ] 2.3 Run the full proof of this Change on the lane head. Done when

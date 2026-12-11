@@ -82,7 +82,9 @@ commit's trusted signature and attribution before acceptance.
 
 `OID` is the current `git rev-parse HEAD`, and `GATE` a gate ID as `mise run check` reports it;
 `ACCEPTED` and `RELEASE` are `accepted_branch` and `release_branch` in the
-[verification parameters](.config/ci/verification.toml).
+[verification parameters](.config/ci/verification.toml). `PEER` is a peer that the
+[release declaration](.ethos/release.toml) lists: its `id` for `ethos publish --peer` and its
+`git_remote` for `git ls-remote`, the same name for each peer here.
 Follow each result's verdict and next action. `check` takes no paths: its gates read the working
 files, non-ignored new files included, and write nothing; `fix` takes literal paths to limit it.
 The [gate registry](system/gates.toml) puts installed ETHOS's `skills` check in both proof sets and
@@ -161,12 +163,12 @@ it waits until the accepted branch tracks the map.
    `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
    release that commit under a signed annotated `vX.Y.Z` tag with
    `ethos land --release --expect-head OID --release-head OID --tag vX.Y.Z --json`, both heads `OID`
-   since the release branch now holds this commit, and run the `next` command it returns; the
+   since the release branch is now at this commit, and run the `next` command it returns; the
    installed Git-common hooks refuse a release tag that `git tag` makes. Run `git tag -v vX.Y.Z`,
    and publish the tag the same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same
    commit before it receives that same tag.
 4. **Release.** Write the peer's notes to a temporary `RELEASE_NOTES_FILE`: a `History:` line that
-   links that Forge's comparison of the previous tag with `vX.Y.Z`, and on GitLab GitHub's as well,
+   links that Forge's comparison of the previous tag with `vX.Y.Z` and, on GitLab, GitHub's as well,
    then the version's Changelog section without its heading, each relative link made absolute on
    that Forge at the tag. Re-read the peer's tag and its commit, and create the Release on that
    peer's Forge only, with
