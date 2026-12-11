@@ -36,8 +36,10 @@ task.
       nine gates pass on the commit it names. Met at `a3f33317`: the ticket released at 17:55:49 CST
       on 2026-12-11, exit 0, `gate_count` 9, none failing (ticket 3 in
       `build/evidence/release-before-the-rewrite/host-ticket-lines.md`).
-- [ ] 2.2 Run the full proof of this Change on the lane head. Done when
-      `ethos prove --execute --full --change release-before-the-rewrite` reports `proven`.
+- [x] 2.2 Run the full proof of this Change on the lane head. Done when
+      `ethos prove --execute --full --change release-before-the-rewrite` reports `proven`. Met at
+      `8d4330a0`: `pass proven`, nine gates, Attestation `eddd73fb…` issued 09:59:46Z on
+      2026-12-11 (ticket 4).
 
 ## Workflow follow-up
 
