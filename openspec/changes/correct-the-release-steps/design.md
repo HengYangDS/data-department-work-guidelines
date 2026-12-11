@@ -11,7 +11,7 @@ See [proposal.md](proposal.md) — Why. The constraints that shape the approach:
 - `gh release create --help` (`gh` 2.107.0) lists `-t, --title`; `glab release create --help`
   (`glab` 1.138.0) lists `-n --name` and states no default.
 - The paragraph under the [Check](../../../CONTRIBUTING.md#check) table defines `OID`, `ACCEPTED`
-  and `RELEASE`; nothing defined `OWNER/REPO`.
+  and `RELEASE`; nothing defined `PEER` or `OWNER/REPO`.
 
 ## Goals / Non-Goals
 
@@ -19,15 +19,14 @@ See [proposal.md](proposal.md) — Why. The constraints that shape the approach:
 
 - Each command steps 3 and 4 name reads in its installed `--help` and, followed literally, gives the
   result the proposal describes.
-- Every placeholder the steps use is defined once on the page.
+- Every placeholder steps 3 and 4 use, `OID`, `ACCEPTED`, `RELEASE`, `PEER`,
+  `RELEASE_NOTES_FILE`, `OWNER/REPO` and `GITLAB_REPOSITORY_URL`, is defined on the page. The
+  page's other placeholders, such as `CHANGE_ID`, are out of scope.
 
-**Non-Goals:**
-
-- A script or package task that writes the notes. The form is short enough to state, and
-  `notes.py` from the 11.0.0 release stays local evidence under
-  `build/evidence/cut-release-11-0-0/release-notes/`. If release notes move into ETHOS or a tracked
-  tool later, step 4 would name that command instead of the form.
-- Changing the Releases already published, or any step other than 3 and 4.
+**Non-Goals:** the proposal's out-of-scope boundary. Of it, the tool that writes the notes needs a
+word: the form is short enough to state, and `notes.py` from the 11.0.0 release stays local
+evidence under `build/evidence/cut-release-11-0-0/release-notes/`. If release notes move into ETHOS
+or a tracked tool later, step 4 would name that command instead of the form.
 
 ## Decisions
 
