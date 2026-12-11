@@ -16,7 +16,8 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
 
 **Non-Goals:**
 
-- Rewriting published history. DR-0006 covers the rewrite, and it precedes this edition's cut.
+- Rewriting published history. DR-0006 covers the rewrite, as DR-0008 updates it; the rewrite
+  follows this edition's release.
 - Changing any specification, topic, check or contributor command for the release.
 
 ## Decisions
@@ -40,10 +41,10 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
   so the number and the Change that justifies it land together.
 - **Publication does not wait for DR-0006, as DR-0008 records.** The scenario "A replaced commit
   is cited", under the requirement "Published history changes only by the recorded decision", says
-  that before the next edition is released, the accepted branch tracks a map from each replaced
-  commit to its counterpart. The first edition released after the rewrite owes it; this one comes
-  before the rewrite and cites no replaced commit. Alternative considered: the order decided on
-  2026-12-03, which waited; the department head replaced it on 2026-12-11.
+  that once the rewrite has been published, the accepted branch tracks a map from each replaced
+  commit to its counterpart before the next edition is released. The first edition released after
+  the rewrite owes it; this one comes before the rewrite. Alternative considered: the department
+  head's choice of 2026-12-03 to wait; he replaced it on 2026-12-11.
 - **The Change lands active.** Step 2 accepts the prepared source on `dev`; steps 3 to 5 still owe
   the cut, the tag, the Release and their observation. Prove and land in Contributing keeps a
   Change that still owes delivery active until it has it, so this Change archives after step 5.
@@ -57,6 +58,9 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
   records that scope, and the requirement's scenario "The decided rewrite reaches a peer" already
   covers recreating a tag and its Release with the original name, message and notes. A reader who
   pinned the old commit resolves it through the map.
+- [The edition's tree cites commits the rewrite replaces, among them DR-0005's three links, and the
+  recreated `v11.0.0` keeps them] → DR-0008 states the cost; the citations resolve through the map,
+  and correcting the live ones on `dev` stays with the Change that follows the rewrite.
 - [`VERSION` reaches a check that reads it before the edition is published] → The checks read
   whichever number the checkout carries; a failure there names the reader and is fixed in this
   Change rather than by moving the number back.
