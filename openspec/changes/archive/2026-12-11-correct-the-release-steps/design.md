@@ -10,7 +10,7 @@ See [proposal.md](proposal.md) — Why. The constraints that shape the approach:
   accepted one, and step 3 already waits until both branches hold the cut commit.
 - `gh release create --help` (`gh` 2.107.0) lists `-t, --title`; `glab release create --help`
   (`glab` 1.138.0) lists `-n --name` and states no default.
-- The paragraph under the [Check](../../../CONTRIBUTING.md#check) table defines `OID`, `ACCEPTED`
+- The paragraph under the [Check](../../../../CONTRIBUTING.md#check) table defines `OID`, `ACCEPTED`
   and `RELEASE`; nothing defined `PEER` or `OWNER/REPO`.
 
 ## Goals / Non-Goals
