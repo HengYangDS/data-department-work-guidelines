@@ -39,6 +39,7 @@ tickets, not the tasks.
       nine gates pass on the commit it names. Met at `5a651697`: the ticket released at 22:29:11 CST
       on 2026-12-11, exit 0, `passing_count` 9, none failing (ticket 1 in
       `host-ticket-lines.md`).
-- [ ] 2.3 Run the full proof of this Change on the lane head. Done when
+- [x] 2.3 Run the full proof of this Change on the lane head. Done when
       `ethos prove --execute --full --change correct-the-release-steps --expect-head OID --json`
-      reports `proven`.
+      reports `proven`. Met at `141db7cb`: `pass proven`, nine gates, Attestation `86f21b8c…`
+      issued 14:32:18Z on 2026-12-11 (ticket 2).
