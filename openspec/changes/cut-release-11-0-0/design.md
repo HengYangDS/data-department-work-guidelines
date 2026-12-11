@@ -12,7 +12,7 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
   Changelog entries that support it named.
 - `VERSION` reads 11.0.0 before the source is cut, and `Unreleased` keeps its notes until step 3
   of [publishing a release](../../../CONTRIBUTING.md#publish-a-release) moves them.
-- After DR-0006's rewrite, the edition is cut, tagged and released on each peer by steps 3 to 5.
+- The edition is cut, tagged and released on each peer by steps 3 to 5, before DR-0006's rewrite.
 
 **Non-Goals:**
 
@@ -38,11 +38,12 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
   duties a specification alone stated, not on the specification removals.
 - **`VERSION` moves inside this Change.** Step 1 of publishing a release sets it under the Change,
   so the number and the Change that justifies it land together.
-- **Publication waits for DR-0006.** The scenario "A replaced commit is cited", under the
-  requirement "Published history changes only by the recorded decision", says that before the next
-  edition is released, the accepted branch tracks a map from each replaced commit to its
-  counterpart, and Contributing says the next edition waits until it does. Preparing the source
-  now does not order that rewrite or date it.
+- **Publication does not wait for DR-0006, as DR-0008 records.** The scenario "A replaced commit
+  is cited", under the requirement "Published history changes only by the recorded decision", says
+  that before the next edition is released, the accepted branch tracks a map from each replaced
+  commit to its counterpart. The first edition released after the rewrite owes it; this one comes
+  before the rewrite and cites no replaced commit. Alternative considered: the order decided on
+  2026-12-03, which waited; the department head replaced it on 2026-12-11.
 - **The Change lands active.** Step 2 accepts the prepared source on `dev`; steps 3 to 5 still owe
   the cut, the tag, the Release and their observation. Prove and land in Contributing keeps a
   Change that still owes delivery active until it has it, so this Change archives after step 5.
@@ -52,11 +53,10 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
 
 ## Risks / Trade-offs
 
-- [The rewrite is delayed, so `dev` names 11.0.0 for weeks without a tag] → Step 1 of publishing a
-  release leaves exactly this state: the number set and the notes under `Unreleased`. Nothing is
-  claimed as released from it; the scenario "A release is prepared but not yet tagged" says that
-  even a dated heading claims no tag or Release. `Unreleased` keeps growing, and step 3 moves all
-  of it under the dated heading when the source is cut.
+- [The rewrite follows this edition, so `v11.0.0` is a tag the rewrite later recreates] → DR-0008
+  records that scope, and the requirement's scenario "The decided rewrite reaches a peer" already
+  covers recreating a tag and its Release with the original name, message and notes. A reader who
+  pinned the old commit resolves it through the map.
 - [`VERSION` reaches a check that reads it before the edition is published] → The checks read
   whichever number the checkout carries; a failure there names the reader and is fixed in this
   Change rather than by moving the number back.
@@ -66,5 +66,6 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
 Set `VERSION`, run the repository's check and the full proof of the Change on the lane head,
 publish this head to a proposal ref and read its run, then land the Change on `dev`, publish the
 accepted and release branches to each peer, and retire the proposal ref once the accepted ref is
-delivered. The cut, the tag, the Release and the checks after publication run after DR-0006's
-rewrite has landed and been published; the Change archives once they have their evidence.
+delivered. The cut, the tag, the Release and the checks after publication follow this Change's
+landing; DR-0006's rewrite follows them, as DR-0008 records, and the Change archives once they have
+their evidence.

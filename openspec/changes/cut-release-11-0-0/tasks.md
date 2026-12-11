@@ -42,9 +42,8 @@ runs as the child of one host ticket. That ticket's START and DONE lines are rec
 
 ## 3. Publish
 
-- [ ] 3.1 Cut the edition after DR-0006's rewrite has landed and been published. Done when
-      `Unreleased` has moved under its dated heading, the source is proved again, and the
-      publication preview has returned its next command.
+- [ ] 3.1 Cut the edition. Done when `Unreleased` has moved under its dated heading, the source is
+      proved again, and the publication preview has returned its next command.
 - [ ] 3.2 Sign the tag and publish it to each peer. Done when `git tag -v v11.0.0` passes and each
       peer holds `refs/tags/v11.0.0` at that commit.
 - [ ] 3.3 Create the Release on each peer from that edition's Changelog section. Done when each
