@@ -1,8 +1,8 @@
 ## Context
 
 See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
-[the Changelog](../../../CHANGELOG.md), entries 1, 2, 4 and 5, and on the public surface as
-[publication](../../../openspec/specs/publication/spec.md) defines it.
+[the Changelog](../../../../CHANGELOG.md), entries 1, 2, 4 and 5, and on the public surface as
+[publication](../../../specs/publication/spec.md) defines it.
 
 ## Goals / Non-Goals
 
@@ -11,7 +11,7 @@ See [proposal.md](proposal.md). The judgement rests on the `Removed` section of
 - The edition takes the increment the public surface requires, with the requirement and the
   Changelog entries that support it named.
 - `VERSION` reads 11.0.0 before the source is cut, and `Unreleased` keeps its notes until step 3
-  of [publishing a release](../../../CONTRIBUTING.md#publish-a-release) moves them.
+  of [publishing a release](../../../../CONTRIBUTING.md#publish-a-release) moves them.
 - The edition is cut, tagged and released on each peer by steps 3 to 5, before DR-0006's rewrite.
 
 **Non-Goals:**

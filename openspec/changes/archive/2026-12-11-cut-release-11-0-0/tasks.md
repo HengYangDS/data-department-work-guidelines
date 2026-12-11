@@ -26,7 +26,7 @@ runs as the child of one host ticket. That ticket's START and DONE lines are rec
       reported `pass proven` and issued Attestation `2d698c13…` at 16:22:59Z on 2026-12-10; the
       same Change had been proven at `e97884f3` and `158828d7` before it.
 - [x] 2.3 Publish this head to a proposal ref and read that ref's run at it until it ends, as
-      [Prove and land](../../../CONTRIBUTING.md#prove-and-land) says. Done when the proposal ref
+      [Prove and land](../../../../CONTRIBUTING.md#prove-and-land) says. Done when the proposal ref
       holds the head on the peer and its run has ended. Evidence: GitHub run 48593859365 for
       `proposal/20261210-release-11-0-0` concluded `success` at 02:29:07 CST on 2026-12-11.
 - [x] 2.4 Land the proven Change on `dev`, publish the accepted and release branches to both
