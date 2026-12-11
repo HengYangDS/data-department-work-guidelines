@@ -42,14 +42,28 @@ runs as the child of one host ticket. That ticket's START and DONE lines are rec
 
 ## 3. Publish
 
-- [ ] 3.1 Cut the edition. Done when `Unreleased` has moved under its dated heading, the source is
-      proved again, and the publication preview has returned its next command.
-- [ ] 3.2 Sign the tag and publish it to each peer. Done when `git tag -v v11.0.0` passes and each
-      peer holds `refs/tags/v11.0.0` at that commit.
-- [ ] 3.3 Create the Release on each peer from that edition's Changelog section. Done when each
-      peer's Release names the signed tag.
-- [ ] 3.4 Run the link gate on each peer and archive this Change. Done when
+- [x] 3.1 Cut the edition. Done when `Unreleased` has moved under its dated heading, the source is
+      proved again, and the publication preview has returned its next command. Evidence: commit
+      `0ca79943` moved `Unreleased` under `## [11.0.0] - 2026-12-11`; its check passed nine gates
+      (ticket 6, released 18:37:27 CST) and its full proof reported `pass proven` with Attestation
+      `2f1e1910…` at 10:51:33Z on 2026-12-11 (ticket 7); the previews of `dev` and `main` returned
+      their next command for GitHub at 19:06 and GitLab at 19:07 CST.
+- [x] 3.2 Sign the tag and publish it to each peer. Done when `git tag -v v11.0.0` passes and each
+      peer holds `refs/tags/v11.0.0` at that commit. Evidence: `ethos land --release` applied
+      `released` at 19:16 CST, tag object `6da42465…` on `0ca79943`, after a plain `git tag -s` was
+      refused by ETHOS's hook (`release_ref_move_not_admitted`) with nothing written;
+      `git tag -v v11.0.0` reads a good signature (ED25519 `SHA256:ZfSrDswW…`); `git ls-remote`
+      reads the tag at `6da42465…`, peeled to `0ca79943…`, on GitHub (19:21) and GitLab (20:35);
+      the tag runs, GitHub 48772220033 and GitLab pipeline 23200, concluded `success`.
+- [x] 3.3 Create the Release on each peer from that edition's Changelog section. Done when each
+      peer's Release names the signed tag. Evidence: GitHub's Release was created at 11:21:42Z and
+      GitLab's at 12:35:54Z on 2026-12-11, each named `v11.0.0` on the tag `v11.0.0`, with the
+      edition's Changelog section as notes, links made absolute on that Forge at the tag; both
+      read back byte-equal to their notes files, with no attached download.
+- [x] 3.4 Run the link gate on each peer and archive this Change. Done when
       `ethos prove --host --execute --gate external-links` passes on each peer,
       `ethos publish --observe-hosted --expect-head OID --json` reports each peer as `passed`, and
       `ethos lane archive-change --change cut-release-11-0-0 --expect-head OID --json` has
-      archived this Change.
+      archived this Change. Evidence: the link gate passed at `0ca79943` at 20:36 CST (29
+      files, 10 links checked, none broken); `--observe-hosted` at 20:38 CST reported both peers
+      `passed`, the tag runs included, with no gaps; the archive is the commit after this one.
