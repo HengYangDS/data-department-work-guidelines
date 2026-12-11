@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.0.0] - 2026-12-11
+
 ### Added
 
 - The charter's [stop rule](docs/charter.md#stop-and-escalate) names five situations from the list
