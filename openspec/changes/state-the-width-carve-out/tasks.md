@@ -16,12 +16,17 @@
 
 ## 2. Verify
 
-- [ ] 2.1 Have the change reviewed by a reader who has not seen it. Done when every finding is
+- [x] 2.1 Have the change reviewed by a reader who has not seen it. Done when every finding is
       answered in the text or in this Change's design.
+      Met: one review of the working change, one Important, four Minor and three Nit findings, all
+      accepted and answered in `3e08fc3f` or in design D1 and D4 (`review.md` in the evidence
+      folder).
 - [x] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes on the
       commit it names.
       Met at `3e08fc3f`: ticket 1, released 2026-12-12 07:16:08 CST, exit 0, `passing_count` 9,
       `failing` empty (ticket 1 in `host-ticket-lines.md`).
-- [ ] 2.3 Run the full proof of this Change on the lane head. Done when
+- [x] 2.3 Run the full proof of this Change on the lane head. Done when
       `ethos prove --execute --full --change state-the-width-carve-out --expect-head OID --json`
       reports `proven`.
+      Met at `9ea169e8`: ticket 2, released 2026-12-12 07:21:04 CST, exit 0, `pass proven`,
+      `gate_count` 9, Attestation `6109b43e…` (ticket 2 in `host-ticket-lines.md`).
