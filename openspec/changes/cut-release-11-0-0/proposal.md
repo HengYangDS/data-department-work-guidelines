@@ -27,13 +27,14 @@ increment.
 - **BREAKING** for a reader who assessed tiers by the removed procedure, and for any link to the
   grow page's removed anchors.
 - `VERSION` moves from 10.3.0 to 11.0.0, and the prepared source lands on `dev`.
-- `Unreleased` stays as it is until the cut. After DR-0006's rewrite, steps 3 to 5 of
+- `Unreleased` stays as it is until the cut. Steps 3 to 5 of
   [publishing a release](../../../CONTRIBUTING.md#publish-a-release) move it under a dated
   heading, sign the tag, create the Release on each peer and check the links.
 - No specification, topic, check or contributor command changes for this release.
 
-Out of scope: the one rewrite of published history that DR-0006 records and that precedes the
-cut.
+Out of scope: the one rewrite of published history that DR-0006 records and that
+[DR-0008](../../../docs/decisions/dr-0008-release-before-the-rewrite.md) now places after this
+edition.
 
 ## Capabilities
 
@@ -58,11 +59,13 @@ claimed completion; both are unchanged, and no topic's wording changes.
 
 ## Impact
 
-- DR-0006's rewrite must land first. The scenario "A replaced commit is cited", under the
-  requirement "Published history changes only by the recorded decision" in the
+- DR-0006's rewrite follows this edition, as
+  [DR-0008](../../../docs/decisions/dr-0008-release-before-the-rewrite.md) records. The scenario
+  "A replaced commit is cited", under the requirement "Published history changes only by the
+  recorded decision" in the
   [publication specification](../../../openspec/specs/publication/spec.md), says that before the
   next edition is released, the accepted branch tracks a map from each replaced commit to its
-  counterpart.
+  counterpart; the first edition after the rewrite owes it, not this one.
 - The Change stays active on `dev` from its landing until its last task has its evidence.
 - Both Forges receive the edition through the steps in
   [Contributing](../../../CONTRIBUTING.md); source jobs, the signed tag and the Release are
