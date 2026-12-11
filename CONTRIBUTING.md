@@ -140,9 +140,11 @@ the [release declaration](.ethos/release.toml) receives, and the
 
 Read these steps afresh for each release, taking versions and identities from the current checkout.
 They publish a new edition; the one recreation of earlier tags follows
-[DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) and its requirement
-[Published history changes only by the recorded decision](openspec/specs/publication/spec.md),
-and the next edition waits until the accepted branch tracks its commit map.
+[DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md), as
+[DR-0008](docs/decisions/dr-0008-release-before-the-rewrite.md) updates it, and its requirement
+[Published history changes only by the recorded decision](openspec/specs/publication/spec.md). An
+edition released before that recreation waits for nothing, and the first edition released after it
+waits until the accepted branch tracks its commit map.
 
 1. **Prepare.** Under the Change, judge the public rule, route, and contributor-command diff under
    [SemVer](openspec/specs/publication/spec.md),
