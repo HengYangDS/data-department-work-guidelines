@@ -1,7 +1,7 @@
 ## Why
 
 On 2026-12-03 the department head chose that 11.0.0 waits for DR-0006's rewrite, and the
-[release steps](../../../CONTRIBUTING.md#publish-a-release) said the next edition waits until the
+[release steps](../../../../CONTRIBUTING.md#publish-a-release) said the next edition waits until the
 accepted branch tracks the rewrite's commit map. ETHOS carries out the rewrite with the second
 landing of its history rebuild, which is not built: ETHOS's `dev` at `66d22b66`, read on
 2026-12-11, holds no active Change for it. The department head placed that landing after ETHOS's
@@ -13,7 +13,7 @@ rewrite rather than wait.
 
 ## What Changes
 
-- [DR-0008](../../../docs/decisions/dr-0008-release-before-the-rewrite.md) records that decision:
+- [DR-0008](../../../../docs/decisions/dr-0008-release-before-the-rewrite.md) records that decision:
   11.0.0 is released first, so the rewrite also recreates `v11.0.0`, and the commit map is due
   before the first edition released after the rewrite. It states what the edition gives up: its
   tree keeps citations of commits the rewrite replaces, which resolve through the map.
@@ -46,7 +46,7 @@ and two requirements govern the act.
   records". DR-0006 defines that rewrite by its oldest replaced commit, whose new id gives new ids
   to "that commit and every later one", so a tag on a later commit is recreated by the same rewrite
   and not by another; the
-  [archived Change that added the requirement](../archive/2026-12-01-allow-the-decided-history-rewrite/proposal.md)
+  [archived Change that added the requirement](../2026-12-01-allow-the-decided-history-rewrite/proposal.md)
   says its own later commits change too. The scenario "Another rewrite is proposed" therefore does not apply, and DR-0008
   states a consequence of DR-0006's definition rather than widening it. The scenario "A replaced
   commit is cited" asks for the map before the next edition once the rewrite has been published,
@@ -60,15 +60,15 @@ and two requirements govern the act.
 No duty of members and Agents doing the department's work changes. Publishing an edition and
 writing a decision record are maintainer acts, and these are all the rules on them in the charter
 and the topics, found by searching both for release, version, history, record and decision:
-[guideline stewardship](../../../docs/charter.md#guideline-stewardship), on what `VERSION` names
+[guideline stewardship](../../../../docs/charter.md#guideline-stewardship), on what `VERSION` names
 and on using the signed tag for exact released content; the third item of the order in
-[two kinds of authority](../../../docs/charter.md#two-kinds-of-authority), which ranks decision
-records; the [fourth non-negotiable boundary](../../../docs/charter.md#four-non-negotiable-boundaries),
-on claimed completion; and, in [communication](../../../docs/communicate.md),
-[writing for fidelity, clarity and elegance](../../../docs/communicate.md#write-for-fidelity-clarity-and-elegance)
-and [structuring a decision document](../../../docs/communicate.md#structure-a-decision-document).
+[two kinds of authority](../../../../docs/charter.md#two-kinds-of-authority), which ranks decision
+records; the [fourth non-negotiable boundary](../../../../docs/charter.md#four-non-negotiable-boundaries),
+on claimed completion; and, in [communication](../../../../docs/communicate.md),
+[writing for fidelity, clarity and elegance](../../../../docs/communicate.md#write-for-fidelity-clarity-and-elegance)
+and [structuring a decision document](../../../../docs/communicate.md#structure-a-decision-document).
 None changes, and DR-0008 is written to them. Outside the topics, the
-[release steps](../../../CONTRIBUTING.md#publish-a-release) change only in their preamble, and the
+[release steps](../../../../CONTRIBUTING.md#publish-a-release) change only in their preamble, and the
 record form in installed ETHOS's `docs-registry.md`, section "Decision records", sets how DR-0006
 is marked.
 
