@@ -23,9 +23,9 @@ it from the oldest gives new ids to that commit and every later one: 290 of the 
 `dev` when the owner decided, and the 16 signed release tags from `v8.0.0` to `v10.3.0`, which must
 be recreated on the new commits. (Added to by
 [DR-0008](dr-0008-release-before-the-rewrite.md).) The repository's rules promised readers that
-published history and
-release tags never change, and the film repositories rely on that promise by pinning a release
-commit by its full id. The owner had to choose whether to break the promise once or to change it.
+published history and release tags never change, and the film repositories rely on that promise by
+pinning a release commit by its full id. The owner had to choose whether to break the promise once
+or to change it.
 
 ## Decision
 
