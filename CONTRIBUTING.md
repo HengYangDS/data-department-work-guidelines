@@ -159,15 +159,22 @@ it waits until the accepted branch tracks the map.
    and run the `next` command it returns. Once both branches on that peer are at this commit, each
    branch's own run at this commit has ended, and
    `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
-   sign an annotated `vX.Y.Z` tag on that commit, run `git tag -v vX.Y.Z`, and publish it the
-   same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same commit before it
-   receives that same tag.
-4. **Release.** Copy the version's Changelog section to a temporary `RELEASE_NOTES_FILE`, re-read
-   the peer's tag and its commit, and create the Release on that peer's Forge only, with
-   `gh release create vX.Y.Z --verify-tag --notes-file RELEASE_NOTES_FILE --repo OWNER/REPO` or
-   `glab release create vX.Y.Z --no-update --notes-file RELEASE_NOTES_FILE --repo GITLAB_REPOSITORY_URL`;
-   a later peer gets the same notes. Attach no download or bundle; downloads withdrawn from earlier
-   editions stay withdrawn.
+   release that commit under a signed annotated `vX.Y.Z` tag with
+   `ethos land --release --expect-head OID --release-head OID --tag vX.Y.Z --json`, both heads `OID`
+   since the release branch now holds this commit, and run the `next` command it returns; the
+   installed Git-common hooks refuse a release tag that `git tag` makes. Run `git tag -v vX.Y.Z`,
+   and publish the tag the same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same
+   commit before it receives that same tag.
+4. **Release.** Write the peer's notes to a temporary `RELEASE_NOTES_FILE`: a `History:` line that
+   links that Forge's comparison of the previous tag with `vX.Y.Z`, and on GitLab GitHub's as well,
+   then the version's Changelog section without its heading, each relative link made absolute on
+   that Forge at the tag. Re-read the peer's tag and its commit, and create the Release on that
+   peer's Forge only, with
+   `gh release create vX.Y.Z --verify-tag --title vX.Y.Z --notes-file RELEASE_NOTES_FILE --repo OWNER/REPO`
+   or
+   `glab release create vX.Y.Z --no-update --name vX.Y.Z --notes-file RELEASE_NOTES_FILE --repo GITLAB_REPOSITORY_URL`;
+   a later peer's notes carry the same section. Attach no download or bundle; downloads withdrawn
+   from earlier editions stay withdrawn.
 5. **Verify.** Once the peer's tag exists, run
    `ethos prove --host --execute --gate external-links --expect-head OID --json` in the final
    checkout and keep its full report. The shipped policy counts a `503` as temporary; any other
@@ -177,7 +184,8 @@ it waits until the accepted branch tracks the map.
    and `git ls-remote --tags PEER` once it is done: the peer then shows only the accepted and
    release branches and the edition's tags.
 
-For GitLab, set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that
+`OWNER/REPO` is the GitHub repository that `gh repo view --json nameWithOwner` names. For GitLab,
+set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that
 `glab auth status` shows the API scheme and port and that
 `glab repo view GITLAB_REPOSITORY_URL --output json` names this project's path and ID.
 `GITLAB_REPOSITORY_URL` is the full repository URL with its scheme and API port. For unattended
