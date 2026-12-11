@@ -45,8 +45,8 @@ and contradicts no requirement.
 - **Altered:** none. Contributing binds maintainers who change this repository, as the same step's
   other sentences do; it states no duty of members or Agents, and no topic section owns layout.
 - Judged against the text before the change and against every other rule on the same act in the
-  [charter](../../../docs/charter.md) and the topics: the [communication
-  topic](../../../docs/communicate.md)'s "Write for Fidelity, Clarity, and Elegance" owns how
+  [charter](../../../../docs/charter.md) and the topics: the [communication
+  topic](../../../../docs/communicate.md)'s "Write for Fidelity, Clarity, and Elegance" owns how
   prose reads, not its column width, and names no width; "Guideline Stewardship" in the charter
   decides who may change a guideline, not how a page is laid out. These two are named as examples
   of the rules judged; none others bind the act. Neither is restated here.
