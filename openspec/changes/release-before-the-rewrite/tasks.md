@@ -24,8 +24,10 @@ task.
 
 ## 2. Verify
 
-- [ ] 2.1 Run the repository's check on the lane head. Done when `mise run check` passes and all
-      nine gates pass on the commit it names.
+- [x] 2.1 Run the repository's check on the lane head. Done when `mise run check` passes and all
+      nine gates pass on the commit it names. Met at `90c21c2c`: released 16:52:56 CST on
+      2026-12-11, exit 0, `gate_count` 9, none failing (ticket 1 in
+      `build/evidence/release-before-the-rewrite/host-ticket-lines.md`).
 - [ ] 2.2 Run the full proof of this Change on the lane head. Done when
       `ethos prove --execute --full --change release-before-the-rewrite` reports `proven`.
 
