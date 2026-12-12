@@ -23,6 +23,8 @@
       commit it names.
       Met at `64c0e3a1`: ticket 1, released 2026-12-12 12:12:40 CST, exit 0, `passing_count` 9
       (ticket 1 in `host-ticket-lines.md`).
-- [ ] 2.3 Run the full proof of this Change on the lane head. Done when
+- [x] 2.3 Run the full proof of this Change on the lane head. Done when
       `ethos prove --execute --full --change state-the-width-example --expect-head OID --json`
       reports `proven`.
+      Met at `d8b5f712`: ticket 2, exit 0, `pass proven`, `gate_count` 9, Attestation `6ad28cfd…`
+      (ticket 2 in `host-ticket-lines.md`).
