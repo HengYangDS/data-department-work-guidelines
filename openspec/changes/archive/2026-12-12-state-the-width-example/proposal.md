@@ -34,8 +34,8 @@ lines the page already holds and states no second rule.
 - **Altered:** none. Contributing binds maintainers who change this repository; the added sentence
   states no duty of members or Agents.
 - Judged against the text before the change and against every other rule on the same act in the
-  [charter](../../../docs/charter.md) and the topics: the [communication
-  topic](../../../docs/communicate.md)'s "Write for Fidelity, Clarity, and Elegance" owns how prose
+  [charter](../../../../docs/charter.md) and the topics: the [communication
+  topic](../../../../docs/communicate.md)'s "Write for Fidelity, Clarity, and Elegance" owns how prose
   reads, and an example serves it rather than departing from it. These two are named as examples of
   the rules judged; none others bind the act.
 
