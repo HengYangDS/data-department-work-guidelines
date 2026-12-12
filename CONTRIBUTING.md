@@ -46,11 +46,13 @@ commit's trusted signature and attribution before acceptance.
 4. Edit. A `docs/` page copies a current page's YAML front matter and leaves one blank line before
    its H1 title. Write new text in English with the department's terms; keep quoted originals,
    historical text, and literals, and keep generated output out of Git. Wrap the repository's own
-   text within the width `.editorconfig` declares; a line whose only long part is one literal, such
-   as a URL, a literal command or a value, keeps its width, and so does a table row. Cite a file
-   no longer in the tree by its full commit and exact path, and check its bytes there. Read the
-   changed page as rendered at the desktop reading width, in its reading order, and its meaning
-   against [communication](docs/communicate.md) and the topic that owns it. When the
+   text within the width `.editorconfig` declares; a line whose only long part is one literal,
+   such as a URL, a literal command or a value, keeps its width, and so does a table row. The
+   `ethos publish` command under [Publish a release](#publish-a-release) is such a line: it runs
+   past the width, and splitting it would break a command a reader copies. Cite a file no longer
+   in the tree by its full commit and exact path, and check its bytes there. Read the changed
+   page as rendered at the desktop reading width, in its reading order, and its meaning against
+   [communication](docs/communicate.md) and the topic that owns it. When the
    [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states
    it only by linking to it and states only what differs; its route may link to any page. When a
    rule is moved, rewritten in place, or restated where that is allowed, as when a spec delta

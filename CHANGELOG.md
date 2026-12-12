@@ -15,12 +15,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Added
 
 - Step 4 of [making a change](CONTRIBUTING.md#make-a-change) states the width rule its edit must
-  keep: the repository's own text is wrapped within the width `.editorconfig` declares; a line whose
-  only long part is one literal, such as a URL, a literal command or a value, keeps its width, and
-  so does a table row. Change `wrap-the-wide-lines` kept a literal at its width and left tables
-  outside its count, stating neither in a page a contributor reads; the clause gives both one owner.
-  `.editorconfig` stays the width's only value. No requirement of the guidance-discovery
-  specification changes (`skip_specs`).
+  keep: the repository's own text is wrapped within the width `.editorconfig` declares; a line
+  whose only long part is one literal, such as a URL, a literal command or a value, keeps its
+  width, and so does a table row. Change `wrap-the-wide-lines` kept a literal at its width and
+  left tables outside its count, stating neither in a page a contributor reads; the clause gives
+  both one owner. `.editorconfig` stays the width's only value. It names an instance too: the
+  `ethos publish` command under [publishing a release](CONTRIBUTING.md#publish-a-release) runs
+  past the width and stays on one line, since splitting it would break a command a reader copies.
+  No requirement of the guidance-discovery specification changes (`skip_specs`).
 
 ### Fixed
 
