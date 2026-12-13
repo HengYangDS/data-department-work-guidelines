@@ -19,3 +19,4 @@ ci_surface = ".github/workflows/ci.yml"
 
 [release]
 mirror = "accepted_ff"
+license = "CC-BY-4.0"

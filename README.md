@@ -30,4 +30,4 @@ commit IDs but keeps tag names. To report a security or privacy problem, use the
 private route in [Security](SECURITY.md).
 
 The repository source and associated documentation are available under the
-[MIT License](LICENSE).
+[CC BY 4.0 License](LICENSE).

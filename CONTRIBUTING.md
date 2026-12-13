@@ -166,10 +166,11 @@ it waits until the accepted branch tracks the map.
    branch's own run at this commit has ended, and
    `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
    release that commit under a signed annotated `vX.Y.Z` tag with
-   `ethos land --release --expect-head OID --release-head OID --tag vX.Y.Z --json`, both heads `OID`
-   since the release branch is now at this commit, and run the `next` command it returns; the
-   installed Git-common hooks refuse a release tag that `git tag` makes. Run `git tag -v vX.Y.Z`,
-   and publish the tag the same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same
+   `ethos land --release --expect-head OID --release-head OID --json`, both heads `OID` since the
+   release branch is now at this commit, and run the `next` command it returns; the command takes
+   no tag, since the name derives from the committed [`VERSION`](VERSION). The installed Git-common
+   hooks refuse a release tag that `git tag` makes. Run `git tag -v vX.Y.Z`, and publish the tag
+   the same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same
    commit before it receives that same tag.
 4. **Release.** Write the peer's notes to a temporary `RELEASE_NOTES_FILE`: a `History:` line that
    links that Forge's comparison of the previous tag with `vX.Y.Z` and, on GitLab, GitHub's as well,

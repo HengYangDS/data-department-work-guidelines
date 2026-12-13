@@ -24,6 +24,18 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   past the width and stays on one line, since splitting it would break a command a reader copies.
   No requirement of the guidance-discovery specification changes (`skip_specs`).
 
+### Changed
+
+- The repository runs ETHOS 0.2.0-beta.15: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.14, the release the first cut of this edition bound, and native `mise lock` holds it
+  with the same three platforms. 0.2.0-beta.15 changes nothing in the generated pipelines. The
+  guidelines, the gates and the declared commands do not change.
+- The repository source and associated documentation are licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) in place of MIT.
+  `.ethos/release.toml` declares `license = "CC-BY-4.0"` under `[release]`, `LICENSE` holds that
+  licence's legal code, and the Skill states the same licence. An edition released earlier keeps
+  the terms it was published under. No requirement of a specification changes (`skip_specs`).
+
 ### Fixed
 
 - Steps 3 and 4 of [publishing a release](CONTRIBUTING.md#publish-a-release), followed as written,
@@ -37,6 +49,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   GitHub command had left 11.0.0's Release without a title until it was set by hand. The page now
   defines `PEER`, which steps 3 and 5 use, and the GitHub command's `OWNER/REPO`. No requirement of
   the publication specification changes (`skip_specs`).
+- Step 3 of [publishing a release](CONTRIBUTING.md#publish-a-release) passes no `--tag` to
+  `ethos land --release`: 0.2.0-beta.15 derives the tag's name from the committed `VERSION` and
+  refuses an argument that names it. No requirement of the publication specification changes
+  (`skip_specs`).
 
 ## [11.0.0] - 2026-12-11
 
