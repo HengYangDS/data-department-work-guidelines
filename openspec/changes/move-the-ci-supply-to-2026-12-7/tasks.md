@@ -14,4 +14,5 @@
 
 ## 2. Check
 
-- [ ] 2.1 Run `mise run check` on the commit that holds 1.1 to 1.3. Done when it passes.
+- [x] 2.1 Run `mise run check` on the commit that holds 1.1 to 1.3. Done when it passes. Met: commit
+      `7928fca3`, 2026-12-14 10:27 CST, exit 0; nine gates pass, none failing, no gap.
