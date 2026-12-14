@@ -35,6 +35,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   `.ethos/release.toml` declares `license = "CC-BY-4.0"` under `[release]`, `LICENSE` holds that
   licence's legal code, and the Skill states the same licence. An edition released earlier keeps
   the terms it was published under. No requirement of a specification changes (`skip_specs`).
+- The GitHub verification job installs Mise 2026.12.7 in place of 2026.12.5: `[supply] mise_version`
+  moves in `.config/ci/verification.toml`, and `ethos lane project` regenerates the workflow's
+  `version:` line. The move crosses 2026.12.6, published 2026-12-09T11:49:48Z, and 2026.12.7,
+  published 2026-12-12T11:45:03Z, because the declaration had stayed at 2026.12.5. Neither release
+  names a breaking change, and what they add — Windows Installer packages, `rename_exe`, skill
+  patches, `MISE_TILDE_HOME`, and fixes to locking, task freshness and Windows — reaches nothing
+  declared here, where the one tool is the locked ETHOS release and the three tasks are plain `run`
+  lists. The GitLab pipeline installs with its guest's own Mise and carries no version line. The
+  `jdx/mise-action` pin stays: installed ETHOS's CI model fixes it. No requirement of a
+  specification changes (`skip_specs`).
 
 ### Fixed
 
