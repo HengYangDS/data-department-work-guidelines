@@ -111,7 +111,18 @@ Protected branch update failed … Required status check "verify (macos-latest)"
 the run that push would have started never begins. Publish the same head to the proposal ref first,
 `ethos publish --peer github --ref refs/heads/proposal/LANE --probe-remote --expect-head OID
 --json`, read that run of the head until it ends, and then publish the accepted ref; both
-pushes are `ethos publish`'s, and a manual one answers no refusal. The check's name is
+pushes are `ethos publish`'s, and a manual one answers no refusal.
+
+GitHub's accepted branch requires trusted signatures as well, so a push carrying a commit the
+Forge cannot verify is refused with the same `GH006` status and a different cause, which its
+`verification.reason` names: `no_user` says the commit's author email matches no account there,
+and an empty address matches none. The proposal-ref route does not clear that cause — a run tests
+a commit and cannot give it an identity — and no run of any ref repairs a commit. Correct the
+commit's identity first: `ethos lane repair-signature --corrections` rewrites the identities a
+corrections file names. The trust requirement itself sits under
+[CI and runners](#ci-and-runners).
+
+The check's name is
 the workflow's own, so read it from `.github/workflows/ci.yml` when the job or its matrix
 changes. Before calling a Forge
 delivered, observe its ref at the head and follow that ref's own run at the head until it ends.

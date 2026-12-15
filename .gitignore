@@ -1,6 +1,5 @@
-# Generated output and native local state.
+# Generated output.
 build/
-.ethos/state/
 
 # Finder metadata is not repository source.
 .DS_Store
