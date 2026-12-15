@@ -25,7 +25,13 @@ The same review confirmed that all 273 git-tracked files have correct final newl
 
 ## Capabilities
 
-No specification changes (`skip_specs: true`).
+### New Capabilities
+
+None. No new specification is introduced (`skip_specs: true`).
+
+### Modified Capabilities
+
+None. No existing specification requirement changes (`skip_specs: true`).
 
 ## Work duties
 
