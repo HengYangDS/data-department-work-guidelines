@@ -28,8 +28,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 - `.gitignore` removes the `.idea/` and `.serena/` entries: personal editor and indexer state
   belongs in each contributor's global ignore file, not in the repository's own contract.
-  The file retains `build/`, `.ethos/state/`, and `.DS_Store`. A root-directory review on
-  2026-12-15 found all 273 git-tracked files have correct final newlines and
+  A root-directory review on 2026-12-15 found every tracked file has correct final newlines and
   `ethos lane format` preview reports zero drift; no format-only commit is needed.
 - `.gitattributes` adds explicit `binary` declarations for common binary file types
   (`*.png`, `*.jpg`, `*.jpeg`, `*.gif`, `*.ico`, `*.pdf`, `*.zip`, `*.tar.gz`, `*.woff`,
@@ -65,6 +64,28 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   2026-12-14. `CONTRIBUTING.md` is unchanged: its Prove-and-land sequence still describes proving the
   source head first, which remains valid but pays that extra proof. No requirement of a specification
   changes (`skip_specs`).
+- [Prove and land](CONTRIBUTING.md#prove-and-land) names the second cause of a refused push.
+  `GH006` also arrives when the push carries a commit the Forge cannot verify; its
+  `verification.reason` names why, `no_user` when the author email matches no account, and no run
+  of any ref clears it. The section now says so, names `ethos lane repair-signature --corrections`
+  as the repair, and points to the trust requirement under
+  [CI and runners](CONTRIBUTING.md#ci-and-runners). The refusal of `aa62305a` on 2026-12-15, whose
+  author and committer email are empty, is the case that showed the gap. No requirement of a
+  specification changes (`skip_specs`).
+- `.gitignore` drops the `.ethos/state/` entry and the clause of its comment that spoke of native
+  local state. Nothing produces that path: `.ethos/` holds `profile.toml` and `release.toml`, both
+  tracked. The entry above that described it is corrected, and its count of tracked files becomes
+  a form no later commit can falsify. No requirement of a specification changes (`skip_specs`).
+- [The task map](docs/README.md) no longer restates who assesses whom. Its "Assess a period" entry
+  keeps the link to [Assess Fairly](docs/grow.md#assess-fairly) and the one-line purpose, so the
+  split stays stated once, in the topic that owns it. No requirement of a specification changes
+  (`skip_specs`).
+- `.config/mise/config.toml` drops the comment above `minimum_release_age`. It stated the age as
+  governing every declared tool, and the repository declares one, ETHOS, which the department
+  head's instruction of 2026-11-18 exempts from the age for his own repositories and tools. The
+  setting and its value stay; no exemption entry is added, because whether this Mise release
+  applies an age to a tool declared by URL and checksum is unproved. No requirement of a
+  specification changes (`skip_specs`).
 
 ### Fixed
 
