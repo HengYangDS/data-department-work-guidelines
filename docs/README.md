@@ -71,10 +71,8 @@ the same guidance; each topic owns its rules and points to the related work.
   at important decisions and agree on an observable improvement for the next task.
 - [Know what a grade expects](grow.md#the-professional-sequence): Read what each
   grade shows and the responsibility it can carry.
-- [Assess a period](grow.md#assess-fairly): Judge a member's work at their own
-  grade from records, without a quota. The department head alone assesses a
-  member of a horizontal function and each vertical team's lead; the department
-  head and the team lead assess the other members of a vertical team.
+- [Assess a period](grow.md#assess-fairly): Judge a member's work at their own grade from
+  records, without a quota.
 - [Decide a promotion](grow.md#promotion): Recognize a responsibility of the
   next grade that the member already carries.
 - [Set a hiring bar](grow.md#hiring): A grade's description is the bar for

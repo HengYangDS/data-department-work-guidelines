@@ -13,7 +13,6 @@ macos-arm64 = { url = "https://github.com/HengYangDS/ethos/releases/download/v0.
 
 [settings]
 locked = true
-# A declared tool resolves only a release that is at least one day old.
 minimum_release_age = "24h"
 # Native `mise lock` writes these platforms.
 lockfile_platforms = ["linux-arm64", "linux-x64", "macos-arm64"]
