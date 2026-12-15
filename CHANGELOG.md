@@ -26,6 +26,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- `.gitignore` removes the `.idea/` and `.serena/` entries: personal editor and indexer state
+  belongs in each contributor's global ignore file, not in the repository's own contract.
+  The file retains `build/`, `.ethos/state/`, and `.DS_Store`. A root-directory review on
+  2026-12-15 found all 273 git-tracked files have correct final newlines and
+  `ethos lane format` preview reports zero drift; no format-only commit is needed.
+- `.gitattributes` adds explicit `binary` declarations for common binary file types
+  (`*.png`, `*.jpg`, `*.jpeg`, `*.gif`, `*.ico`, `*.pdf`, `*.zip`, `*.tar.gz`, `*.woff`,
+  `*.woff2`, `*.ttf`, `*.otf`). The existing `* text=auto eol=lf` applies LF conversion to
+  every file not explicitly marked binary; a binary blob committed without an override would
+  be corrupted. The declarations close the gap before it matters. No existing tracked file
+  changes (`skip_specs`).
 - The repository runs ETHOS 0.2.0-beta.15: `.config/mise/config.toml` declares it in place of
   0.2.0-beta.14, the release the first cut of this edition bound, and native `mise lock` holds it
   with the same three platforms. 0.2.0-beta.15 changes nothing in the generated pipelines. The

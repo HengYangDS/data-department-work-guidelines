@@ -2,7 +2,5 @@
 build/
 .ethos/state/
 
-# Shared editor state and Finder metadata are not repository source.
-.idea/
-.serena/
+# Finder metadata is not repository source.
 .DS_Store
