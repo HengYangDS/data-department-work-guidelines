@@ -45,6 +45,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   lists. The GitLab pipeline installs with its guest's own Mise and carries no version line. The
   `jdx/mise-action` pin stays: installed ETHOS's CI model fixes it. No requirement of a
   specification changes (`skip_specs`).
+- `openspec/config.yaml` names the full proof as a landing precondition rather than a task: a
+  Change's tasks end at the independent review and the repository's own check, and
+  `ethos prove --execute --full` proves the archive head once before landing. The 2026-12-13
+  retrospective recorded nine full proofs for five Changes, four of them on source heads that the
+  archive commit then replaced, and installed ETHOS leaves an archive pending verification
+  (`proof_not_proven`) until its head is proved, as `move-the-ci-supply-to-2026-12-7` met on
+  2026-12-14. `CONTRIBUTING.md` is unchanged: its Prove-and-land sequence still describes proving the
+  source head first, which remains valid but pays that extra proof. No requirement of a specification
+  changes (`skip_specs`).
 
 ### Fixed
 
