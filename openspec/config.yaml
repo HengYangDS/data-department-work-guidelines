@@ -47,6 +47,9 @@ rules:
       design prose or a parallel ledger.
     - Separate implementation tasks from lifecycle preconditions and effects; a Change never records
       its own landing, archive or Lane retirement as a completed task.
+    - Name the full proof as a landing precondition rather than a task. A Change's tasks end at the
+      independent review and the repository's own check, and `ethos prove --execute --full` proves
+      the archive head once before landing.
     - Before archive, judge each open task on current evidence. A delivered task meets its done
       condition on that evidence and is checked with it. Every other task leaves the Change. An
       environment task waits on what this repository cannot provide now and returns when that can
