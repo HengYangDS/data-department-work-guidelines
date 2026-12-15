@@ -22,7 +22,7 @@ at the [Agent entry](AGENTS.md). Document checks, source acceptance, remote
 publication, and actual team use are different facts and require different
 evidence.
 
-To use or cite an exact edition, name its signed release tag, such as `v10.3.0`,
+To use or cite an exact edition, name its signed release tag, such as `v11.0.0`,
 as the [charter](docs/charter.md#guideline-stewardship) asks for exact released
 content. The history rewrite that
 [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records changes

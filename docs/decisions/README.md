@@ -12,8 +12,9 @@ Purpose: find the reason for a lasting choice whose alternatives and revisit con
 across Changes, one row for each number.
 
 See also: the [task map](../README.md) for current rules, the
-[contributor route](../../CONTRIBUTING.md) for Changes, and the form and rules of a
-record in installed ETHOS's `docs/governance/docs-registry.md`, section "Decision records".
+[contributor route](../../CONTRIBUTING.md) for Changes, and the form and rules of a record in
+installed ETHOS, section "Decision records":
+[`docs/governance/docs-registry.md`](https://github.com/HengYangDS/ethos/blob/v0.2.0-beta.15/docs/governance/docs-registry.md#decision-records).
 
 | Record                                                                                                                                                                                                | Status                                                                                   | Date       |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------- |
