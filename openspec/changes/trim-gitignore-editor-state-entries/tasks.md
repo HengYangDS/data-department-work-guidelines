@@ -7,4 +7,4 @@
       archive types, and no existing tracked file changes.
 - [x] 1.3 Add Changed entries to `CHANGELOG.md` recording both changes and their reasons.
       Met when two entries appear under `Unreleased > Changed`.
-- [ ] 2.1 Run `mise run check` on the committed head. Met when it exits 0 with every gate passing.
+- [x] 2.1 Run `mise run check` on the committed head. Met when it exits 0 with every gate passing.
