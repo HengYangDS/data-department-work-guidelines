@@ -11,6 +11,7 @@
 - [x] 2.1 Run `mise run check` on the committed head. Met when it reports `pass` with every gate
       passing and the head it names is the committed one. 893d09ca passes with every gate
       passing.
-- [ ] 2.2 Prove the committed head with `ethos prove --execute --full --change
+- [x] 2.2 Prove the committed head with `ethos prove --execute --full --change
       repair-two-stale-pointers --expect-head OID --json`. Met when its candidate and accepted
-      results both pass and it issues an Attestation for that head.
+      results both pass and it issues an Attestation for that head. 97fa8da7 proves `pass` with
+      an Attestation, every gate passing under the host ticket.
