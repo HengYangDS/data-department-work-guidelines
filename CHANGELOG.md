@@ -65,6 +65,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   2026-12-14. `CONTRIBUTING.md` is unchanged: its Prove-and-land sequence still describes proving the
   source head first, which remains valid but pays that extra proof. No requirement of a specification
   changes (`skip_specs`).
+- `docs/decisions/README.md` links the record form to the ETHOS release this repository locks
+  instead of naming installed ETHOS's `docs/governance/docs-registry.md` by a bare path. A reader
+  with only this repository could not reach that path, and because it was not a Markdown link no
+  check read it; `mise run check` and a release's `external-links` gate both see a link.
+  `0.2.0-beta.15` is the tag `.config/mise/config.toml` locks, so the link names the form this
+  repository runs against rather than the product's later one. A whole-repository audit on
+  2026-12-16 found the path.
+- `README.md` shows `v11.0.0` as its example of an exact edition in place of `v10.3.0`. The
+  example had stayed three editions behind: `git tag --list 'v1*'` lists `v11.0.0` as the newest
+  signed release tag and `VERSION` holds `11.0.0`. The rule the sentence states is unchanged. No
+  requirement of a specification changes (`skip_specs`).
 
 ### Fixed
 
