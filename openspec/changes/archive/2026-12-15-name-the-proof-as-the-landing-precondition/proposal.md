@@ -38,7 +38,7 @@ None. The rule binds the author of a Change — the maintainer, and an Agent run
 member or an Agent doing Data Department work. The topics under `docs/` hold no rule on a Change's
 tasks or its proof (`git grep -n -i 'full proof\|archiv' -- docs/*.md` finds no statement about
 them). The other rules on the same act are the existing sentences of `openspec/config.yaml` and
-[Prove and land](../../../CONTRIBUTING.md#prove-and-land) in `CONTRIBUTING.md`, and this Change alters
+[Prove and land](../../../../CONTRIBUTING.md#prove-and-land) in `CONTRIBUTING.md`, and this Change alters
 none of them.
 
 ## Impact
