@@ -33,8 +33,10 @@ ticket. No task changes a guideline, specification or gate.
       report. Met 2026-12-16: a fresh read-only reviewer of `08e580ac` found 1 must-fix, 10
       should-fix and 7 nits; each is answered in the commit after it
       (`build/evidence/ethos-github-pin/review-1.md`).
-- [ ] 2.2 Run the repository's check under one host ticket. Done when `mise run check` passes on the
-      commit it names.
+- [x] 2.2 Run the repository's check under one host ticket. Done when `mise run check` passes on the
+      commit it names. Met on `c79e4471`, 19:39:44 to 19:39:58, exit 0, every verdict `pass`, under
+      the ticket `01797421079303030000-64664-8e9b1765ee7a2805`
+      (`build/evidence/ethos-github-pin/host-ticket-lines.md`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head, landing on `dev`,
 publication to each Forge once commit `aa62305a` is repaired, and the Lane's retirement.
