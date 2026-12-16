@@ -1,9 +1,9 @@
 min_version = "2026.10.14"
 
-# Contributors and hosted jobs install ETHOS from its published GitHub release, through the one pin
-# its distribution names; mise.lock pins each declared platform's archive, which an install checks
-# against the release's GitHub attestation. ETHOS is the only declared tool and supplies its own
-# Node and native checks.
+# Contributors and hosted jobs install ETHOS from its published GitHub release, through the GitHub
+# entry that ETHOS's distribution names; mise.lock pins each declared platform's archive, which an
+# install checks against the release's GitHub attestation. ETHOS is the only declared tool and
+# supplies its own Node and native checks.
 [tools]
 "github:HengYangDS/ethos" = "0.2.0-beta.15"
 
