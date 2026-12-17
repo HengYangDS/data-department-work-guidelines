@@ -27,7 +27,7 @@ depends on another.
 - `.gitignore` loses the line and the comment's second clause. `build/` is generated output; the
   `.DS_Store` line keeps its own comment, since Finder metadata is a different reason.
 - `CHANGELOG.md`'s released 11.1.0 section stays byte-identical to the tag: published history is
-  not rewritten, as [DR-0006](../../../docs/decisions/dr-0006-decided-history-rewrite.md) and the
+  not rewritten, as [DR-0006](../../../../docs/decisions/dr-0006-decided-history-rewrite.md) and the
   publication specification hold, and the 9.0.0 note that corrected 8.0.0 in a new section is the
   precedent. The correction is written under `Unreleased`, naming the 11.1.0 note it corrects and
   replacing the count with "every tracked file", which no commit can falsify.
@@ -46,7 +46,7 @@ depends on another.
   refusal that belongs to the release and not to the rule. The sentence states what clears the
   cause, not what one release accepts.
 - Dropping the task map's clauses removes words a reader may have relied on. The link to
-  [Assess Fairly](../../../docs/grow.md#assess-fairly) sits in the same line and carries the whole rule,
+  [Assess Fairly](../../../../docs/grow.md#assess-fairly) sits in the same line and carries the whole rule,
   including the clause the map had dropped.
 
 ## Migration Plan
