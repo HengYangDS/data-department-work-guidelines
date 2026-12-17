@@ -1,8 +1,8 @@
 ## Context
 
-See [proposal.md](proposal.md). [the Changelog](../../../../CHANGELOG.md) holds the 11.1.0 notes
+See [proposal.md](proposal.md). [the Changelog](../../../CHANGELOG.md) holds the 11.1.0 notes
 under `Unreleased`; step 3 of
-[publishing a release](../../../../CONTRIBUTING.md#publish-a-release) moves them under a dated
+[publishing a release](../../../CONTRIBUTING.md#publish-a-release) moves them under a dated
 heading.
 
 ## Goals / Non-Goals
