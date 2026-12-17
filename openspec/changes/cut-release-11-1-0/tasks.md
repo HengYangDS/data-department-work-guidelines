@@ -14,8 +14,10 @@
       report. Met 2026-12-17: a fresh read-only reviewer of `1e6bb997` found 2 must-fix, 4
       should-fix and 2 nits; all are answered in `e165a87d`
       (`build/evidence/cut-release-11-1-0/review-1.md`).
-- [ ] 2.2 Run the repository's check on the lane head under one host ticket. Done when
-      `mise run check` passes on the commit it names.
+- [x] 2.2 Run the repository's check on the lane head under one host ticket. Done when
+      `mise run check` passes on the commit it names. Met 2026-12-17: it passed on `9a893e08`
+      under host ticket `01797493167637745000-90921-f41e0b7abf1b6519.json` (admitted 15:41:02,
+      released exit 0 at 15:41:16; `build/evidence/cut-release-11-1-0/ticket-1-check.log`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head (`ethos prove
 --execute --full`), landing on `dev`, steps 3 to 5 of publishing a release (the cut, the tag, the
