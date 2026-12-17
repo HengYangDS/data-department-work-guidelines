@@ -75,7 +75,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   instead of naming installed ETHOS's `docs/governance/docs-registry.md` by a bare path. A reader
   with only this repository could not reach that path, and because it was not a Markdown link no
   check read it; `mise run check` and a release's `external-links` gate both see a link.
-  `0.2.0-beta.15` is the tag `.config/mise/config.toml` locks, so the link names the form this
+  `0.2.0-beta.16` is the tag `.config/mise/config.toml` locks, so the link names the form this
   repository runs against rather than the product's later one. A whole-repository audit on
   2026-12-16 found the path.
 - `README.md` shows `v11.0.0` as its example of an exact edition in place of `v10.3.0`. The
@@ -97,7 +97,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   defines `PEER`, which steps 3 and 5 use, and the GitHub command's `OWNER/REPO`. No requirement of
   the publication specification changes (`skip_specs`).
 - Step 3 of [publishing a release](CONTRIBUTING.md#publish-a-release) passes no `--tag` to
-  `ethos land --release`: 0.2.0-beta.15 derives the tag's name from the committed `VERSION` and
+  `ethos land --release`: 0.2.0-beta.16 derives the tag's name from the committed `VERSION` and
   refuses an argument that names it. No requirement of the publication specification changes
   (`skip_specs`).
 
