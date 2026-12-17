@@ -5,7 +5,7 @@ min_version = "2026.10.14"
 # install checks against the release's GitHub attestation. ETHOS is the only declared tool and
 # supplies its own Node and native checks.
 [tools]
-"github:HengYangDS/ethos" = "0.2.0-beta.15"
+"github:HengYangDS/ethos" = "0.2.0-beta.16"
 
 [settings]
 locked = true
