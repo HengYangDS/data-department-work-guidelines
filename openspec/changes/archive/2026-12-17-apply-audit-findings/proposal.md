@@ -4,20 +4,20 @@
 
 A whole-repository audit on 2026-12-15 found five defects a reader meets directly:
 
-1. [Prove and land](../../../CONTRIBUTING.md#prove-and-land) names one of the two causes of a refused
+1. [Prove and land](../../../../CONTRIBUTING.md#prove-and-land) names one of the two causes of a refused
    push. It quotes `GH006 … Required status check "verify (macos-latest)" is expected` and gives
    the proposal-ref route. On 2026-12-15 the same status arrived from a different cause: `aa62305a`
    carries an empty author and committer email, GitHub answered `verification.reason = no_user`,
    and no run of any ref could clear it. The trust requirement is stated only under
-   [CI and runners](../../../CONTRIBUTING.md#ci-and-runners), far from the step that has to meet it.
+   [CI and runners](../../../../CONTRIBUTING.md#ci-and-runners), far from the step that has to meet it.
 2. `.gitignore` lists `.ethos/state/`, which nothing produces: `.ethos/` holds `profile.toml` and
    `release.toml`, both tracked, and no `state/` exists.
 3. `CHANGELOG.md` repeats that claim — the 11.1.0 note says the file "retains `build/`,
    `.ethos/state/`, and `.DS_Store`" — and reports "all 273 git-tracked files". The commit that
    wrote it, `c838107a`, tracks 277 files, and so does this Change's base `bb5bfeca`
    (`git ls-tree -r --name-only <commit> | wc -l`): the figure matches no state a reader reaches.
-4. [docs/README.md](../../../docs/README.md) restates the assessment split that
-   [Assess Fairly](../../../docs/grow.md#assess-fairly) owns, and drops that section's clause on who sees a
+4. [docs/README.md](../../../../docs/README.md) restates the assessment split that
+   [Assess Fairly](../../../../docs/grow.md#assess-fairly) owns, and drops that section's clause on who sees a
    tier while doing so, so the map reads as a fuller rule than the one it abbreviates.
 5. `.config/mise/config.toml` states the release age as applying to every declared tool. The
    repository declares one tool, ETHOS, and the department head's instruction of 2026-11-18
@@ -59,7 +59,7 @@ None. The change alters no duty of a member or an Agent, and no rule on the same
 change: searched `docs/` for any statement about the repository's own files and found none, so the
 charter and its topics say nothing about what `.gitignore`, `CHANGELOG.md`, `docs/README.md` or a
 Mise comment may contain. The one rule this Change acts under, the width declared in
-`.editorconfig` and stated by [making a change](../../../CONTRIBUTING.md#make-a-change) step 4, is obeyed
+`.editorconfig` and stated by [making a change](../../../../CONTRIBUTING.md#make-a-change) step 4, is obeyed
 and not restated.
 
 ## Impact
