@@ -56,8 +56,10 @@
       report. Met 2026-12-17: a fresh read-only reviewer of `ac57bbc4` found 3 must-fix, 5
       should-fix and 6 nits; each is answered in the commit after it
       (`build/evidence/rebind-ethos-beta-16/review-1.md`).
-- [ ] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
-      the commit it names.
+- [x] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
+      the commit it names. Met on `d331f62c`: exit 0, format `passed`, project `conforming`,
+      host proof `observed`; ticket `01797487391779821000-8057-c103ffb530d91021.json`, admitted
+      14:04:11, released 14:04:29 (`build/evidence/rebind-ethos-beta-16/host-ticket-lines.md`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head (`ethos prove
 --execute --full`), landing on `dev`, publication to each Forge, edition 11.1.0, and the Lane's
