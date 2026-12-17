@@ -6,10 +6,13 @@
 `v0.2.0-beta.16` (`gh api repos/HengYangDS/ethos/releases/tags/v0.2.0-beta.16`). Its Changelog
 entry says it upgrades from 0.2.0-beta.15 and 0.2.0-beta.14.
 
-The department head decided on 2026-12-16 that this repository's next edition, 11.1.0, waits for
-the ETHOS release whose `lane repair-signature --corrections` accepts an empty recorded email, and
-that the repository then binds that release, proves and publishes before the edition. 0.2.0-beta.16
-is that release: under `Fixed`, its Changelog says a correction's `expected.email` may be empty.
+The department head's 「11.1.0 顺延」 of 2026-12-16 09:06 is recorded in
+`build/evidence/owner-words.md` with 「修」 (02:20:12) and 「2 提前单独发」 (14:27:34) as
+O1, O3 and O8. The record's reading of them, marked not confirmed, is that this repository's
+next edition, 11.1.0, waits for the ETHOS release whose `lane repair-signature --corrections`
+accepts an empty recorded email, and that the repository then binds that release, proves and
+publishes before the edition. 0.2.0-beta.16 is that release: under `Fixed`, its Changelog says
+a correction's `expected.email` may be empty.
 The repair it allowed has run. On 2026-12-17 `lane repair-signature --corrections` under
 0.2.0-beta.16 replaced the empty email of commit `aa62305a` and of the twelve commits after it, and
 moved `dev`, `candidate/dev` and `main` from `f04845aa` to `aabd73e7`, whose tree is the same
@@ -45,8 +48,8 @@ entry at `v0.2.0-beta.16` is the full list):
   `v0.2.0-beta.16`.
 - Run the `external-links` gate once on the lane's head, as Check in `CONTRIBUTING.md` asks of a
   Change that moves the locked ETHOS release.
-- Record the move under `Unreleased` in `CHANGELOG.md`, and correct the entries that name
-  0.2.0-beta.15 as the release the repository runs.
+- Record the move under `Unreleased` in `CHANGELOG.md`, and correct each entry that names
+  0.2.0-beta.15 as the locked release.
 
 Out of scope: the guidelines and every rule they state; the specifications; the gates; any gap that
 a new obligation reports, which a later Change takes up from this Change's reading; the
@@ -71,11 +74,13 @@ Mise configuration installs and names no release. No other requirement touches t
 
 None. The act is moving the locked ETHOS release. The rules on it, all of them: Set up in
 `CONTRIBUTING.md`, whose `mise run bootstrap` installs the locked release and whose commands run
-under `mise exec --locked`; Check in `CONTRIBUTING.md`, which runs `external-links` once on such a
-Change's lane head; and the verification requirement above. The charter and the topics under
-`docs/` hold no rule on the tool supply (searched for Mise, the ETHOS release, the pin, the lock and
-upgrade). These rules bind the repository's maintainer, not members or Agents doing Data Department
-work, and this Change follows them without altering them.
+under `mise exec --locked` or with Mise activated; Make a change in `CONTRIBUTING.md`, its five
+steps (1 and 2 lane admission and prewrite, 3 the Change's artifacts and its `tasks.md`, 4 the
+editing rules, 5 the `Unreleased` Changelog record); Check in `CONTRIBUTING.md`, which runs
+`external-links` once on such a Change's lane head; and the verification requirement above. The
+charter and the topics under `docs/` hold no rule on the tool supply (searched for Mise, the ETHOS
+release, the pin, the lock and upgrade). These rules bind the repository's maintainer, not members
+or Agents doing Data Department work, and this Change follows them without altering them.
 
 ## Impact
 

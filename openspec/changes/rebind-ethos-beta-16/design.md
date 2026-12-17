@@ -5,8 +5,8 @@
 See [proposal.md](proposal.md). The pin is already the GitHub entry (`ethos-github-pin`), so this
 move touches one value in `.config/mise/config.toml` and what `mise lock` derives from it. The
 runtime selected into the Git common directory is 0.2.0-beta.16 since the identity repair
-(`receipts/runtime-selection/0.2.0-beta.15.json`, 2026-12-17 12:18), with 0.2.0-beta.15 as the
-rollback.
+(`.git/ethos/receipts/runtime-selection/0.2.0-beta.15.json`, 2026-12-17 12:18), with 0.2.0-beta.15
+as the rollback.
 
 ## Goals / Non-Goals
 
@@ -24,12 +24,15 @@ rollback.
 
 ## Decisions
 
-**D1 — Bind the release about nine hours after it was published.** `minimum_release_age = "24h"`
+**D1 — Bind the release about an hour after it was published.** `minimum_release_age = "24h"`
 governs what Mise resolves from a range; an exact version names one release and resolves nothing.
-A trial `mise lock` in a copy outside the repository at 12:29 accepted 0.2.0-beta.16 with all three
-platforms verified. The beta.15 bind took an earlier release about two hours old for the same
-reason, and the department head asked that the repository move once the repair release appears.
-Rollback is the 0.2.0-beta.15 runtime; a bad bind is one `hook install` away from undone.
+A trial `mise lock` in a copy outside the repository on 2026-12-17 13:52 accepted 0.2.0-beta.16
+with all three platforms' provenance verified
+(`build/evidence/rebind-ethos-beta-16/lock-trial.txt`). The beta.15 bind took an earlier release
+about twenty minutes old for the same reason. The department head's 「11.1.0 顺延」 of
+2026-12-16 09:06 is recorded in `build/evidence/owner-words.md` (O1, O3, O8), whose reading,
+marked not confirmed, is that the repository moves once the repair release appears. Rollback is
+the 0.2.0-beta.15 runtime; a bad bind is one `hook install` away from undone.
 
 **D2 — Keep the runtime selection the repair made.** `hook install` on this lane at 12:18 selected
 runtime `d035d856…` (0.2.0-beta.16) with `fda39382…` (0.2.0-beta.15) as the rollback, in a
@@ -48,8 +51,8 @@ starts from the repaired head `aabd73e7`, and both Forges receive one history.
 
 - [A hosted install cannot verify the attestation anonymously] → The first hosted run of the
   GitHub-pin head on GitHub printed `GitHub artifact attestations verified` for 0.2.0-beta.15 in
-  its install step (run 49977316853, 2026-12-17 12:39). GitLab's first install of 0.2.0-beta.16
-  is observed after the publication.
+  its install step (run 49977316853, 2026-12-17 12:39). The first install of 0.2.0-beta.16 on
+  each Forge is observed after the publication.
 - [The Linux entries are not installed here] → `mise lock` checked all three targets' provenance,
   and no job on this host installs Linux; their checksums equal the release's `SHA256SUMS` and
   each archive's published digest.
@@ -59,5 +62,5 @@ starts from the repaired head `aabd73e7`, and both Forges receive one history.
 
 ## Migration Plan
 
-The rollback reverts this Change's commit and re-runs `hook install` for the 0.2.0-beta.15
+The rollback reverts this Change and re-runs `hook install` for the 0.2.0-beta.15
 runtime, which the selection still holds as its rollback.
