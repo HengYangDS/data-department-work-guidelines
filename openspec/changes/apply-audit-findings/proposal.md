@@ -12,7 +12,7 @@ A whole-repository audit on 2026-12-15 found five defects a reader meets directl
    [CI and runners](../../../CONTRIBUTING.md#ci-and-runners), far from the step that has to meet it.
 2. `.gitignore` lists `.ethos/state/`, which nothing produces: `.ethos/` holds `profile.toml` and
    `release.toml`, both tracked, and no `state/` exists.
-3. `CHANGELOG.md` repeats that claim — its Unreleased entry says the file "retains `build/`,
+3. `CHANGELOG.md` repeats that claim — the 11.1.0 note says the file "retains `build/`,
    `.ethos/state/`, and `.DS_Store`" — and reports "all 273 git-tracked files". The commit that
    wrote it, `c838107a`, tracks 277 files, and so does this Change's base `bb5bfeca`
    (`git ls-tree -r --name-only <commit> | wc -l`): the figure matches no state a reader reaches.
@@ -29,8 +29,9 @@ A whole-repository audit on 2026-12-15 found five defects a reader meets directl
   route cannot clear it, and names the repair that can.
 - `.gitignore` drops the `.ethos/state/` line and the part of its comment that spoke of native
   local state; `build/` is the only generated output left.
-- `CHANGELOG.md` corrects the Unreleased sentence to what the file then holds, replaces the stale
-  count with a form that cannot go stale, and records each change of this one.
+- `CHANGELOG.md` records each change of this one under `Unreleased`, where it corrects the 11.1.0
+  note on `.ethos/state/` and replaces the stale count with a form that cannot go stale. The
+  released 11.1.0 section is not edited.
 - `docs/README.md` keeps the link and the one-line purpose of "Assess a period" and drops the
   clauses naming who assesses whom.
 - `.config/mise/config.toml` drops the comment. The setting and its value stay: the repository
