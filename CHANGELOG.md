@@ -12,6 +12,34 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Changed
+
+- [Prove and land](CONTRIBUTING.md#prove-and-land) names the second cause of a refused push.
+  `GH006` also arrives when the push carries a commit the Forge cannot verify; its
+  `verification.reason` names why, `no_user` when the author email matches no account, and no run
+  of any ref clears it. The section now says so, names `ethos lane repair-signature --corrections`
+  as the repair, and points to the trust requirement under
+  [CI and runners](CONTRIBUTING.md#ci-and-runners). The refusal of `aa62305a` on 2026-12-15, whose
+  author and committer email are empty, is the case that showed the gap. No requirement of a
+  specification changes (`skip_specs`).
+- `.gitignore` drops the `.ethos/state/` entry and the clause of its comment that spoke of native
+  local state. Nothing produces that path: `.ethos/` holds `profile.toml` and `release.toml`, both
+  tracked. This corrects the 11.1.0 note that `.gitignore` retains `.ethos/state/` and that the
+  review found all 273 git-tracked files; the review found every tracked file, a count no later
+  commit can falsify. No requirement of a specification changes (`skip_specs`).
+- [The task map](docs/README.md) no longer restates who assesses whom. Its "Assess a period" entry
+  keeps the link to [Assess Fairly](docs/grow.md#assess-fairly) and the one-line purpose, so the
+  split stays stated once, in the topic that owns it. No requirement of a specification changes
+  (`skip_specs`).
+- `.config/mise/config.toml` drops the comment above `minimum_release_age`. It stated the age as
+  governing every declared tool, and the repository declares one, ETHOS, which the department
+  head's instruction of 2026-11-18 exempts from the age for his own repositories and tools. The
+  setting and its value stay; no exemption entry is added, because whether this Mise release
+  applies an age to a tool declared by URL and checksum is unproved. No requirement of a
+  specification changes (`skip_specs`).
+
+## [11.1.0] - 2026-12-17
+
 ### Added
 
 - Step 4 of [making a change](CONTRIBUTING.md#make-a-change) states the width rule its edit must
@@ -28,7 +56,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 - `.gitignore` removes the `.idea/` and `.serena/` entries: personal editor and indexer state
   belongs in each contributor's global ignore file, not in the repository's own contract.
-  A root-directory review on 2026-12-15 found every tracked file has correct final newlines and
+  The file retains `build/`, `.ethos/state/`, and `.DS_Store`. A root-directory review on
+  2026-12-15 found all 273 git-tracked files have correct final newlines and
   `ethos lane format` preview reports zero drift; no format-only commit is needed.
 - `.gitattributes` adds explicit `binary` declarations for common binary file types
   (`*.png`, `*.jpg`, `*.jpeg`, `*.gif`, `*.ico`, `*.pdf`, `*.zip`, `*.tar.gz`, `*.woff`,
@@ -36,10 +65,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   every file not explicitly marked binary; a binary blob committed without an override would
   be corrupted. The declarations close the gap before it matters. No existing tracked file
   changes (`skip_specs`).
-- The repository runs ETHOS 0.2.0-beta.15: `.config/mise/config.toml` declares it in place of
-  0.2.0-beta.14, the release the first cut of this edition bound, and native `mise lock` holds it
-  with the same three platforms. 0.2.0-beta.15 changes nothing in the generated pipelines. The
-  guidelines, the gates and the declared commands do not change.
+- `.config/mise/config.toml` selects ETHOS through the bare GitHub pin
+  `"github:HengYangDS/ethos" = "0.2.0-beta.16"` with `locked_verify_provenance = true`, in place of
+  the `http:ethos` table copied from the release's own declaration. Native `mise lock` writes the
+  three platforms' entries, and an install now checks each archive against the release's GitHub
+  artifact attestation as well as its checksum. The guidelines, the gates and the declared
+  commands do not change (`skip_specs`).
+- The repository runs ETHOS 0.2.0-beta.16: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.15, and native `mise lock` holds it with the same three platforms. 0.2.0-beta.16
+  changes nothing in the generated pipelines. The guidelines, the gates and the declared commands
+  do not change.
 - The repository source and associated documentation are licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) in place of MIT.
   `.ethos/release.toml` declares `license = "CC-BY-4.0"` under `[release]`, `LICENSE` holds that
@@ -64,28 +99,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   2026-12-14. `CONTRIBUTING.md` is unchanged: its Prove-and-land sequence still describes proving the
   source head first, which remains valid but pays that extra proof. No requirement of a specification
   changes (`skip_specs`).
-- [Prove and land](CONTRIBUTING.md#prove-and-land) names the second cause of a refused push.
-  `GH006` also arrives when the push carries a commit the Forge cannot verify; its
-  `verification.reason` names why, `no_user` when the author email matches no account, and no run
-  of any ref clears it. The section now says so, names `ethos lane repair-signature --corrections`
-  as the repair, and points to the trust requirement under
-  [CI and runners](CONTRIBUTING.md#ci-and-runners). The refusal of `aa62305a` on 2026-12-15, whose
-  author and committer email are empty, is the case that showed the gap. No requirement of a
-  specification changes (`skip_specs`).
-- `.gitignore` drops the `.ethos/state/` entry and the clause of its comment that spoke of native
-  local state. Nothing produces that path: `.ethos/` holds `profile.toml` and `release.toml`, both
-  tracked. The entry above that described it is corrected, and its count of tracked files becomes
-  a form no later commit can falsify. No requirement of a specification changes (`skip_specs`).
-- [The task map](docs/README.md) no longer restates who assesses whom. Its "Assess a period" entry
-  keeps the link to [Assess Fairly](docs/grow.md#assess-fairly) and the one-line purpose, so the
-  split stays stated once, in the topic that owns it. No requirement of a specification changes
-  (`skip_specs`).
-- `.config/mise/config.toml` drops the comment above `minimum_release_age`. It stated the age as
-  governing every declared tool, and the repository declares one, ETHOS, which the department
-  head's instruction of 2026-11-18 exempts from the age for his own repositories and tools. The
-  setting and its value stay; no exemption entry is added, because whether this Mise release
-  applies an age to a tool declared by URL and checksum is unproved. No requirement of a
-  specification changes (`skip_specs`).
+- `docs/decisions/README.md` links the record form to the ETHOS release this repository locks
+  instead of naming installed ETHOS's `docs/governance/docs-registry.md` by a bare path. A reader
+  with only this repository could not reach that path, and because it was not a Markdown link no
+  check read it; `mise run check` and a release's `external-links` gate both see a link.
+  `0.2.0-beta.16` is the tag `.config/mise/config.toml` locks, so the link names the form this
+  repository runs against rather than the product's later one. A whole-repository audit on
+  2026-12-16 found the path.
+- `README.md` shows `v11.0.0` as its example of an exact edition in place of `v10.3.0`. The
+  example had stayed three editions behind: `git tag --list 'v1*'` lists `v11.0.0` as the newest
+  signed release tag and `VERSION` holds `11.0.0`. The rule the sentence states is unchanged. No
+  requirement of a specification changes (`skip_specs`).
 
 ### Fixed
 
@@ -101,7 +125,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   defines `PEER`, which steps 3 and 5 use, and the GitHub command's `OWNER/REPO`. No requirement of
   the publication specification changes (`skip_specs`).
 - Step 3 of [publishing a release](CONTRIBUTING.md#publish-a-release) passes no `--tag` to
-  `ethos land --release`: 0.2.0-beta.15 derives the tag's name from the committed `VERSION` and
+  `ethos land --release`: 0.2.0-beta.16 derives the tag's name from the committed `VERSION` and
   refuses an argument that names it. No requirement of the publication specification changes
   (`skip_specs`).
 

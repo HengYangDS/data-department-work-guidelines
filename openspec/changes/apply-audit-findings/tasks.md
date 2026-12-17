@@ -8,11 +8,11 @@
 - [x] 1.2 Drop the `.ethos/state/` line from `.gitignore` and the clause of its comment that spoke
       of native local state. Met when `build/` is the only entry under "Generated output." and the
       diff touches no other line of the file.
-- [x] 1.3 Correct the Unreleased `.gitignore` sentence in `CHANGELOG.md`, replace its count, and
-      record each change of this one. Met when no Unreleased entry names `.ethos/state/` as
-      retained, no Unreleased entry states a tracked-file count that
-      `git ls-tree -r --name-only HEAD | wc -l` contradicts, and an entry under Changed states each
-      of the five changes.
+- [x] 1.3 Correct the 11.1.0 `.gitignore` note in `CHANGELOG.md` under `Unreleased`, replace its
+      count, and record each change of this one. Met when the released 11.1.0 section is
+      byte-identical to `v11.1.0`'s, the `Unreleased` entry corrects the `.ethos/state/` claim and
+      states no tracked-file count that `git ls-tree -r --name-only HEAD | wc -l` contradicts, and
+      an entry under Changed states each of the five changes.
 - [x] 1.4 Reduce the "Assess a period" entry in `docs/README.md` to its link and purpose. Met when
       the entry names no assessor and its line links to `grow.md#assess-fairly`, which still states
       the split.

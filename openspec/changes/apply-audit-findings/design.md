@@ -26,9 +26,11 @@ depends on another.
   identity.
 - `.gitignore` loses the line and the comment's second clause. `build/` is generated output; the
   `.DS_Store` line keeps its own comment, since Finder metadata is a different reason.
-- `CHANGELOG.md`'s Unreleased sentence is corrected in place rather than left and contradicted.
-  The entry is unpublished, so a correction there is cheaper and truer than a later entry saying
-  the first was wrong. The count becomes "every tracked file", which no commit can falsify.
+- `CHANGELOG.md`'s released 11.1.0 section stays byte-identical to the tag: published history is
+  not rewritten, as [DR-0006](../../../docs/decisions/dr-0006-decided-history-rewrite.md) and the
+  publication specification hold, and the 9.0.0 note that corrected 8.0.0 in a new section is the
+  precedent. The correction is written under `Unreleased`, naming the 11.1.0 note it corrects and
+  replacing the count with "every tracked file", which no commit can falsify.
 - `docs/README.md` keeps the link and the purpose and drops the clauses. The map's job is to route
   a reader to the section that owns the rule; growing a summary of it here is how the two drift.
 - `.config/mise/config.toml` loses the comment and keeps `minimum_release_age`. The exemption the
@@ -49,5 +51,6 @@ depends on another.
 
 ## Migration Plan
 
-None. Every edit is a correction in place. No reader, link or generated file depends on the
-removed text, and the repository's own check proves the result on the committed head.
+None. Every edit is a correction in place, except the Changelog correction, which is a new
+entry under `Unreleased`. No reader, link or generated file depends on the removed text, and the
+repository's own check proves the result on the committed head.
