@@ -38,15 +38,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   be corrupted. The declarations close the gap before it matters. No existing tracked file
   changes (`skip_specs`).
 - `.config/mise/config.toml` selects ETHOS through the bare GitHub pin
-  `"github:HengYangDS/ethos" = "0.2.0-beta.15"` with `locked_verify_provenance = true`, in place of
-  the `http:ethos` table copied from the release's own declaration. The version does not move;
-  native `mise lock` writes the three platforms' entries, and an install now checks each archive
-  against the release's GitHub artifact attestation as well as its checksum. The guidelines, the
-  gates and the declared commands do not change (`skip_specs`).
-- The repository runs ETHOS 0.2.0-beta.15: `.config/mise/config.toml` declares it in place of
-  0.2.0-beta.14, the release the first cut of this edition bound, and native `mise lock` holds it
-  with the same three platforms. 0.2.0-beta.15 changes nothing in the generated pipelines. The
-  guidelines, the gates and the declared commands do not change.
+  `"github:HengYangDS/ethos" = "0.2.0-beta.16"` with `locked_verify_provenance = true`, in place of
+  the `http:ethos` table copied from the release's own declaration. Native `mise lock` writes the
+  three platforms' entries, and an install now checks each archive against the release's GitHub
+  artifact attestation as well as its checksum. The guidelines, the gates and the declared
+  commands do not change (`skip_specs`).
+- The repository runs ETHOS 0.2.0-beta.16: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.15, and native `mise lock` holds it with the same three platforms. 0.2.0-beta.16
+  changes nothing in the generated pipelines. The guidelines, the gates and the declared commands
+  do not change.
 - The repository source and associated documentation are licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) in place of MIT.
   `.ethos/release.toml` declares `license = "CC-BY-4.0"` under `[release]`, `LICENSE` holds that
