@@ -2,7 +2,7 @@
 
 - [x] 1.1 Name the signature cause of a refused push in `CONTRIBUTING.md` beside the check cause,
       with its `verification.reason`, the statement that a run cannot clear it, and the repair that
-      does. Met when [Prove and land](../../../CONTRIBUTING.md#prove-and-land) states both causes and a
+      does. Met when [Prove and land](../../../../CONTRIBUTING.md#prove-and-land) states both causes and a
       reader can tell from that section alone that the proposal-ref route does not apply to the
       second.
 - [x] 1.2 Drop the `.ethos/state/` line from `.gitignore` and the clause of its comment that spoke
