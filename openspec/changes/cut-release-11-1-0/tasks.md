@@ -9,9 +9,11 @@
 
 ## 2. Review and check
 
-- [ ] 2.1 Review the Change independently, read-only, and answer every finding in code or in
+- [x] 2.1 Review the Change independently, read-only, and answer every finding in code or in
       `design.md`. Done when the findings and their answers are recorded with the reviewer's
-      report.
+      report. Met 2026-12-17: a fresh read-only reviewer of `d854c634` found 2 must-fix, 4
+      should-fix and 2 nits; all are answered in `d6f077d2`
+      (`build/evidence/cut-release-11-1-0/review-1.md`).
 - [ ] 2.2 Run the repository's check on the lane head under one host ticket. Done when
       `mise run check` passes on the commit it names.
 
