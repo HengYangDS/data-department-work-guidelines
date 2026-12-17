@@ -1,9 +1,13 @@
 ## 1. Prepare
 
-- [ ] 1.1 Determine the increment from the public surface and record its basis. Done when
+- [x] 1.1 Determine the increment from the public surface and record its basis. Done when
       `proposal.md` names the `Unreleased` entries and both it and `design.md` name the minor
-      increment and the requirement it rests on.
-- [ ] 1.2 Set `VERSION` to 11.1.0. Done when `cat VERSION` reads `11.1.0`.
+      increment and the requirement it rests on. Met 2026-12-17: `proposal.md` names the
+      `Unreleased` entries (one Added, nine Changed, two Fixed), the requirement "Versions follow
+      the compatibility of the public surface", and the minor increment; `design.md` gives the
+      same judgement and its alternatives (commit `a4c9fb71`).
+- [x] 1.2 Set `VERSION` to 11.1.0. Done when `cat VERSION` reads `11.1.0`. Met 2026-12-17:
+      `cat VERSION` reads `11.1.0` (commit `7c569750`).
 
 ## 2. Review and check
 
