@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.1.0] - 2026-12-17
+
 ### Added
 
 - Step 4 of [making a change](CONTRIBUTING.md#make-a-change) states the width rule its edit must
