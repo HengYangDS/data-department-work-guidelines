@@ -12,4 +12,4 @@ placeholder_allowed = false
 [[capability]]
 id = "ethos.prove.skills"
 kind = "command_proof"
-command = ["ethos", "prove", "--gate", "skills", "--json"]
+command = ["ethos", "prove", "--host", "--execute", "--gate", "skills", "--json"]

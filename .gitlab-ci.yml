@@ -25,7 +25,7 @@ verify:macos:review:
   interruptible: true
   variables:
     GIT_DEPTH: "0"
-    MISE_CACHE_DIR: $CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID
+    MISE_CACHE_DIR: $CI_BUILDS_DIR/mise-cache-$CI_RUNNER_ID-$CI_CONCURRENT_ID
     MISE_CONFIG_DIR: $CI_PROJECT_DIR/build/runtime/work/mise-config
     MISE_DATA_DIR: $CI_PROJECT_DIR/build/runtime/tool-cache/mise
     MISE_CEILING_PATHS: $CI_PROJECT_DIR/..
@@ -54,7 +54,7 @@ verify:macos:protected:
   interruptible: true
   variables:
     GIT_DEPTH: "0"
-    MISE_CACHE_DIR: $CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID
+    MISE_CACHE_DIR: $CI_BUILDS_DIR/mise-cache-$CI_RUNNER_ID-$CI_CONCURRENT_ID
     MISE_CONFIG_DIR: $CI_PROJECT_DIR/build/runtime/work/mise-config
     MISE_DATA_DIR: $CI_PROJECT_DIR/build/runtime/tool-cache/mise
     MISE_CEILING_PATHS: $CI_PROJECT_DIR/..

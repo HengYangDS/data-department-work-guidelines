@@ -25,6 +25,7 @@ review_tags = ["macos-latest", "review"]
 protected_tags = ["macos-latest", "protected"]
 
 [gitlab.runners.macos.variables]
-# The shell runner's builds directory persists; this sits outside the cloned project, one store per
-# concurrent slot.
-MISE_CACHE_DIR = "$CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID"
+# The shell runner's builds directory persists; this sits outside the cloned project. Keying it by
+# the Runner ID as well as the slot keeps review and protected caches apart when Runners share a
+# host and builds directory.
+MISE_CACHE_DIR = "$CI_BUILDS_DIR/mise-cache-$CI_RUNNER_ID-$CI_CONCURRENT_ID"

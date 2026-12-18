@@ -14,6 +14,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- `.agents/skills/data-department-work/package.toml` states the Skill's proof command in its
+  executing host form, `ethos prove --host --execute --gate skills --json`, the same command as
+  the activation post-check in `.agents/skills/activation.toml`. The previous
+  `ethos prove --gate skills --json` only previewed the plan and ran no gate. No requirement of a
+  specification changes (`skip_specs`).
+- `.config/ci/verification.toml` keys GitLab's `MISE_CACHE_DIR` by `$CI_RUNNER_ID` beside
+  `$CI_CONCURRENT_ID`, so review and protected jobs on Runners that share a host and builds
+  directory no longer share one cache, as
+  [Review and protected CI are isolated](openspec/specs/verification/spec.md) requires. The
+  generated `.gitlab-ci.yml` is regenerated from it. No requirement of a specification changes
+  (`skip_specs`).
 - [Prove and land](CONTRIBUTING.md#prove-and-land) names the second cause of a refused push.
   `GH006` also arrives when the push carries a commit the Forge cannot verify; its
   `verification.reason` names why, `no_user` when the author email matches no account, and no run
