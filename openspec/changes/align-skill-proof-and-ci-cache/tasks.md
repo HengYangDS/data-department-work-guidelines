@@ -31,8 +31,10 @@
       report. Met 2026-12-18: a fresh read-only reviewer of `84ae56cf` reported no must-fix, four
       should-fix and four nits; each is answered in the commit after it
       (`build/evidence/align-skill-proof-and-ci-cache/review-1.md`).
-- [ ] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
-      exits 0 with every gate passing.
+- [x] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
+      exits 0 with every gate passing. Met 2026-12-18: on `26f4038a`, exit 0, format `passed`,
+      project `conforming`, host proof `observed`
+      (`build/evidence/align-skill-proof-and-ci-cache/check-26f4038a.out`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head (`ethos prove
 --execute --full --change align-skill-proof-and-ci-cache --expect-head OID --json`) as the landing
