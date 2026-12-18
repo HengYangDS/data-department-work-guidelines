@@ -20,8 +20,10 @@
       reviewer's report. Met 2026-12-18: a fresh read-only reviewer of `bcc6cc80` reported one
       must-fix, six should-fix and seven nits; each is answered in `00d1209d`
       (`build/evidence/record-macos-only-ci/review-1.md`).
-- [ ] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
-      exits 0 with every gate passing.
+- [x] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
+      exits 0 with every gate passing. Met 2026-12-18: on `ced4f73f`, exit 0, format `passed`,
+      project `conforming`, host proof `observed`
+      (`build/evidence/record-macos-only-ci/check-ced4f73f.out`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head (`ethos prove
 --execute --full --change record-macos-only-ci --expect-head OID --json`) as the landing
