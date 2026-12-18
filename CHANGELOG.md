@@ -16,9 +16,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 - [DR-0009](docs/decisions/dr-0009-ci-runs-only-on-macos.md) records the department head's
   decision of 2026-11-25 that CI runs only on ARM macOS on both Forges. The Linux lock entries
-  stay for installs on Linux and their attestation is verified at install time, not by CI; a
-  GitHub Linux leg and a GitLab Linux runner are the alternatives the record rejects, and it
-  names when to revisit. No requirement of a specification changes (`skip_specs`).
+  stay for installs on Linux: `mise lock` verified their provenance when the lock was written
+  and `mise install --locked` checks them at install time, but no CI job does. Self-hosted
+  GitHub runners, a GitHub Linux leg and a GitLab Linux runner are the alternatives the record
+  rejects, and it names when to revisit. No requirement of a specification changes (`skip_specs`).
 
 ### Changed
 
