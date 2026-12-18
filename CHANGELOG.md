@@ -12,6 +12,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Added
+
+- [DR-0009](docs/decisions/dr-0009-ci-runs-only-on-macos.md) records the department head's
+  decision of 2026-11-25 that CI runs only on ARM macOS on both Forges. The Linux lock entries
+  stay for installs on Linux and their attestation is verified at install time, not by CI; a
+  GitHub Linux leg and a GitLab Linux runner are the alternatives the record rejects, and it
+  names when to revisit. No requirement of a specification changes (`skip_specs`).
+
 ### Changed
 
 - `.agents/skills/data-department-work/package.toml` states the Skill's proof command in its
