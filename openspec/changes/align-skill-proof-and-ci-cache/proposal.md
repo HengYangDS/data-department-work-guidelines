@@ -14,7 +14,7 @@ Two declarations disagree with the behavior they claim to state.
    `$CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID`. `CI_CONCURRENT_ID` numbers the slots of one
    runner, so a review runner and a protected runner that share a builds directory on one host
    compute one path, while
-   [Review and protected CI are isolated](../../../../openspec/specs/verification/spec.md)
+   [Review and protected CI are isolated](../../../openspec/specs/verification/spec.md)
    requires their caches to be distinct.
 
 ## What Changes
@@ -47,7 +47,7 @@ None. The change alters no duty of a member or an Agent. Searched `docs/` for an
 the Skill package manifest, its capability command, or the CI cache directory and found none, so
 the charter and its topics state no rule on these files. The one rule these edits act under, the
 width declared in `.editorconfig` and stated by
-[making a change](../../../../CONTRIBUTING.md#make-a-change) step 4, is obeyed and not restated.
+[making a change](../../../CONTRIBUTING.md#make-a-change) step 4, is obeyed and not restated.
 
 ## Impact
 

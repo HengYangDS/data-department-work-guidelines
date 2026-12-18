@@ -14,7 +14,7 @@ gives both defects. Each edit is one line. They share a Change because one archi
 - Non-Goals: no change to `system/gates.toml` or to the gate-registry workaround the same review
   listed as another candidate; no change to the activation post-check; no change to the
   `expected_digest` field and its copy step in
-  [CONTRIBUTING](../../../../CONTRIBUTING.md#make-a-change), which the installed `skills` gate
+  [CONTRIBUTING](../../../CONTRIBUTING.md#make-a-change), which the installed `skills` gate
   requires; no change to GitHub's workflow, which uses no shared cache.
 
 ## Decisions
