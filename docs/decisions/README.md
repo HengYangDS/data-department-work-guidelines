@@ -26,6 +26,7 @@ installed ETHOS, section "Decision records":
 | [DR-0006: One Rewrite of Published History](dr-0006-decided-history-rewrite.md)                                                                                                                       | Accepted, updated by DR-0008                                                             | 2026-12-01 |
 | [DR-0007: The Topics Are the Normative Text](dr-0007-topics-are-the-normative-text.md)                                                                                                                | Accepted                                                                                 | 2026-12-01 |
 | [DR-0008: Release Before the Rewrite](dr-0008-release-before-the-rewrite.md)                                                                                                                          | Accepted                                                                                 | 2026-12-11 |
+| [DR-0009: CI Runs Only on macOS](dr-0009-ci-runs-only-on-macos.md)                                                                                                                                    | Accepted                                                                                 | 2026-11-25 |
 
 Accepted: in force. Superseded: a later record replaced it whole. Deprecated: no longer in force,
 with no successor. Rejected: a ruling not to adopt, in force. A record that updates another
