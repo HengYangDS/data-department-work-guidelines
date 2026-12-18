@@ -14,7 +14,7 @@ review of 2026-12-18 found both and neither depends on the other.
 - Non-Goals: no change to `system/gates.toml` or to the gate-registry workaround the same review
   listed as another candidate; no change to the activation post-check; no change to the
   `expected_digest` field and its copy step in
-  [CONTRIBUTING](../../../CONTRIBUTING.md#make-a-change), which the installed `skills` gate
+  [CONTRIBUTING](../../../../CONTRIBUTING.md#make-a-change), which the installed `skills` gate
   requires; no change to GitHub's workflow, which uses no shared cache.
 
 ## Decisions

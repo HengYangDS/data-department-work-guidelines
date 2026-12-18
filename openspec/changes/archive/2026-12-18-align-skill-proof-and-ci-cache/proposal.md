@@ -14,7 +14,7 @@ Two declarations disagree with the behavior they claim to state.
    `$CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID`. `CI_CONCURRENT_ID` numbers the slots of one
    runner, so a review runner and a protected runner that share a builds directory on one host
    compute one path, while
-   [Review and protected CI are isolated](../../../openspec/specs/verification/spec.md)
+   [Review and protected CI are isolated](../../../specs/verification/spec.md)
    requires their caches to be distinct.
 
 ## What Changes
@@ -47,10 +47,10 @@ None. The change alters no duty of a member or an Agent. Searched `docs/` for an
 the Skill package manifest, its capability command, or the CI cache directory and found none, so
 the charter and its topics state no rule on these files. One rule these edits act under is the
 width declared in `.editorconfig` and stated by
-[Make a change](../../../CONTRIBUTING.md#make-a-change) step 4; it is obeyed and not restated.
+[Make a change](../../../../CONTRIBUTING.md#make-a-change) step 4; it is obeyed and not restated.
 Other rules on the same acts, named as examples, are Make a change step 5 (`Unreleased` Changelog
-entries), [Check](../../../CONTRIBUTING.md#check) and
-[CI and runners](../../../CONTRIBUTING.md#ci-and-runners), and the verification requirement the
+entries), [Check](../../../../CONTRIBUTING.md#check) and
+[CI and runners](../../../../CONTRIBUTING.md#ci-and-runners), and the verification requirement the
 cache edit serves.
 
 ## Impact
