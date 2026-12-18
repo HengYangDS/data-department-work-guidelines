@@ -10,7 +10,7 @@ recorded nowhere in the current tree. The locked Mise configuration still pins E
 for `linux-arm64` and `linux-x64` (`.config/mise/mise.lock`), which no CI job installs:
 `mise lock` verified their provenance when the lock was written and an install checks them at
 install time, but CI does not. The archived Change `ethos-github-pin` recorded that limit as
-unproved. The [decision register](../../../docs/decisions/README.md) is where a lasting choice
+unproved. The [decision register](../../../../docs/decisions/README.md) is where a lasting choice
 keeps its reason, so the choice enters there.
 
 ## What Changes
@@ -44,7 +44,7 @@ None. The Change records a choice already in force and alters no duty of a membe
 Searched `docs/` for any statement about CI platforms or the lock's platforms and found none, so
 the charter and its topics state no rule on these files. One rule these edits act under is the
 decision-record form owned by installed ETHOS, which `docs/decisions/README.md` links and
-[Make a change](../../../CONTRIBUTING.md#make-a-change) step 4 points to; it is obeyed and not
+[Make a change](../../../../CONTRIBUTING.md#make-a-change) step 4 points to; it is obeyed and not
 restated. Other rules on the same acts, named as examples, are Make a change step 4 (front
 matter and width), step 5 (`Unreleased` Changelog entries), and the index rules stated in
 `docs/decisions/README.md`.
