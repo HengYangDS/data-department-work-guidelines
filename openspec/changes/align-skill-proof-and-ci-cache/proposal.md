@@ -45,9 +45,13 @@ do not touch. No requirement is contradicted or narrowed (`skip_specs: true`).
 
 None. The change alters no duty of a member or an Agent. Searched `docs/` for any statement about
 the Skill package manifest, its capability command, or the CI cache directory and found none, so
-the charter and its topics state no rule on these files. The one rule these edits act under, the
+the charter and its topics state no rule on these files. One rule these edits act under is the
 width declared in `.editorconfig` and stated by
-[making a change](../../../CONTRIBUTING.md#make-a-change) step 4, is obeyed and not restated.
+[Make a change](../../../CONTRIBUTING.md#make-a-change) step 4; it is obeyed and not restated.
+Other rules on the same acts, named as examples, are Make a change step 5 (`Unreleased` Changelog
+entries), [Check](../../../CONTRIBUTING.md#check) and
+[CI and runners](../../../CONTRIBUTING.md#ci-and-runners), and the verification requirement the
+cache edit serves.
 
 ## Impact
 
@@ -56,3 +60,10 @@ previewing it, and the manifest and the activation post-check name one command. 
 Runner gets its own MISE cache store, so review and protected jobs no longer share one when they
 share a host and builds directory. The first job on each Runner after this change starts with an
 empty cache directory.
+
+Compatibility: no breaking change. No installed consumer executes the package's capability
+command, which the skills gate only records; `SKILL.md` and its `expected_digest` are unchanged,
+and the CI jobs keep their names, rules and scripts, with only the cache path moving.
+
+Out of scope: a check that compares the two command strings, the gate-registry workaround in
+`system/gates.toml`, the activation post-check, and GitHub's workflow.
