@@ -3,8 +3,8 @@
 ## Context
 
 Two configuration files each state a fact another owner already states differently; the proposal
-gives both defects. Each edit is one line. They share a Change because one architecture review of
-2026-12-18 found both and neither depends on the other.
+gives both defects. Each edit changes one setting. They share a Change because one architecture
+review of 2026-12-18 found both and neither depends on the other.
 
 ## Goals / Non-Goals
 
@@ -19,8 +19,9 @@ gives both defects. Each edit is one line. They share a Change because one archi
 
 ## Decisions
 
-- The package capability command takes the executing host form that `activation.toml` already
-  uses as its post-check. Installed ETHOS's skills gate accepts a `command_proof` whose command
+- The package capability command mirrors the executing host form that `activation.toml` states
+  as the Skill's activation post-check. The activation post-check owns the obligation; the package
+  capability mirrors it. Installed ETHOS's skills gate accepts a `command_proof` whose command
   starts with `ethos prove` and records the command string; it does not execute it
   (`ethos/assistants/skills/capabilities.py`, `ethos/assistants/skills/portfolio.py` in the
   installed 0.2.0-beta.16). Choosing the same string as the post-check means a reader who runs
@@ -45,6 +46,8 @@ gives both defects. Each edit is one line. They share a Change because one archi
   once. `MISE_DATA_DIR` and `MISE_CONFIG_DIR` stay inside the project directory and do not move.
 - If a Runner is re-registered it gets a new `CI_RUNNER_ID`, and its cache starts empty once more;
   no old cache is shared.
+- The old `$CI_BUILDS_DIR/mise-cache-$CI_CONCURRENT_ID` directories stay on the Runner host,
+  unread by any job. They are harmless; the Runner's owner may remove them.
 - The `skills` gate does not execute the package's capability command, so a wrong command string
   is caught only by a reader running it, not by the gate. This Change aligns the string with the
   command the post-check states; a check that compares the two strings is outside this Change.
