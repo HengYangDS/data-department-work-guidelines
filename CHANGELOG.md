@@ -6,7 +6,7 @@ The format follows
 follow [Semantic Versioning](https://semver.org/).
 
 For release states and publication rules, see
-[publishing a release](CONTRIBUTING.md#publish-a-release).
+[publishing a release](docs/guides/publish-a-release.md#publish-a-release).
 Earlier branch editions had no versioned release tags; their original records
 remain in Git history rather than being relabeled as formal SemVer releases.
 
@@ -23,6 +23,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [Publish a release](docs/guides/publish-a-release.md) and
+  [retire superseded downloads](docs/guides/retire-superseded-downloads.md) move out of
+  `CONTRIBUTING.md` into `docs/guides/`, with an index at `docs/guides/README.md`; the old
+  headings stay in `CONTRIBUTING.md` with one line to the new pages, so the anchors
+  `#publish-a-release` and `#retire-superseded-downloads` keep resolving. `CONTRIBUTING.md`'s
+  Check section keeps `mise run check` as its one command, points to the gate registry for the
+  gates and proof sets instead of listing them, and checks the registry's expiry condition
+  against the installed product when a Change moves the locked ETHOS release;
+  `.ethos/profile.toml` points to the registry too, and DR-0008 names the release guide as its
+  `current_owner`. No requirement of a specification changes (`skip_specs`).
 - `.gitattributes` keeps only `* text=auto eol=lf`. The twelve `binary` overrides added on
   2026-12-15 named image, font, archive and PDF types that no tracked file has, so they matched
   no tracked file; a contributor who commits a binary type adds its line in the same Change. No
