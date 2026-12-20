@@ -13,9 +13,11 @@
 
 ## 2. Review and check
 
-- [ ] 2.1 Review the Change independently, read-only, and answer every finding in the Change or
+- [x] 2.1 Review the Change independently, read-only, and answer every finding in the Change or
       in `design.md`. Met when the findings and their answers are recorded with the reviewer's
-      report.
+      report in `build/evidence/drop-unused-gitattributes-binary/review-1.md`. Met 2026-12-20: a
+      fresh read-only reviewer of `e99a7443` reported one must-fix, two should-fix and six nits;
+      each is answered in the commit that follows `e99a7443`.
 - [ ] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
       exits 0 with every gate passing.
 

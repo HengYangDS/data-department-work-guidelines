@@ -24,8 +24,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Changed
 
 - `.gitattributes` keeps only `* text=auto eol=lf`. The twelve `binary` overrides added on
-  2026-12-15 named image, font, archive and PDF types that no tracked file has, so they applied
-  to no file; a binary type that is committed later adds its line in the same Change. No
+  2026-12-15 named image, font, archive and PDF types that no tracked file has, so they matched
+  no tracked file; a contributor who commits a binary type adds its line in the same Change. No
   requirement of a specification changes (`skip_specs`).
 - `.agents/skills/data-department-work/package.toml` states the Skill's proof command in its
   executing host form, `ethos prove --host --execute --gate skills --json`, the same command as
