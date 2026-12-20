@@ -27,11 +27,14 @@ specifications and installed ETHOS's docs-registry contract bound the edits.
   the docs-registry directory entrypoint rule requires for a directory with two content pages.
   The guides are leaves under Contributing, not a second entry: Contributing keeps the heading of
   each moved section and one line to the new page.
-- The Check section keeps one command, `mise run check`. Its steps are the tasks in
-  `.config/mise/config.toml` and the gates in `system/gates.toml`; a contributor reads a failed
-  result's next action for the command that repairs it. The placeholder definitions of `OID` and
-  `PEER` stay there because Prove and land uses them; the definitions of `ACCEPTED` and
-  `RELEASE` move to the release guide, where their commands are.
+- The Check section keeps `mise run check` as its routine command; the commands of the `check`
+  task in `.config/mise/config.toml` are its steps and the gates are in `system/gates.toml`. A
+  contributor reads a failed result's next action for the command that repairs it. The
+  release-move sentence names the one-gate `external-links` command
+  (`ethos prove --host --execute --gate external-links --expect-head OID --json`), the only other
+  command the section names, because the removed table was where a reader found it. The
+  placeholder definitions of `OID` and `PEER` stay there because Prove and land uses them; the
+  definitions of `ACCEPTED` and `RELEASE` move to the release guide, where their commands are.
 - The gate registry's values and reasons stay in `system/gates.toml`, and the rule that a
   declared gate stays outside both proof sets unless the full graph does not select it stays in
   the `verification` scenario. `CONTRIBUTING.md` and `.ethos/profile.toml` only point to the
@@ -43,10 +46,13 @@ specifications and installed ETHOS's docs-registry contract bound the edits.
 
 ## Risks / Trade-offs
 
-- [A contributor cannot find `mise run fix` or a single-gate command] → the check result's next
-  action names the repairing command, `mise tasks` lists every task with its description, and
-  the release guide keeps its `external-links` command. Revisit if a contributor's result names
-  no next action.
+- [A contributor cannot find a command the old Check table named] → a failed `mise run check`
+  result names the repairing command; `mise tasks` lists `bootstrap`, `check` and `fix` with
+  their descriptions, the last naming `--expect-head OID`; `ethos lane format --help` states the
+  `--check` preview and the `PATHS` option, `ethos plan --help` the `--changed` and `--change`
+  options, and `ethos prove --help` the `--gate` and `--full` options; `ethos status --json`
+  names the next action. Check names the `external-links` command its release-move sentence
+  runs. Revisit if a contributor's result names no next action.
 - [Existing links to `CONTRIBUTING.md#publish-a-release` land on a pointer line] → the pointer is
   the publication requirement's form for a moved section, and its link reaches the procedure in
   one step.
@@ -57,5 +63,5 @@ specifications and installed ETHOS's docs-registry contract bound the edits.
 ## Migration Plan
 
 One commit moves the two sections, adds the guide pages and index, edits the Check section, the
-profile comment, DR-0008's owner path and the Changelog. Reverting it restores the previous
-text.
+profile comment, DR-0008's owner path, Make a change step 4's link to the release guide and the
+Changelog. Reverting it restores the previous text.

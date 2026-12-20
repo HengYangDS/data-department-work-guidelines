@@ -3,8 +3,9 @@
 This guide is the one entry for maintainers who change, check, or publish this repository. Reading
 or applying the guidelines needs no installation. Maintaining them needs Mise, Git with an SSH
 signing key, installed ETHOS, and the OpenSpec CLI, as [Set up](#set-up) describes, and a release
-also needs `gh` or `glab`. The guide holds the procedures and links the one owner of every other
-kind of statement:
+also needs `gh` or `glab`. The guide holds the procedures for changing, checking and landing, links
+the [maintainer guides](docs/guides/README.md) for the release procedures, and links the one owner
+of every other kind of statement:
 
 | Statement                                             | Owner                                                                                                                                      |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -77,8 +78,9 @@ Run `mise run check` to check the working files; its tasks are declared in
 [`.config/mise/config.toml`](.config/mise/config.toml), and the [gate registry](system/gates.toml)
 declares the repository's gates and proof sets. The `prose` gate adds the repository's
 [spelling increment](.config/checks/vale/vale.ini). When a Change moves the locked ETHOS release,
-run the `external-links` gate once on its lane head, and check the gate registry's expiry condition
-against the installed product.
+run `ethos prove --host --execute --gate external-links --expect-head OID --json`
+once on its lane head, and check the gate registry's expiry condition against the installed
+product.
 
 `OID` is the current `git rev-parse HEAD`. `PEER` is a peer that the
 [release declaration](.ethos/release.toml) lists: its `id` for `ethos publish --peer` and its
