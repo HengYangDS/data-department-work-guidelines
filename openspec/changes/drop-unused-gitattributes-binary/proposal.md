@@ -32,7 +32,7 @@ None. `openspec/specs` was searched on 2026-12-20: `guidance-discovery`, `public
 
 None. The Change removes configuration that applies to no file and alters no duty of a member or
 an Agent. The charter and the topics state no rule on `.gitattributes`. The rules these edits act
-under are [Make a change](../../../../CONTRIBUTING.md#make-a-change) step 4 (wrapping and the
+under are [Make a change](../../../CONTRIBUTING.md#make-a-change) step 4 (wrapping and the
 edited file's meaning) and step 5 (`Unreleased` Changelog entries), and the Changelog's Keep a
 Changelog form; they are obeyed and not restated. No other rule binds the same acts.
 
