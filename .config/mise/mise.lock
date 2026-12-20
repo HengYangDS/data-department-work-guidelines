@@ -3,24 +3,24 @@
 lockfile_version = 3
 
 [[tools."github:HengYangDS/ethos"]]
-version = "0.2.0-beta.16"
+version = "0.2.0-beta.17"
 backend = "github:HengYangDS/ethos"
-specifiers = ["0.2.0-beta.16"]
+specifiers = ["0.2.0-beta.17"]
 
 [tools."github:HengYangDS/ethos"."platforms.linux-arm64"]
-checksum = "sha256:0f075daf89a31515668bdb46eb858d68b7c46ba3cb95bd8795c5d1ceabb77534"
-url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.16/ethos-0.2.0-beta.16-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/HengYangDS/ethos/releases/assets/893830364"
+checksum = "sha256:227f29a25de24e9638bc422f2a0d9ce87f68fc1e7e5e4ee79ebb4d4d0b23465f"
+url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.17/ethos-0.2.0-beta.17-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/HengYangDS/ethos/releases/assets/911009996"
 provenance = "github-attestations"
 
 [tools."github:HengYangDS/ethos"."platforms.linux-x64"]
-checksum = "sha256:8bd512f584a7375fa2281e2cd005d68fe8987c0cec41bd3fc542eb102cd2924c"
-url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.16/ethos-0.2.0-beta.16-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/HengYangDS/ethos/releases/assets/893830405"
+checksum = "sha256:7e197216a082f7ea0d851b5b1f72782d68b76faab6b6f84bdb3b90d3d5c8f4a7"
+url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.17/ethos-0.2.0-beta.17-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/HengYangDS/ethos/releases/assets/911010062"
 provenance = "github-attestations"
 
 [tools."github:HengYangDS/ethos"."platforms.macos-arm64"]
-checksum = "sha256:a38b2cd6cbbb60b787db29c7d456c958011c0944279c4400720ffcf3f457e337"
-url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.16/ethos-0.2.0-beta.16-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/HengYangDS/ethos/releases/assets/893830447"
+checksum = "sha256:5ecf3c1ebd384b41551bf52406f0568f8ddad34d0e5d0386d81a807eed67b7a7"
+url = "https://github.com/HengYangDS/ethos/releases/download/v0.2.0-beta.17/ethos-0.2.0-beta.17-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/HengYangDS/ethos/releases/assets/911010123"
 provenance = "github-attestations"
