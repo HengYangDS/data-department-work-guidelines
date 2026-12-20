@@ -18,8 +18,10 @@
       report in `build/evidence/drop-unused-gitattributes-binary/review-1.md`. Met 2026-12-20: a
       fresh read-only reviewer of `e99a7443` reported one must-fix, two should-fix and six nits;
       each is answered in the commit that follows `e99a7443`.
-- [ ] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
-      exits 0 with every gate passing.
+- [x] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
+      exits 0 with every gate passing. Met 2026-12-20: on `24a84229`, exit 0, format `passed`,
+      project `conforming`, host proof `observed`
+      (`build/evidence/drop-unused-gitattributes-binary/check-24a84229.out`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head
 (`ethos prove --execute --full --change drop-unused-gitattributes-binary --expect-head OID
