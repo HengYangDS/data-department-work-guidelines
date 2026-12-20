@@ -43,7 +43,7 @@ the repair (D2). Rollback is the runtime the installed hook reports as its rollb
 **D2 — Accept the runtime selection the repair made.** `hook install` on the repair lane selected
 runtime `4766c8b3…` (0.2.0-beta.17) in a successor receipt for pin 0.2.0-beta.16, with the reason
 "Repair aa62305a's empty recorded email with 0.2.0-beta.17, then rebind the accepted pin in Change
-rebind-ethos-beta-17". The pin this Change writes makes that selection the accepted one; no second
+`rebind-ethos-beta-17`". The pin this Change writes makes that selection the accepted one; no second
 `hook install` runs.
 
 **D3 — Move the decision-record link with the tag.** `docs/decisions/README.md` links installed

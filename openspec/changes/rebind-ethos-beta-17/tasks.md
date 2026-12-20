@@ -47,7 +47,7 @@
       comment stays and `system/gates.toml` is not edited. The report also lists 13 pre-existing
       `repository_paradigm_document_relation_departed` gaps (`docs/README.md`, `docs/charter.md`
       and others) under `repaired_gaps`, with `state: planned` and next action
-      `ethos lane repair-paradigm --apply --json`; this Change leaves them unrepaired.
+      `ethos lane repair-paradigm --apply --json`; this Change does not repair them.
 
 ## 2. Record and verify
 
