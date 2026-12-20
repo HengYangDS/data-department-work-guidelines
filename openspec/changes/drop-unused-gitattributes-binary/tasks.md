@@ -2,10 +2,14 @@
 
 ## 1. Remove the unused overrides
 
-- [ ] 1.1 Remove the comment and the twelve `binary` lines from `.gitattributes`. Met when the
-      file holds only `* text=auto eol=lf` and the diff touches no other line of it.
-- [ ] 1.2 Record the removal under `Unreleased > Changed` in `CHANGELOG.md`. Met when one new
-      entry appears under that heading and no other line of the file changes.
+- [x] 1.1 Remove the comment and the twelve `binary` lines from `.gitattributes`. Met when the
+      file holds only `* text=auto eol=lf` and the diff touches no other line of it. Met
+      2026-12-20: `.gitattributes` is the one line at `90b8fa61`, and the diff from `2151d992`
+      removes 14 lines from that file and changes no other line of it.
+- [x] 1.2 Record the removal under `Unreleased > Changed` in `CHANGELOG.md`. Met when one new
+      entry appears under that heading and no other line of the file changes. Met 2026-12-20:
+      `90b8fa61` adds one four-line entry under `Unreleased > Changed` and changes no other line
+      of the file.
 
 ## 2. Review and check
 
