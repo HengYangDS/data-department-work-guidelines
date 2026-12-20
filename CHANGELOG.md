@@ -27,9 +27,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   0.2.0-beta.16, and native `mise lock` holds it with the same three platforms. The generated
   GitHub verification job's upload step now runs when the verification file exists unless the job
   was cancelled, in place of `always()`. 0.2.0-beta.17 adds three reporting obligations that change
-  no verdict (`document-metadata-keys`, `decision-record-form`, `positive-contract`) and binds each
-  new Work Lane's lease to the session that minted it. The guidelines, the gates and the declared
-  commands do not change. No requirement of a specification changes (`skip_specs`).
+  no verdict (`document-metadata-keys`, `decision-record-form`, `positive-contract`), and requires
+  a Work Lane lease's holder binding to name the session that a caller carrying a runtime session
+  marker presents; a lease minted or transferred without one stays unbound. The guidelines, the
+  gates and the declared commands do not change. No requirement of a specification changes
+  (`skip_specs`).
 - [Publish a release](docs/guides/publish-a-release.md) and
   [retire superseded downloads](docs/guides/retire-superseded-downloads.md) move out of
   `CONTRIBUTING.md` into `docs/guides/`, with an index at `docs/guides/README.md`; the old

@@ -3,8 +3,9 @@
 - [x] 1.1 In `.config/mise/config.toml`, move `"github:HengYangDS/ethos"` from `0.2.0-beta.16` to
       `0.2.0-beta.17`. Done when the file declares only that version and `mise config` reads the
       entry. Met 2026-12-21: the file declares `"github:HengYangDS/ethos" = "0.2.0-beta.17"` and
-      `mise config` lists the entry for `github:HengYangDS/ethos` (`mise-lock.out` under
-      `build/evidence/rebind-ethos-beta-17/`).
+      `mise config` lists the entry for `github:HengYangDS/ethos` (`mise-config.out` under
+      `build/evidence/rebind-ethos-beta-17/`; `mise-lock.out` holds the declaration `mise lock`
+      read).
 - [x] 1.2 Regenerate `.config/mise/mise.lock` with native `mise lock`. Done when the lock holds
       0.2.0-beta.17 for linux-arm64, linux-x64 and macos-arm64, each with
       `provenance = "github-attestations"` and the checksum of the release's `SHA256SUMS` and of
@@ -19,9 +20,10 @@
       names 0.2.0-beta.17 as current with its rollback, and `ethos status --json` on the lane
       reports ready under 0.2.0b17. Met 2026-12-21: the successor receipt
       `.git/ethos/receipts/runtime-selection/0.2.0-beta.16.json` names selected 0.2.0-beta.17
-      (runtime digest `4766c8b3…`) with runtime `fda39382…` as rollback; `ethos status --json`
-      reports `pass` under 0.2.0-beta.17 (`0.2.0b17`, source commit `695fb13d…`) with no required
-      gap (`lane-status-after-pin.json`).
+      (runtime digest `4766c8b3…`); the installed hook reports `d035d856…` (0.2.0-beta.16) as its
+      rollback (`data.hook_runtime.rollback.runtime` in `lane-status-after-pin.json`), and
+      `ethos status --json` reports `pass` under 0.2.0-beta.17 (`0.2.0b17`, source commit
+      `695fb13d…`) with no required gap (`lane-status-after-pin.json`).
 - [x] 1.4 Check both generated pipelines with `ethos lane project --check --json` under
       0.2.0-beta.17 and apply the previewed projection only for the drift it reports. Done when the
       check reports both projections conforming, or the applied drift and its check are recorded.
@@ -42,7 +44,10 @@
       reports a gap on the head. The recheck holds: installed
       0.2.0-beta.17's packaged `gates.toml` still declares `skills` without `required_for_paths`,
       and the starter `assistant-surfaces` rule still requires it under `.agents/skills/**`; the
-      comment stays and `system/gates.toml` is not edited.
+      comment stays and `system/gates.toml` is not edited. The report also lists 13 pre-existing
+      `repository_paradigm_document_relation_departed` gaps (`docs/README.md`, `docs/charter.md`
+      and others) under `repaired_gaps`, with `state: planned` and next action
+      `ethos lane repair-paradigm --apply --json`; this Change leaves them unrepaired.
 
 ## 2. Record and verify
 
@@ -57,13 +62,16 @@
       sections keep their history), and `ethos lane format --check --json` passes. Met 2026-12-21:
       `Unreleased` names 0.2.0-beta.17 as the release the repository runs and the lock holds; no
       Unreleased entry names 0.2.0-beta.16 as the locked release; the lane format check
-      `ethos lane format --check --json` passes (`lane-format-check.json`).
+      `ethos lane format --check --json` passes (`lane-format-check7.json`, and task 2.5's check on
+      the final head).
 - [x] 2.3 Run the `external-links` gate once on the lane's head, as Check in `CONTRIBUTING.md`
       asks of a Change that moves the locked ETHOS release. Done when its result is recorded here.
       Met on `cc93c777` at 00:56: `pass`, one gate, no diagnostics (`external-links-cc93c777.json`).
-- [ ] 2.4 Review the Change independently, read-only, and answer every finding in code or in
+- [x] 2.4 Review the Change independently, read-only, and answer every finding in code or in
       `design.md`. Done when the findings and their answers are recorded with the reviewer's
-      report.
+      report. Met 2026-12-21: a fresh read-only reviewer of `4239f250` reported 2 must-fix, 3
+      should-fix and 5 nits (`review-1.md`); 9 are answered in the commit that carries this
+      line, and the byte-width finding is answered as refuted there.
 - [ ] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
       the commit it names.
 

@@ -6,12 +6,12 @@
 `v0.2.0-beta.17` (`gh api repos/HengYangDS/ethos/releases/tags/v0.2.0-beta.17`). Its Changelog entry
 says it upgrades from 0.2.0-beta.16, 0.2.0-beta.15 and 0.2.0-beta.14.
 
-The repair 0.2.0-beta.17 carries has run. On 2026-12-20 at 22:35:13, `ethos lane repair-signature
---corrections` under 0.2.0-beta.17 replaced the empty recorded email of `aa62305a`, which the
-landing merge of `apply-audit-findings` had brought back into the accepted history, and moved `dev`,
-`candidate/dev` and `main` from `3fa3b9c4` to `ddb26fae` (18 commits rewritten;
-`build/evidence/identity-repair-3fa3b9c4/apply.json`). The accepted pin still names 0.2.0-beta.16,
-so hosted CI would still run 0.2.0-beta.16.
+The repair 0.2.0-beta.17 carries has run. On 2026-12-20, its attestation issued at 22:34:35 local,
+`ethos lane repair-signature --corrections` under 0.2.0-beta.17 replaced the empty recorded email
+of `aa62305a`, which the landing merge of `apply-audit-findings` had brought back into the accepted
+history, and moved `dev`, `candidate/dev` and `main` from `3fa3b9c4` to `ddb26fae` (30 affected
+commits rewritten to 25; `build/evidence/identity-repair-3fa3b9c4/apply.json`, `preview.json`). The
+accepted pin still names 0.2.0-beta.16, so hosted CI would still run 0.2.0-beta.16.
 
 What 0.2.0-beta.17 changes that bears on this repository (a selection; the release's own Changelog
 entry at `v0.2.0-beta.17` is the full list):

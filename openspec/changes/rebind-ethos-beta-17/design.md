@@ -6,13 +6,14 @@ See [proposal.md](proposal.md). The pin is already the GitHub entry (`ethos-gith
 move touches one value in `.config/mise/config.toml` and what `mise lock` derives from it. The
 runtime selected into the Git common directory is 0.2.0-beta.17 (runtime digest `4766c8b3…`): the
 successor receipt `.git/ethos/receipts/runtime-selection/0.2.0-beta.16.json` names it for pin
-0.2.0-beta.16, with runtime `fda39382…` as the rollback.
+0.2.0-beta.16, and the installed hook reports runtime `d035d856…` (0.2.0-beta.16) as its rollback
+(`lane-status-after-pin.json`, `data.hook_runtime.rollback.runtime`).
 
 The Work Lane `work/20261220-rebind-ethos-beta-17`, minted under 0.2.0-beta.16, is not used: its
 lease has no holder binding row and its holder spelling is the pre-beta.17 one, so 0.2.0-beta.17
 refuses every mutation on it (`lease_binding_missing`, `lease_holder_mismatch`). It holds zero own
 commits and the tree of `ddb26fae`. This Change is written on the fresh Work Lane
-`work/20261220-rebind-ethos-beta-17-b`, started under 0.2.0-beta.17 at 00:34:23 on `ddb26fae`; the
+`work/20261220-rebind-ethos-beta-17-b`, started under 0.2.0-beta.17 at 00:34:37 on `ddb26fae`; the
 old lane waits for the department head's decision on a lease takeover.
 
 ## Goals / Non-Goals
@@ -31,11 +32,13 @@ old lane waits for the department head's decision on a lease takeover.
 
 ## Decisions
 
-**D1 — Bind the release about two hours after it was published.** `minimum_release_age = "24h"`
-governs what Mise resolves from a range; an exact version names one release and resolves nothing.
-Native `mise lock` on the lane is the reading; if it refuses, the bind waits. The change of the
-runtime to 0.2.0-beta.17 was already selected for the repair (D2). Rollback is the runtime the
-receipt holds as its rollback; a bad pin is one `hook install` away from undone.
+**D1 — Bind the release about two and a half hours after it was published.** I take
+`minimum_release_age = "24h"` to govern what Mise resolves from a range, an exact version naming
+one release and resolving nothing; that is reasoning, and the evidence is that native `mise lock`
+succeeded 2 h 27 min after publication (22:22:14 release; `mise-lock.out` written 00:49:24). If
+lock refuses, the bind waits. The change of the runtime to 0.2.0-beta.17 was already selected for
+the repair (D2). Rollback is the runtime the installed hook reports as its rollback (`d035d856…`,
+0.2.0-beta.16); a bad pin is one `hook install` away from undone.
 
 **D2 — Accept the runtime selection the repair made.** `hook install` on the repair lane selected
 runtime `4766c8b3…` (0.2.0-beta.17) in a successor receipt for pin 0.2.0-beta.16, with the reason
@@ -75,9 +78,9 @@ required paths is still true at 0.2.0-beta.17: the packaged `gates.toml` declare
   archive's published digest.
 - [The release is a pre-release] → Its Changelog entry names the upgrade from 0.2.0-beta.16 and the
   lease-binding change; a withdrawn release would leave the pin pointing at gone assets, and
-  rollback is the runtime the receipt names.
+  rollback is the runtime the installed hook reports (`d035d856…`, 0.2.0-beta.16).
 
 ## Migration Plan
 
 The rollback reverts this Change and re-runs `hook install` for the 0.2.0-beta.16 runtime, which the
-selection still holds.
+installed hook reports as its rollback.
