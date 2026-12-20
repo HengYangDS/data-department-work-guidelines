@@ -1,0 +1,20 @@
+# Tasks: drop-unused-gitattributes-binary
+
+## 1. Remove the unused overrides
+
+- [ ] 1.1 Remove the comment and the twelve `binary` lines from `.gitattributes`. Met when the
+      file holds only `* text=auto eol=lf` and the diff touches no other line of it.
+- [ ] 1.2 Record the removal under `Unreleased > Changed` in `CHANGELOG.md`. Met when one new
+      entry appears under that heading and no other line of the file changes.
+
+## 2. Review and check
+
+- [ ] 2.1 Review the Change independently, read-only, and answer every finding in the Change or
+      in `design.md`. Met when the findings and their answers are recorded with the reviewer's
+      report.
+- [ ] 2.2 Run the repository's own check (`mise run check`) on the committed head. Met when it
+      exits 0 with every gate passing.
+
+Workflow follow-up, not tasks: the archive, one full proof of the archive head
+(`ethos prove --execute --full --change drop-unused-gitattributes-binary --expect-head OID
+--json`) as the landing precondition, landing on `dev`, and the Lane's retirement.
