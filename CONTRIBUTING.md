@@ -46,13 +46,13 @@ commit's trusted signature and attribution before acceptance.
 4. Edit. A `docs/` page copies a current page's YAML front matter and leaves one blank line before
    its H1 title. Write new text in English with the department's terms; keep quoted originals,
    historical text, and literals, and keep generated output out of Git. Wrap the repository's own
-   text within the width `.editorconfig` declares; a line whose only long part is one literal,
-   such as a URL, a literal command or a value, keeps its width, and so does a table row. The
-   `ethos publish` command under [Publish a release](#publish-a-release) is such a line: it runs
-   past the width, and splitting it would break a command a reader copies. Cite a file no longer
-   in the tree by its full commit and exact path, and check its bytes there. Read the changed
-   page as rendered at the desktop reading width, in its reading order, and its meaning against
-   [communication](docs/communicate.md) and the topic that owns it. When the
+   text within the width `.editorconfig` declares; a line whose only long part is one literal, such
+   as a URL, a literal command or a value, keeps its width, and so does a table row. The
+   `ethos publish` command under [Publish a release](docs/guides/publish-a-release.md) is such a
+   line: it runs past the width, and splitting it would break a command a reader copies. Cite a file
+   no longer in the tree by its full commit and exact path, and check its bytes there. Read the
+   changed page as rendered at the desktop reading width, in its reading order, and its meaning
+   against [communication](docs/communicate.md) and the topic that owns it. When the
    [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states
    it only by linking to it and states only what differs; its route may link to any page. When a
    rule is moved, rewritten in place, or restated where that is allowed, as when a spec delta
@@ -68,36 +68,25 @@ commit's trusted signature and attribution before acceptance.
    receives the same file. Update every statement the change makes untrue, an earlier `Unreleased`
    entry included. [Check](#check) the edit, then commit with a scoped
    [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as
-   `docs(guidance): clarify data-use boundaries`. A commit message states only what its diff and
-   the sources it cites show.
+   `docs(guidance): clarify data-use boundaries`. A commit message states only what its diff and the
+   sources it cites show.
 
 ## Check
 
-| To                                                     | Run                                                                     |
-| ------------------------------------------------------ | ----------------------------------------------------------------------- |
-| Check formatting, generated CI, and every planned gate | `mise run check`                                                        |
-| Preview formatting                                     | `ethos lane format --json`                                              |
-| Apply formatting after admission                       | `mise run fix --expect-head OID`                                        |
-| Run one gate, such as `openspec` or `prose`            | `ethos prove --host --execute --gate GATE --json`                       |
-| Run one gate on the commit, refusing later edits       | `ethos prove --host --execute --gate GATE --expect-head OID --json`     |
-| Run the full host graph on the committed source        | `ethos prove --host --execute --full --json`                            |
-| See what the changed source or a Change still needs    | `ethos plan --changed --json` or `ethos plan --change CHANGE_ID --json` |
-| Check the Changelog and repository structure           | `ethos status --json`                                                   |
-
-`OID` is the current `git rev-parse HEAD`, and `GATE` a gate ID as `mise run check` reports it;
-`ACCEPTED` and `RELEASE` are `accepted_branch` and `release_branch` in the
-[verification parameters](.config/ci/verification.toml). `PEER` is a peer that the
-[release declaration](.ethos/release.toml) lists: its `id` for `ethos publish --peer` and its
-`git_remote` for `git ls-remote`, the same name for each peer here.
-Follow each result's verdict and next action. `check` takes no paths: its gates read the working
-files, non-ignored new files included, and write nothing; `fix` takes literal paths to limit it.
-The [gate registry](system/gates.toml) puts installed ETHOS's `skills` check in both proof sets and
-`external-links` outside them, and the `prose` gate adds the repository's
+Run `mise run check` to check the working files; its tasks are declared in
+[`.config/mise/config.toml`](.config/mise/config.toml), and the [gate registry](system/gates.toml)
+declares the repository's gates and proof sets. The `prose` gate adds the repository's
 [spelling increment](.config/checks/vale/vale.ini). When a Change moves the locked ETHOS release,
-run the `external-links` gate once on its lane head. The supply approvals of Mise stay with its own
-owner. An authorized risk decision on a supplied artifact must identify the exact artifact and
-finding, allowed use and distribution, and expiry or withdrawal condition, with complete reports;
-keep it with the producing Change and evidence. An approval for one artifact cannot cover another.
+run the `external-links` gate once on its lane head, and check the gate registry's expiry condition
+against the installed product.
+
+`OID` is the current `git rev-parse HEAD`. `PEER` is a peer that the
+[release declaration](.ethos/release.toml) lists: its `id` for `ethos publish --peer` and its
+`git_remote` for `git ls-remote`, the same name for each peer here. Follow each result's verdict and
+next action. The supply approvals of Mise stay with its own owner. An authorized risk decision on a
+supplied artifact must identify the exact artifact and finding, allowed use and distribution, and
+expiry or withdrawal condition, with complete reports; keep it with the producing Change and
+evidence. An approval for one artifact cannot cover another.
 
 ## Prove and land
 
@@ -155,75 +144,12 @@ the [release declaration](.ethos/release.toml) receives, and the
 
 ## Publish a release
 
-Read these steps afresh for each release, taking versions and identities from the current checkout.
-They publish a new edition; the one recreation of earlier tags follows
-[DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md), as
-[DR-0008](docs/decisions/dr-0008-release-before-the-rewrite.md) updates it, and DR-0006's
-requirement
-[Published history changes only by the recorded decision](openspec/specs/publication/spec.md). An
-edition released before that recreation needs no commit map, and the first edition released after
-it waits until the accepted branch tracks the map.
-
-1. **Prepare.** Under the Change, judge the public rule, route, and contributor-command diff under
-   [SemVer](openspec/specs/publication/spec.md),
-   set [`VERSION`](VERSION), and keep the notes under `Unreleased`.
-2. **Prove.** Prove and accept the source as in [Prove and land](#prove-and-land).
-3. **Cut and tag.** Move `Unreleased` into a section with the actual date and commit; one untagged
-   dated heading is allowed only while that exact source is committed and proved before tagging.
-   Prove again, preview the publication of the accepted and release branches to the selected peer
-   with
-   `ethos publish --peer PEER --ref refs/heads/ACCEPTED --ref refs/heads/RELEASE --probe-remote --expect-head OID --json`,
-   and run the `next` command it returns. Once both branches on that peer are at this commit, each
-   branch's own run at this commit has ended, and
-   `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
-   release that commit under a signed annotated `vX.Y.Z` tag with
-   `ethos land --release --expect-head OID --release-head OID --json`, both heads `OID` since the
-   release branch is now at this commit, and run the `next` command it returns; the command takes
-   no tag, since the name derives from the committed [`VERSION`](VERSION). The installed Git-common
-   hooks refuse a release tag that `git tag` makes. Run `git tag -v vX.Y.Z`, and publish the tag
-   the same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same
-   commit before it receives that same tag.
-4. **Release.** Write the peer's notes to a temporary `RELEASE_NOTES_FILE`: a `History:` line that
-   links that Forge's comparison of the previous tag with `vX.Y.Z` and, on GitLab, GitHub's as well,
-   then the version's Changelog section without its heading, each relative link made absolute on
-   that Forge at the tag. Re-read the peer's tag and its commit, and create the Release on that
-   peer's Forge only, with
-   `gh release create vX.Y.Z --verify-tag --title vX.Y.Z --notes-file RELEASE_NOTES_FILE --repo OWNER/REPO`
-   or
-   `glab release create vX.Y.Z --no-update --name vX.Y.Z --notes-file RELEASE_NOTES_FILE --repo GITLAB_REPOSITORY_URL`;
-   a later peer's notes carry the same section. Attach no download or bundle; downloads withdrawn
-   from earlier editions stay withdrawn.
-5. **Verify.** Once the peer's tag exists, run
-   `ethos prove --host --execute --gate external-links --expect-head OID --json` in the final
-   checkout and keep its full report. The shipped policy counts a `503` as temporary; any other
-   broken link fails that peer's release, except on the unselected peer's URL, whose failures stay
-   pending in the Change. Observe the peer's refs, Release, and source jobs at the tag, then retire
-   only the landed Work Lane and temporary refs through ETHOS, and read `git ls-remote --heads PEER`
-   and `git ls-remote --tags PEER` once it is done: the peer then shows only the accepted and
-   release branches and the edition's tags.
-
-`OWNER/REPO` is the GitHub repository that `gh repo view --json nameWithOwner` names. For GitLab,
-set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that
-`glab auth status` shows the API scheme and port and that
-`glab repo view GITLAB_REPOSITORY_URL --output json` names this project's path and ID.
-`GITLAB_REPOSITORY_URL` is the full repository URL with its scheme and API port. For unattended
-calls, set `GH_PROMPT_DISABLED=1` or `GLAB_NO_PROMPT=1`, close stdin, set a deadline, and stop on
-an authentication failure.
+This section moved to [publish a release](docs/guides/publish-a-release.md#publish-a-release).
 
 ## Retire superseded downloads
 
-When a release qualifies on a Forge and supersedes its predecessor, retire the packages that no
-retained source or current CI consumes, keeping the preceding version for a rollback of current CI.
-First inventory the Forge's exact package, asset, and CI record IDs, versions, digests, release
-links, active jobs, and open proposal refs with their consumers, and keep anything current, needed
-for a rollback, owned by another lane, or of unknown owner. Freeze the deletion set as exact
-identifiers, taking CI records only by commits that are proper ancestors of the release commit,
-never by age. Re-read each item just before changing it, stop if its identity or consumer changed,
-and remove only those identifiers through the API with closed input, no prompts, and a deadline,
-never a signed tag or asset bytes; a withdrawn download loses its link and gains a dated withdrawal
-notice that keeps the original notes, and the next edition's Changelog records the withdrawal. Then
-re-read the inventory and retained digests, confirm the retired resources are gone, keep the
-evidence with the Change, and report reclaimed storage only once the provider shows it.
+This section moved to
+[retire superseded downloads](docs/guides/retire-superseded-downloads.md#retire-superseded-downloads).
 
 ## CI and runners
 

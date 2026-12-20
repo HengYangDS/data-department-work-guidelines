@@ -6,7 +6,7 @@ decision_id: DR-0008
 decision_status: accepted
 date: 2026-12-11
 relations:
-  current_owner: ../../CONTRIBUTING.md
+  current_owner: ../guides/publish-a-release.md
   updates: DR-0006
 ---
 
