@@ -33,7 +33,7 @@ None. `openspec/specs` was searched on 2026-12-20: `guidance-discovery`, `public
 None. The Change removes configuration that matches no tracked file and alters no duty of a
 member or an Agent. Searched `docs/` for any statement about `.gitattributes` or binary file
 handling and found none, so the charter and its topics state no rule on this file. Rules these
-edits act under are [Make a change](../../../CONTRIBUTING.md#make-a-change) step 4 (English and
+edits act under are [Make a change](../../../../CONTRIBUTING.md#make-a-change) step 4 (English and
 the declared wrap width) and step 5 (`Unreleased` Changelog entries), and the Changelog's Keep a
 Changelog form; they are obeyed and not restated. Other rules on the same acts, named as
 examples, are Make a change steps 1–3 (the Work Lane, prewrite admission and `openspec new
