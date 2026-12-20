@@ -23,6 +23,7 @@ entry.
 - `.ethos/profile.toml` points to `system/gates.toml` instead of listing the proof sets.
 - `docs/decisions/dr-0008-release-before-the-rewrite.md` names the new release guide as its
   `current_owner`, a path repair with no change of meaning.
+- Make a change step 4 links the release guide instead of the old `#publish-a-release` anchor.
 - `CHANGELOG.md` records the moved anchors and the other edits under `Unreleased > Changed`.
 
 ## Capabilities
@@ -42,10 +43,12 @@ narrowed.
 ## Work duties
 
 None. The Change edits the maintainer entry, the role home for its how-to pages, a profile
-comment, one decision record's owner path and the Changelog; it alters no duty of a member or
+comment, one decision record's owner path, Make a change step 4's link and the Changelog; it
+alters no duty of a member or
 an Agent. Searched `docs/` for statements about Contributing, the release procedure and the
 gate registry: the topics mention Contributing only as the route to repository maintenance
-([deliver](../../../docs/deliver.md)), and state no rule on these files. Rules these edits act
+([deliver](../../../docs/deliver.md), [evolve](../../../docs/evolve.md), [task
+map](../../../docs/README.md)), and state no rule on these files. Rules these edits act
 under are [Make a change](../../../CONTRIBUTING.md#make-a-change) step 4 (front matter, the
 wrap width and quoting a moved rule from its source) and step 5 (`Unreleased` Changelog
 entries), the publication requirement on a moved section, and the docs-registry rules on role
@@ -55,10 +58,10 @@ acts, named as examples, are Make a change steps 1–3 (the Work Lane, prewrite 
 
 ## Impact
 
-`CONTRIBUTING.md` shrinks from 243 lines to the set up, change, check, prove and land, and CI
-procedure; the two guide pages hold the release procedure with its text unchanged except for
-relative links. The anchors `CONTRIBUTING.md#publish-a-release` and
-`CONTRIBUTING.md#retire-superseded-downloads` keep resolving to the pointer lines, so the
-existing Changelog entries and DR-0008's link reach the new pages, and the move alone takes no
-major increment. No specification, generated file, check or Skill changes; no contributor
-command is retired.
+`CONTRIBUTING.md` shrinks from 243 lines to 171: it keeps Set up, Make a change, Check, Prove and
+land, and CI and runners, with the two pointer sections; the two guide pages hold the release
+procedure with its text unchanged except for relative links. The anchors
+`CONTRIBUTING.md#publish-a-release` and `CONTRIBUTING.md#retire-superseded-downloads` keep resolving
+to the pointer lines, so the existing Changelog entries and DR-0008's link reach the new pages, and
+the move alone takes no major increment. No specification, generated file, check or Skill changes;
+no contributor command is retired.

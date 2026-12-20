@@ -16,7 +16,8 @@
 - [ ] 2.1 In `CONTRIBUTING.md`'s Check section, keep `mise run check` as the one command, point
       to `system/gates.toml` for the gates and proof sets, move the `ACCEPTED` and `RELEASE`
       definitions to the release guide, and add the registry's expiry check to the step for a
-      moved ETHOS release. Met when the section lists no other command, names no proof-set
+      moved ETHOS release. Met when the section lists no other routine command, names the
+      one-gate `external-links` command only in the release-move sentence, names no proof-set
       member, and the guide defines the two placeholders its commands use.
 - [ ] 2.2 In `.ethos/profile.toml`, replace the proof-set sentence in the comment with a
       pointer to `system/gates.toml`. Met when the comment names the registry and lists no
@@ -25,8 +26,10 @@
 ## 3. Record the change
 
 - [ ] 3.1 Record the moved anchors and the other edits under `Unreleased > Changed` in
-      `CHANGELOG.md`, and update the Changelog preamble's release link to the new page. Met
-      when the entry names both moved anchors and no other line of the preamble changes.
+      `CHANGELOG.md`, update the Changelog preamble's release link to the new page, and point
+      Make a change step 4's link at the release guide. Met when the entry names both moved
+      anchors, the preamble's release link and step 4's link point at the new page, and no
+      other line of the preamble changes.
 
 ## 4. Review and check
 

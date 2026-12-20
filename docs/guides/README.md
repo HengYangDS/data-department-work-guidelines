@@ -8,7 +8,7 @@ relations:
 
 # Maintainer Guides
 
-Purpose: find the procedure for a release of the guidelines, which a change does not run.
+Purpose: find the maintainer procedure for publishing a release and retiring superseded downloads.
 
 See also: the [contributor route](../../CONTRIBUTING.md) for the change, check and land
 procedure, and the [task map](../README.md) for the current rules.
