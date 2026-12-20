@@ -25,8 +25,8 @@ listed there; the only line in `.gitattributes` that acts on the current tree is
 ## Risks / Trade-offs
 
 - [A contributor commits a binary file without adding its override] → Git's `text=auto` only
-  converts files it detects as text; a binary blob it misdetects would be the case the list
-  guarded. That case returns only with the first binary file, and the file's diff shows it.
+  converts files it detects as text; a binary blob it reads wrongly as text would be the case the
+  list guarded. That case returns only with the first binary file, and the file's diff shows it.
 
 ## Migration Plan
 
