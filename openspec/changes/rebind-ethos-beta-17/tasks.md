@@ -72,8 +72,12 @@
       report. Met 2026-12-21: a fresh read-only reviewer of `4239f250` reported 2 must-fix, 3
       should-fix and 5 nits (`review-1.md`); 9 are answered in the commit that carries this
       line, and the byte-width finding is answered as refuted there.
-- [ ] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
-      the commit it names.
+- [x] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
+      the commit it names. Met 2026-12-21: host ticket `70140` (queued 02:38:59, admitted 02:48:15,
+      released 02:48:31 exit 0) ran `mise run check` on `1dde0f0`: `ethos lane format --check`
+      passed, `ethos lane project --check` conforming, `ethos prove --host --execute` observed with
+      9 gates and no gaps (`check-ticket2.out`). The first ticket `30342` stopped at the prose gate
+      on two words, fixed in `1dde0f0`.
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head (`ethos prove
 --execute --full`), landing on `dev`, publication to each Forge (GitLab once a runner is online),
