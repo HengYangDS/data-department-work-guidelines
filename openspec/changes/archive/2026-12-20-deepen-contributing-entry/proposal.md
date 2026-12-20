@@ -46,9 +46,9 @@ None. The Change edits the maintainer entry, the role home for its how-to pages,
 one decision record's owner path, Make a change step 4's link and the Changelog; it alters no duty
 of a member or an Agent. Searched `docs/` for statements about Contributing, the release procedure
 and the gate registry: the topics mention Contributing only as the route to repository maintenance
-([deliver](../../../docs/deliver.md), [evolve](../../../docs/evolve.md),
-[task map](../../../docs/README.md)), and state no rule on these files. Rules these edits act under
-are [Make a change](../../../CONTRIBUTING.md#make-a-change) step 4 (front matter, the wrap width and
+([deliver](../../../../docs/deliver.md), [evolve](../../../../docs/evolve.md),
+[task map](../../../../docs/README.md)), and state no rule on these files. Rules these edits act under
+are [Make a change](../../../../CONTRIBUTING.md#make-a-change) step 4 (front matter, the wrap width and
 quoting a moved rule from its source) and step 5 (`Unreleased` Changelog entries), the publication
 requirement on a moved section, and the docs-registry rules on role homes and directory entrypoints;
 they are obeyed and not restated. Other rules on the same acts, named as examples, are Make a change
