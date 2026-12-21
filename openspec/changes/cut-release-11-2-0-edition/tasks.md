@@ -1,7 +1,9 @@
 ## 1. Cut
 
-- [ ] 1.1 Move the `Unreleased` notes under a dated heading. Done when `## [11.2.0] - 2026-12-21`
+- [x] 1.1 Move the `Unreleased` notes under a dated heading. Done when `## [11.2.0] - 2026-12-21`
       stands between `## [Unreleased]` and `### Added` in `CHANGELOG.md` and no note text changes.
+      Met 2026-12-21: commit `eb9cd235` adds only that heading and a blank line (`git show --stat
+      eb9cd235`).
 
 ## 2. Check
 
