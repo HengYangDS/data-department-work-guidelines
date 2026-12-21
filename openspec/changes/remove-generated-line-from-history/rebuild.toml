@@ -1,0 +1,318 @@
+version = 1
+id = "remove-generated-line-from-history"
+owner = "HengYangDS/data-department-work-guidelines"
+reason = "Remove the agent-attribution line from published history, replace the declared private peer identity and map quoted original ids (DR-0006, DR-0008, DR-0010)"
+expires = 2027-12-31T00:00:00Z
+base = "ea72b3fcbdcf207b1bf8a3993ccea00f4d9636fb"
+key = { generation = "b98747757ae3aee7" }
+
+[refs."refs/heads/backup/trim-pre-rewrite"]
+disposition = "retire"
+old = "bb5bfecaa173a31c6f09b3465b495f3901d91273"
+peers = { gitlab = "absent", github = "absent" }
+
+[refs."refs/heads/candidate/dev"]
+disposition = "rebuild"
+old = "old"
+peers = { gitlab = "absent", github = "absent" }
+
+[refs."refs/heads/dev"]
+disposition = "rebuild"
+old = "old"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/heads/main"]
+disposition = "rebuild"
+old = "old"
+peers = { gitlab = "938985fa903b9c2301e12ee76c384e5d4ce84349", github = "938985fa903b9c2301e12ee76c384e5d4ce84349" }
+
+[refs."refs/keep/history-repair/20260925-repair-original"]
+disposition = "retire"
+old = "a970fb8abc6ab069173837b4519f34d27869dd99"
+peers = { gitlab = "absent", github = "absent" }
+
+[refs."refs/tags/v10.0.0"]
+disposition = "retag"
+old = "12b6948531e4643fd82b98d4641f19250c973510"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.0.1"]
+disposition = "retag"
+old = "3e67fb3890732b4cb462fdbf09287dbe6d32c44b"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.0.2"]
+disposition = "retag"
+old = "c1033a72cf3d7befe9dbe4d4d02cd52ccac24ace"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.0.3"]
+disposition = "retag"
+old = "2d2d35b989b72b2a7b0e8aa72efcd1944899c529"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.1.0"]
+disposition = "retag"
+old = "e2cbfd49e666157e3faf5ed8338988984c0b1eae"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.1.1"]
+disposition = "retag"
+old = "a07cbdfcfbad3f2670bcf99d700117c38552d427"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.1.2"]
+disposition = "retag"
+old = "60bd19f059b74dbc73061330d2bb83a1569ed03c"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.1.3"]
+disposition = "retag"
+old = "7ef5de7a3ef1779cd2b4a72d32c7fe8131738699"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.1.4"]
+disposition = "retag"
+old = "2ac69e1ff2a4426c11288db82ebbb40e39807e25"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.2.0"]
+disposition = "retag"
+old = "ff489f47f1ce5389961d66306c7a4c55ef742c2d"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v10.3.0"]
+disposition = "retag"
+old = "92acabda4249d3e554db9a185fe2785667c25322"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v11.0.0"]
+disposition = "retag"
+old = "6da42465d186c43b490272b35952f42962f89dc0"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v11.1.0"]
+disposition = "retag"
+old = "6b064331b30f77f212949bf958c7e1239fa4a4e7"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v11.2.0"]
+disposition = "retag"
+old = "67ccdbc143d794cf0d8bc5a8817979a07477f685"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v4.0.0"]
+disposition = "retag"
+old = "2cc8b20c2be6ccd3d235ecc90c64ee7b289c1a66"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v4.0.1"]
+disposition = "retag"
+old = "3894340a8b22a27ec45e76ca9cb9c87cd609a718"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v4.1.0"]
+disposition = "retag"
+old = "f0a1fd686d9adfb74b7a5861dd41bd4eb582c818"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v4.1.1"]
+disposition = "retag"
+old = "1d223121aa1ba4e93b3db3281f7ebcf3f0437d2d"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v4.2.0"]
+disposition = "retag"
+old = "9197987ee3ee92ccc9948bcdec715d47ce65d339"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v4.2.1"]
+disposition = "retag"
+old = "72dbf533b3a68c75e4a4fd0a2dbc3bd93a23655c"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.0"]
+disposition = "retag"
+old = "9bdb685b427017a45e4531e3bf1a134f18a1e8ce"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.1"]
+disposition = "retag"
+old = "1a4ddc53471d4317fa3e6f70ead9b1d356787fa2"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.2"]
+disposition = "retag"
+old = "d88fe4a40eb3eb6e2cc219bb040a35c3860a5341"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.3"]
+disposition = "retag"
+old = "ac17e84cb88025ae6d4f7a81433b4b470a1626f8"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.4"]
+disposition = "retag"
+old = "8541043f1c92fd599d2a0a373fe2d8c0be8e15dc"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.5"]
+disposition = "retag"
+old = "d3a7bc54ac136372a532d634e616b44c6bfac4e9"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.0.6"]
+disposition = "retag"
+old = "99f860fa5f1f112a511e811618cde92d09edc91a"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.1.0"]
+disposition = "retag"
+old = "47bcbc378f282ce0dcfc742c0985edb1d1db11ad"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.2.0"]
+disposition = "retag"
+old = "6e578a7f0761d82b4cb246022f7f9c483459a8cb"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.2.1"]
+disposition = "retag"
+old = "b59132031dede65dd84172849ea004c5c5c653a1"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.2.2"]
+disposition = "retag"
+old = "bda9b2eb40815fc820fd70864655ef4b6a118277"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.2.3"]
+disposition = "retag"
+old = "9fea4c593d2db1be3b43f67f50a7475be9b20461"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v5.2.4"]
+disposition = "retag"
+old = "43fbcefebc1f2500b6653279a0a9cb8a0b29db60"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v6.0.0"]
+disposition = "retag"
+old = "3807683782aaaa57534eb1ed55ad45cd3755b8c5"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v6.0.1"]
+disposition = "retag"
+old = "3e38d37ee0e9ae1e54fd0b8a4104f4b395c5dcf7"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v6.1.0"]
+disposition = "retag"
+old = "c6f92f9adbab79813a870363c753771fd32232cb"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v6.1.1"]
+disposition = "retag"
+old = "d7507a46d4f4a01e20906086de42897330b4c2e7"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.0"]
+disposition = "retag"
+old = "21dff365d44380e77d8f65a1313638b0d1cfee51"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.1"]
+disposition = "retag"
+old = "eab202c593e7eee36bba815ae99124bd199478d8"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.10"]
+disposition = "retag"
+old = "5fdf8f552ca595ae9080a79564a37f26684689ed"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.11"]
+disposition = "retag"
+old = "5f218db6e893c39ec6c03bea88159f948b5b21c3"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.12"]
+disposition = "retag"
+old = "9f6e128f550a08d535ec7449f180ebe2578ef4fc"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.2"]
+disposition = "retag"
+old = "d05722b3e098c33c522043f8e7f01a733574b8c8"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.3"]
+disposition = "retag"
+old = "f2351204121da4614d492d87c821fa1f8536d305"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.4"]
+disposition = "retag"
+old = "e01b678f9cc2ea27e47a4c2ebfcce5190ca65009"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.5"]
+disposition = "retag"
+old = "b3eac3315f49c3a2cebbf70d6ae79479e7d4c9a1"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.6"]
+disposition = "retag"
+old = "75153818a4485a5bfb0d159aa1affcfeb72030ee"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.7"]
+disposition = "retag"
+old = "e7cc489e757e5ba4c260d4627512bac350f66ab9"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.8"]
+disposition = "retag"
+old = "986f34aec1f8ffa79d87f330e27aff4ea73a38b6"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v7.0.9"]
+disposition = "retag"
+old = "e2dd989e80e844d0d9393e34ace15945ad406707"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v8.0.0"]
+disposition = "retag"
+old = "7e6c1701fe539c1896d4095997795487193823a2"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v9.0.0"]
+disposition = "retag"
+old = "bc5c726991f5fd1fb46b0a8550f89063f88a68b7"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v9.1.0"]
+disposition = "retag"
+old = "f83279ecf36f5aaa69b5bf6541dd6214f4e47114"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v9.2.0"]
+disposition = "retag"
+old = "000f68a5a064e37b60efb9b56d00ceef5da847b9"
+peers = { gitlab = "old", github = "old" }
+
+[refs."refs/tags/v9.3.0"]
+disposition = "retag"
+old = "39311613c28e1eea03fa868b48dbae44fdbef90a"
+peers = { gitlab = "old", github = "old" }
+
+[transform]
+paths = [
+  { digest = "0b55a6d01dd46e35e614ada41bc83a0c8c0c072c76d67f7376fd969fc78ca353", count = 3, witness = { object = "9bc12bcbcef5747d7ab32c327b87e14f898f78b1", path = "evidence/claims/ddwg-dual-forge-runner-convergence-20260721.toml", n = 1 } },
+]
+spans = [
+  { digest = "4358705e2986f0965a8d07ee6cfb92c7af4b8a395b3e1851cc5b82d01d654646", count = 8762, witness = { object = "bddf18448a6ad1e993bb1a6a54c00f80b70dbf48", path = ".ethos/release.toml", n = 1 } },
+]
+paragraphs = [
+  { digest = "2cf719bf92070598b539c5fa8fe2162ab340e9a0fae45594434fae606a72ba74", count = 73, witness = { object = "65b59dccbbadcf3e1040e02b44834424b742e0bc", path = "", n = 1 } },
+]
