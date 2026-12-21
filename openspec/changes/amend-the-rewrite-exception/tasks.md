@@ -24,9 +24,9 @@
       2026-12-21: a fresh read-only reviewer of `938985fa..1854fe4d` found 3 Must, 2 Should and 4
       Nits; all are fixed in `33626f15` (`build/evidence/dr0024-rewrite-prep/review-1.md`).
 - [x] 2.2 Run the repository's check on the lane head under one host ticket. Done when `mise run
-      check` passes on the commit it names. Met 2026-12-21: `mise run check` on `875a3a08` passed
+    check` passes on the commit it names. Met 2026-12-21: `mise run check` on `875a3a08` passed
       format (`format-check-6.json`), project (`project-check-2.json`) and the host proof (`pass
-      observed`, 9 gates, no Attestation) under host ticket
+    observed`, 9 gates, no Attestation) under host ticket
       `01797855998056043000-82190-193a2a97c2a73c60.json` (queued 20:26:38, admitted 20:27:03,
       released exit 0 at 20:27:15; `check-ticket-1.out`, `ticket-1-check.log`).
 
