@@ -18,7 +18,7 @@
       4 Nits; all are answered in `0085d70` (`build/evidence/dr0024-rewrite-prep/review-3.md`).
 - [x] 2.2 Run the repository's check on the lane head under one host ticket. Done when
       `mise run check` passes on the commit it names. Met 2026-12-22: `mise run check` on
-      `db07354` passed format (changed_count 0), project (conforming) and the host proof
+      `db07354` passed format (`changed_count` 0), project (conforming) and the host proof
       (`pass observed`, 9 gates, no Attestation) under host ticket
       `01797880466499494000-13777-08cd4bd450a96524.json` (queued 03:14:27, admitted 03:14:26,
       released exit 0 at 03:14:36; `check-ticket-1.out`, `ticket-1-check.log`).
