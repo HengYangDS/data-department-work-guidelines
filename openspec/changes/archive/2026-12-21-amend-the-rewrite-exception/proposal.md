@@ -58,10 +58,10 @@ true as written.
 
 No duty of members or Agents doing the department's work changes. The rewrite is carried out by
 the shared ETHOS product under DR-0006, and this Change amends what its result must meet. The
-rules on that act are [guideline stewardship](../../../docs/charter.md#guideline-stewardship),
-[four non-negotiable boundaries](../../../docs/charter.md#four-non-negotiable-boundaries),
-[naming the state](../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets
-the limit of the claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None
+rules on that act are [guideline stewardship](../../../../docs/charter.md#guideline-stewardship),
+[four non-negotiable boundaries](../../../../docs/charter.md#four-non-negotiable-boundaries),
+[naming the state](../../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets
+the limit of the claim](../../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None
 changes.
 
 ## Impact
