@@ -9,7 +9,7 @@ rebuild record on a scratch copy of `938985fa` (2026-12-21) refuses with
 design-build session replied on 2026-12-21 that the rename is this repository's own Change
 (`build/evidence/dr0024-rewrite-prep/README.md`); the archived Change
 `amend-the-rewrite-exception` leaves the rename to a separate Change
-([its design](../archive/2026-12-21-amend-the-rewrite-exception/design.md#context)).
+([its design](../2026-12-21-amend-the-rewrite-exception/design.md#context)).
 
 Searched the tracked tree at `ce599f40` for `independent_distribution` and `public_distribution`:
 `.ethos/release.toml:15` is the only occurrence outside the archived Change

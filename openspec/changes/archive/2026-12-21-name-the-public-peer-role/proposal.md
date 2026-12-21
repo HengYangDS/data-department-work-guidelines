@@ -7,7 +7,7 @@ on the draft record, `build/evidence/dr0024-rewrite-prep/readiness-1.json`) refu
 `rebuild_public_peer_unresolved`, because at `ce599f40` this repository declares the GitHub peer's
 role `independent_distribution`. The archived Change `amend-the-rewrite-exception` leaves the
 rename to a separate Change
-([its design](../archive/2026-12-21-amend-the-rewrite-exception/design.md#context)), and this
+([its design](../2026-12-21-amend-the-rewrite-exception/design.md#context)), and this
 Change does it so the authorizing rebuild record can bind.
 
 ## What Changes
@@ -35,10 +35,10 @@ None (`skip_specs`). Searched `openspec/specs` for `independent_distribution`,
 
 No duty of members or Agents doing the department's work changes; the rename is repository
 configuration. The rules on the act include
-[guideline stewardship](../../../docs/charter.md#guideline-stewardship),
-[four non-negotiable boundaries](../../../docs/charter.md#four-non-negotiable-boundaries),
-[naming the state](../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets the
-limit of the claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
+[guideline stewardship](../../../../docs/charter.md#guideline-stewardship),
+[four non-negotiable boundaries](../../../../docs/charter.md#four-non-negotiable-boundaries),
+[naming the state](../../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets the
+limit of the claim](../../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
 
 ## Impact
 
