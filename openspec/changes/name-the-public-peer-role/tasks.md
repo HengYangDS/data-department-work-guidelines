@@ -2,15 +2,18 @@
 
 ## 1. Rename the role
 
-- [ ] 1.1 Rename the GitHub peer's role to `public_distribution` in `.ethos/release.toml` and
+- [x] 1.1 Rename the GitHub peer's role to `public_distribution` in `.ethos/release.toml` and
       record the change under `Unreleased` in the Changelog. Done when `.ethos/release.toml` names
       `public_distribution`, the Changelog entry has no Forge link, and `ethos lane format --check`
-      and `ethos lane project --check` pass.
+      and `ethos lane project --check` pass. Met 2026-12-21: `1d5288c5` changes both files;
+      format (`role-format-check-1.json`) and project (`role-project-check-1.json`) pass.
 
 ## 2. Check
 
-- [ ] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
-      Done when the findings and their answers are recorded with the reviewer's report.
+- [x] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
+      Done when the findings and their answers are recorded with the reviewer's report. Met
+      2026-12-21: a fresh read-only reviewer of `ce599f40..db7f5fb1` found 2 Must, 2 Should and 3
+      Nits; all are fixed in `511be428` (`build/evidence/dr0024-rewrite-prep/review-2.md`).
 - [ ] 2.2 Run the repository's check on the lane head under one host ticket. Done when
       `mise run check` passes on the commit it names.
 
