@@ -1,0 +1,24 @@
+# Tasks
+
+## 1. Records and requirement
+
+- [ ] 1.1 Add DR-0010 and mark DR-0006 and DR-0008 where it replaces or adds to them. Done when
+      `docs/decisions/dr-0010-amend-the-rewrite-exception.md` exists, `docs/decisions/README.md`
+      lists DR-0010, and DR-0006 and DR-0008 carry `updated_by` and one mark on each changed
+      sentence.
+- [ ] 1.2 Restate the requirement "Published history changes only by the recorded decision" in
+      the delta specification. Done when `openspec validate amend-the-rewrite-exception --strict`
+      passes and the delta restates the complete requirement with every retained scenario.
+- [ ] 1.3 Name DR-0010 in the release guide's preamble and record the change under `Unreleased`
+      in the Changelog. Done when both files name DR-0010 and the Changelog entry has no Forge
+      link.
+
+## 2. Check
+
+- [ ] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
+      Done when the findings and their answers are recorded with the reviewer's report.
+- [ ] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes on the
+      commit it names.
+
+Workflow follow-up, not tasks: the archive, one full proof of the archive head, landing on `dev`,
+publication to each Forge, and the Lane's retirement.

@@ -12,6 +12,17 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Changed
+
+- [DR-0010](docs/decisions/dr-0010-amend-the-rewrite-exception.md) records the department head's
+  choice of 2026-12-21 that the rewrite DR-0006 records also replaces a declared private peer
+  identity in rebuilt history with its keyed marker and maps quoted original ids to their
+  counterparts. The publication requirement "Published history changes only by the recorded
+  decision" is amended: a rebuilt commit keeps its original's tree except where a replacement
+  changes a blob, and a recreated tag is qualified by its commit being the counterpart of the commit
+  its original named. The replaced commits start at `69ce0d05`, 1,217 of the 1,282 on `dev`, and all
+  55 release tags are recreated.
+
 ## [11.2.0] - 2026-12-21
 
 ### Added

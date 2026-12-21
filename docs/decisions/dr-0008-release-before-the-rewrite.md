@@ -8,6 +8,7 @@ date: 2026-12-11
 relations:
   current_owner: ../guides/publish-a-release.md
   updates: DR-0006
+  updated_by: DR-0010
 ---
 
 # DR-0008: Release Before the Rewrite
@@ -33,9 +34,10 @@ the rewrite rather than wait.
 
 ## Decision
 
-The edition 11.0.0 is released before the rewrite. The rewrite therefore recreates every release
-tag on a commit it replaces and published before it runs: the sixteen DR-0006 counted, `v11.0.0`,
-and any later edition released before the run. The commit map is due before the first edition
+The edition 11.0.0 is released before the rewrite. The rewrite therefore recreates every release tag
+on a commit it replaces and published before it runs: the sixteen DR-0006 counted, `v11.0.0`, and
+any later edition released before the run. (Added to by
+[DR-0010](dr-0010-amend-the-rewrite-exception.md).) The commit map is due before the first edition
 released after the rewrite; an edition released before the rewrite needs no commit map. Everything
 else DR-0006 says stands.
 
@@ -55,12 +57,13 @@ The rewrite recreates `v11.0.0` and its Release, and any later edition released 
 under the conditions of the publication requirement
 [Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md).
 
-The edition gives up one thing the earlier order kept: 11.0.0's tree cites commits that the
-rewrite replaces, among them DR-0005's three links at `019e53b9`, DR-0006's `3f9ee3aa`, DR-0007's
-`69c215c4` and ids in archived Changes. A recreated commit keeps its original's tree, so
-`v11.0.0` carries those citations for good. They resolve through the commit map, and the files
-that DR-0005 links stay readable at the recreated `v10.3.0`, whose tree is unchanged. Correcting
-the live citations on `dev` stays with the Change that follows the rewrite.
+The edition gives up one thing the earlier order kept: 11.0.0's tree cites commits that the rewrite
+replaces, among them DR-0005's three links at `019e53b9`, DR-0006's `3f9ee3aa`, DR-0007's `69c215c4`
+and ids in archived Changes. A recreated commit keeps its original's tree, so `v11.0.0` carries
+those citations for good. (Replaced by [DR-0010](dr-0010-amend-the-rewrite-exception.md).) They
+resolve through the commit map, and the files that DR-0005 links stay readable at the recreated
+`v10.3.0`, whose tree is unchanged. (Replaced by [DR-0010](dr-0010-amend-the-rewrite-exception.md).)
+Correcting the live citations on `dev` stays with the Change that follows the rewrite.
 
 This record decides an order and its consequence for the tag set. The release steps stay with
 [Contributing](../../CONTRIBUTING.md#publish-a-release), and a later rewrite of any kind still needs
