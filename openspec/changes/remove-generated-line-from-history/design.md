@@ -1,0 +1,105 @@
+## Context
+
+See [proposal.md](proposal.md). The record this Change lands is the one ETHOS's requirement "A
+Change-local record authorizes one history rebuild" binds: `rebuild.toml` in the authorizing
+Change's directory, read at the accepted head `old`, with `base..old` touching only that Change
+and the refs to move equal to the record's ref set. Read at `ea72b3fc` on 2026-12-22:
+
+- Local `dev`, `candidate/dev` and `main` are at `ea72b3fc`; `[release] mirror = "accepted_ff"`
+  in `.ethos/release.toml` keeps local `main` at `dev`. Both Forges' `dev` is `ea72b3fc` and
+  both Forges' `main` is `938985fa` (`git ls-remote --heads github` and `gitlab`), the signed
+  `v11.2.0` release commit (`git show -s --format=%G? 938985fa` reads `G`), an ancestor of
+  `ea72b3fc`.
+- Local refs outside the allowlist are `dev`, `main`, `candidate/dev`, `backup/trim-pre-rewrite`
+  (`bb5bfeca`), `refs/keep/history-repair/20260925-repair-original` (`a970fb8a`) and the 55
+  tags `v4.0.0` to `v11.2.0` (`git for-each-ref refs/heads refs/keep refs/tags`).
+- Readiness of a draft record at base `ea72b3fc` on a scratch copy (`readiness-3.json`,
+  2026-12-22 01:46–01:57) reports counts paragraphs [73], spans [8762], paths [3]; quoted ids in
+  blobs 2,691 commits and 9 tags, and 20 in commit messages; and gaps
+  `rebuild_original_marker` and the scratch copy's peer states for `dev` and `main` on both
+  Forges. The peer gaps come from the scratch record commit not being pushed; the marker gap
+  stays until ETHOS accepts the five existing marker lines.
+- The record's path must have exactly four parts, `openspec/changes/<id>/rebuild.toml`; a path
+  under `openspec/changes/archive/` is refused (`rebuild_record_path_invalid`), and
+  `base..old` is refused when any touched path is outside the record's Change directory
+  (`rebuild_base_outside_change`). A DDWG archive commit moves the Change directory to
+  `openspec/changes/archive/<date>-<id>/`; on a scratch copy of `ea72b3fc` (2026-12-22) the
+  archive commit lists both the active and the archive path in
+  `git log --format= --name-only -m --no-renames base..old`, so either record path leaves
+  outside paths.
+
+## Goals / Non-Goals
+
+**Goals:**
+
+- Land version 1 of the record at `openspec/changes/remove-generated-line-from-history/rebuild.toml`
+  so ETHOS readiness can pass once it accepts the five existing marker lines, and ETHOS can
+  apply the rewrite DR-0006, DR-0008 and DR-0010 record.
+
+**Non-Goals:**
+
+- Running the rewrite, which stays with ETHOS, and changing ETHOS.
+- Archiving this Change before the rewrite applies, or touching any path outside this Change's
+  directory.
+- The commit map, the recreated tags' CI, the pins in other repositories and the Changelog entry,
+  which stay with the Change that follows the rewrite.
+
+## Decisions
+
+### D1. The Change lands unarchived and stays active until the rewrite applies
+
+ETHOS reads the record at `openspec/changes/<id>/rebuild.toml` and requires `base..old` to touch
+only that directory. An archive commit moves the Change to `openspec/changes/archive/<date>-<id>/`
+and its touched paths include both directories, so an archived authorizing Change fails the
+binding, and the archived path is refused outright. The record therefore lands in the active
+Change directory, and the Change is archived only after the rewrite applies. CONTRIBUTING's rule
+that a Change which still owes delivery stays active until it has it covers this: the Change owes
+the rewrite. The alternative, archiving before landing as other Changes do, is refused by the
+binding.
+
+### D2. The Change touches only its own directory
+
+The same binding refuses any path outside the Change directory between `base` and `old`, so this
+Change carries no Changelog entry, no specification delta and no decision record. The Changelog
+entry lands with the Change that follows the rewrite. The alternative, recording the change under
+`Unreleased` as CONTRIBUTING step 5 asks, would make the record unbind.
+
+### D3. Both Forges' `main` is declared at the signed `v11.2.0` commit
+
+Local `main` mirrors `dev` and resolves `old`, but both Forges' `main` is at `938985fa`, the
+`v11.2.0` release commit, because the release branch advances on a release. The record declares
+`peers = { gitlab = "938985fa…", github = "938985fa…" }` for `main` rather than `old`; readiness
+expects each peer's `main` at that commit, and the rebuild moves it to its counterpart. The
+alternative, publishing `refs/heads/main` at the record commit to both Forges before readiness,
+is not taken because the Forges' release branch does not advance with an unreleased Change.
+
+### D4. The record's entries are the readiness report's at base `ea72b3fc`
+
+The three entries — paragraphs 73, spans 8,762, paths 3 — and their witnesses are the ones
+readiness reported at base `ea72b3fc`; the record names its key only by generation
+`b98747757ae3aee7` and no credential store. The 55 tags are `retag` and the two local-only refs
+are `retire`. The record's `reason` names DR-0006, DR-0008 and DR-0010.
+
+### D5. `skip_specs` is set in `.openspec.yaml`
+
+No requirement of this repository changes; the record is a Change-local artifact that ETHOS's
+`repository-governance` specification owns. Searched `openspec/specs` for `rebuild`, `history`,
+`record` and `rewrite`.
+
+## Risks / Trade-offs
+
+- [Readiness stays blocked on `rebuild_original_marker`] → ETHOS's design-build session takes the
+  correction; readiness passes only after a release that accepts the five existing marker lines.
+- [No other Change can land on `dev` until the rewrite applies] → the binding requires
+  `base..old` to touch only this Change; a commit outside it would make the record unbind and
+  need a new base and record.
+- [The counts and witnesses depend on base `ea72b3fc`] → a new base changes the counts; the
+  record is regenerated from readiness at the new base.
+
+## Migration Plan
+
+This Change lands on `dev` and is published to both Forges' `dev`, and the Lane retires. ETHOS
+then runs readiness until it passes and applies the rewrite. After the rewrite applies, the
+Change that follows archives this Change, lands the commit map, records the recreated tags' CI
+and the pins in other repositories, and adds the Changelog entry. Before the rewrite applies,
+rolling back is reverting this Change's commit.
