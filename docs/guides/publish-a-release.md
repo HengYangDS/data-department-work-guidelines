@@ -11,11 +11,11 @@ relations:
 Read these steps afresh for each release, taking versions and identities from the current checkout.
 They publish a new edition; the one recreation of earlier tags follows
 [DR-0006](../decisions/dr-0006-decided-history-rewrite.md), as
-[DR-0008](../decisions/dr-0008-release-before-the-rewrite.md) updates it, and DR-0006's
-requirement
+[DR-0008](../decisions/dr-0008-release-before-the-rewrite.md) and
+[DR-0010](../decisions/dr-0010-amend-the-rewrite-exception.md) update it, and DR-0006's requirement
 [Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md).
-An edition released before that recreation needs no commit map, and the first edition released
-after it waits until the accepted branch tracks the map.
+An edition released before that recreation needs no commit map, and the first edition released after
+it waits until the accepted branch tracks the map.
 
 1. **Prepare.** Under the Change, judge the public rule, route, and contributor-command diff under
    [SemVer](../../openspec/specs/publication/spec.md),
