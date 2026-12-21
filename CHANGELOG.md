@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.2.0] - 2026-12-21
+
 ### Added
 
 - [DR-0009](docs/decisions/dr-0009-ci-runs-only-on-macos.md) records the department head's
