@@ -2,16 +2,20 @@
 
 ## 1. Land the record
 
-- [ ] 1.1 Write `rebuild.toml` and this Change's artifacts. Done when the record's base is
+- [x] 1.1 Write `rebuild.toml` and this Change's artifacts. Done when the record's base is
       `24c790e1815d7012ec21c99e3ef554b5259c8b17`, its three entries carry the counts 73, 8,762
       and 3 that `readiness-4.json` reports, its refs match `git for-each-ref` (outside the
       Lane's `work/` branch) and `git ls-remote` heads and tags on both Forges, and
-      `ethos lane format --check` and `ethos lane project --check` pass.
+      `ethos lane format --check` and `ethos lane project --check` pass. Met 2026-12-22:
+      `aa9d68a3` writes the record and the artifacts; `readiness-4.json` reports the counts on
+      the same record; format and project checks pass.
 
 ## 2. Check
 
-- [ ] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
-      Done when the findings and their answers are recorded with the reviewer's report.
+- [x] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
+      Done when the findings and their answers are recorded with the reviewer's report. Met
+      2026-12-22: a fresh read-only reviewer of `24c790e1..aa9d68a3` found 1 Must, 5 Should and
+      4 Nits; all are answered in `a3da074` (`build/evidence/dr0024-rewrite-prep/review-3.md`).
 - [ ] 2.2 Run the repository's check on the lane head under one host ticket. Done when
       `mise run check` passes on the commit it names.
 
