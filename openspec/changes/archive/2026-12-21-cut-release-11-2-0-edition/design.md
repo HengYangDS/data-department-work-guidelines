@@ -1,8 +1,8 @@
 ## Context
 
-See [proposal.md](proposal.md). [the Changelog](../../../CHANGELOG.md) holds the 11.2.0 notes
+See [proposal.md](proposal.md). [the Changelog](../../../../CHANGELOG.md) holds the 11.2.0 notes
 under `Unreleased`; step 3 of
-[the release guide](../../../docs/guides/publish-a-release.md#publish-a-release) moves them under
+[the release guide](../../../../docs/guides/publish-a-release.md#publish-a-release) moves them under
 a dated heading. The department head said 「不要等，能做的现在做」 on 2026-12-21 (O28 in
 `build/evidence/owner-words.md`); the record marks its reading as likely and not yet restated to
 the head, and that reading admits the `main` push, the tag and the Release now.

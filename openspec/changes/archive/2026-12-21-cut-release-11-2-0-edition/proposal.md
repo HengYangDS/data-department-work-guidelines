@@ -1,13 +1,13 @@
 ## Why
 
-Step 3 of [publishing a release](../../../docs/guides/publish-a-release.md#publish-a-release) moves
-`Unreleased` in [the Changelog](../../../CHANGELOG.md) under a dated heading with the actual date
+Step 3 of [publishing a release](../../../../docs/guides/publish-a-release.md#publish-a-release) moves
+`Unreleased` in [the Changelog](../../../../CHANGELOG.md) under a dated heading with the actual date
 and commit. Change `cut-release-11-2-0` set `VERSION` to 11.2.0 and archived with the notes still
 under `Unreleased`; an archived Change cannot be edited, so the cut needs its own Change.
 
 ## What Changes
 
-- [the Changelog](../../../CHANGELOG.md) gains the heading `## [11.2.0] - 2026-12-21` between
+- [the Changelog](../../../../CHANGELOG.md) gains the heading `## [11.2.0] - 2026-12-21` between
   `## [Unreleased]` and `### Added`, as the 11.1.0 edition Change's cut (`7be55bbb`) did for
   11.1.0. The notes stay where they are, under that heading.
 - No specification, topic, check or contributor command changes.
@@ -27,13 +27,13 @@ Changelog edit that changes no requirement, so `.openspec.yaml` sets `skip_specs
 
 No duty of members or Agents doing the department's work changes. The cut is a maintainer act of
 publishing an edition, and the rules on it are those `cut-release-11-1-0` named:
-[guideline stewardship](../../../docs/charter.md#guideline-stewardship),
-[four non-negotiable boundaries](../../../docs/charter.md#four-non-negotiable-boundaries),
-[naming the state](../../../docs/deliver.md#name-the-state-not-the-effort) and
+[guideline stewardship](../../../../docs/charter.md#guideline-stewardship),
+[four non-negotiable boundaries](../../../../docs/charter.md#four-non-negotiable-boundaries),
+[naming the state](../../../../docs/deliver.md#name-the-state-not-the-effort) and
 [evidence setting the limit of the
-claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
+claim](../../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
 
 ## Impact
 
 - `CHANGELOG.md` only. The edition reaches both Forges through the steps in
-  [publishing a release](../../../docs/guides/publish-a-release.md).
+  [publishing a release](../../../../docs/guides/publish-a-release.md).
