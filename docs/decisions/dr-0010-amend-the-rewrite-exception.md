@@ -86,10 +86,9 @@ repositories and the recreated tags' CI stay with the Change that follows it.
 
 ## Evidence and Revisit
 
-The department head chose the complete route on 2026-12-21, after asking what the most complete
-way is. The counts come from Git at `938985fa` on that day: 1,217 of the 1,282 commits on `dev`
-descend from `69ce0d05` including itself, and 55 tags name commits reaching the declared
-replacements. The replaced occurrences and quoted ids are those ETHOS readiness reported for the
-draft rebuild record on a scratch copy of `938985fa` on 2026-12-21. Revisit if the rebuild's
-result would change more than the amended requirement allows, or if the rewrite is abandoned or
-replaced.
+The department head chose the complete route on 2026-12-21, after asking what the most complete way
+is. The counts come from Git at `938985fa` on that day: 1,217 of the 1,282 commits on `dev` descend
+from `69ce0d05` including itself, and 55 tags name commits reaching the declared replacements. The
+replaced occurrences and quoted ids are those ETHOS readiness reported for the draft rebuild record
+on a scratch copy of `938985fa` on 2026-12-21. Revisit if the result of the rebuild would change
+more than the amended requirement allows, or if the rewrite is abandoned or replaced.

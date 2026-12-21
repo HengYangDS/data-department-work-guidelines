@@ -1,7 +1,7 @@
 ## Context
 
 See [proposal.md](proposal.md). The rewrite is the one DR-0006 records, and the requirement
-[Published history changes only by the recorded decision](../../../../openspec/specs/publication/spec.md)
+[Published history changes only by the recorded decision](../../../openspec/specs/publication/spec.md)
 owns what its result must meet. Read on 2026-12-21 at `938985fa`:
 
 - The requirement's scenario "The decided rewrite reaches a peer" requires each new commit to have
@@ -23,7 +23,7 @@ repair-signature --rebuild`); its apply is not in the released product. Readines
   `docs/decisions/dr-0004-official-lifecycle.md:72` and `:74`. Each equals the marker of the
   declared span under the recorded key.
 - The rebuild resolves its public path only from the one peer whose role in `.ethos/release.toml`
-  is `public_distribution`; this repository declares github's role `independent_distribution`
+  is `public_distribution`; this repository declares GitHub's role `independent_distribution`
   (`rebuild_public_peer_unresolved`). A separate Change renames the role before the authorizing
   rebuild record binds.
 
@@ -45,7 +45,7 @@ repair-signature --rebuild`); its apply is not in the released product. Readines
 ### D1. The requirement owns the conditions; DR-0010 owns the choice
 
 As in the Change that added the requirement, the conditions a reviewer checks against the
-rebuild's result belong in the specification, and DR-0010 records the choice and its costs.
+result of the rebuild belong in the specification, and DR-0010 records the choice and its costs.
 DR-0010 `updates` DR-0006 and DR-0008 rather than superseding them: both records still hold what
 DR-0010 does not restate.
 
@@ -84,7 +84,7 @@ because they name the same identity.
 
 - [ETHOS's rebuild apply is not in the released product] → this Change only amends the
   requirement; the rewrite waits for the released apply.
-- [The github peer's role is `independent_distribution`] → a separate Change renames it to
+- [The GitHub peer's role is `independent_distribution`] → a separate Change renames it to
   `public_distribution`; until then the rebuild record cannot bind.
 - [Three markers already stand in the history and readiness refuses them] → ETHOS is asked to
   accept a marker that equals a declared entry's marker; until then the rewrite cannot be
@@ -96,6 +96,6 @@ because they name the same identity.
 
 ## Migration Plan
 
-This Change lands on `dev` first. The github role rename, ETHOS's marker rule and its released
+This Change lands on `dev` first. The GitHub role rename, ETHOS's marker rule and its released
 rebuild apply follow, each on its own; the authorizing Change then binds the rebuild record and
 ETHOS runs the rewrite. Before the rewrite is published, rolling back is reverting this Change.
