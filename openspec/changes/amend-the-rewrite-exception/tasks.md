@@ -2,16 +2,20 @@
 
 ## 1. Records and requirement
 
-- [ ] 1.1 Add DR-0010 and mark DR-0006 and DR-0008 where it replaces or adds to them. Done when
+- [x] 1.1 Add DR-0010 and mark DR-0006 and DR-0008 where it replaces or adds to them. Done when
       `docs/decisions/dr-0010-amend-the-rewrite-exception.md` exists, `docs/decisions/README.md`
       lists DR-0010, and DR-0006 and DR-0008 carry `updated_by` and one mark on each changed
-      sentence.
-- [ ] 1.2 Restate the requirement "Published history changes only by the recorded decision" in
+      sentence. Met 2026-12-21: `e0cc76bd` adds the record, the index row and the marks; `33626f15`
+      answers the review (five marker lines in four blobs, the date 2026-11-12).
+- [x] 1.2 Restate the requirement "Published history changes only by the recorded decision" in
       the delta specification. Done when `openspec validate amend-the-rewrite-exception --strict`
-      passes and the delta restates the complete requirement with every retained scenario.
-- [ ] 1.3 Name DR-0010 in the release guide's preamble and record the change under `Unreleased`
+      passes and the delta restates the complete requirement with every retained scenario. Met
+      2026-12-21: `openspec validate amend-the-rewrite-exception --strict` reports the Change valid
+      on `0ff25b7f`; the delta keeps all six existing scenarios and adds two.
+- [x] 1.3 Name DR-0010 in the release guide's preamble and record the change under `Unreleased`
       in the Changelog. Done when both files name DR-0010 and the Changelog entry has no Forge
-      link.
+      link. Met 2026-12-21: `e0cc76bd` updates `docs/guides/publish-a-release.md` and
+      `CHANGELOG.md`.
 
 ## 2. Check
 
