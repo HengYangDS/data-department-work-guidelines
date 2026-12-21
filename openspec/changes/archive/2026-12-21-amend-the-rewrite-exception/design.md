@@ -1,7 +1,7 @@
 ## Context
 
 See [proposal.md](proposal.md). The rewrite is the one DR-0006 records, and the requirement
-[Published history changes only by the recorded decision](../../../openspec/specs/publication/spec.md)
+[Published history changes only by the recorded decision](../../../specs/publication/spec.md)
 owns what its result must meet. Read on 2026-12-21 at `938985fa`:
 
 - The requirement's scenario "The decided rewrite reaches a peer" requires each new commit to have
