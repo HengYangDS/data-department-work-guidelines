@@ -1,8 +1,8 @@
 ## Context
 
 See [proposal.md](proposal.md). The judgement rests on the `Unreleased` section of
-[the Changelog](../../../CHANGELOG.md) — one Added and nine Changed entries — and on the
-public surface as [publication](../../../openspec/specs/publication/spec.md) defines it.
+[the Changelog](../../../../CHANGELOG.md) — one Added and nine Changed entries — and on the
+public surface as [publication](../../../specs/publication/spec.md) defines it.
 
 ## Goals / Non-Goals
 
@@ -11,7 +11,7 @@ public surface as [publication](../../../openspec/specs/publication/spec.md) def
 - The edition takes the minor increment the public surface requires, with the requirement and the
   Changelog entries that support it named.
 - `VERSION` reads 11.2.0 before the source is cut, and `Unreleased` keeps its notes until step 3 of
-  [publishing a release](../../../docs/guides/publish-a-release.md#publish-a-release) moves them.
+  [publishing a release](../../../../docs/guides/publish-a-release.md#publish-a-release) moves them.
 
 **Non-Goals:**
 
