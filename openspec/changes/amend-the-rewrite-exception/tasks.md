@@ -15,8 +15,10 @@
 
 ## 2. Check
 
-- [ ] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
-      Done when the findings and their answers are recorded with the reviewer's report.
+- [x] 2.1 Review the Change independently, read-only, and answer every finding in the artifacts.
+      Done when the findings and their answers are recorded with the reviewer's report. Met
+      2026-12-21: a fresh read-only reviewer of `938985fa..1854fe4d` found 3 Must, 2 Should and 4
+      Nits; all are fixed in `33626f15` (`build/evidence/dr0024-rewrite-prep/review-1.md`).
 - [ ] 2.2 Run the repository's check on the lane head. Done when `mise run check` passes on the
       commit it names.
 
