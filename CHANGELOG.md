@@ -14,6 +14,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The GitHub peer's role in `.ethos/release.toml` is `public_distribution` in place of
+  `independent_distribution`, so the history rebuild DR-0006 records, as DR-0010 extends it,
+  resolves GitHub as its public peer. No requirement of a specification changes (`skip_specs`).
 - [DR-0010](docs/decisions/dr-0010-amend-the-rewrite-exception.md) records the department head's
   choice of 2026-12-21 that the rewrite DR-0006 records also replaces a declared private peer
   identity in rebuilt history with its keyed marker and maps quoted original ids to their
