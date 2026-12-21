@@ -6,8 +6,8 @@ one history rebuild" binds the record to the accepted head `old`, the key and th
 originals. Readiness of a draft record on a scratch copy of `ea72b3fc` (2026-12-22;
 `build/evidence/dr0024-rewrite-prep/readiness-3.json`) reports the counts 73 paragraphs, 8,762
 spans and 3 paths, and refuses `rebuild_original_marker` and the peer states of the scratch
-copy's unpushed record commit. This Change lands that record so the rewrite can proceed once
-ETHOS accepts the five existing marker lines.
+copy's record commit that was not pushed. This Change lands that record so the rewrite can
+proceed once ETHOS accepts the five existing marker lines.
 
 ## What Changes
 
