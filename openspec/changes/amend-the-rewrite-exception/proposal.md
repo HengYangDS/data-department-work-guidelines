@@ -48,10 +48,11 @@ None.
   tag-qualification differences they cause.
 
 Searched `openspec/specs` for `marker`, `private peer`, `same tree`, `rewrit`, `recreat` and
-`quoted`. No other specification mentions the rewrite, a marker or a quoted id. The other matches
-are the scenarios in `publication` that point to this requirement ("A tag is recreated in the
-decided rewrite" and the pointer in "Release operations are reproducible from the contributor
-route"); both stay true as written.
+`quoted`. No other specification mentions the rewrite, a marker or a quoted id. In `publication`,
+the other matches are the scenario "A tag is recreated in the decided rewrite" and the sentence
+"without recreating the edition" in the scenario "A second Forge receives an already published
+edition", both under "An edition is released on a Forge by that Forge's own evidence"; both stay
+true as written.
 
 ## Duties
 
@@ -68,10 +69,11 @@ changes.
 - `docs/decisions/` (new DR-0010, its register row, and the marks in DR-0006 and DR-0008),
   `docs/guides/publish-a-release.md` (the preamble), `CHANGELOG.md`, and
   `openspec/specs/publication/spec.md`.
-- No tracked file's content changes in the rewrite itself, and this Change does not run it. The
-  shared ETHOS product carries it out after this Change lands on `dev`; it also needs a released
-  ETHOS rebuild apply, which is not in 0.2.0-beta.17, ETHOS's acceptance of a marker that already
-  stands in the history and equals a declared entry's marker, and the GitHub peer's role named
+- This Change does not run the rewrite. The rewrite changes tracked file content only in the blobs
+  where it replaces a declared private peer identity or maps a quoted original id. The shared ETHOS
+  product carries it out after this Change lands on `dev`; it also needs a released ETHOS rebuild
+  apply, which is not in 0.2.0-beta.17, ETHOS's acceptance of markers that already stand in the
+  history and equal a declared entry's marker, and the GitHub peer's role named
   `public_distribution` (a separate Change).
 - Out of scope: running the rewrite, its authorizing rebuild record, the commit map, pins in
   other repositories, and the recreated tags' CI. A later Change tracks the map and checks the

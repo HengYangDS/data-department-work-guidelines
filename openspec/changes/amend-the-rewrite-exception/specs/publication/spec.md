@@ -56,7 +56,7 @@ change only what its scenarios allow.
 #### Scenario: A quoted original id is mapped
 
 - **WHEN** the rewrite rebuilds a blob or a message that quotes a hex token of
-  seven or more digits that prefixes one original commit or tag it replaces
+  seven to forty hex digits that prefixes one original commit or tag it replaces
 - **THEN** the rebuilt text names that original's counterpart id
 - **AND THEN** the rebuilt history quotes no replaced commit or tag by its
   original id.
