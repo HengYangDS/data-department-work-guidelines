@@ -52,9 +52,9 @@ ETHOS reads the record at `openspec/changes/<id>/rebuild.toml` and requires `bas
 only that directory. An archive commit moves the Change to `openspec/changes/archive/<date>-<id>/`
 and its touched paths include both directories, so an archived authorizing Change fails the
 binding, and the archived path is refused outright. The record therefore lands in the active
-Change directory, and the Change is archived only after the rewrite applies. CONTRIBUTING's rule
-that a Change which still owes delivery stays active until it has it covers this: the Change owes
-the rewrite. The alternative, archiving before landing as other Changes do, is refused by the
+Change directory, and the Change is archived only after the rewrite applies. The rule in
+CONTRIBUTING that a Change which still owes delivery stays active until it has it covers this:
+the Change owes the rewrite. The alternative, archiving before landing as other Changes do, is refused by the
 binding.
 
 ### D2. The Change touches only its own directory
