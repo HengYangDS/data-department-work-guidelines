@@ -14,8 +14,12 @@
       Done when the findings and their answers are recorded with the reviewer's report. Met
       2026-12-21: a fresh read-only reviewer of `70ec3135..c8334fd4` found 2 Must, 2 Should and 3
       Nits; all are fixed in `e2085682` (`build/evidence/dr0024-rewrite-prep/review-2.md`).
-- [ ] 2.2 Run the repository's check on the lane head under one host ticket. Done when
-      `mise run check` passes on the commit it names.
+- [x] 2.2 Run the repository's check on the lane head under one host ticket. Done when
+      `mise run check` passes on the commit it names. Met 2026-12-21: `mise run check` on
+      `b581862b` passed format, project and the host proof (`pass observed`, 9 gates, no
+      Attestation) under host ticket `01797860300216651000-88776-df8e3ad698c8b663.json`
+      (queued 21:38:21, admitted 21:44:35, released exit 0 at 21:44:51;
+      `role-check-ticket-1.out`, `role-ticket-1-check.log`).
 
 ## Workflow follow-up
 
