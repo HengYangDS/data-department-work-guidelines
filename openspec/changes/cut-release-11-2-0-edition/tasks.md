@@ -2,8 +2,8 @@
 
 - [x] 1.1 Move the `Unreleased` notes under a dated heading. Done when `## [11.2.0] - 2026-12-21`
       stands between `## [Unreleased]` and `### Added` in `CHANGELOG.md` and no note text changes.
-      Met 2026-12-21: commit `8d4b4263` adds only that heading and a blank line (`git show --stat
-      8d4b4263`).
+      Met 2026-12-21: `git show --stat 8d4b4263` shows the commit adds only that heading and a
+      blank line.
 
 ## 2. Check
 
