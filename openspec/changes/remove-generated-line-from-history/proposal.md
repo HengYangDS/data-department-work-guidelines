@@ -5,9 +5,11 @@ Change-local `rebuild.toml` authorizes it: ETHOS's requirement "A Change-local r
 one history rebuild" binds the record to the accepted head `old`, the key and the declared
 originals. Readiness of a draft record on a scratch copy of `ea72b3fc` (2026-12-22;
 `build/evidence/dr0024-rewrite-prep/readiness-3.json`) reports the counts 73 paragraphs, 8,762
-spans and 3 paths, and refuses `rebuild_original_marker` and the peer states of the scratch
-copy's record commit that was not pushed. This Change lands that record so the rewrite can
-proceed once ETHOS accepts the five existing marker lines.
+spans and 3 paths. Readiness of this Change's record on the same scratch copy (`readiness-4.json`,
+head `31423a36`) reports the same counts and refuses `rebuild_original_marker`, the scratch copy's
+`dev` peer states because that commit is not pushed, and a leftover scratch branch. The marker gap
+stays until ETHOS accepts the five existing marker lines. This Change lands the record so the
+rewrite can proceed then.
 
 ## What Changes
 
@@ -31,24 +33,26 @@ None.
 
 ### Modified Capabilities
 
-None (`skip_specs`). Searched `openspec/specs` for `rebuild`, `history`, `record` and `rewrite`;
-no requirement names the rebuild record. The requirement that owns it is ETHOS's
-`repository-governance` specification.
+None (`skip_specs`). Searched `openspec/specs` for `rebuild`, `history`, `record` and `rewrite`:
+`publication` names the rewrite ("Published history changes only by the recorded decision") and
+`guidance-discovery` the Changelog entry, and no requirement names the rebuild record. Neither
+changes. The requirement that owns the record is ETHOS's `repository-governance` specification.
 
 ## Duties
 
 No duty of members or Agents doing the department's work changes; the record authorizes a
 repository history rebuild. The rules on the act include
-[guideline stewardship](../../../../docs/charter.md#guideline-stewardship),
-[four non-negotiable boundaries](../../../../docs/charter.md#four-non-negotiable-boundaries),
-[naming the state](../../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets the
-limit of the claim](../../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
+[guideline stewardship](../../../docs/charter.md#guideline-stewardship),
+[four non-negotiable boundaries](../../../docs/charter.md#four-non-negotiable-boundaries),
+[naming the state](../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets the
+limit of the claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
 
 ## Impact
 
 - `openspec/changes/remove-generated-line-from-history/` only.
-- Once the record lands, no other Change can land on `dev` until ETHOS applies the rewrite,
-  because `base..old` must touch only this Change. Readiness stays blocked on
-  `rebuild_original_marker` until ETHOS accepts the five existing marker lines.
+- Once the record lands, a landing outside this Change on `dev` makes the record unbind
+  (`rebuild_base_outside_change`); the record is then re-landed on a new base with its counts
+  rechecked. Readiness stays blocked on `rebuild_original_marker` until ETHOS accepts the five
+  existing marker lines.
 - The rewrite itself, the commit map, the recreated tags' CI and the pins in other repositories
   stay with the Change that follows it.

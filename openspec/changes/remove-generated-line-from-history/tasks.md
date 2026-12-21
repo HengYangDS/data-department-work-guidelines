@@ -4,9 +4,9 @@
 
 - [ ] 1.1 Write `rebuild.toml` and this Change's artifacts. Done when the record's base is
       `ea72b3fcbdcf207b1bf8a3993ccea00f4d9636fb`, its three entries carry the counts 73, 8,762
-      and 3 that `readiness-3.json` reports, its refs and peer states match `git for-each-ref`
-      and `git ls-remote --heads` on both Forges, and `ethos lane format --check` and
-      `ethos lane project --check` pass.
+      and 3 that `readiness-4.json` reports, its refs match `git for-each-ref` (outside the
+      Lane's `work/` branch) and `git ls-remote` heads and tags on both Forges, and
+      `ethos lane format --check` and `ethos lane project --check` pass.
 
 ## 2. Check
 
