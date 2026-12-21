@@ -22,8 +22,8 @@ the head, and that reading admits the `main` push, the tag and the Release now.
 
 - **One heading line, as 11.1.0's cut did.** The 11.1.0 edition Change's cut (`7be55bbb`) added
   only `## [11.1.0] - 2026-12-17`; the same line with this edition's date keeps the two cuts alike.
-- **The date is the release date.** The whole edition is released on 2026-12-21, the day `VERSION`
-  became 11.2.0.
+- **The date is the release date.** The whole edition is to be released on 2026-12-21, the day
+  `VERSION` became 11.2.0.
 
 ## Risks / Trade-offs
 
