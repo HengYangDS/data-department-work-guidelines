@@ -1,8 +1,8 @@
 ## Context
 
 See [proposal.md](proposal.md). The judgement rests on the `Unreleased` section of
-[the Changelog](../../../../CHANGELOG.md) — one Added and nine Changed entries — and on the
-public surface as [publication](../../../specs/publication/spec.md) defines it.
+[the Changelog](../../../CHANGELOG.md) — one Added and nine Changed entries — and on the
+public surface as [publication](../../../openspec/specs/publication/spec.md) defines it.
 
 ## Goals / Non-Goals
 
@@ -11,7 +11,7 @@ public surface as [publication](../../../specs/publication/spec.md) defines it.
 - The edition takes the minor increment the public surface requires, with the requirement and the
   Changelog entries that support it named.
 - `VERSION` reads 11.2.0 before the source is cut, and `Unreleased` keeps its notes until step 3 of
-  [publishing a release](../../../../docs/guides/publish-a-release.md#publish-a-release) moves them.
+  [publishing a release](../../../docs/guides/publish-a-release.md#publish-a-release) moves them.
 
 **Non-Goals:**
 
@@ -50,4 +50,5 @@ public surface as [publication](../../../specs/publication/spec.md) defines it.
 Set `VERSION`, review the Change and run the repository's check, archive it, prove the archive
 head, land it on `dev`, then follow steps 3 to 5 of publishing a release to cut, tag, release on
 each peer and check the links. The department head said 「不要等，能做的现在做」 on 2026-12-21
-(O28 in `build/evidence/owner-words.md`), admitting the `main` push, the tag and the Release.
+(O28 in `build/evidence/owner-words.md`), admitting the `main` push, the tag and the Release; the
+record marks that reading as likely and not yet restated to the head.
