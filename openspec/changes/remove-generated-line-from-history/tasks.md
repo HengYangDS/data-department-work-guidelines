@@ -25,11 +25,14 @@
 
 ## 3. Re-anchor
 
-- [ ] 3.1 Move the record's `base` from `ea72b3fc` to the accepted head after Change
+- [x] 3.1 Move the record's `base` from `ea72b3fc` to the accepted head after Change
       `rebind-ethos-beta-18` landed on `dev` (`569aad90`). Done when `rebuild.toml` names
       `569aad90` as `base`, its entries and counts are unchanged, and
       `git log --format= --name-only -m --no-renames base..old` lists only this Change's
-      directory.
+      directory. Met 2026-12-22: `rebuild.toml` names `569aad90` as `base`; the diff from
+      `569aad90` changes only that line, so the three entries and their counts 73, 8,762 and 3
+      are unchanged, and `git log --format= --name-only -m --no-renames 569aad90..10deeda2`
+      lists only this Change's four files.
 
 ## Workflow follow-up
 
