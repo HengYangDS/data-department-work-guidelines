@@ -36,9 +36,11 @@ move touches one value and what `mise lock` derives from it. Read at `6a4f77ff` 
 
 `mise lock` re-resolves `"github:HengYangDS/ethos" = "0.2.0-beta.18"` for the three declared
 platforms with provenance `github-attestations`, and its checksums are compared with the release's
-`SHA256SUMS` asset and each archive's published digest. Rollback is the runtime the installed hook
-reports as its rollback (0.2.0-beta.17); reverting the pin and running `ethos hook install` undoes
-a bad pin.
+`SHA256SUMS` asset and each archive's published digest. `minimum_release_age = "24h"` is taken to
+govern what Mise resolves from a range, an exact version naming one release and resolving nothing;
+native `mise lock` succeeded about 1 h 5 min after publication (21:51:32 local; `mise-lock.out`).
+Rollback is the runtime the installed hook reports as its rollback (0.2.0-beta.17); reverting the
+pin and running `ethos hook install` undoes a bad pin.
 
 ### D2. Converge the hook runtime to 0.2.0-beta.18
 
@@ -65,9 +67,9 @@ rechecked against installed 0.2.0-beta.18 and edited only if it no longer holds.
 
 ## Risks / Trade-offs
 
-- [A host and hosted install of 0.2.0-beta.18 is not yet observed here] → the lock checks all three
-  targets' provenance and checksums against the release assets; hosted CI runs the locked release
-  after publication.
+- [A fresh `mise install --locked` from the new lock is not yet observed on this host or in
+  hosted CI] → the lock checks all three targets' provenance and checksums against the release
+  assets; hosted CI runs the locked release after publication.
 - [The release is a pre-release] → its Changelog entry names the upgrades; a withdrawn release
   would leave the pin pointing at gone assets, and rollback is the runtime the installed hook
   reports (0.2.0-beta.17).

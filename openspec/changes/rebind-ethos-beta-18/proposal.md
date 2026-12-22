@@ -11,10 +11,11 @@ entry at `v0.2.0-beta.18` is the full list):
 
 - Two reporting obligations that change no verdict: `screen-output` names a source file that writes
   to standard output outside the `[screen] modules` declared in `.ethos/profile.toml`, and
-  `structured-logging` names a file that writes to standard error outside them. `.ethos/profile.toml`
-  accepts an optional `[screen]` section. The R-65 fleet scan of this repository's `dev` `6a4f77ff`
-  (2026-12-22 21:51, ETHOS dev `31e7b19eb`; `fleet-gaps-20261222.md`) reports 0 `screen-output` and
-  0 `structured-logging` gaps, so this Change adds no `[screen]` declaration.
+  `structured-logging` names a file that writes to standard error outside them.
+  `.ethos/profile.toml` accepts an optional `[screen]` section. The R-65 fleet scan of this
+  repository's `dev` `6a4f77ff` (2026-12-22 21:51, ETHOS dev `31e7b19eb`; ETHOS repository
+  `build/runtime/work/ux-conformance/fleet-gaps-20261222.md`) reports 0 `screen-output` and 0
+  `structured-logging` gaps, so this Change adds no `[screen]` declaration.
 - A gate's input key now keys the mode and name of every committed path for eight stated providers;
   a result recorded under the old key is not compared with the new one.
 - `ethos lane restore-accepted` returns an accepted ref that stands at an unattested local commit to
