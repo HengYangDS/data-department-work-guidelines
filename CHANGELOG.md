@@ -14,6 +14,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The repository runs ETHOS 0.2.0-beta.18: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.17, and native `mise lock` holds it with the same three platforms. 0.2.0-beta.18 adds
+  two reporting obligations that change no verdict (`screen-output`, `structured-logging`), reports
+  the mode and name of every committed path in a gate's input key, and returns an accepted ref to
+  its latest attested head in `ethos lane restore-accepted`. This repository has no source file
+  that writes to standard output or standard error, so `.ethos/profile.toml` adds no `[screen]`
+  declaration. The guidelines, the gates and the declared commands do not change. No requirement
+  of a specification changes (`skip_specs`).
 - The GitHub peer's role in `.ethos/release.toml` is `public_distribution` in place of
   `independent_distribution`, so the history rebuild DR-0006 records, as DR-0010 extends it,
   resolves GitHub as its public peer. No requirement of a specification changes (`skip_specs`).
