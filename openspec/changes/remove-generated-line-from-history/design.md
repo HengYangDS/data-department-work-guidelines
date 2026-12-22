@@ -112,8 +112,8 @@ entry; neither changes.
 ### D6. Re-anchor the base on the accepted head after the beta.18 rebind
 
 Change `rebind-ethos-beta-18` landed on `dev` at `47074eab` (its archive commit, signed `G`), so
-`24c790e1..old` now lists the rebind's paths outside this Change and the binding refuses the
-record (`rebuild_base_outside_change`). `base` moves to `47074eab`; the next outside landing
+`24c790e1..old` now lists paths outside this Change that the rebind touched, and the binding
+refuses the record (`rebuild_base_outside_change`). `base` moves to `47074eab`; the next outside landing
 moves it again. ETHOS's `binding.py` reads `base` only as an ancestor of `old` whose diff touches
 only this Change, and readiness counts the occurrences found in the refs' original history, so
 the entries, their counts and their witnesses stay as landed.
