@@ -23,6 +23,14 @@
       `01797880466499494000-13777-08cd4bd450a96524.json` (queued 03:14:27, admitted 03:14:26,
       released exit 0 at 03:14:36; `check-ticket-1.out`, `ticket-1-check.log`).
 
+## 3. Re-anchor
+
+- [ ] 3.1 Move the record's `base` from `ea72b3fc` to the accepted head after Change
+      `rebind-ethos-beta-18` landed on `dev` (`569aad90`). Done when `rebuild.toml` names
+      `569aad90` as `base`, its entries and counts are unchanged, and
+      `git log --format= --name-only -m --no-renames base..old` lists only this Change's
+      directory.
+
 ## Workflow follow-up
 
 - One full proof of the lane head (landing precondition), landing on `dev`, publication to each
