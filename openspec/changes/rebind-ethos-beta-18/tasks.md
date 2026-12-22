@@ -64,8 +64,12 @@ Evidence files named below are under `build/evidence/rebind-ethos-beta-18/`.
       report. Met 2026-12-22: a fresh read-only reviewer of `13d7ba45` reported 1 must-fix, 5
       should-fix and 3 nits (`review-1.md`); all are answered in the commit that carries this
       line.
-- [ ] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
-      the commit it names.
+- [x] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
+      the commit it names. Met 2026-12-22: host ticket
+      `01797952341402148000-73198-4809f68c776fc061.json` (queued 23:12:22, admitted 23:13:26,
+      released 23:13:38 exit 0) ran `mise run check` on `c35b2f79`: `ethos lane format --check`
+      passed, `ethos lane project --check` conforming, `ethos prove --host --execute` observed
+      with 9 gates and no gaps (`check-ticket.out`, `check-ticket.log`).
 
 Workflow follow-up, not tasks: the archive of this source-only Change, one full proof of the
 archive head (`ethos prove --execute --full --change rebind-ethos-beta-18`), landing on `dev`,
