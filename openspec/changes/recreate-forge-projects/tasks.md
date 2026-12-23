@@ -19,7 +19,9 @@ Evidence files named below are under `build/evidence/recreate-forge-projects/`.
       the evidence and answered in the files.
       Met 2026-12-23: a fresh reviewer read it twice; every finding is answered (`review-1.md`,
       `review-2.md`).
-- [ ] 2.2 Run `mise run check` under one host ticket. Done when it passes on the commit it names.
+- [x] 2.2 Run `mise run check` under one host ticket. Done when it passes on the commit it names.
+      Met 2026-12-23: ticket `01798031960166337000-84163-7acb39a6c0efe0e4.json` ran it on `5890e51d`
+      with exit 0 (`check-ticket.out`, `check-ticket.log`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head, landing on `dev`,
 publication to each Forge and the Lane's retirement. The deletions, the new projects and the
