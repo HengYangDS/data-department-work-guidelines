@@ -18,10 +18,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   0.2.0-beta.18, and native `mise lock` holds it with the same three platforms. 0.2.0 is the
   first stable release after 0.2.0-beta.18; its Changelog entry adds a `CLI Surface` section
   to ETHOS's product design contract, admits a stable version tag in ETHOS's release
-  pipeline, and overrides `css-select` to 7.0.0 in ETHOS's own supply tree. The release was
-  cut without a release candidate under the waiver DR-0053 records, and lists what it does
-  not qualify. The guidelines, the gates and the declared commands do not change. No
-  requirement of a specification changes (`skip_specs`).
+  pipeline, and overrides `css-select` to 7.0.0 in ETHOS's own supply tree. The release was cut
+  without a release candidate or the 72-hour and 7-day adopter observation the distribution
+  specification requires, under the waiver DR-0053 records, and lists what it does not qualify.
+  The guidelines, the gates and the declared commands do not change. No requirement of a
+  specification changes (`skip_specs`).
 - The GitHub peer's role in `.ethos/release.toml` is `public_distribution` in place of
   `independent_distribution`, so the history rebuild DR-0006 records, as DR-0010 extends it,
   resolves GitHub as its public peer. No requirement of a specification changes (`skip_specs`).
