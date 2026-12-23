@@ -8,14 +8,14 @@ this move touches one value and what `mise lock` derives from it. Read at `3c8f8
 
 - The installed release is 0.2.0-beta.18 (`ethos status --json` reports `0.2.0-beta.18`, source
   `75c0a7def`). 0.2.0 is not yet in the host's Mise store; `mise install
-  "github:HengYangDS/ethos@0.2.0"` refused under locked mode because the lock still describes
+"github:HengYangDS/ethos@0.2.0"` refused under locked mode because the lock still describes
   0.2.0-beta.18, so the pin and the lock move before the install.
 - `0.2.0`'s GitHub release was published at 05:15:52 UTC (13:15:52 local) with 14 assets, not a
   pre-release; the tag `v0.2.0` is the annotated tag `6273f463`, peeling to `4521849e`.
 - At `v0.2.0`, `docs/governance/docs-registry.md` carries the heading `## Decision records`
   (read through the GitHub contents API), the anchor `docs/decisions/README.md` links.
 - The authorizing rebuild record `remove-generated-line-from-history` declares `base =
-  "569aad90"`; its re-anchor Change landed `dev` at `3c8f8290`.
+"569aad90"`; its re-anchor Change landed `dev` at `3c8f8290`.
 - The Work Lane `work/20261223-rebind-ethos-0-2-0` starts on `3c8f8290`.
 
 ## Goals / Non-Goals
