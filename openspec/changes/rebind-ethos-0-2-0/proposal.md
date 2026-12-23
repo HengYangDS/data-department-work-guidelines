@@ -37,7 +37,7 @@ This Change is the standing rebind after 0.2.0-beta.18 and before the next ETHOS
 - Converge the hook runtime to the installed 0.2.0 release with `ethos hook install` and read it
   back with `ethos status --json`.
 - Check both generated pipelines against the 0.2.0 common model with `ethos lane project
-  --check`, and apply the previewed projection only for the drift it reports.
+--check`, and apply the previewed projection only for the drift it reports.
 - Read what the paradigm reports on the lane head under 0.2.0 and record every gap, or its
   absence; recheck the gate registry's comment about the shipped `skills` gate against installed
   0.2.0.
