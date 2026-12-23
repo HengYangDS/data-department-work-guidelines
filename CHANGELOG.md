@@ -14,6 +14,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [DR-0013](docs/decisions/dr-0013-recreate-forge-projects.md) records the repository owner's
+  choice of 2026-12-23 to re-create the project on both Forges for the rewrite DR-0006 records. The
+  publication requirement "Published history changes only by the recorded decision" now allows an
+  old project to be deleted and says what must hold first: a tested copy of its commits, two
+  verified new projects, a complete list of its runs and requests, and the owner's approval. This
+  change deletes nothing.
 - [DR-0012](docs/decisions/dr-0012-remove-agent-co-author-lines.md) records the repository owner's
   choice of 2026-12-23 that the rewrite DR-0006 records also removes co-author lines that name an
   agent, with the blank line above each. Eight commits of that day on `dev`, none of them in a

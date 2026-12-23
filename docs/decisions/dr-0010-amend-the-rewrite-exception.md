@@ -10,7 +10,9 @@ relations:
   updates:
     - DR-0006
     - DR-0008
-  updated_by: DR-0012
+  updated_by:
+    - DR-0012
+    - DR-0013
 ---
 
 # DR-0010: The Rewrite Also Replaces the Private Peer Identity
@@ -55,6 +57,7 @@ its original's message without the line and the blank line above it and with the
 applied. (Added to by [DR-0012](dr-0012-remove-agent-co-author-lines.md).) A recreated tag is
 qualified by its commit being the counterpart of the commit its original named. Everything else
 DR-0006 and DR-0008 say stands, including the commit map, the full-id pins and the protections.
+(Added to by [DR-0013](dr-0013-recreate-forge-projects.md).)
 
 ## Alternatives Rejected
 
