@@ -36,8 +36,8 @@ protect the accepted and release branches, with required source checks and
 trusted signatures, and the release tags against force pushes and deletion.
 Published commits on those branches, signed tags, original release notes and
 historical acceptance evidence SHALL NOT be rewritten, recreated or deleted,
-except in the one rewrite DR-0006, DR-0010 and DR-0012 record, which SHALL
-change only what its scenarios allow.
+except in the one rewrite DR-0006 and DR-0013 record, which SHALL change only
+what its scenarios allow.
 
 #### Scenario: A governed integration reaches both peers
 
@@ -63,13 +63,29 @@ change only what its scenarios allow.
   commit and keeps its name and message
 - **AND THEN** that peer's accepted and release branches name the counterparts
   of their former heads and pass their declared source jobs
-- **AND THEN** the peer, having lifted protection only while the rewrite ran,
-  again protects those branches and the release tags, with force pushes and
-  deletions prohibited, as re-read from the peer
+- **AND THEN** the peer protects those branches and the release tags, with force
+  pushes and deletions prohibited, as re-read from the peer
 - **AND THEN** each Release of a recreated tag carries its original notes
 - **AND THEN** every full-id pin of a replaced commit that the operator's search
   before the batch finds, including those in `ddwg-film` and
   `ddwg-essentials-film`, points to the counterpart in the same batch.
+
+#### Scenario: The rewrite goes into a new project
+
+- **WHEN** the rewrite is published to a peer
+- **THEN** it goes into a new project under the old project's name
+- **AND THEN** the old project may be deleted, with its runs or pipelines and
+  its pull or merge requests, only after all of the following: a copy outside
+  both Forges holds its branches and tags and every commit that they, its
+  requests and its runs or pipelines name or reach, and has been restored as a
+  test since it last changed; both new projects have been read back as "The
+  decided rewrite reaches a peer" asks; the list below is complete in that copy;
+  and the repository owner has then approved the deletion of that project
+- **AND THEN** that copy stays until a later decision ends it
+- **AND THEN** before the next edition is released, the accepted branch tracks,
+  beside the commit map, a list of the old project's runs or pipelines and its
+  pull or merge requests, each with its number, its commit, its date and the
+  result of every attempt, and with no private peer identity.
 
 #### Scenario: A declared private peer identity is replaced
 

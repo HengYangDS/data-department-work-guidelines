@@ -51,11 +51,11 @@ a project's deletion.
 ## Duties
 
 No work duty of members or Agents is added, altered or removed. The rules on the act are in the
-charter. [Form follows risk](../../../docs/charter.md#form-follows-risk) asks for a written
+charter. [Form follows risk](../../../../docs/charter.md#form-follows-risk) asks for a written
 decision, explicit authorization, a way back, independent review and human acceptance where
 something is deleted or cannot be undone.
-[Stop and escalate](../../../docs/charter.md#stop-and-escalate) stops an act that is irreversible
-and lacks a recovery path. [Name the state](../../../docs/deliver.md#name-the-state-not-the-effort)
+[Stop and escalate](../../../../docs/charter.md#stop-and-escalate) stops an act that is irreversible
+and lacks a recovery path. [Name the state](../../../../docs/deliver.md#name-the-state-not-the-effort)
 governs what is reported. None changes, and the new scenario follows them.
 
 ## Impact
@@ -65,4 +65,4 @@ governs what is reported. None changes, and the new scenario follows them.
 - After the rewrite, links to the old projects' runs, pipelines and requests stop working. No
   tracked file outside the archived Changes links to one.
 
-[dr-0006]: ../../../docs/decisions/dr-0006-decided-history-rewrite.md
+[dr-0006]: ../../../../docs/decisions/dr-0006-decided-history-rewrite.md
