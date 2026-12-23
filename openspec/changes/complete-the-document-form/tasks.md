@@ -25,15 +25,15 @@ Evidence files named below are under `build/evidence/complete-the-document-form/
       (`records-against-source.txt`).
 - [x] 2.4 Read the paradigm and the docs registry back. Done when the paradigm reports no gap of any
       kind and the `docs-registry`, `markdown-links`, `markdown-lint` and `prose` gates pass.
-      Met 2026-12-23 on `d2c0391f`: `required_gaps` and `reported_gaps` are empty
+      Met 2026-12-23 on `6913e4cb`: `required_gaps` and `reported_gaps` are empty
       (`lane-status-after.json`), and all nine gates pass (`readiness.json`).
 
 ## 3. Rule and record
 
-- [x] 3.1 Extend Check in `CONTRIBUTING.md` by D5. Done when the sentence on moving the locked ETHOS
+- [x] 3.1 Extend Check in `CONTRIBUTING.md` by D5. Done when the text on moving the locked ETHOS
       release asks for each reported gap to be repaired, or its repair to be given an owner and a
       time.
-      Met 2026-12-23: the sentence asks for both.
+      Met 2026-12-23: the list asks for both.
 - [x] 3.2 Record the change under `Unreleased` in `CHANGELOG.md`. Done when the entry names the
       three records, the renumbering, the thirteen pages and the new rule, and the lane format check
       passes.
@@ -42,8 +42,9 @@ Evidence files named below are under `build/evidence/complete-the-document-form/
 
 ## 4. Verify
 
-- [ ] 4.1 Review the whole Change independently, read-only. Done when each finding is recorded in
-      the evidence and answered in the files or in `design.md`.
+- [x] 4.1 Review the whole Change independently, read-only. Done when each finding is recorded in
+      the evidence and answered in the files or in `design.md`. Met 2026-12-23: a fresh reviewer
+      reported 2 must-fix, 7 should-fix and 4 nits (`review-2.md`); each is answered there.
 - [ ] 4.2 Run `mise run check` under one host ticket. Done when it passes on the commit it names.
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head, landing on `dev`,
