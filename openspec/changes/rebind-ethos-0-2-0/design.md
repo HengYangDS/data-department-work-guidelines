@@ -7,15 +7,15 @@ this move touches one value and what `mise lock` derives from it. Read at `3c8f8
 2026-12-23:
 
 - The installed release is 0.2.0-beta.18 (`ethos status --json` reports `0.2.0-beta.18`, source
-  `75c0a7def`). 0.2.0 is not yet in the host's Mise store; `mise install
-"github:HengYangDS/ethos@0.2.0"` refused under locked mode because the lock still describes
+  `75c0a7def`). 0.2.0 is not yet in the host's Mise store; `mise install` of
+  `github:HengYangDS/ethos@0.2.0` refused under locked mode because the lock still describes
   0.2.0-beta.18, so the pin and the lock move before the install.
 - `0.2.0`'s GitHub release was published at 05:15:52 UTC (13:15:52 local) with 14 assets, not a
   pre-release; the tag `v0.2.0` is the annotated tag `6273f463`, peeling to `4521849e`.
 - At `v0.2.0`, `docs/governance/docs-registry.md` carries the heading `## Decision records`
   (read through the GitHub contents API), the anchor `docs/decisions/README.md` links.
-- The authorizing rebuild record `remove-generated-line-from-history` declares `base =
-"569aad90"`; its re-anchor Change landed `dev` at `3c8f8290`.
+- The authorizing rebuild record `remove-generated-line-from-history` declares
+  `base = "569aad90"`; its re-anchor Change landed `dev` at `3c8f8290`.
 - The Work Lane `work/20261223-rebind-ethos-0-2-0` starts on `3c8f8290`.
 
 ## Goals / Non-Goals
@@ -46,9 +46,12 @@ the pin and running `ethos hook install` undoes a bad pin.
 
 ### D2. Converge the hook runtime to 0.2.0
 
-`ethos hook install` converges the repository-family hook runtime through Git-common activation;
-after the pin moves and the release is installed, it activates the installed 0.2.0 runtime for
-this repository, and `ethos status --json` on the lane reads it.
+`ethos hook install` converges the repository-family hook runtime through Git-common activation.
+A plain run follows the accepted branch's pin, so until this Change lands on `dev` it keeps
+0.2.0-beta.18; the lane selected 0.2.0 explicitly with `--runtime` (the installed mise 0.2.0
+runtime) and `--reason`, which wrote the successor receipt
+`.git/ethos/receipts/runtime-selection/0.2.0-beta.18.json`. `ethos status --json` on the lane
+then reads 0.2.0.
 
 ### D3. No `[screen]` declaration
 
@@ -70,9 +73,9 @@ edited only if it no longer holds.
 
 ## Risks / Trade-offs
 
-- [A fresh `mise install --locked` from the new lock is not yet observed on this host or in
-  hosted CI] → the lock checks all three targets' provenance and checksums against the release
-  assets; hosted CI runs the locked release after publication.
+- [A fresh `mise install --locked` from the new lock is not yet observed in hosted CI] → this
+  host installed 0.2.0 from it (tasks 1.2), and the lock checks all three targets' provenance
+  and checksums against the release assets; hosted CI runs the locked release after publication.
 - [0.2.0 was cut without a release candidate and without the adopter observation the
   distribution specification requires, under a waiver DR-0053 records] → the release lists what
   it does not qualify; a withdrawn release would leave the pin pointing at gone assets, and

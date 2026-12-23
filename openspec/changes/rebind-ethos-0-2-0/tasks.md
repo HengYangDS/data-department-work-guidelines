@@ -17,7 +17,7 @@ Evidence files named below are under `build/evidence/rebind-ethos-0-2-0/`.
       macos-arm64, equal to the release's `SHA256SUMS` and the asset digests
       (`release-0.2.0.json`, `release-0.2.0-SHA256SUMS.txt`); `mise lock --check --json` reports
       no problem on any platform (`mise-lock-check.json`). `mise install --locked` installed
-      0.2.0 (runtime digest `2e61104b…`).
+      0.2.0 (runtime digest `2e61104b…`; `hook-install-3.json`).
 - [x] 1.3 Converge the hook runtime to 0.2.0 with `ethos hook install` and read it back. Done
       when `ethos status --json` on the lane reports `0.2.0` with no required gap. Met
       2026-12-23: with the pin committed at `40b29d9e`, `ethos hook install` with `--runtime` and
@@ -60,9 +60,11 @@ Evidence files named below are under `build/evidence/rebind-ethos-0-2-0/`.
       asks of a Change that moves the locked ETHOS release. Done when its result is recorded
       here. Met 2026-12-23 on `d53da819`: `pass`, one gate, no diagnostic
       (`external-links.json`).
-- [ ] 2.4 Review the Change independently, read-only, and answer every finding in code or in
+- [x] 2.4 Review the Change independently, read-only, and answer every finding in code or in
       `design.md`. Done when the findings and their answers are recorded with the reviewer's
-      report.
+      report. Met 2026-12-23: a fresh read-only reviewer of `3f724a31` reported 1 must-fix, 2
+      should-fix and 2 nits (`review-1.md`); all are answered in the commit that carries this
+      line.
 - [ ] 2.5 Run the repository's check under one host ticket. Done when `mise run check` passes on
       the commit it names.
 
