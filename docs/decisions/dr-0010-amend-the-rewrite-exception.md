@@ -10,6 +10,7 @@ relations:
   updates:
     - DR-0006
     - DR-0008
+  updated_by: DR-0012
 ---
 
 # DR-0010: The Rewrite Also Replaces the Private Peer Identity
@@ -42,18 +43,18 @@ declared entry under the recorded key: three in the tree at `938985fa`
 
 The department head chose the wider rewrite. The one rewrite DR-0006 records also replaces every
 occurrence of a declared private peer identity in rebuilt blobs and messages by its keyed marker,
-and maps every quoted original id in them to its counterpart's id. A marker an original already
-carries stays as it is when it equals the marker of a declared entry, because it names the same
-identity.
+and maps every quoted original id in them to its counterpart's id. (Added to by
+[DR-0012](dr-0012-remove-agent-co-author-lines.md).) A marker an original already carries stays as
+it is when it equals the marker of a declared entry, because it names the same identity.
 
 The requirement
 [Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md)
 is amended to allow these replacements: a new commit keeps its original's author, committer,
 dates and parent counterparts, its original's tree except where a replacement changes a blob, and
 its original's message without the line and the blank line above it and with the replacements
-applied. A recreated tag is qualified by its commit being the counterpart of the commit its
-original named. Everything else DR-0006 and DR-0008 say stands, including the commit map, the
-full-id pins and the protections.
+applied. (Added to by [DR-0012](dr-0012-remove-agent-co-author-lines.md).) A recreated tag is
+qualified by its commit being the counterpart of the commit its original named. Everything else
+DR-0006 and DR-0008 say stands, including the commit map, the full-id pins and the protections.
 
 ## Alternatives Rejected
 

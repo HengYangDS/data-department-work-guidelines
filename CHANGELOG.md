@@ -14,6 +14,13 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [DR-0012](docs/decisions/dr-0012-remove-agent-co-author-lines.md) records the repository owner's
+  choice of 2026-12-23 that the rewrite DR-0006 records also removes co-author lines that name an
+  agent, with the blank line above each. Eight commits of that day on `dev`, none of them in a
+  release, carry one. The publication requirement "Published history changes only by the recorded
+  decision" is amended to allow it. [Make a change](CONTRIBUTING.md#make-a-change) says that a
+  commit names no agent as author, committer or co-author and carries no line such as "Generated
+  with Claude Code".
 - The [decision records](docs/decisions/README.md) and every page's front matter now follow the
   document form of installed ETHOS 0.2.0. Three records that were removed on 2026-09-25 return as
   they last were, each marked as no longer governing: DR-0002 and DR-0003, now deprecated, and the
