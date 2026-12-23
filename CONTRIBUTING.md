@@ -70,7 +70,9 @@ commit's trusted signature and attribution before acceptance.
    entry included. [Check](#check) the edit, then commit with a scoped
    [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as
    `docs(guidance): clarify data-use boundaries`. A commit message states only what its diff and the
-   sources it cites show.
+   sources it cites show. A commit names no agent as author, committer or co-author and carries no
+   line such as "Generated with Claude Code"
+   ([DR-0012](docs/decisions/dr-0012-remove-agent-co-author-lines.md)).
 
 ## Check
 
