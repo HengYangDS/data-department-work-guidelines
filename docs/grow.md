@@ -2,8 +2,7 @@
 subject: data-department-work-guidelines:grow
 role: policy
 state: canonical
-relations:
-  canonical_for: grades, tiers, coaching, and promotion
+relations: {}
 ---
 
 # Grades, Tiers, and Growth

@@ -2,8 +2,7 @@
 subject: data-department-work-guidelines:guides
 role: index
 state: canonical
-relations:
-  canonical_for: maintainer procedures
+relations: {}
 ---
 
 # Maintainer Guides

@@ -2,8 +2,7 @@
 subject: data-department-work-guidelines:publish-a-release
 role: how-to
 state: canonical
-relations:
-  canonical_for: publishing a release
+relations: {}
 ---
 
 # Publish a release
