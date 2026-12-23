@@ -12,7 +12,8 @@ They publish a new edition; the one recreation of earlier tags follows
 [DR-0006](../decisions/dr-0006-decided-history-rewrite.md), as
 [DR-0008](../decisions/dr-0008-release-before-the-rewrite.md) and
 [DR-0010](../decisions/dr-0010-amend-the-rewrite-exception.md) update it and
-[DR-0012](../decisions/dr-0012-remove-agent-co-author-lines.md) adds to DR-0010, and the requirement
+[DR-0012](../decisions/dr-0012-remove-agent-co-author-lines.md) and
+[DR-0013](../decisions/dr-0013-recreate-forge-projects.md) add to DR-0010, and the requirement
 [Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md).
 An edition released before that recreation needs no commit map, and the first edition released after
 it waits until the accepted branch tracks the map.
