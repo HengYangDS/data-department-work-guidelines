@@ -3,7 +3,7 @@ id = "remove-generated-line-from-history"
 owner = "HengYangDS/data-department-work-guidelines"
 reason = "Remove the agent-attribution line from published history, replace the declared private peer identity and map quoted original ids (DR-0006, DR-0008, DR-0010)"
 expires = 2027-12-31T00:00:00Z
-base = "569aad908ab82bb51530ea0ff088752577d30a12"
+base = "e7b2c34d23c60676dbf40227d9f8dc04d55646bd"
 key = { generation = "b98747757ae3aee7" }
 
 [refs."refs/heads/backup/trim-pre-rewrite"]

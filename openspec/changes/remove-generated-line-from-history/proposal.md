@@ -21,6 +21,8 @@ rewrite can proceed then.
   the signed `v11.2.0` commit `938985fa`, where it stands while local `main` mirrors `dev`.
 - After Change `rebind-ethos-beta-18` landed on `dev` at `569aad90`, the record's `base` moves
   from `ea72b3fc` to `569aad90`; the entries, counts, refs and peers stay as landed.
+- After Change `rebind-ethos-0-2-0` landed on `dev` at `e7b2c34d`, the record's `base` moves
+  from `569aad90` to `e7b2c34d`; the entries, counts, refs and peers stay as landed.
 - Nothing outside this Change's directory changes. The binding requires `base..old` to touch only
   the authorizing Change, so no Changelog entry, specification delta or decision record lands
   with it; the Changelog entry lands with the Change that follows the rewrite.

@@ -34,6 +34,17 @@
       are unchanged, and `git log --format= --name-only -m --no-renames 569aad90..10deeda2`
       lists only this Change's four files.
 
+## 4. Re-anchor after the 0.2.0 rebind
+
+- [x] 4.1 Move the record's `base` from `569aad90` to the accepted head after Change
+      `rebind-ethos-0-2-0` landed on `dev` (`e7b2c34d`). Done when `rebuild.toml` names
+      `e7b2c34d` as `base`, its entries and counts are unchanged, and
+      `git log --format= --name-only -m --no-renames base..old` lists only this Change's
+      directory. Met 2026-12-23: `rebuild.toml` names `e7b2c34d` as `base`; the commit that
+      carries this line changes only `base`, so the three entries and their counts 73, 8,762
+      and 3 are unchanged, and the range from `e7b2c34d` to that commit lists only this
+      Change's four files.
+
 ## Workflow follow-up
 
 - One full proof of the lane head (landing precondition), landing on `dev`, publication to each
