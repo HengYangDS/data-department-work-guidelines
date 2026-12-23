@@ -1,6 +1,6 @@
 ## Why
 
-The history rebuild DR-0006 records, as DR-0008 and DR-0010 update it, runs only when a
+The history rebuild DR-0006 records, as later records extend it, runs only when a
 Change-local `rebuild.toml` authorizes it: ETHOS's requirement "A Change-local record authorizes
 one history rebuild" binds the record to the accepted head `old`, the key and the declared
 originals. Readiness of a draft record on a scratch copy of `ea72b3fc` (2026-12-22;
@@ -9,7 +9,7 @@ spans and 3 paths. Readiness of this Change's record on the same scratch copy (`
 head `31423a36`) reports the same counts and refuses `rebuild_original_marker`, the scratch copy's
 `dev` peer states because that commit is not pushed, and a leftover scratch branch. The marker gap
 stays until ETHOS accepts the five existing marker lines. This Change lands the record so the
-rewrite can proceed then.
+rewrite can proceed once ETHOS meets the conditions under Impact.
 
 ## What Changes
 
@@ -19,10 +19,12 @@ rewrite can proceed then.
   `refs/keep/history-repair/20260925-repair-original` retired; the three declared entries with
   their counts and witnesses; and each peer's expected state. Both Forges' `main` is declared at
   the signed `v11.2.0` commit `938985fa`, where it stands while local `main` mirrors `dev`.
-- After Change `rebind-ethos-beta-18` landed on `dev` at `569aad90`, the record's `base` moves
-  from `ea72b3fc` to `569aad90`; the entries, counts, refs and peers stay as landed.
-- After Change `rebind-ethos-0-2-0` landed on `dev` at `e7b2c34d`, the record's `base` moves
-  from `569aad90` to `e7b2c34d`; the entries, counts, refs and peers stay as landed.
+- The record gains a fourth entry: the co-author line that eight commits of 2026-12-23 carry, which
+  DR-0012 adds to what the rewrite removes.
+- The record's `base` follows `dev` where a landing outside this Change moved it: `ea72b3fc` at
+  first, then `569aad90` and `e7b2c34d` after two moves of the ETHOS release, and now `6d5b90f8`.
+  From here on it moves when the rewrite can run, and not after each landing before that (design
+  D6).
 - Nothing outside this Change's directory changes. The binding requires `base..old` to touch only
   the authorizing Change, so no Changelog entry, specification delta or decision record lands
   with it; the Changelog entry lands with the Change that follows the rewrite.
@@ -54,9 +56,10 @@ limit of the claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-clai
 ## Impact
 
 - `openspec/changes/remove-generated-line-from-history/` only.
-- Once the record lands, a landing outside this Change on `dev` makes the record unbind
-  (`rebuild_base_outside_change`); the record is then re-landed on a new base with its counts
-  rechecked. Readiness stays blocked on `rebuild_original_marker` until ETHOS accepts the five
-  existing marker lines.
+- A landing outside this Change on `dev` unbinds the record (`rebuild_base_outside_change`). That
+  blocks nothing until the rewrite can run, so the record is bound again then.
+- The rewrite waits for an ETHOS release that accepts the five marker lines already in the history,
+  leaves no blank line where a declared line stood (DR-0012), and can apply a rebuild. ETHOS 0.2.0
+  offers only readiness.
 - The rewrite itself, the commit map, the recreated tags' CI and the pins in other repositories
   stay with the Change that follows it.

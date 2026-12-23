@@ -1,9 +1,9 @@
 version = 1
 id = "remove-generated-line-from-history"
 owner = "HengYangDS/data-department-work-guidelines"
-reason = "Remove the agent-attribution line from published history, replace the declared private peer identity and map quoted original ids (DR-0006, DR-0008, DR-0010)"
+reason = "Remove the generated line and agent co-author lines from published history, replace the declared private peer identity and map quoted original ids (DR-0006, DR-0008, DR-0010, DR-0012)"
 expires = 2027-12-31T00:00:00Z
-base = "e7b2c34d23c60676dbf40227d9f8dc04d55646bd"
+base = "6d5b90f88fb47ed6c458867c42dd9ca029fe8ed8"
 key = { generation = "b98747757ae3aee7" }
 
 [refs."refs/heads/backup/trim-pre-rewrite"]
@@ -307,6 +307,9 @@ old = "39311613c28e1eea03fa868b48dbae44fdbef90a"
 peers = { gitlab = "old", github = "old" }
 
 [transform]
+trailers = [
+  { digest = "ae8ca2b754f5f8c6986a6e031e32fd172dae2e0cc4c085786e67f2ff3239821e", count = 8, witness = { object = "40b29d9e065e75767b89c1dda3aacab69500c33e", path = "", n = 1 } },
+]
 paths = [
   { digest = "0b55a6d01dd46e35e614ada41bc83a0c8c0c072c76d67f7376fd969fc78ca353", count = 3, witness = { object = "9bc12bcbcef5747d7ab32c327b87e14f898f78b1", path = "evidence/claims/ddwg-dual-forge-runner-convergence-20260721.toml", n = 1 } },
 ]
