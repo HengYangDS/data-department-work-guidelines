@@ -45,7 +45,9 @@ Evidence files named below are under `build/evidence/complete-the-document-form/
 - [x] 4.1 Review the whole Change independently, read-only. Done when each finding is recorded in
       the evidence and answered in the files or in `design.md`. Met 2026-12-23: a fresh reviewer
       reported 2 must-fix, 7 should-fix and 4 nits (`review-2.md`); each is answered there.
-- [ ] 4.2 Run `mise run check` under one host ticket. Done when it passes on the commit it names.
+- [x] 4.2 Run `mise run check` under one host ticket. Done when it passes on the commit it names.
+      Met 2026-12-23: ticket `01798022006569673000-91183-fc079a19e0435b33.json` ran it on `360ed9ac`
+      with exit 0 (`check-ticket.out`, `check-ticket.log`).
 
 Workflow follow-up, not tasks: the archive, one full proof of the archive head, landing on `dev`,
 publication to each Forge and the Lane's retirement. The next Change re-anchors the rebuild record
