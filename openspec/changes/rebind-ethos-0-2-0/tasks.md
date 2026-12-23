@@ -56,9 +56,10 @@ Evidence files named below are under `build/evidence/rebind-ethos-0-2-0/`.
       `Unreleased` names 0.2.0 as the release the repository runs; no Unreleased entry names
       0.2.0-beta.18 as the locked release; `ethos lane format --check --json` passes
       (`lane-format-check-2.json`).
-- [ ] 2.3 Run the `external-links` gate once on the lane's head, as Check in `CONTRIBUTING.md`
+- [x] 2.3 Run the `external-links` gate once on the lane's head, as Check in `CONTRIBUTING.md`
       asks of a Change that moves the locked ETHOS release. Done when its result is recorded
-      here.
+      here. Met 2026-12-23 on `d53da819`: `pass`, one gate, no diagnostic
+      (`external-links.json`).
 - [ ] 2.4 Review the Change independently, read-only, and answer every finding in code or in
       `design.md`. Done when the findings and their answers are recorded with the reviewer's
       report.
