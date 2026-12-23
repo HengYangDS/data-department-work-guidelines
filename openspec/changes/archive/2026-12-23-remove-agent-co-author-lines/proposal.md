@@ -52,7 +52,7 @@ requirement speaks of a commit's message or its authors.
 No work duty of members or Agents is added, altered or removed. The new sentence in
 `CONTRIBUTING.md` binds whoever commits to this repository. One rule of the topics covers the same
 act: [write for fidelity, clarity and
-elegance](../../../docs/communicate.md#write-for-fidelity-clarity-and-elegance) applies to commit
+elegance](../../../../docs/communicate.md#write-for-fidelity-clarity-and-elegance) applies to commit
 messages, and it does not change. The charter and the topics were searched for co-author, commit and
 attribution, and no other rule covers whom a commit names.
 
@@ -63,4 +63,4 @@ attribution, and no other rule covers whom a commit names.
   `CHANGELOG.md`.
 - The rewrite replaces the same commits and tags as before.
 
-[dr-0006]: ../../../docs/decisions/dr-0006-decided-history-rewrite.md
+[dr-0006]: ../../../../docs/decisions/dr-0006-decided-history-rewrite.md
