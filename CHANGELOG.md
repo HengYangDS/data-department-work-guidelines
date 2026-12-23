@@ -14,16 +14,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
-- The repository runs ETHOS 0.2.0-beta.18: `.config/mise/config.toml` declares it in place of
-  0.2.0-beta.17, and native `mise lock` holds it with the same three platforms. 0.2.0-beta.18 adds
-  two reporting obligations that change no verdict (`screen-output`, `structured-logging`), reports
-  the mode and name of every committed path in the input key of a gate whose provider states its
-  inputs (eight stated providers), and makes `ethos lane restore-accepted` return an accepted ref
-  standing at an unattested local commit to its latest attested head. This repository has no
-  source file that writes to standard output or standard error, so `.ethos/profile.toml` adds no
-  `[screen]`
-  declaration. The guidelines, the gates and the declared commands do not change. No requirement
-  of a specification changes (`skip_specs`).
+- The repository runs ETHOS 0.2.0: `.config/mise/config.toml` declares it in place of
+  0.2.0-beta.18, and native `mise lock` holds it with the same three platforms. 0.2.0 is the
+  first stable release after 0.2.0-beta.18; its Changelog entry adds a `CLI Surface` section
+  to ETHOS's product design contract, admits a stable version tag in ETHOS's release
+  pipeline, and overrides `css-select` to 7.0.0 in ETHOS's own supply tree. The release was
+  cut without a release candidate under the waiver DR-0053 records, and lists what it does
+  not qualify. The guidelines, the gates and the declared commands do not change. No
+  requirement of a specification changes (`skip_specs`).
 - The GitHub peer's role in `.ethos/release.toml` is `public_distribution` in place of
   `independent_distribution`, so the history rebuild DR-0006 records, as DR-0010 extends it,
   resolves GitHub as its public peer. No requirement of a specification changes (`skip_specs`).

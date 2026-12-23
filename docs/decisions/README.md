@@ -14,7 +14,7 @@ across Changes, one row for each number.
 See also: the [task map](../README.md) for current rules, the
 [contributor route](../../CONTRIBUTING.md) for Changes, and the form and rules of a record in
 installed ETHOS, section "Decision records":
-[`docs/governance/docs-registry.md`](https://github.com/HengYangDS/ethos/blob/v0.2.0-beta.18/docs/governance/docs-registry.md#decision-records).
+[`docs/governance/docs-registry.md`](https://github.com/HengYangDS/ethos/blob/v0.2.0/docs/governance/docs-registry.md#decision-records).
 
 | Record                                                                                                                                                                                                | Status                                                                                   | Date       |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------- |
