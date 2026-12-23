@@ -2,8 +2,7 @@
 subject: data-department-work-guidelines:deliver
 role: policy
 state: canonical
-relations:
-  canonical_for: execution validation completion claims and emergency response
+relations: {}
 ---
 
 # Execution and Delivery

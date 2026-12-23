@@ -32,7 +32,7 @@ The requirement "Published history changes only by the recorded decision" allows
 changes only the line and the blank line above it and keeps each original's tree, so its scenario
 "The rewrite would change more than the line" puts this result outside the exception. Five marker
 lines that commit `0ba803ea` (2026-11-12) wrote into four blobs already equal the marker of the
-declared entry under the recorded key: three in the current tree
+declared entry under the recorded key: three in the tree at `983a4a69`
 (`docs/decisions/dr-0001-human-ai-collaboration.md` line 56, and
 `docs/decisions/dr-0004-official-lifecycle.md` lines 72 and 74) and two in
 `openspec/changes/archive/2026-10-24-native-document-quality/design.md` (lines 475 and 477 at

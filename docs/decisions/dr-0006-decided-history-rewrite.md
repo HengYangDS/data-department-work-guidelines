@@ -7,7 +7,9 @@ decision_status: accepted
 date: 2026-12-01
 relations:
   current_owner: ../../openspec/specs/publication/spec.md
-  updated_by: [DR-0008, DR-0010]
+  updated_by:
+    - DR-0008
+    - DR-0010
 ---
 
 # DR-0006: One Rewrite of Published History

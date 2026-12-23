@@ -7,6 +7,7 @@ decision_status: accepted
 date: 2026-09-25
 relations:
   current_owner: ../../openspec/config.yaml
+  supersedes: DR-0011
 ---
 
 # DR-0004: Official Change Lifecycle

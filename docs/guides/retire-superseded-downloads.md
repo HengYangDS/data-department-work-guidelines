@@ -2,8 +2,7 @@
 subject: data-department-work-guidelines:retire-superseded-downloads
 role: how-to
 state: canonical
-relations:
-  canonical_for: retiring superseded downloads
+relations: {}
 ---
 
 # Retire superseded downloads

@@ -14,6 +14,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The [decision records](docs/decisions/README.md) and every page's front matter now follow the
+  document form of installed ETHOS 0.2.0. Three records that were removed on 2026-09-25 return as
+  they last were, each marked as no longer governing: DR-0002 and DR-0003, now deprecated, and the
+  ETHOS adoption decision of 2026-07-12. That decision was DR-0004 until the official Change
+  lifecycle was written under the same number; it returns as DR-0011, superseded by DR-0004.
+  Thirteen pages drop the retired relation `canonical_for` from their front matter. No ruling in
+  force and no topic's text changes. No requirement of a specification changes (`skip_specs`).
+- A Change that moves the locked ETHOS release also repairs each gap that the repository
+  paradigm reports, required or not, or names who repairs it and when
+  ([Check](CONTRIBUTING.md#check)).
 - The repository runs ETHOS 0.2.0: `.config/mise/config.toml` declares it in place of
   0.2.0-beta.18, and native `mise lock` holds it with the same three platforms. 0.2.0 is the
   first stable release after 0.2.0-beta.18; its Changelog entry adds a `CLI Surface` section

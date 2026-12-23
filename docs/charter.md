@@ -2,8 +2,7 @@
 subject: data-department-work-guidelines:charter
 role: policy
 state: canonical
-relations:
-  canonical_for: purpose authority boundaries and the rules every topic shares
+relations: {}
 ---
 
 # Charter

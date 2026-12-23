@@ -77,10 +77,15 @@ commit's trusted signature and attribution before acceptance.
 Run `mise run check` to check the working files; its tasks are declared in
 [`.config/mise/config.toml`](.config/mise/config.toml), and the [gate registry](system/gates.toml)
 declares the repository's gates and proof sets. The `prose` gate adds the repository's
-[spelling increment](.config/checks/vale/vale.ini). When a Change moves the locked ETHOS release,
-run `ethos prove --host --execute --gate external-links --expect-head OID --json`
-once on its lane head, and check the gate registry's expiry condition against the installed
-product.
+[spelling increment](.config/checks/vale/vale.ini).
+
+When a Change moves the locked ETHOS release, do three things on its lane head:
+
+- Run `ethos prove --host --execute --gate external-links --expect-head OID --json` once.
+- Run `ethos lane repair-paradigm --json` and repair every gap it lists, required or not. The gaps
+  under `repaired_gaps` are only planned until `--apply` writes them. For a gap left open, name in
+  the Change who repairs it and when.
+- Check the gate registry's expiry condition against the installed product.
 
 `OID` is the current `git rev-parse HEAD`. `PEER` is a peer that the
 [release declaration](.ethos/release.toml) lists: its `id` for `ethos publish --peer` and its
