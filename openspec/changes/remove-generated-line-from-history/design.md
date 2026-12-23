@@ -122,7 +122,7 @@ the entries, their counts and their witnesses stay as landed.
 ### D7. Re-anchor the base on the accepted head after the 0.2.0 rebind
 
 Change `rebind-ethos-0-2-0` landed on `dev` at `d81b97c6` (its archive commit, signed `G`), so
-`47074eab..old` now lists the rebind's paths outside this Change and the binding's scope check
+`47074eab..old` now lists the paths the rebind touched outside this Change and the binding's scope check
 refuses the record. `base` moves to `d81b97c6`; the next outside landing moves it again. As D6
 notes, `base` enters only the binding's scope check, so the entries, their counts and their
 witnesses stay as landed.
