@@ -36,7 +36,7 @@ protect the accepted and release branches, with required source checks and
 trusted signatures, and the release tags against force pushes and deletion.
 Published commits on those branches, signed tags, original release notes and
 historical acceptance evidence SHALL NOT be rewritten, recreated or deleted,
-except in the one rewrite DR-0006 records, extended by DR-0010, which SHALL
+except in the one rewrite DR-0006, DR-0010 and DR-0012 record, which SHALL
 change only what its scenarios allow.
 
 #### Scenario: A governed integration reaches both peers
@@ -55,9 +55,9 @@ change only what its scenarios allow.
   counterparts of its original's parents, and its original's tree except where a
   replacement this requirement allows changes a blob
 - **AND THEN** its message is its original's without the line "Generated with
-  Claude Code" and the blank line above it, with each declared private peer
-  identity replaced by its keyed marker and each quoted original id replaced by
-  its counterpart's id
+  Claude Code", without any co-author line that names an agent and without the
+  blank line above either, with each declared private peer identity replaced by
+  its keyed marker and each quoted original id replaced by its counterpart's id
 - **AND THEN** each new commit and each recreated tag verifies with a trusted
   signature, and each recreated tag names the counterpart of its original's
   commit and keeps its name and message
@@ -111,10 +111,10 @@ change only what its scenarios allow.
 #### Scenario: The rewrite would change more than the line
 
 - **WHEN** a new commit would differ from its original in anything but the line
-  "Generated with Claude Code", the blank line above it, its parents' ids, its
-  signature, the replacement of a declared private peer identity by its keyed
-  marker, the mapping of a quoted original id, or a recreated tag in its name or
-  message
+  "Generated with Claude Code", a co-author line that names an agent, the blank
+  line above either, its parents' ids, its signature, the replacement of a
+  declared private peer identity by its keyed marker, the mapping of a quoted
+  original id, or a recreated tag in its name or message
 - **THEN** the result is outside the exception and is not published.
 
 #### Scenario: Another rewrite is proposed
