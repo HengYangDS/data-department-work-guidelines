@@ -14,6 +14,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The repository runs ETHOS 0.3.0-beta.1: `.config/mise/config.toml` declares it in place of
+  0.2.0, and native `mise lock` holds it with the same three platforms. `openspec/config.yaml`
+  gains the paradigm's shared design rule on derived measures and protected outcomes. No
+  requirement of a specification changes (`skip_specs`).
 - [DR-0013](docs/decisions/dr-0013-recreate-forge-projects.md) records the repository owner's
   choice of 2026-12-23 to re-create the project on both Forges for the rewrite DR-0006 records. The
   publication requirement "Published history changes only by the recorded decision" now allows an
