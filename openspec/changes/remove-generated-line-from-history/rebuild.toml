@@ -3,7 +3,7 @@ id = "remove-generated-line-from-history"
 owner = "HengYangDS/data-department-work-guidelines"
 reason = "Remove the generated line and agent co-author lines from published history, replace the declared private peer identity and map quoted original ids (DR-0006, DR-0008, DR-0010, DR-0012)"
 expires = 2027-12-31T00:00:00Z
-base = "6d5b90f88fb47ed6c458867c42dd9ca029fe8ed8"
+base = "ee472d7bb1b695eccaeb63823f6cf43408856d4d"
 key = { generation = "b98747757ae3aee7" }
 
 [refs."refs/heads/backup/trim-pre-rewrite"]
@@ -24,7 +24,7 @@ peers = { gitlab = "old", github = "old" }
 [refs."refs/heads/main"]
 disposition = "rebuild"
 old = "old"
-peers = { gitlab = "938985fa903b9c2301e12ee76c384e5d4ce84349", github = "938985fa903b9c2301e12ee76c384e5d4ce84349" }
+peers = { gitlab = "ee472d7bb1b695eccaeb63823f6cf43408856d4d", github = "ee472d7bb1b695eccaeb63823f6cf43408856d4d" }
 
 [refs."refs/keep/history-repair/20260925-repair-original"]
 disposition = "retire"

@@ -18,13 +18,13 @@ rewrite can proceed once ETHOS meets the conditions under Impact.
   and `candidate/dev` rebuilt at `old`; `backup/trim-pre-rewrite` and
   `refs/keep/history-repair/20260925-repair-original` retired; the three declared entries with
   their counts and witnesses; and each peer's expected state. Both Forges' `main` is declared at
-  the signed `v11.2.0` commit `938985fa`, where it stands while local `main` mirrors `dev`.
+  `ee472d7b`, where the 0.3.0-beta.1 rebind published it.
 - The record gains a fourth entry: the co-author line that eight commits of 2026-12-23 carry, which
   DR-0012 adds to what the rewrite removes.
 - The record's `base` follows `dev` where a landing outside this Change moved it: `ea72b3fc` at
-  first, then `569aad90` and `e7b2c34d` after two moves of the ETHOS release, and now `6d5b90f8`.
-  From here on it moves when the rewrite can run, and not after each landing before that (design
-  D6).
+  first, then `569aad90` and `e7b2c34d` after two moves of the ETHOS release, `6d5b90f8`, and now
+  `ee472d7b` after Change `rebind-ethos-0-3-0-beta-1` landed; with the 0.3.0-beta.1 release locked,
+  this is the move made when the rewrite can run (design D6, D8).
 - Nothing outside this Change's directory changes. The binding requires `base..old` to touch only
   the authorizing Change, so no Changelog entry, specification delta or decision record lands
   with it; the Changelog entry lands with the Change that follows the rewrite.
