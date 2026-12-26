@@ -71,14 +71,14 @@ Change carries no Changelog entry, no specification delta and no decision record
 entry lands with the Change that follows the rewrite. The alternative, recording the change under
 `Unreleased` as CONTRIBUTING step 5 asks, would make the record unbind.
 
-### D3. Both Forges' `main` is declared at the signed `v11.2.0` commit
+### D3. Both Forges' `main` is declared at the commit it holds
 
-Local `main` mirrors `dev` and resolves `old`, but both Forges' `main` is at `983a4a69`, the
-`v11.2.0` release commit, because the release branch advances on a release. The record declares
-`peers = { gitlab = "983a4a69…", github = "983a4a69…" }` for `main` rather than `old`; readiness
-expects each peer's `main` at that commit, and the rebuild moves it to its counterpart. The
-alternative, publishing `refs/heads/main` at the record commit to both Forges before readiness,
-is not taken because the Forges' release branch does not advance with an unreleased Change.
+Local `main` mirrors `dev` and resolves `old`, but both Forges' `main` stands at the commit the
+release branch last moved to. When this Change was written that was `983a4a69`, the `v11.2.0`
+release commit; the record declares `peers = { gitlab = …, github = … }` for `main` rather than
+`old`; readiness expects each peer's `main` at that commit, and the rebuild moves it to its
+counterpart. Change `rebind-ethos-0-3-0-beta-1` then published `refs/heads/main` at `82c3c781` to
+both Forges, so the record now declares `82c3c781` there (D9).
 
 ### D4. The record's entries come from the keyed scan at base `24c790e1`
 
@@ -118,6 +118,20 @@ such line as a `trailers` entry with count 8 and the oldest of its commits, `d22
 Its digest comes from ETHOS 0.2.0's own functions and the recorded key. Readiness does not report a
 co-author line that no entry declares, so the count is compared with ETHOS's census, which finds 8
 trailers under local branches. The census runs again when `base` moves next.
+
+### D8. Re-anchor the base on the accepted head after the 0.3.0-beta.1 rebind
+
+Change `rebind-ethos-0-3-0-beta-1` landed on `dev` at `82c3c781` (its archive commit), so
+`96f51297..old` now lists the paths the rebind touched outside this Change and the binding's scope check
+refuses the record. With the 0.3.0-beta.1 release locked, `base` moves to `82c3c781`; as D6 notes,
+`base` enters only the binding's scope check, so the entries, their counts and their witnesses stay
+as landed.
+
+### D9. Both Forges' `main` moved to `82c3c781` with the 0.3.0-beta.1 rebind
+
+Change `rebind-ethos-0-3-0-beta-1` published both `dev` and `main` at `82c3c781` to both Forges, so
+the record's `peers` for `refs/heads/main` moves from `983a4a69` to `82c3c781`, where each peer
+stands before the rewrite. Readiness then reports no `rebuild_peer_state` gap for `main`.
 
 ## Risks / Trade-offs
 
