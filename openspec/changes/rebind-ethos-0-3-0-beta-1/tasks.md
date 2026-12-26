@@ -24,8 +24,10 @@
 
 ## 2. Verification
 
-- [ ] 2.1 Check the repository on 0.3.0-beta.1; done when `mise run check` passes and
-      `ethos prove --readiness --execute` passes.
+- [x] 2.1 Check the repository on 0.3.0-beta.1; done when `mise run check` passes and
+      `ethos prove --readiness --execute` passes. (2026-12-26 on commit `7e09043d`:
+      `mise run check` passed: lane format 56 files with 0 changed, lane project conforming and
+      `ethos prove --host --execute` pass; readiness passed with no gap.)
 
 Workflow follow-up, not tasks: archive, one full proof of the archive head, landing on `dev`,
 publication to the forges, and the Lane's retirement.
