@@ -14,6 +14,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The repository runs ETHOS 0.3.0-beta.2: `.config/mise/config.toml` declares it in place of
+  0.3.0-beta.1, and native `mise lock` holds it with the same three platforms. This release fixes
+  the pre-push hook that validated the Attestation set again for every pushed ref. No requirement
+  of a specification changes (`skip_specs`).
 - The repository runs ETHOS 0.3.0-beta.1: `.config/mise/config.toml` declares it in place of
   0.2.0, and native `mise lock` holds it with the same three platforms. `openspec/config.yaml`
   gains the paradigm's shared design rule on derived measures and protected outcomes. No
