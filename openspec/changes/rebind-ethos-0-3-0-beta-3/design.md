@@ -15,7 +15,8 @@ tag fix lets DR-0013 step 3 publish the tags left after `refs/tags/v7.0.6`.
 **Non-Goals:**
 
 - Changing any document, gate or profile section.
-- Changing the generated pipelines: their action pins come from the ETHOS model.
+- Changing the generated pipelines beyond following the new ETHOS model's `jdx/mise-action`
+  pin.
 - Running the DR-0013 publication; it follows the landing of this Change.
 
 ## Decisions
@@ -29,6 +30,12 @@ native `mise lock` regenerates.
 
 `ethos hook install --runtime <0.3.0-beta.3 runtime> --reason …` selects the 0.3.0-beta.3
 runtime and records the rollback digest.
+
+### 3. The generated GitHub workflow follows the new model's pin
+
+The 0.3.0-beta.3 CI model pins `jdx/mise-action` v5.7.0 (`c722c743`) where 0.3.0-beta.2
+pinned v5.3.0 (`924e7c58`). `ethos lane project --check` reports that one line as drift;
+`ethos lane project --apply` regenerates the file from the previewed patch.
 
 ## Risks / Trade-offs
 

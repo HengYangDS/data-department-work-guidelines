@@ -17,12 +17,14 @@ repository pins ETHOS 0.3.0-beta.2 as its only mise tool; no third-party supply 
   declared platforms.
 - Rebind the repository runtime to 0.3.0-beta.3 through `ethos hook install`.
 - Record the move under `Unreleased` in `CHANGELOG.md`.
+- Regenerate the generated GitHub workflow `.github/workflows/ci.yml`: the 0.3.0-beta.3 CI
+  model pins `jdx/mise-action` v5.7.0 (`c722c743`) where 0.3.0-beta.2 pinned v5.3.0
+  (`924e7c58`), so the projection check reports that one line as drift.
 
 **BREAKING**: none. No document, gate or profile section changes.
 
-Out of scope: the release of a new guidelines version; any document in `docs/`; the generated
-pipelines, which follow the ETHOS model; the publication to the forges and the Lane's
-retirement, which follow landing.
+Out of scope: the release of a new guidelines version; any document in `docs/`; the
+publication to the forges and the Lane's retirement, which follow landing.
 
 ## Capabilities
 
@@ -37,5 +39,5 @@ release; `.openspec.yaml` sets `skip_specs: true`.
 
 ## Impact
 
-`.config/mise/config.toml`, `.config/mise/mise.lock`, `CHANGELOG.md`, and the host's runtime
-binding.
+`.config/mise/config.toml`, `.config/mise/mise.lock`, `CHANGELOG.md`, `.github/workflows/ci.yml`,
+and the host's runtime binding.
