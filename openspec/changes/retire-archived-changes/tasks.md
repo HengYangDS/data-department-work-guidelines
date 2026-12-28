@@ -9,8 +9,10 @@
       the removal and `ethos lane format --check` passes. (2026-12-28: the `Unreleased`
       `Removed` entry names the 79 Changes, 334 files and base `893096cd`; lane format check
       passed.)
-- [ ] 1.3 Check the repository; done when `mise run check` and `ethos prove --readiness --execute`
-      pass on the lane head.
+- [x] 1.3 Check the repository; done when `mise run check` and `ethos prove --readiness --execute`
+      pass on the lane head. (2026-12-28 on lane head `37aacf77`: `mise run check` passed — lane
+      format 52 files with 0 changed, lane project conforming, `ethos prove --host --execute`
+      pass observed; `ethos prove --readiness --execute` pass observed.)
 
 Workflow follow-up, not tasks: archive, one full proof of the archive head, landing on `dev`,
 publication to the forges, and the Lane's retirement.
