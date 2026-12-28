@@ -14,6 +14,13 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Translate the two decision records DR-0003 and DR-0011 and their index rows into English, and
+  rename the `中文` column heading to `Chinese` in `docs/data.md` and `docs/grow.md`. Chinese
+  stays only where it is a quoted original or a department name: 信、达、雅, 译例言 and 尔雅 in
+  [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); the department's
+  Chinese function names in [data](docs/data.md) and grade-band, grade and tier names in
+  [grow](docs/grow.md); the department head's quoted words 「把 12.5 也升上去」; and the archived
+  OpenSpec Changes. No requirement of a specification changes (`skip_specs`).
 - The repository runs ETHOS 0.3.0-beta.3: `.config/mise/config.toml` declares it in place of
   0.3.0-beta.2, and native `mise lock` holds it with the same three platforms. This release fixes
   `ethos publish --rebuild` for a re-created release tag bound by a re-tag receipt or an applied

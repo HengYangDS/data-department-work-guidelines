@@ -12,72 +12,91 @@ relations:
   restored_from: 0acb107d132773b03dd89d1774a7306463c1bfc4:docs/decisions/accepted/DR-0004-ethos-adoption.md
 ---
 
-# DR-0011: ETHOS adopter 接入
+# DR-0011: ETHOS Adoption
 
 > Superseded by [DR-0004](dr-0004-official-lifecycle.md) on 2026-09-25. This record no longer
 > governs.
 
-**目的 Purpose:** 仓库变更、证据与发布边界的本地 ETHOS 接入。
+**Purpose:** Local ETHOS adoption for the repository's change, evidence and publication
+boundaries.
 
-**记录规范化 Normalized:** 2026-07-17；本次只校正记录与治理结构，**不追溯宣称原决定已走 OpenSpec lifecycle**。
+**Normalized:** 2026-07-17; this pass corrected only the record and the governance structure, and
+**does not retroactively claim that the original decision went through the OpenSpec lifecycle**.
 
-**参见 See also:** ETHOS 治理（`0acb107d132773b03dd89d1774a7306463c1bfc4:docs/governance/ethos.md`）、持久证据说明（`0acb107d132773b03dd89d1774a7306463c1bfc4:docs/evidence/README.md`）。
+**See also:** ETHOS governance (`0acb107d132773b03dd89d1774a7306463c1bfc4:docs/governance/ethos.md`),
+persistent evidence (`0acb107d132773b03dd89d1774a7306463c1bfc4:docs/evidence/README.md`).
 
 ## Context
 
 > Superseded by [DR-0004](dr-0004-official-lifecycle.md) on 2026-09-25. This record no longer
 > governs.
 
-文档质量脚本与手工分支操作不足以把变更归属、候选列车、证明、完成主张和发布边界连接为可检查闭环。仓库需要治理其自身的变更与证据，但不能让治理文档变成第二套团队准则，也不能把远端可达性误当成本地完成。
+Document quality scripts and manual branch operations cannot link change ownership, the candidate
+train, proof, completion claims and publication boundaries into a checkable closed loop. The
+repository needs to govern its own changes and evidence, but must not turn governance documents
+into a second set of team guidelines, nor mistake remote reachability for local completion.
 
 ## Decision
 
 > Superseded by [DR-0004](dr-0004-official-lifecycle.md) on 2026-09-25. This record no longer
 > governs.
 
-以文档型 ETHOS adopter 接入本仓库：
+Adopt this repository as a documentation ETHOS adopter:
 
-- 保持 `guidelines.md` 为唯一规则事实源；
-- 采用 dev → candidate/dev → work/\* 的本地闭环；
-- 以 Markdown 格式、lint、链接/锚点与 Mermaid 渲染作为文档型原生证明；
-- 使用仓库绑定适配器和可移植 hooks，防止 ETHOS 实现仓库被误作治理对象；
-- 采用本地验证与安装、GitLab 组织主发布、GitHub 独立完整镜像/CI-CD 的三层发布模型；
-  remote 配置不替代 GitHub ref、CI 或发布的独立证据。
+- Keep `guidelines.md` as the single source of fact for the rules;
+- Adopt the local loop dev → candidate/dev → work/\*;
+- Use Markdown format, lint, links and anchors, and Mermaid rendering as the documentation-native
+  proof;
+- Use repository-bound adapters and portable hooks so that the ETHOS implementation repository is
+  not mistaken for a governed object;
+- Adopt a three-layer publication model: local verification and installation, GitLab for the
+  organization's main publication, and GitHub as an independent complete mirror and CI/CD; remote
+  configuration does not replace the independent evidence of GitHub refs, CI or releases.
 
-后续实质治理、规范、proof、决策拓扑与 authority 变更必须经由官方 OpenSpec lifecycle；本次
-2026-07-17 创建的纠偏 Change 是该约束的首次可验证载体。ETHOS-owned material-path companion
-将范围绑定接入 lane prewrite、plan --changed 与 `prove`；仓库的附加边界检查不替代
-ETHOS 的 lifecycle、admission 或 archive 机制。
+Later material governance, specification, proof, decision-topology and authority changes must go
+through the official OpenSpec lifecycle; the corrective Change created on 2026-07-17 is the first
+verifiable carrier of that constraint. The ETHOS-owned material-path companion connects scope
+binding into lane prewrite, a plan over changed paths, and `prove`; the repository's additional
+boundary
+checks do not replace ETHOS's lifecycle, admission or archive mechanisms.
 
 ## Alternatives Rejected
 
 > Superseded by [DR-0004](dr-0004-official-lifecycle.md) on 2026-09-25. This record no longer
 > governs.
 
-- **只保留文档质量脚本与手工分支操作**：无法机械约束归属、证据与完成主张；
-- **要求所有人裸调用 ETHOS 产品命令**：会把运行位置与审计对象混淆，也损害可移植性；
-- **把远端或 hosted 状态纳入本地完成定义**：网络与托管投影不应阻断或伪造本地事实。
+- **Keeping only document quality scripts and manual branch operations**: it cannot mechanically
+  constrain ownership, evidence and completion claims;
+- **Requiring everyone to call ETHOS product commands directly**: it confuses the run location
+  with the audit object and harms portability;
+- **Bringing remote or hosted state into the local definition of completion**: network and hosting
+  projections should not block or forge local facts.
 
 ## Consequences and Boundary
 
 > Superseded by [DR-0004](dr-0004-official-lifecycle.md) on 2026-09-25. This record no longer
 > governs.
 
-| 维度   | 后果                                                                           |
-| ------ | ------------------------------------------------------------------------------ |
-| 增加   | Work Lane、候选列车、HEAD 绑定证明、OpenSpec lifecycle、范围绑定与仓库根绑定。 |
-| 删除   | 无归属的受跟踪修改、以工具运行位置替代治理对象的隐式假设。                     |
-| 保留   | 本地 closeout 与双远端发布的分离；团队规则仍由 `guidelines.md` 承载。          |
-| 不推论 | 本地 adopter 接入不证明任一远端已发布、CI 已运行、已渲染或团队已采用。         |
+| Dimension    | Consequence                                                                    |
+| ------------ | ------------------------------------------------------------------------------ |
+| Adds         | Work Lanes, the candidate train, HEAD-bound proof, OpenSpec lifecycle, scope   |
+|              | binding and repository-root binding.                                           |
+| Removes      | Unowned tracked modifications, and the implicit assumption that the tool's run |
+|              | location stands for the governed object.                                       |
+| Keeps        | The separation of local closeout and dual-remote publication; team rules stay  |
+|              | carried by `guidelines.md`.                                                    |
+| Does not say | Local adopter adoption does not prove that any remote has been published, CI   |
+|              | has run, rendering has passed, or the team has adopted it.                     |
 
 ## Evidence and Revisit
 
 > Superseded by [DR-0004](dr-0004-official-lifecycle.md) on 2026-09-25. This record no longer
 > governs.
 
-- **依据与实现**：仓库治理 profile、可移植 hooks、仓库绑定适配器、持久证据与
-  HEAD 绑定本地证明；
-- **不作的主张**：不把 ETHOS 产品内部迁移、shadow parity 或远端发布归入本仓库的本地完成结论；
-- **复审触发**：仓库根绑定失效、Work Lane 不能保护写入、proof 不能绑定当前 HEAD，或
-  material governance change 绕过 ETHOS 的 OpenSpec lifecycle 仍可提交时，
-  重新评估接入设计。
+- **Basis and implementation**: the repository governance profile, portable hooks, repository-bound
+  adapters, persistent evidence and HEAD-bound local proof;
+- **Not claimed**: ETHOS product internal migrations, shadow parity or remote publication are not
+  counted in this repository's local completion conclusion;
+- **Revisit trigger**: re-evaluate the adoption design when the repository-root binding fails, a
+  Work Lane cannot protect writes, proof cannot bind the current HEAD, or a material governance
+  change can still be committed while bypassing ETHOS's OpenSpec lifecycle.

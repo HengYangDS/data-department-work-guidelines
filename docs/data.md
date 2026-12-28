@@ -176,7 +176,7 @@ organization chart. Four vertical functions also hold a department-wide duty,
 called a center, for all data. You must apply this page's obligations to all
 nine.
 
-| Function                   | 中文     | Axis       | What it owns                                                                                                                                                                                                       |
+| Function                   | Chinese  | Axis       | What it owns                                                                                                                                                                                                       |
 | -------------------------- | -------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Information acquisition    | 信息采集 | Vertical   | Acquiring data from external sources: methods, stability, source authorization, and compliance.                                                                                                                    |
 | Development and production | 开发生产 | Vertical   | Professional ownership of minute-level, tick, and snapshot data; and, as the production center, the development, release, scheduling, checks, backfill, and long-term operation of all data in production.         |

@@ -121,7 +121,7 @@ one definition across the department, read at the height the grade sets: an
 apprentice's B and a staff member's B describe different absolute levels, and
 tiers at different grades are not compared.
 
-| Tier | 中文     | English                 | The member                                             |
+| Tier | Chinese  | English                 | The member                                             |
 | ---- | -------- | ----------------------- | ------------------------------------------------------ |
 | S    | 远超预期 | Far exceeds expectation | already fully shows the capability of the grade above  |
 | A    | 超出预期 | Exceeds expectation     | already partly shows the capability of the grade above |

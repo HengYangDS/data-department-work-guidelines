@@ -10,65 +10,84 @@ relations:
   restored_from: 0acb107d132773b03dd89d1774a7306463c1bfc4:docs/decisions/accepted/DR-0003-local-rollout-readiness.md
 ---
 
-# DR-0003: 本地采用准备
+# DR-0003: Local Rollout Readiness
 
 > Deprecated on 2026-09-25: it recorded readiness for a trial, not a lasting choice, and its
 > adoption package left the repository. This record no longer governs.
 
-**目的 Purpose:** 真实试用前的本地准备边界，不将准备写成采用结果。
+**Purpose:** The boundary of local preparation before a real trial; preparation is not written as
+an adoption result.
 
-**记录规范化 Normalized:** 2026-07-17；本次只校正记录与治理结构，**不追溯宣称原决定已走 OpenSpec lifecycle**。
+**Normalized:** 2026-07-17; this pass corrected only the record and the governance structure, and
+**does not retroactively claim that the original decision went through the OpenSpec lifecycle**.
 
-**参见 See also:** 本地采用准备包（`0acb107d132773b03dd89d1774a7306463c1bfc4:docs/adoption/README.md`）、
-[DR-0002](dr-0002-reader-experience.md)。
+**See also:** the local adoption preparation package
+(`0acb107d132773b03dd89d1774a7306463c1bfc4:docs/adoption/README.md`),
+[DR-0002](dr-0002-reader-experience.md).
 
 ## Context
 
 > Deprecated on 2026-09-25: it recorded readiness for a trial, not a lasting choice, and its
 > adoption package left the repository. This record no longer governs.
 
-入口、锚点、图示与模板可以准备真实试用，但它们不是采用结果。若直接要求成员“按准则执行”，容易把准则再次变成抽象口号；若另造推广表单或复制规则，又会增加平行流程与事实源。
+Entry points, anchors, diagrams and templates can prepare a real trial, but they are not an
+adoption result. Asking members directly to "follow the guidelines" easily turns the guidelines
+back into an abstract slogan; building a separate promotion form or copying the rules creates
+parallel processes and sources of fact.
 
 ## Decision
 
 > Deprecated on 2026-09-25: it recorded readiness for a trial, not a lasting choice, and its
 > adoption package left the repository. This record no longer governs.
 
-增加一个非规范性的本地采用准备包：
+Add a non-normative local adoption preparation package:
 
-- 试用记录模板收集一项真实工作的事实、阻力、证据、限制与候选改进；
-- 项目接入模板声明项目本地的事实源、权限、验收与恢复入口；
-- 就绪校验脚本检查入口、模板边界与文档结构；
-- 通用规则仍只由 `guidelines.md` 规定。
+- A trial record template collects the facts, friction, evidence, limits and candidate improvements
+  of one piece of real work;
+- A project onboarding template declares the project's local sources of fact, permissions,
+  acceptance and recovery entry points;
+- A readiness check script checks the entry points, template boundaries and document structure;
+- The general rules are still set only by `guidelines.md`.
 
-本地已就绪；真实试用与远端发布待执行。
+Local readiness is done; the real trial and remote publication await execution.
 
 ## Alternatives Rejected
 
 > Deprecated on 2026-09-25: it recorded readiness for a trial, not a lasting choice, and its
 > adoption package left the repository. This record no longer governs.
 
-- **口头宣导后直接宣称采用**：没有任务、证据与责任人，不能构成采用结论；
-- **另设推广项目或独立评分表**：增加仪式与重复记录，未必产生净增益；
-- **在项目内复制准则**：局部事实会与通用规则一起漂移。
+- **Proclaiming adoption after a verbal briefing**: with no tasks, evidence or owners it cannot
+  make an adoption conclusion;
+- **Setting up a separate promotion project or an independent score sheet**: it adds ceremony and
+  duplicate records without necessarily producing a net gain;
+- **Copying the guidelines inside each project**: local facts drift together with the general
+  rules.
 
 ## Consequences and Boundary
 
 > Deprecated on 2026-09-25: it recorded readiness for a trial, not a lasting choice, and its
 > adoption package left the repository. This record no longer governs.
 
-| 维度   | 后果                                                          |
-| ------ | ------------------------------------------------------------- |
-| 增加   | 可复查的试用记录、项目接入信息与就绪检查。                    |
-| 删除   | 用口头宣导、无证据反馈或规则副本推进试用的做法。              |
-| 保留   | 真实任务、责任人、局部权限与人工验收仍不可省略。              |
-| 不推论 | 准备就绪不等于团队已采用、成员能力已提高或 Agent 已合规运行。 |
+| Dimension    | Consequence                                                          |
+| ------------ | -------------------------------------------------------------------- |
+| Adds         | Reviewable trial records, project onboarding information, readiness  |
+|              | check.                                                               |
+| Removes      | Advancing a trial by verbal briefing, unproven feedback or copies of |
+|              | the rules.                                                           |
+| Keeps        | Real tasks, owners, local permissions and human acceptance remain    |
+|              | indispensable.                                                       |
+| Does not say | Readiness does not mean the team has adopted it, members have grown, |
+|              | or Agents run compliantly.                                           |
 
 ## Evidence and Revisit
 
 > Deprecated on 2026-09-25: it recorded readiness for a trial, not a lasting choice, and its
 > adoption package left the repository. This record no longer governs.
 
-- **依据与实现**：本地采用准备包、就绪校验与真实任务试用记录；
-- **不作的主张**：不以本地准备替代远端发布、团队采用或质量改善的证据；
-- **复审触发**：至少完成分析与决策、数据采用与生产、人智协作三类真实样本之一后，复核路径、模板、局部接入与实际净增益。
+- **Basis and implementation**: the local adoption preparation package, the readiness check and
+  real-task trial records;
+- **Not claimed**: local preparation is not evidence of remote publication, team adoption or
+  quality improvement;
+- **Revisit trigger**: after at least one of the three kinds of real sample — analysis and
+  decision, data adoption and production, human–AI collaboration — is completed, review the path,
+  templates, local onboarding and the actual net gain.
