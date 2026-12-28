@@ -52,10 +52,15 @@
       count that ETHOS's census finds, and nothing outside this Change's directory changes. Met
       2026-12-23: the record adds the `trailers` entry with count 8, the census counts 8 trailers
       under local branches, and the other three entries are unchanged.
-- [ ] 5.2 When an ETHOS release that can apply the rewrite is locked, move `base` to the accepted
+- [x] 5.2 When an ETHOS release that can apply the rewrite is locked, move `base` to the accepted
       head, run the census again, and read readiness. If readiness reports a count gap, regenerate
       the entries with the keyed scan. Done when the census counts as many trailers under local
-      branches as the `trailers` entry declares, and readiness passes.
+      branches as the `trailers` entry declares, and readiness passes. Met 2026-12-26: ETHOS
+      0.3.0-beta.1 is locked; commit `efb407da` re-anchors `base` to `ee472d7b`, the accepted head
+      after `rebind-ethos-0-3-0-beta-1`. `reanchor-census-dev.json` counts 8 trailers, 73
+      paragraphs, 8,762 spans and 3 paths, and `reanchor-readiness-dev.json` is
+      `pass / ready_to_rebuild` with the declared counts 8, 73, 8,762 and 3. `real-apply.json`
+      then records the rewrite applied at `8ebe79c3`, 1,326 commits.
 
 ## Workflow follow-up
 
