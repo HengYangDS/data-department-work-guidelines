@@ -63,8 +63,8 @@ None.
 None. No duty of a member or an Agent changes. Searched `docs/` for the statements this Change
 touches — the topic inventory, the landing procedure and the decision-record form — and no topic
 states a duty about them. The rules on the same acts are [guideline
-stewardship](../../../docs/charter.md#guideline-stewardship) and [making a
-change](../../../CONTRIBUTING.md#make-a-change); both stay as they are and this Change obeys them.
+stewardship](../../../../docs/charter.md#guideline-stewardship) and [making a
+change](../../../../CONTRIBUTING.md#make-a-change); both stay as they are and this Change obeys them.
 
 ## Impact
 
