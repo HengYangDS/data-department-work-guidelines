@@ -80,6 +80,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   its original named. The replaced commits start at `a026f806`, 1,217 of the 1,282 on `dev`, and all
   55 release tags are recreated.
 
+### Removed
+
+- The 79 archived Changes under `openspec/changes/archive/` leave the tree: 334 tracked files dated
+  2026-12-01 to 2026-12-28. Each remains in Git history at `893096cd`; decision records and the
+  Changelog lines that cite archived paths name a full commit and stay unchanged.
+
 ## [11.2.0] - 2026-12-21
 
 ### Added
