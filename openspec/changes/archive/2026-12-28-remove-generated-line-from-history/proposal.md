@@ -48,10 +48,10 @@ changes. The requirement that owns the record is ETHOS's `repository-governance`
 
 No duty of members or Agents doing the department's work changes; the record authorizes a
 repository history rebuild. The rules on the act include
-[guideline stewardship](../../../docs/charter.md#guideline-stewardship),
-[four non-negotiable boundaries](../../../docs/charter.md#four-non-negotiable-boundaries),
-[naming the state](../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets the
-limit of the claim](../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
+[guideline stewardship](../../../../docs/charter.md#guideline-stewardship),
+[four non-negotiable boundaries](../../../../docs/charter.md#four-non-negotiable-boundaries),
+[naming the state](../../../../docs/deliver.md#name-the-state-not-the-effort) and [evidence sets the
+limit of the claim](../../../../docs/deliver.md#evidence-sets-the-limit-of-the-claim). None changes.
 
 ## Impact
 
