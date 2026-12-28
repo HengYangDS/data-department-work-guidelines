@@ -13,8 +13,10 @@
       Chinese places; done when the entry names each kept place and `ethos lane format --check`
       passes. (2026-12-28: the first `Unreleased` `Changed` entry names the kept places;
       `ethos lane format --check` passes.)
-- [ ] 1.4 Check the repository; done when `mise run check` and `ethos prove --readiness --execute`
-      pass on the lane head.
+- [x] 1.4 Check the repository; done when `mise run check` and `ethos prove --readiness --execute`
+      pass on the lane head. (2026-12-28 on lane head `102bfbfe`: `mise run check` passed — lane
+      format 52 files with 0 changed, lane project conforming, `ethos prove --host --execute`
+      pass observed; `ethos prove --readiness --execute` pass observed.)
 
 Workflow follow-up, not tasks: archive, one full proof of the archive head, landing on `dev`,
 publication to the forges, and the Lane's retirement.
