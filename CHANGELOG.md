@@ -14,6 +14,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The repository runs ETHOS 0.3.0-beta.3: `.config/mise/config.toml` declares it in place of
+  0.3.0-beta.2, and native `mise lock` holds it with the same three platforms. This release fixes
+  `ethos publish --rebuild` for a re-created release tag bound by a re-tag receipt or an applied
+  rebuild, publishing it on the proof its original release record embeds rather than under
+  today's CHANGELOG heading grammar. No requirement of a specification changes (`skip_specs`).
 - The repository runs ETHOS 0.3.0-beta.2: `.config/mise/config.toml` declares it in place of
   0.3.0-beta.1, and native `mise lock` holds it with the same three platforms. This release fixes
   the pre-push hook that validated the Attestation set again for every pushed ref. No requirement
