@@ -203,26 +203,9 @@ collaboration](human-agent.md#delegate-a-boundary-not-a-pile-of-context).
 ## From Principle to Action
 
 The guidelines form three layers. This charter is the core. Three topics cover
-the stages of any work:
-
-- For a judgment, use [analysis and decisions](decide.md) to separate
-  observation, interpretation, choice, and authorization.
-- For a result or an emergency, use [execution and delivery](deliver.md) to bind
-  the completion claim to evidence and to respond to the emergency.
-- For conveying judgment, use [communication](communicate.md), including how to
-  write with [fidelity, clarity, and
-  elegance](communicate.md#write-for-fidelity-clarity-and-elegance).
-
-Four topics each cover a subject with its own owner and lifecycle:
-
-- For data use or production, use [data quality and adoption](data.md) to
-  examine source, meaning, time, quality, and permission.
-- For intelligent tools, use [human–AI collaboration](human-agent.md) to extend
-  capability without transferring human responsibility.
-- For grades, tiers, coaching, promotion, and hiring, use [grades, tiers, and
-  growth](grow.md).
-- For team practices, use [practice and evolution](evolve.md) to judge net
-  benefit from real cases.
+the stages of any work, and four topics each cover a subject with its own owner
+and lifecycle. The [task map](README.md) names the topics and routes each work
+question to the one that states it.
 
 ## Guideline Stewardship
 

@@ -1,0 +1,63 @@
+---
+subject: data-department-work-guidelines:land-and-publish
+role: how-to
+state: canonical
+relations: {}
+---
+
+# Land and publish
+
+Use these steps to prove the exact commit, land it on the accepted branch, publish it to each
+Forge, observe each delivered run, and archive the Change.
+
+Prove the exact commit with
+`ethos prove --execute --full --change CHANGE_ID --expect-head OID --json` and follow its candidate
+and accepted-root results. Then land it with `ethos land` and publish it with
+`ethos publish --peer PEER`, one Forge at a time; each previews, and the `next` command it returns
+applies. GitHub's accepted branch requires the workflow's own check on the exact commit, and a
+commit the branch has not carried has no such check: publishing it there is refused with `GH006:
+Protected branch update failed … Required status check "verify (macos-latest)" is expected`, and
+the run that push would have started never begins. Publish the same head to the proposal ref first,
+`ethos publish --peer github --ref refs/heads/proposal/LANE --probe-remote --expect-head OID
+--json`, read that run of the head until it ends, and then publish the accepted ref; both
+pushes are `ethos publish`'s, and a manual one answers no refusal.
+
+GitHub's accepted branch requires trusted signatures as well, so a push carrying a commit the
+Forge cannot verify is refused with the same `GH006` status and a different cause, which its
+`verification.reason` names: `no_user` says the commit's author email matches no account there,
+and an empty address matches none. The proposal-ref route does not clear that cause — a run tests
+a commit and cannot give it an identity — and no run of any ref repairs a commit. Correct the
+commit's identity first: `ethos lane repair-signature --corrections` rewrites the identities a
+corrections file names. The trust requirement itself sits under
+[CI and runners](../../CONTRIBUTING.md#ci-and-runners).
+
+The check's name is
+the workflow's own, so read it from `.github/workflows/ci.yml` when the job or its matrix
+changes. Before calling a Forge
+delivered, observe its ref at the head and follow that ref's own run at the head until it ends.
+`gh run list --branch BRANCH --commit OID` or
+`glab ci list --ref BRANCH --sha OID` finds it, with the branch's short name and the full commit
+OID; an abbreviated OID finds nothing, and a run not listed yet is looked for again. Then read the
+runs of the head with `ethos publish --observe-hosted --expect-head OID --json` from a checkout at
+that commit; that Forge's own state must be `passed`, and if it reads `running`, read it again once
+the run it reports as running ends. The observation reads every CI peer by commit, not by ref, so an
+earlier ref's run of the same head, such as the proposal branch's, can make that Forge read `passed`
+before the published ref's run is listed. A peer not yet published shows `no_run`, and one that
+could not be read, such as when its Forge gave no usable answer, shows `unknown`. Once the accepted
+ref is delivered, retire the proposal ref the same head was published to: `ethos publish --retire
+--ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json` derives the request from the
+live peers and writes a receipt that names each peer's expected value; read those values, then apply
+it with `ethos publish --retire --receipt PATH --receipt-sha256 sha256:DIGEST --apply --authorize
+--json` and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
+accepted branch contains its content, and a peer that never had the ref shows an absent-to-absent
+entry rather than a failure. Never push around
+a refusal. A GitHub run cancelled because no hosted runner took it tested nothing, though the
+observation reports it as `failed`: rerun it once with `gh run rerun RUN_ID`. Archive the Change
+with `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`, applied as its result
+says, once every obligation it declares has evidence: a source-only Change may archive before it
+lands, and one that still owes delivery, such as to a Forge that is down, stays active until it has
+it. The [task rules](../../openspec/config.yaml) say how a task leaves, and
+[DR-0005](../decisions/dr-0005-change-closure-scope.md) why. The archive is a new commit: check
+its signature, prove it, and land it the same way. Installed ETHOS sets the refs that each peer of
+the [release declaration](../../.ethos/release.toml) receives, and the
+[history requirement](../../openspec/specs/publication/spec.md) how their history is kept.

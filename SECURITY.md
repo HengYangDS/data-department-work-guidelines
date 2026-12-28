@@ -21,7 +21,7 @@ These are documented limits, not vulnerabilities:
 
 - The guidelines are written for the department's members and their Agents;
   publishing them does not show that any team follows them.
-- Published history changes only by a recorded decision, and
+- Published history changes only by a recorded exception, and
   [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) records the only
   one so far. A detail that was published therefore stays in history after it is
   removed, and counts as exposed.

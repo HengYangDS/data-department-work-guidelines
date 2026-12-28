@@ -14,13 +14,23 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- [DR-0014](docs/decisions/dr-0014-rewrite-conditions-in-the-records.md) records the repository
+  owner's choice of 2026-12-28 that the one rewrite's conditions live in the decision records. The
+  publication requirement [Published history changes only by a recorded
+  exception](openspec/specs/publication/spec.md) replaces "Published history changes only by the
+  recorded decision": the two Forges' signed graph, the protections and three general scenarios
+  stay, six rewrite mechanics scenarios leave, and the requirement names the records that hold
+  the conditions. The charter's "From Principle to Action" routes to the task map for the topic
+  list, the "Prove and land" procedure in CONTRIBUTING moves to [land and
+  publish](docs/guides/land-and-publish.md), the decision-record form link names ETHOS
+  v0.3.0-beta.3, and the translation entry above no longer names the archived OpenSpec Changes.
 - Translate the two decision records DR-0003 and DR-0011 and their index rows into English, and
   rename the `中文` column heading to `Chinese` in `docs/data.md` and `docs/grow.md`. Chinese
   stays only where it is a quoted original or a department name: 信、达、雅, 译例言 and 尔雅 in
   [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); the department's
   Chinese function names in [data](docs/data.md) and grade-band, grade and tier names in
-  [grow](docs/grow.md); the department head's quoted words 「把 12.5 也升上去」; and the archived
-  OpenSpec Changes. No requirement of a specification changes (`skip_specs`).
+  [grow](docs/grow.md); and the department head's quoted words 「把 12.5 也升上去」. No requirement
+  of a specification changes (`skip_specs`).
 - The repository runs ETHOS 0.3.0-beta.3: `.config/mise/config.toml` declares it in place of
   0.3.0-beta.2, and native `mise lock` holds it with the same three platforms. This release fixes
   `ethos publish --rebuild` for a re-created release tag bound by a re-tag receipt or an applied

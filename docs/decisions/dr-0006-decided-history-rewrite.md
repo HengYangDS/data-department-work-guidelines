@@ -10,6 +10,7 @@ relations:
   updated_by:
     - DR-0008
     - DR-0010
+    - DR-0014
 ---
 
 # DR-0006: One Rewrite of Published History
@@ -34,7 +35,8 @@ once or to change it.
 Allow this one rewrite as a recorded exception, and keep the promise for everything else. The
 requirement
 [Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md)
-sets what the rewrite must keep and how it is published. The option put to the owner rested on two
+sets what the rewrite must keep and how it is published. (Replaced by
+[DR-0014](dr-0014-rewrite-conditions-in-the-records.md).) The option put to the owner rested on two
 points: this is a single clean-up with no second rewrite in sight, and fixed tags are what make a
 release citable.
 
@@ -51,7 +53,8 @@ Citations of the old commit ids, in archived Changes here and in other repositor
 through a map from each replaced commit to its counterpart. Clones made before the rewrite diverge
 from both Forges and must be cloned again or reset. The shared ETHOS product carries out the
 rewrite under its own governance; this record and its requirement set only what the result must
-keep and how it is published. A later rewrite of any kind needs its own decision record and Change.
+keep and how it is published. (Replaced by
+[DR-0014](dr-0014-rewrite-conditions-in-the-records.md).) A later rewrite of any kind needs its own decision record and Change.
 
 ## Evidence and Revisit
 

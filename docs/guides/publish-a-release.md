@@ -14,7 +14,7 @@ They publish a new edition; the one recreation of earlier tags follows
 [DR-0010](../decisions/dr-0010-amend-the-rewrite-exception.md) update it and
 [DR-0012](../decisions/dr-0012-remove-agent-co-author-lines.md) and
 [DR-0013](../decisions/dr-0013-recreate-forge-projects.md) add to DR-0010, and the requirement
-[Published history changes only by the recorded decision](../../openspec/specs/publication/spec.md).
+[Published history changes only by a recorded exception](../../openspec/specs/publication/spec.md).
 An edition released before that recreation needs no commit map, and the first edition released after
 it waits until the accepted branch tracks the map.
 
@@ -22,7 +22,7 @@ it waits until the accepted branch tracks the map.
    [SemVer](../../openspec/specs/publication/spec.md),
    set [`VERSION`](../../VERSION), and keep the notes under `Unreleased`.
 2. **Prove.** Prove and accept the source as in
-   [Prove and land](../../CONTRIBUTING.md#prove-and-land).
+   [land and publish](land-and-publish.md).
 3. **Cut and tag.** Move `Unreleased` into a section with the actual date and commit; one untagged
    dated heading is allowed only while that exact source is committed and proved before tagging.
    Prove again, preview the publication of the accepted and release branches to the selected peer
