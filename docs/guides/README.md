@@ -8,7 +8,7 @@ relations: {}
 # Maintainer Guides
 
 Purpose: find the maintainer procedure for landing and publishing a change, publishing a release,
-retiring superseded downloads and admitting a runner.
+retiring superseded downloads, admitting a runner and reviewing the repository.
 
 See also: the [contributor route](../../CONTRIBUTING.md) for the change, check and land
 procedure, and the [task map](../README.md) for the current rules.
@@ -21,6 +21,8 @@ procedure, and the [task map](../README.md) for the current rules.
   superseding release retires and keep the ones a rollback or current CI needs.
 - [Admit a runner](admit-a-runner.md): check a runner's identity, resources, isolation and clone
   path before a job runs on it.
+- [Review and improve the repository](review-and-improve.md): survey the installed Skills and
+  tools, run read-only review lenses, verify findings, fix at the owner and re-review.
 
 ## Identifiers
 
@@ -42,3 +44,7 @@ introduces a new uppercase value adds its bullet here in the same edit:
   `ARTIFACT` is the OpenSpec artifact whose instructions `openspec instructions` prints.
 - `PATH` is a receipt file, `DIGEST` is its `sha256` field including the `sha256:` prefix, and
   `RUN_ID` the GitHub run id.
+- `MAIN` is the checkout of the accepted branch, and `ACCEPTED_HEAD` is that branch's current
+  head `git rev-parse ACCEPTED`.
+- `API_PATH` is the API path of the item a delete command removes, for example
+  `repos/OWNER/REPO/releases/assets/ASSET_ID`.

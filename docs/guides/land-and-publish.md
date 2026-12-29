@@ -12,9 +12,14 @@ Forge, observe each delivered run, and archive the Change.
 
 1. **Prove and land.** Prove the exact commit with
    `ethos prove --execute --full --change CHANGE_ID --expect-head OID --json` and follow its
-   candidate and accepted-root results. Then land it with `ethos land` and publish it with
-   `ethos publish --peer PEER`, one Forge at a time; each previews, and the `next` command it
-   returns applies.
+   candidate and accepted-root results. Then land it on the candidate branch with
+   `ethos land --expect-head OID --root WORKTREE --json`, and move the accepted branch to that
+   candidate with
+   `ethos land --closeout --expect-head ACCEPTED_HEAD --candidate-head OID --root MAIN --json`;
+   each previews, and the `next` command it returns applies. Publish the head with
+   `ethos publish --peer PEER --ref refs/heads/ACCEPTED --probe-remote --expect-head OID --json`,
+   one Forge at a time, and run the receipt command it returns. A published branch advances only
+   by fast-forward; a wrong commit is corrected by a later Change, not by rewinding it.
 2. **Publish to GitHub through the proposal ref.** GitHub's accepted branch requires the
    workflow's own check on the exact commit, and a commit the branch has not carried has no such
    check: publishing it there is refused with
@@ -23,12 +28,12 @@ Forge, observe each delivered run, and archive the Change.
    ref first,
    `ethos publish --peer github --ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json`,
    read that run of the head until it ends, and then publish the accepted ref; both pushes are
-   `ethos publish`'s, and a manual one answers no refusal.
+   `ethos publish`'s, and do not push by hand around a refusal.
 3. **Check the commit's identity.** GitHub's accepted branch requires trusted signatures as well,
    so a push carrying a commit the Forge cannot verify is refused with the same `GH006` status
    and a different cause, which its `verification.reason` names: `no_user` says the commit's
    author email matches no account there, and an empty address matches none. The proposal-ref
-   route does not clear that cause — a run tests a commit and cannot give it an identity — and no
+   route does not clear that cause: a run tests a commit and cannot give it an identity, and no
    run of any ref repairs a commit. Correct the commit's identity first:
    `ethos lane repair-signature --corrections PATH --expect-head OID --json` previews the
    rewrite, and the `next` command it returns applies it with `--apply --authorize`.
@@ -39,7 +44,9 @@ Forge, observe each delivered run, and archive the Change.
    delivered, observe its ref at the head and follow that ref's own run at the head until it
    ends. `gh run list --branch BRANCH --commit OID` or `glab ci list --ref BRANCH --sha OID`
    finds it, with the branch's short name and the full commit OID; an abbreviated OID finds
-   nothing, and a run not listed yet is looked for again. Then read the runs of the head with
+   nothing, and a run not listed yet is looked for again. A GitHub run cancelled because no
+   hosted runner took it tested nothing, though the observation reports it as `failed`: rerun it
+   once with `gh run rerun RUN_ID`. Then read the runs of the head with
    `ethos publish --observe-hosted --expect-head OID --json` from a checkout at that commit; that
    Forge's own state must be `passed`, and if it reads `running`, read it again once the run it
    reports as running ends. The observation reads every CI peer by commit, not by ref, so an
@@ -54,9 +61,7 @@ Forge, observe each delivered run, and archive the Change.
    `ethos publish --retire --receipt PATH --receipt-sha256 DIGEST --apply --authorize --expect-head OID --json`
    and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
    accepted branch contains its content, and a peer that never had the ref shows an
-   absent-to-absent entry rather than a failure. Never push around a refusal. A GitHub run
-   cancelled because no hosted runner took it tested nothing, though the observation reports it
-   as `failed`: rerun it once with `gh run rerun RUN_ID`.
+   absent-to-absent entry rather than a failure. Never push around a refusal.
 6. **Archive the Change.** Archive the Change with
    `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`, applied as its result
    says, once every obligation it declares has evidence: a source-only Change may archive before
@@ -65,4 +70,5 @@ Forge, observe each delivered run, and archive the Change.
    [DR-0005](../decisions/dr-0005-change-closure-scope.md) why. The archive is a new commit:
    check its signature, prove it, and land it the same way. Installed ETHOS sets the refs that
    each peer of the [release declaration](../../.ethos/release.toml) receives, and the
-   [history requirement](../../openspec/specs/publication/spec.md) how their history is kept.
+   [history requirement](../../openspec/specs/publication/spec.md) states how their history is
+   kept.

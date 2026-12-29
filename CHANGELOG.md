@@ -14,6 +14,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Added
 
+- The maintainer guide [review and improve the repository](docs/guides/review-and-improve.md)
+  states the review cycle: survey what applies, run read-only lenses, verify each finding, fix at
+  the owner, land a batch, re-review and stop when a fresh pass finds no repository change.
 - The history rewrite of [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) is applied
   on both Forges: 1,326 commits and 55 tags were replaced, the new projects were restored and
   the old ones deleted. The accepted branch now tracks the map from each replaced commit and
@@ -23,6 +26,16 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The skill-trial findings: the Skill README notes that `set-source` refuses changed content until
+  `--force` and drops the URL its prose repeated; `CONTRIBUTING.md` wraps its lines within the
+  declared width, adds version checks to its setup, splits its edit step into paragraphs, removes
+  its repeated runner links and links the review guide; the rewritten-history map names the `id`
+  field of `github_runs` and `gitlab_pipelines`; the runner and download guides are numbered
+  procedures with the `API_PATH` placeholder and the irreversibility of removal; the
+  land-and-publish guide names the closeout and publish commands and the `MAIN` and
+  `ACCEPTED_HEAD` placeholders and moves the cancelled-run note to its observe step; the release
+  guide states that a published tag is never moved and points the proposal-ref retirement at the
+  land-and-publish step.
 - The review's remaining opportunities: the decisions index says the tag in its ETHOS docs link
   follows the Mise pin, the guides index states the same-edit rule for a new placeholder, and the
   gate registry points the `skills` expiry condition at the verification requirement.

@@ -33,7 +33,8 @@ it waits until the accepted branch tracks the map.
    release branch is now at this commit, and run the `next` command it returns; the command takes
    no tag, since the name derives from the committed [`VERSION`](../../VERSION). The installed
    Git-common hooks refuse a release tag that `git tag` makes. Run `git tag -v vX.Y.Z`, and publish
-   the tag the same way with `--ref refs/tags/vX.Y.Z`. A later peer qualifies the same
+   the tag the same way with `--ref refs/tags/vX.Y.Z`. A published tag is never moved or deleted;
+   a later correction is a new edition. A later peer qualifies the same
    commit before it receives that same tag.
 4. **Release.** Write the peer's notes to a temporary `RELEASE_NOTES_FILE`: a `History:` line that
    links that Forge's comparison of the previous tag with `vX.Y.Z` and, on GitLab, GitHub's as well,
@@ -54,8 +55,8 @@ it waits until the accepted branch tracks the map.
    `glab release view vX.Y.Z --repo GITLAB_REPOSITORY_URL`. Then retire only the landed Work Lane
    and temporary refs through ETHOS: preview
    `ethos lane retire landed --branch LANE --expect-head OID --json` and the apply command it
-   returns, and `ethos publish --retire --ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json`
-   and the receipt command it returns. Read `git ls-remote --heads PEER` and `git ls-remote --tags PEER`
+   returns, and retire the proposal ref as step 5 of [land and publish](land-and-publish.md)
+   describes. Read `git ls-remote --heads PEER` and `git ls-remote --tags PEER`
    once it is done: the peer then shows only the accepted and release branches and the edition's
    tags.
 

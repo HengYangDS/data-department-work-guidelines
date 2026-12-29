@@ -33,11 +33,11 @@ For a recreated tag, use the value in `refs` under `refs/tags/<name>`.
 ## `old-projects.json`
 
 The last list read from the old projects on 2026-12-26, before they were deleted, with the two old
-project ids in `source`: `github_runs` with their `attempts`, `branch`, `event` and `result`;
-`github_pulls` with `state`, `merged`, `merged_at` and `closed_at`; `gitlab_pipelines` with
-`result`, `ref` and `source`; and `gitlab_merge_requests` with `state` and `merged_at`. Each entry
-has its number, its commit and its date; no entry names a private peer identity. Links to the old
-pages no longer work.
+project ids in `source`: `github_runs` with their `id`, `attempts`, `branch`, `event` and
+`result`; `github_pulls` with `state`, `merged`, `merged_at` and `closed_at`; `gitlab_pipelines`
+with their `id`, `result`, `ref` and `source`; and `gitlab_merge_requests` with `state` and
+`merged_at`. Each entry has its number, its commit and its date; no entry names a private peer
+identity. Links to the old pages no longer work.
 
 ## Boundary
 

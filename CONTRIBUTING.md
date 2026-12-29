@@ -23,17 +23,20 @@ Install Mise through your machine's existing installation owner, at or above the
 the [project configuration](.config/mise/config.toml), and keep its global configuration unchanged.
 If Mise does not trust this reviewed checkout yet, run `mise trust .config/mise/config.toml`. From
 the root, `mise run bootstrap` installs the locked ETHOS release and
-`mise exec --locked -- ethos status --json` reports it; run this guide's commands the same way or
-with Mise activated. Install the OpenSpec CLI through the same owner as Mise for the `openspec`
+`mise exec --locked -- ethos status --json` reports it; `mise --version` shows Mise at or above
+`min_version`, and `mise exec --locked -- ethos --version` and `openspec --version` show the other
+two. Run this guide's commands the same way or with Mise activated. Install the OpenSpec CLI
+through the same owner as Mise for the `openspec`
 commands of [make a change](#make-a-change): installed ETHOS validates and archives Changes with
 the OpenSpec it bundles, which it does not put on your path. Leave `MISE_CONFIG_FILE` and
 `MISE_OVERRIDE_CONFIG_FILENAMES` unset: they make Mise treat the global `github.credential_command`
 as project-local and reject it. Configure your clone's author, committer, public SSH signing-key
 path, and protected external trust anchor (`gpg.ssh.allowedSignersFile`, a file outside the
-checkout) with your own identity, and keep host paths and credentials out of source. ETHOS finds each peer's web repository in your clone's Git
-configuration, never in a tracked file: in `remote.<name>.forgeRepository` when it is set, as an
-SSH remote needs, else in the URL of an `http` or `https` remote without credentials. Check each
-commit's trusted signature and attribution before acceptance.
+checkout) with your own identity, and keep host paths and credentials out of source. ETHOS finds
+each peer's web repository in your clone's Git configuration, never in a tracked file: in
+`remote.<name>.forgeRepository` when it is set, as an SSH remote needs, else in the URL of an
+`http` or `https` remote without credentials. Check each commit's trusted signature and
+attribution before acceptance.
 
 ## Make a change
 
@@ -51,18 +54,22 @@ commit's trusted signature and attribution before acceptance.
    as a URL, a literal command or a value, keeps its width, and so does a table row. The
    `ethos publish` command under [Publish a release](docs/guides/publish-a-release.md) is such a
    line: it runs past the width, and splitting it would break a command a reader copies. Cite a file
-   no longer in the tree by its full commit and exact path, and check its bytes there. Read the
-   changed page as rendered at the desktop reading width, in its reading order, and its meaning
-   against [communication](docs/communicate.md) and the topic that owns it. When the
-   [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states
-   it only by linking to it and states only what differs; its route may link to any page. When a
-   rule is moved, rewritten in place, or restated where that is allowed, as when a spec delta
-   restates a requirement it modifies, or in the Changelog, start from the source sentence and
-   follow [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); it
-   changes only what its new place requires or what its Change's proposal names. Review a change
-   to a check's input with its consumers and current findings, and check each command the change
-   adds or alters against its installed `--help`. After editing the
+   no longer in the tree by its full commit and exact path, and check its bytes there.
+
+   Read the changed page as rendered at the desktop reading width, in its reading order, and its
+   meaning against [communication](docs/communicate.md) and the topic that owns it. When the
+   [charter](docs/charter.md), another topic, or a higher layer holds a rule, a topic states it
+   only by linking to it and states only what differs; its route may link to any page.
+
+   When a rule is moved, rewritten in place, or restated where that is allowed, as when a spec
+   delta restates a requirement it modifies, or in the Changelog, start from the source sentence
+   and follow
+   [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); it changes only
+   what its new place requires or what its Change's proposal names. Review a change to a check's
+   input with its consumers and current findings, and check each command the change adds or
+   alters against its installed `--help`. After editing the
    [Skill](.agents/skills/README.md)'s `SKILL.md`, follow the digest step in its README.
+
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer
    receives the same file. Update every statement the change makes untrue, an earlier `Unreleased`
    entry included. [Check](#check) the edit, then commit with a scoped
@@ -101,7 +108,8 @@ An approval for one artifact cannot cover another.
 The landing procedure is in [land and publish](docs/guides/land-and-publish.md): prove the exact
 commit, land it, publish it to each Forge, observe each delivered run, and archive the Change.
 The [publication requirement](openspec/specs/publication/spec.md) states the protections and
-delivery rules it keeps.
+delivery rules it keeps. To review and improve the repository across the installed Skills,
+plugins, and CLIs, follow [review and improve](docs/guides/review-and-improve.md).
 
 ## Publish a release
 
@@ -116,9 +124,6 @@ This section moved to
 
 Installed ETHOS generates both Forges' CI files from the
 [verification parameters](.config/ci/verification.toml), and `mise run check` refuses drift.
-[Review and protected CI are isolated](openspec/specs/verification/spec.md) says what review and
-protected jobs must not share; the [runner declarations](.config/ci/runners.toml) list each Forge's
-command prerequisites. To admit a runner, follow [admit a runner](docs/guides/admit-a-runner.md).
-The
+To admit a runner, follow [admit a runner](docs/guides/admit-a-runner.md). The
 [publication requirement](openspec/specs/publication/spec.md#requirement-published-history-changes-only-by-a-recorded-exception)
 states each Forge's protections of its branches, release tags and history.

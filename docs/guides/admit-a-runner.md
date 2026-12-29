@@ -7,14 +7,19 @@ relations: {}
 
 # Admit a runner
 
-On GitLab, Runners take tagged jobs only, review Runners at access level `not_protected` and
-protected Runners at `ref_protected`. To admit a runner, run a job of the generated pipeline on it,
-read the architecture its job log reports, check its identity, resources, isolation, and any
-throughput it claims, and observe its registration, polling, and clone paths separately; an
-unencrypted path needs an authorized risk decision bounded to an isolated network. For a protected
-Runner, also check that it refuses a job from an unprotected proposal ref and runs one from a
-protected ref once its project binding and account isolation are verified.
-
-The [verification requirement](../../openspec/specs/verification/spec.md) states what review and
+Use these steps to admit a runner before a job of the generated pipeline depends on it. The
+[verification requirement](../../openspec/specs/verification/spec.md) states what review and
 protected jobs must not share, and the [runner declarations](../../.config/ci/runners.toml) list
 each Forge's command prerequisites.
+
+1. **Check what the runner accepts.** On GitLab, Runners take tagged jobs only, review Runners
+   at access level `not_protected` and protected Runners at `ref_protected`.
+2. **Run one job of the generated pipeline on it** and read from its job log the architecture,
+   its identity, its resources, its isolation, and any throughput it claims.
+3. **Observe its registration, polling, and clone paths separately.** An unencrypted path needs
+   an authorized risk decision bounded to an isolated network.
+4. **For a protected Runner, check the refusal.** Once its project binding and account isolation
+   are verified, check that it refuses a job from an unprotected proposal ref and runs one from a
+   protected ref.
+5. **Record the evidence.** Keep the job log and each reading with the Change; the runner is
+   admitted when every step above is read and recorded.
