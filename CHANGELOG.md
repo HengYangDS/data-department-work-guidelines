@@ -23,6 +23,13 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Each restated statement in the guides and CONTRIBUTING now links its owner: the publication
+  requirement and the release guide name "its `updated_by` chain of decision records" for the
+  rewrite's amendments; CONTRIBUTING links the `skills` gate's expiry condition and the
+  publication protections; the land-and-publish guide points the trust requirement at the
+  publication requirement and splits its procedure into six numbered stages; the guides index
+  defines the six missing placeholders and the release guide points to it; the rewritten history
+  map drops the counts its JSON files hold; and the Skill README adds `skills deploy`.
 - The department work Skill now names every route its [task map](docs/README.md) offers: its
   description and "When to Use" list gain establishing authority, failure diagnosis,
   grade or hiring-bar expectations and promotion, within the `skills` gate's 60-word
@@ -32,8 +39,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   Skill digest step to the [Skill README](.agents/skills/README.md), which states it; DR-0005's
   Decision points to the closure rule in [OpenSpec configuration](openspec/config.yaml); the
   task map routes practice admission and the [evidence-bounded use
-  claim](openspec/specs/guidance-discovery/spec.md) to their owners; CONTRIBUTING names the
-  `skills` gate's expiry condition in the gate registry; and the [maintainer
+  claim](openspec/specs/guidance-discovery/spec.md) to their owners; CONTRIBUTING links the
+  `skills` gate's expiry condition to the gate registry and the verification requirement; and the
+  [maintainer
   guides](docs/guides/README.md) define the procedure's placeholders once.
 - [DR-0014](docs/decisions/dr-0014-rewrite-conditions-in-the-records.md) records the repository
   owner's choice of 2026-12-28 that the one rewrite's conditions live in the decision records. The

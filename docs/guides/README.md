@@ -22,7 +22,7 @@ procedure, and the [task map](../README.md) for the current rules.
 
 ## Identifiers
 
-The guides and CONTRIBUTING use these placeholders:
+The guides and CONTRIBUTING use these placeholders for values the reader supplies:
 
 - `OID` is the current `git rev-parse HEAD`.
 - `PEER` is a peer that the [release declaration](../../.ethos/release.toml) lists: its `id` for
@@ -35,3 +35,6 @@ The guides and CONTRIBUTING use these placeholders:
 - `OWNER/REPO` is the GitHub repository that `gh repo view --json nameWithOwner` names;
   `GITLAB_REPOSITORY_URL` is the full GitLab repository URL with its scheme and API port.
 - `RELEASE_NOTES_FILE` is a temporary file holding one peer's release notes.
+- `WORKTREE` is the root of the Work Lane's checkout; `PATHS` are the files a command names;
+  `ARTIFACT` is the OpenSpec artifact whose instructions `openspec instructions` prints.
+- `PATH` is a receipt file, `DIGEST` its `sha256` digest, and `RUN_ID` the GitHub run id.

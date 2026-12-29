@@ -9,11 +9,8 @@ relations: {}
 
 Read these steps afresh for each release, taking versions and identities from the current checkout.
 They publish a new edition; the one recreation of earlier tags follows
-[DR-0006](../decisions/dr-0006-decided-history-rewrite.md), as
-[DR-0008](../decisions/dr-0008-release-before-the-rewrite.md) and
-[DR-0010](../decisions/dr-0010-amend-the-rewrite-exception.md) update it and
-[DR-0012](../decisions/dr-0012-remove-agent-co-author-lines.md) and
-[DR-0013](../decisions/dr-0013-recreate-forge-projects.md) add to DR-0010, and the requirement
+[DR-0006](../decisions/dr-0006-decided-history-rewrite.md) and the decision records its
+`updated_by` chain reaches, and the requirement
 [Published history changes only by a recorded exception](../../openspec/specs/publication/spec.md).
 An edition released before that recreation needs no commit map, and the first edition released after
 it waits until the accepted branch tracks the map.
@@ -57,8 +54,7 @@ it waits until the accepted branch tracks the map.
    and `git ls-remote --tags PEER` once it is done: the peer then shows only the accepted and
    release branches and the edition's tags.
 
-`OID`, `PEER`, `ACCEPTED`, `RELEASE`, `OWNER/REPO`, `GITLAB_REPOSITORY_URL` and
-`RELEASE_NOTES_FILE` are as the [guides index](README.md#identifiers) defines them. For GitLab,
+The placeholders are as the [guides index](README.md#identifiers) defines them. For GitLab,
 set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that `glab auth
 status` shows the API scheme and port and that `glab repo view GITLAB_REPOSITORY_URL --output json`
 names this project's path and ID. For unattended calls, set `GH_PROMPT_DISABLED=1` or

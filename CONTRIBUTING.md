@@ -85,9 +85,9 @@ When a Change moves the locked ETHOS release, do three things on its lane head:
 - Run `ethos lane repair-paradigm --json` and repair every gap it lists, required or not. The gaps
   under `repaired_gaps` are only planned until `--apply` writes them. For a gap left open, name in
   the Change who repairs it and when.
-- Check the `skills` gate's expiry condition in the [gate registry](system/gates.toml): both proof
-  sets list it until the installed product selects it for `.agents/skills/**` itself. Once it does,
-  remove `skills` from both proof sets.
+- Check the `skills` gate's expiry condition as the [gate registry](system/gates.toml) and the
+  [verification requirement](openspec/specs/verification/spec.md) state: once the installed
+  product selects it for `.agents/skills/**` itself, remove `skills` from both proof sets.
 
 `OID`, `PEER` and the guides' other placeholders are defined in the [guides
 index](docs/guides/README.md#identifiers). Follow each result's verdict and next action. The
@@ -124,7 +124,6 @@ generated pipeline on it, read the architecture its job log reports, check its i
 isolation, and any throughput it claims, and observe its registration, polling, and clone paths
 separately; an unencrypted path needs an authorized risk decision bounded to an isolated network.
 For a protected Runner, also check that it refuses a job from an unprotected proposal ref and runs
-one from a protected ref once its project binding and account isolation are verified. On each Forge,
-the accepted and release branches require the source checks and trusted signatures, they and the
-release tags refuse force pushes and deletions, and the history rules admit the signed commit graph
-with its merges.
+one from a protected ref once its project binding and account isolation are verified. The
+[publication requirement](openspec/specs/publication/spec.md#requirement-published-history-changes-only-by-a-recorded-exception)
+states each Forge's protections of its branches, release tags and history.

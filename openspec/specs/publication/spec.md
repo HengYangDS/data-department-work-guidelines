@@ -94,8 +94,8 @@ protect the accepted and release branches, with required source checks and
 trusted signatures, and the release tags against force pushes and deletion.
 Published commits, signed tags, original release notes and historical
 acceptance evidence SHALL NOT be rewritten, recreated or deleted, except in the
-one rewrite DR-0006 records, as DR-0008, DR-0010, DR-0012 and DR-0013 amend
-it, which SHALL change only what they allow.
+one rewrite DR-0006 records, as its `updated_by` chain of decision records
+allows, which SHALL change only what they allow.
 
 #### Scenario: A governed integration reaches both peers
 
