@@ -24,7 +24,8 @@ procedure, and the [task map](../README.md) for the current rules.
 
 ## Identifiers
 
-The guides and CONTRIBUTING use these placeholders for values the reader supplies:
+The guides and CONTRIBUTING use these placeholders for values the reader supplies. A command that
+introduces a new uppercase value adds its bullet here in the same edit:
 
 - `OID` is the current `git rev-parse HEAD`.
 - `PEER` is a peer that the [release declaration](../../.ethos/release.toml) lists: its `id` for

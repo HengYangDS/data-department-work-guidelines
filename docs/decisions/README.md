@@ -14,6 +14,8 @@ See also: the [task map](../README.md) for current rules, the
 [contributor route](../../CONTRIBUTING.md) for Changes, and the form and rules of a record in
 installed ETHOS, section "Decision records":
 [`docs/governance/docs-registry.md`](https://github.com/HengYangDS/ethos/blob/v0.3.0-beta.3/docs/governance/docs-registry.md#decision-records).
+The tag in that link is the ETHOS pin in the [Mise configuration](../../.config/mise/config.toml);
+move both together.
 
 | Record                                                                                                         | Status                                         | Date       |
 | -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ---------- |

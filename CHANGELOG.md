@@ -23,6 +23,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The review's remaining opportunities: the decisions index says the tag in its ETHOS docs link
+  follows the Mise pin, the guides index states the same-edit rule for a new placeholder, and the
+  gate registry points the `skills` expiry condition at the verification requirement.
 - The second review's fixes: the guides' retire and repair-signature commands now pass the flags
   ETHOS requires, and `DIGEST` is the receipt's `sha256` field including its prefix; the release
   guide's step 5 names its observe and retire commands; the runner admission procedure moved to
