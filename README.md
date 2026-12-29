@@ -18,9 +18,7 @@ also install the optional [department work Skill](.agents/skills/README.md),
 which leads to the same task map.
 
 To change this repository, read [Contributing](CONTRIBUTING.md); Agents start
-at the [Agent entry](AGENTS.md). Document checks, source acceptance, remote
-publication, and actual team use are different facts and require different
-evidence.
+at the [Agent entry](AGENTS.md).
 
 To use or cite an exact edition, name its signed release tag, such as `v11.0.0`,
 as the [charter](docs/charter.md#guideline-stewardship) asks for exact released

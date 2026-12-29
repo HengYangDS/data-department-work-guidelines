@@ -98,14 +98,14 @@ An Agent's delegation and execution limits are in
 
 ## Maintain This Repository
 
-Temporary methods, project-specific facts, and records of actual work stay in
-the system that produced them; [practice
-admission](evolve.md#admit-practices-and-prevent-recurrence) says when a method
-becomes a department rule and to link to a source rather than copy it.
+[Contributing](../CONTRIBUTING.md) leads to the OpenSpec and ETHOS rules for
+changing this repository. [Decision records](decisions/README.md) keep choices
+that current rules alone cannot explain. The [rewritten history
+map](reference/rewrite-map.md) resolves an id that the 2026-12-28 history
+rewrite replaced.
 
-OpenSpec and ETHOS own repository change authority and historical-source
-recovery and retirement; [Contributing](../CONTRIBUTING.md) leads to them.
-[Decision records](decisions/README.md) keep choices that current rules alone
-cannot explain. The [rewritten history map](reference/rewrite-map.md) resolves an id that the
-2026-12-28 history rewrite replaced. Historical sources provide context, not current rules or proof.
-A readable route and passing repository checks do not prove team adoption.
+[Practice
+admission](evolve.md#admit-practices-and-prevent-recurrence) says when a
+temporary method becomes a department rule. The [evidence-bounded use
+claim](../openspec/specs/guidance-discovery/spec.md#requirement-evidence-bounded-use-claim)
+bounds what a passing check or route proves.

@@ -19,3 +19,19 @@ procedure, and the [task map](../README.md) for the current rules.
   its release notes and verify each Forge.
 - [Retire superseded downloads](retire-superseded-downloads.md): remove the packages a
   superseding release retires and keep the ones a rollback or current CI needs.
+
+## Identifiers
+
+The guides and CONTRIBUTING use these placeholders:
+
+- `OID` is the current `git rev-parse HEAD`.
+- `PEER` is a peer that the [release declaration](../../.ethos/release.toml) lists: its `id` for
+  `ethos publish --peer` and its `git_remote` for `git ls-remote`, the same name for each peer
+  here.
+- `CHANGE_ID` is the OpenSpec Change's id; `LANE` is the Work Lane's name; `BRANCH` is the
+  branch whose run or pipeline is read.
+- `ACCEPTED` and `RELEASE` are `accepted_branch` and `release_branch` in the
+  [verification parameters](../../.config/ci/verification.toml).
+- `OWNER/REPO` is the GitHub repository that `gh repo view --json nameWithOwner` names;
+  `GITLAB_REPOSITORY_URL` is the full GitLab repository URL with its scheme and API port.
+- `RELEASE_NOTES_FILE` is a temporary file holding one peer's release notes.

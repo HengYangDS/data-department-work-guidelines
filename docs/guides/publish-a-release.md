@@ -57,12 +57,9 @@ it waits until the accepted branch tracks the map.
    and `git ls-remote --tags PEER` once it is done: the peer then shows only the accepted and
    release branches and the edition's tags.
 
-`OID` and `PEER` are as [Check](../../CONTRIBUTING.md#check) defines them; `ACCEPTED` and `RELEASE`
-are `accepted_branch` and `release_branch` in the
-[verification parameters](../../.config/ci/verification.toml). `OWNER/REPO` is the GitHub repository
-that `gh repo view --json nameWithOwner` names. For GitLab, set `GITLAB_HOST` to the configured API
-host and port, not the SSH port; check that `glab auth status` shows the API scheme and port and
-that `glab repo view GITLAB_REPOSITORY_URL --output json` names this project's path and ID.
-`GITLAB_REPOSITORY_URL` is the full repository URL with its scheme and API port. For unattended
-calls, set `GH_PROMPT_DISABLED=1` or `GLAB_NO_PROMPT=1`, close stdin, set a deadline, and stop on
-an authentication failure.
+`OID`, `PEER`, `ACCEPTED`, `RELEASE`, `OWNER/REPO`, `GITLAB_REPOSITORY_URL` and
+`RELEASE_NOTES_FILE` are as the [guides index](README.md#identifiers) defines them. For GitLab,
+set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that `glab auth
+status` shows the API scheme and port and that `glab repo view GITLAB_REPOSITORY_URL --output json`
+names this project's path and ID. For unattended calls, set `GH_PROMPT_DISABLED=1` or
+`GLAB_NO_PROMPT=1`, close stdin, set a deadline, and stop on an authentication failure.

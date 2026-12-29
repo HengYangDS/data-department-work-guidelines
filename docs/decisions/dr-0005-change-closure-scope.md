@@ -28,26 +28,10 @@ that says why and when they return.
 
 ## Decision
 
-Close a Change on its delivered scope. Before its archive, judge each open task
-on current evidence:
-
-- **Delivered:** current evidence meets its done condition, and the task is
-  checked with that evidence.
-- **Environment:** it waits on something that this repository cannot provide
-  now. It leaves the Change and returns when that environment can be observed.
-- **In-repo:** its remaining work lies in this repository, but current work
-  does not need it. It leaves the Change and returns as a new Change when the
-  work is taken up.
-- **Superseded:** later work or a decision replaced it. It leaves the Change
-  with that evidence and does not return.
-
-A withdrawn task keeps its line, identity and hierarchy in `tasks.md` without a
-checkbox, marked `Withdrawn by DR-0005 (environment).`, `(in-repo)` or
-`(superseded)`, so the archived Change still shows its whole plan while its
-progress counts only the tasks it kept. A specification delta merges only the
-requirements that the repository implements; a requirement whose
-implementation or retirement was withdrawn leaves the delta and returns with
-its new Change.
+The repository closes a Change on its delivered scope rather than keeping it open for tasks its
+environment cannot yet carry. The rule in force — the outcomes a task leaves by, the marks a
+withdrawn task keeps, and the delta-merging rule — is in
+[`openspec/config.yaml`](../../openspec/config.yaml) under `rules.tasks` and `rules.specs`.
 
 ## Alternatives Rejected
 

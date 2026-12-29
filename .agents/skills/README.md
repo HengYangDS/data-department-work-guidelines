@@ -4,6 +4,9 @@
 Data Department work in another project to the task map at the release that
 project names. It states no rule; the topics do.
 
+After editing a Skill's `SKILL.md`, run `mise run check`, copy the `digest` that the `skills`
+gate reports into that Skill's `package.toml`, and run it again.
+
 Install it at a release tag, and install it again at the next tag to upgrade.
 Copies that an Agent host keeps in its own Skill folder come from these files
 and are not tracked here.

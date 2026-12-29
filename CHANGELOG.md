@@ -23,6 +23,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Each rule now has one live statement: the edit step of CONTRIBUTING links the restatement rule to
+  [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance) and routes the
+  Skill digest step to the [Skill README](.agents/skills/README.md), which states it; DR-0005's
+  Decision points to the closure rule in [OpenSpec configuration](openspec/config.yaml); the
+  task map routes practice admission and the [evidence-bounded use
+  claim](openspec/specs/guidance-discovery/spec.md) to their owners; CONTRIBUTING names the
+  `skills` gate's expiry condition in the gate registry; and the [maintainer
+  guides](docs/guides/README.md) define the procedure's placeholders once.
 - [DR-0014](docs/decisions/dr-0014-rewrite-conditions-in-the-records.md) records the repository
   owner's choice of 2026-12-28 that the one rewrite's conditions live in the decision records. The
   publication requirement [Published history changes only by a recorded

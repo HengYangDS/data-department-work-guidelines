@@ -57,14 +57,12 @@ commit's trusted signature and attribution before acceptance.
    [charter](docs/charter.md) or a topic of its own or a higher layer holds a rule, a topic states
    it only by linking to it and states only what differs; its route may link to any page. When a
    rule is moved, rewritten in place, or restated where that is allowed, as when a spec delta
-   restates a requirement it modifies, or in the Changelog, the new text starts from the source
-   sentence and keeps each of that sentence's actors, conditions, responsibilities, and limits, as
-   [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance) asks; it changes
-   only what its new place requires or what its Change's proposal names. Review a change to a
-   check's input with its consumers and current findings, and check each command the change adds or
-   alters against its installed `--help`. After editing the [Skill](.agents/skills/README.md)'s
-   `SKILL.md`, run `mise run check`, copy the `digest` that the `skills` gate reports into
-   `package.toml`, and run it again.
+   restates a requirement it modifies, or in the Changelog, start from the source sentence and
+   follow [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); it
+   changes only what its new place requires or what its Change's proposal names. Review a change
+   to a check's input with its consumers and current findings, and check each command the change
+   adds or alters against its installed `--help`. After editing the
+   [Skill](.agents/skills/README.md)'s `SKILL.md`, follow the digest step in its README.
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer
    receives the same file. Update every statement the change makes untrue, an earlier `Unreleased`
    entry included. [Check](#check) the edit, then commit with a scoped
@@ -87,15 +85,16 @@ When a Change moves the locked ETHOS release, do three things on its lane head:
 - Run `ethos lane repair-paradigm --json` and repair every gap it lists, required or not. The gaps
   under `repaired_gaps` are only planned until `--apply` writes them. For a gap left open, name in
   the Change who repairs it and when.
-- Check the gate registry's expiry condition against the installed product.
+- Check the `skills` gate's expiry condition in the [gate registry](system/gates.toml): both proof
+  sets list it until the installed product selects it for `.agents/skills/**` itself. Once it does,
+  remove `skills` from both proof sets.
 
-`OID` is the current `git rev-parse HEAD`. `PEER` is a peer that the
-[release declaration](.ethos/release.toml) lists: its `id` for `ethos publish --peer` and its
-`git_remote` for `git ls-remote`, the same name for each peer here. Follow each result's verdict and
-next action. The supply approvals of Mise stay with its own owner. An authorized risk decision on a
-supplied artifact must identify the exact artifact and finding, allowed use and distribution, and
-expiry or withdrawal condition, with complete reports; keep it with the producing Change and
-evidence. An approval for one artifact cannot cover another.
+`OID`, `PEER` and the guides' other placeholders are defined in the [guides
+index](docs/guides/README.md#identifiers). Follow each result's verdict and next action. The
+supply approvals of Mise stay with its own owner. An authorized risk decision on a supplied
+artifact must identify the exact artifact and finding, allowed use and distribution, and expiry
+or withdrawal condition, with complete reports; keep it with the producing Change and evidence.
+An approval for one artifact cannot cover another.
 
 ## Prove and land
 
