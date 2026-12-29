@@ -23,6 +23,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The second review's fixes: the guides' retire and repair-signature commands now pass the flags
+  ETHOS requires, and `DIGEST` is the receipt's `sha256` field including its prefix; the release
+  guide's step 5 names its observe and retire commands; the runner admission procedure moved to
+  [admit a runner](docs/guides/admit-a-runner.md); CONTRIBUTING links the restated expiry condition
+  and publish invariants and names the Git trust anchor key; the Skill description gains "a
+  practice improved" within 60 words, and the Skill README describes `set-source`, links and
+  `expected_digest`; the rewritten-history map describes `verdict`, non-tag refs and each
+  old-project list.
 - Each restated statement in the guides and CONTRIBUTING now links its owner: the publication
   requirement and the release guide name "its `updated_by` chain of decision records" for the
   rewrite's amendments; CONTRIBUTING links the `skills` gate's expiry condition and the

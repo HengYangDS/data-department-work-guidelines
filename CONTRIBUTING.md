@@ -29,8 +29,8 @@ commands of [make a change](#make-a-change): installed ETHOS validates and archi
 the OpenSpec it bundles, which it does not put on your path. Leave `MISE_CONFIG_FILE` and
 `MISE_OVERRIDE_CONFIG_FILENAMES` unset: they make Mise treat the global `github.credential_command`
 as project-local and reject it. Configure your clone's author, committer, public SSH signing-key
-path, and protected external trust anchor with your own identity, and keep host paths and
-credentials out of source. ETHOS finds each peer's web repository in your clone's Git
+path, and protected external trust anchor (`gpg.ssh.allowedSignersFile`, a file outside the
+checkout) with your own identity, and keep host paths and credentials out of source. ETHOS finds each peer's web repository in your clone's Git
 configuration, never in a tracked file: in `remote.<name>.forgeRepository` when it is set, as an
 SSH remote needs, else in the URL of an `http` or `https` remote without credentials. Check each
 commit's trusted signature and attribution before acceptance.
@@ -85,9 +85,9 @@ When a Change moves the locked ETHOS release, do three things on its lane head:
 - Run `ethos lane repair-paradigm --json` and repair every gap it lists, required or not. The gaps
   under `repaired_gaps` are only planned until `--apply` writes them. For a gap left open, name in
   the Change who repairs it and when.
-- Check the `skills` gate's expiry condition as the [gate registry](system/gates.toml) and the
-  [verification requirement](openspec/specs/verification/spec.md) state: once the installed
-  product selects it for `.agents/skills/**` itself, remove `skills` from both proof sets.
+- Check the `skills` gate's expiry condition, which the
+  [verification requirement](openspec/specs/verification/spec.md#requirement-verification-is-installed-ethoss-full-proof)
+  states and the [gate registry](system/gates.toml) records.
 
 `OID`, `PEER` and the guides' other placeholders are defined in the [guides
 index](docs/guides/README.md#identifiers). Follow each result's verdict and next action. The
@@ -100,8 +100,8 @@ An approval for one artifact cannot cover another.
 
 The landing procedure is in [land and publish](docs/guides/land-and-publish.md): prove the exact
 commit, land it, publish it to each Forge, observe each delivered run, and archive the Change.
-Two invariants hold in every case: never push around a refusal, and count a Forge delivered only
-after its own run at the head has ended.
+The [publication requirement](openspec/specs/publication/spec.md) states the protections and
+delivery rules it keeps.
 
 ## Publish a release
 
@@ -118,12 +118,7 @@ Installed ETHOS generates both Forges' CI files from the
 [verification parameters](.config/ci/verification.toml), and `mise run check` refuses drift.
 [Review and protected CI are isolated](openspec/specs/verification/spec.md) says what review and
 protected jobs must not share; the [runner declarations](.config/ci/runners.toml) list each Forge's
-command prerequisites. On GitLab, Runners take tagged jobs only, review Runners at access level
-`not_protected` and protected Runners at `ref_protected`. To admit a runner, run a job of the
-generated pipeline on it, read the architecture its job log reports, check its identity, resources,
-isolation, and any throughput it claims, and observe its registration, polling, and clone paths
-separately; an unencrypted path needs an authorized risk decision bounded to an isolated network.
-For a protected Runner, also check that it refuses a job from an unprotected proposal ref and runs
-one from a protected ref once its project binding and account isolation are verified. The
+command prerequisites. To admit a runner, follow [admit a runner](docs/guides/admit-a-runner.md).
+The
 [publication requirement](openspec/specs/publication/spec.md#requirement-published-history-changes-only-by-a-recorded-exception)
 states each Forge's protections of its branches, release tags and history.

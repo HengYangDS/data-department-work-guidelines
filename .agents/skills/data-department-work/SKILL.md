@@ -1,6 +1,6 @@
 ---
 name: data-department-work
-description: Use when Data Department work needs authority set, a decision framed, a failure diagnosed, data qualified or changed, work verified or closed, an update or escalation, incidents handled, a member coached, assessed or promoted, a grade or hiring bar set, or an Agent's delegation checked; routes to the owning section at the project's release. Not for changing the guidelines repository.
+description: Use when Data Department work needs authority set, a decision framed, a failure diagnosed, data qualified, changed, work verified, closed, a practice improved, updates or escalations, incidents handled, a member coached, assessed or promoted, a grade or hiring bar set, or an Agent's delegation checked; routes to the owning section at the project's release. Not for changing the guidelines repository.
 license: CC-BY-4.0
 ---
 

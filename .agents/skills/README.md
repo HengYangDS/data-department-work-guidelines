@@ -5,14 +5,17 @@ Data Department work in another project to the task map at the release that
 project names. It states no rule; the topics do.
 
 After editing a Skill's `SKILL.md`, run `mise run check`, copy the `digest` that the `skills`
-gate reports into that Skill's `package.toml`, and run it again.
+gate reports into `expected_digest` in that Skill's `package.toml`, and run it again.
 
-Install it at a release tag, and install it again at the next tag to upgrade.
-`skills-manager-cli skills install` adds the Skill to the library and deploys
-nothing; `skills deploy` copies the library entry into each named Agent's Skill
-folder, whose key `skills-manager-cli agents list` shows. Copies that an Agent
-host keeps in its own Skill folder come from these files and are not tracked
-here.
+Install it at a release tag. To upgrade, point the same library entry at the next tag:
+`skills-manager-cli skills set-source --git-url https://github.com/HengYangDS/data-department-work-guidelines/tree/vX.Y.Z/.agents/skills/data-department-work hengyangds--data-department-work`.
+`skills-manager-cli skills install` adds the Skill to the library and deploys nothing;
+`skills-manager-cli skills deploy --agent AGENT hengyangds--data-department-work` links the
+library entry into each named Agent's Skill folder, whose key `skills-manager-cli agents list`
+shows. A deployed link follows the library when the entry is updated. The Skill's description and
+"When to Use" list mirror the routes of the [task map](../../docs/README.md), so a route added
+there needs a trigger here too. Deployed links and other copies an Agent host keeps in its own
+folder come from these files and are not tracked here.
 
 ```text
 skills-manager-cli skills install https://github.com/HengYangDS/data-department-work-guidelines/tree/vX.Y.Z/.agents/skills/data-department-work

@@ -30,7 +30,8 @@ Forge, observe each delivered run, and archive the Change.
    author email matches no account there, and an empty address matches none. The proposal-ref
    route does not clear that cause — a run tests a commit and cannot give it an identity — and no
    run of any ref repairs a commit. Correct the commit's identity first:
-   `ethos lane repair-signature --corrections` rewrites the identities a corrections file names.
+   `ethos lane repair-signature --corrections PATH --expect-head OID --json` previews the
+   rewrite, and the `next` command it returns applies it with `--apply --authorize`.
    The trust requirement itself is the
    [publication requirement](../../openspec/specs/publication/spec.md#requirement-published-history-changes-only-by-a-recorded-exception).
 4. **Observe each Forge's run.** The check's name is the workflow's own, so read it from
@@ -50,7 +51,7 @@ Forge, observe each delivered run, and archive the Change.
    `ethos publish --retire --ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json`
    derives the request from the live peers and writes a receipt that names each peer's expected
    value; read those values, then apply it with
-   `ethos publish --retire --receipt PATH --receipt-sha256 sha256:DIGEST --apply --authorize --json`
+   `ethos publish --retire --receipt PATH --receipt-sha256 DIGEST --apply --authorize --expect-head OID --json`
    and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
    accepted branch contains its content, and a peer that never had the ref shows an
    absent-to-absent entry rather than a failure. Never push around a refusal. A GitHub run

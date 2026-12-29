@@ -49,10 +49,15 @@ it waits until the accepted branch tracks the map.
    `ethos prove --host --execute --gate external-links --expect-head OID --json` in the final
    checkout and keep its full report. The shipped policy counts a `503` as temporary; any other
    broken link fails that peer's release, except on the unselected peer's URL, whose failures stay
-   pending in the Change. Observe the peer's refs, Release, and source jobs at the tag, then retire
-   only the landed Work Lane and temporary refs through ETHOS, and read `git ls-remote --heads PEER`
-   and `git ls-remote --tags PEER` once it is done: the peer then shows only the accepted and
-   release branches and the edition's tags.
+   pending in the Change. Observe the peer's refs, Release, and source jobs at the tag, with
+   `gh release view vX.Y.Z --repo OWNER/REPO --json tagName,assets,url` or
+   `glab release view vX.Y.Z --repo GITLAB_REPOSITORY_URL`. Then retire only the landed Work Lane
+   and temporary refs through ETHOS: preview
+   `ethos lane retire landed --branch LANE --expect-head OID --json` and the apply command it
+   returns, and `ethos publish --retire --ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json`
+   and the receipt command it returns. Read `git ls-remote --heads PEER` and `git ls-remote --tags PEER`
+   once it is done: the peer then shows only the accepted and release branches and the edition's
+   tags.
 
 The placeholders are as the [guides index](README.md#identifiers) defines them. For GitLab,
 set `GITLAB_HOST` to the configured API host and port, not the SSH port; check that `glab auth

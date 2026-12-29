@@ -3,7 +3,7 @@ id = "data-department-work-guidelines-gate-registry"
 source_refs = ["system/gates.toml"]
 
 # The live link check needs the network, so it stays out of both proof sets. A release runs it
-# by name after the selected peer's tag exists; the contributor procedure owns that step.
+# by name after the selected peer's tag exists; docs/guides/publish-a-release.md owns that step.
 # Installed ETHOS ships the `skills` check without the paths it is required for, so its full graph
 # does not select it here, although `ethos plan` asks for it on changes under `.agents/skills/`.
 # Both proof sets list it until the installed product selects it for `.agents/skills/**` itself.

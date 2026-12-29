@@ -7,8 +7,8 @@ relations: {}
 
 # Maintainer Guides
 
-Purpose: find the maintainer procedure for landing and publishing a change, publishing a release
-and retiring superseded downloads.
+Purpose: find the maintainer procedure for landing and publishing a change, publishing a release,
+retiring superseded downloads and admitting a runner.
 
 See also: the [contributor route](../../CONTRIBUTING.md) for the change, check and land
 procedure, and the [task map](../README.md) for the current rules.
@@ -19,6 +19,8 @@ procedure, and the [task map](../README.md) for the current rules.
   its release notes and verify each Forge.
 - [Retire superseded downloads](retire-superseded-downloads.md): remove the packages a
   superseding release retires and keep the ones a rollback or current CI needs.
+- [Admit a runner](admit-a-runner.md): check a runner's identity, resources, isolation and clone
+  path before a job runs on it.
 
 ## Identifiers
 
@@ -37,4 +39,5 @@ The guides and CONTRIBUTING use these placeholders for values the reader supplie
 - `RELEASE_NOTES_FILE` is a temporary file holding one peer's release notes.
 - `WORKTREE` is the root of the Work Lane's checkout; `PATHS` are the files a command names;
   `ARTIFACT` is the OpenSpec artifact whose instructions `openspec instructions` prints.
-- `PATH` is a receipt file, `DIGEST` its `sha256` digest, and `RUN_ID` the GitHub run id.
+- `PATH` is a receipt file, `DIGEST` is its `sha256` field including the `sha256:` prefix, and
+  `RUN_ID` the GitHub run id.
