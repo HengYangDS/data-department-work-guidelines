@@ -7,8 +7,8 @@ relations: {}
 
 # Review and improve the repository
 
-Use these steps after a batch of work lands, or when the owner asks for a full review, to find
-defects and opportunities across the installed Skills, plugins, and CLIs and to land their fixes
+A maintainer runs these steps after a batch of work lands, or when the owner asks for a full
+review, to find defects and opportunities across the installed Skills, plugins, and CLIs and to land their fixes
 at the owning source. The cycle ends when a fresh pass finds no further repository change.
 
 1. **Survey what applies.** Compare the repository's artifacts with the installed Skills, plugins,

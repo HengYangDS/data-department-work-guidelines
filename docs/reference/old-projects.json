@@ -1,4 +1,46 @@
 {
+  "fields": {
+    "fields": "this object: the lists and the meaning of each field",
+    "github_pulls": {
+      "closed_at": "when the pull request was closed",
+      "commit": "the pull request's head commit",
+      "date": "when the pull request was opened",
+      "merged": "whether it was merged",
+      "merged_at": "when it was merged",
+      "number": "the pull request number",
+      "state": "the pull request state"
+    },
+    "github_runs": {
+      "attempts": "the run's attempts, each with attempt and conclusion",
+      "branch": "the branch the run was for",
+      "commit": "the commit the run tested",
+      "date": "when the run started",
+      "event": "the event that started the run",
+      "id": "the run's GitHub id",
+      "number": "the run's number",
+      "result": "the run's result"
+    },
+    "gitlab_merge_requests": {
+      "commit": "the merge request's head commit",
+      "date": "when the merge request was opened",
+      "merged_at": "when it was merged",
+      "number": "the merge request number",
+      "state": "the merge request state"
+    },
+    "gitlab_pipelines": {
+      "commit": "the commit the pipeline tested",
+      "date": "when the pipeline was created",
+      "id": "the pipeline's GitLab id",
+      "number": "the pipeline's number",
+      "ref": "the ref the pipeline ran for",
+      "result": "the pipeline's result",
+      "source": "what triggered the pipeline"
+    },
+    "source": {
+      "github_old_project": "the id of the deleted GitHub project",
+      "gitlab_old_project": "the id of the deleted GitLab project"
+    }
+  },
   "github_pulls": [
     {
       "closed_at": "2026-11-01T10:05:30Z",

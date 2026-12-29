@@ -1,5 +1,15 @@
 {
   "attestation_id": "3e0b468f73be278b9d1393b1ef1685ca5515d802bc9c0d32541a3644568d012d",
+  "fields": {
+    "attestation_id": "the ETHOS attestation of the rebuild record",
+    "fields": "this object: the meaning of each key",
+    "issued_at": "when the attestation was issued",
+    "pairs": "each replaced commit id to its counterpart",
+    "refs": "each ref name to its [old, new] ids; a name under refs/tags/ names a tag object, a name outside it names a branch or other kept ref, and a zero new id marks a ref the rebuild did not carry",
+    "source": "the query that produced the map",
+    "subject": "the rebuild record",
+    "verdict": "the rebuild record's result"
+  },
   "issued_at": "2026-12-26T12:15:22.908901Z",
   "pairs": {
     "000f68a5a064e37b60efb9b56d00ceef5da847b9": "aed380ea47c05f98aaa461d86f5bb54d421e872d",

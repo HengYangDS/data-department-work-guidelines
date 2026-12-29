@@ -26,6 +26,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The maintainer guides state their reader contract and each opening names who runs it, its precondition and its end state; a Changelog entry states the outcome once and names its Change; `publish-a-release.md` points the hosted observation at `land-and-publish.md`; and the rewritten-history JSON files describe their own fields; the decisions-index column change waits on ETHOS Request 22 (Change `apply-architecture-review-findings`).
 - The skill-trial findings: the Skill README notes that `set-source` refuses changed content until
   `--force` and drops the URL its prose repeated; `CONTRIBUTING.md` wraps its lines within the
   declared width, adds version checks to its setup, splits its edit step into paragraphs, removes

@@ -7,8 +7,10 @@ relations: {}
 
 # Publish a release
 
-Read these steps afresh for each release, taking versions and identities from the current checkout.
-They publish a new edition; the one recreation of earlier tags follows
+A maintainer runs these steps when the accepted source is proved and ready to become an edition,
+reading them afresh for each release and taking versions and identities from the current
+checkout. They end when each Forge shows the edition's tag, Release and jobs and the landed Work
+Lane and temporary refs are retired. They publish a new edition; the one recreation of earlier tags follows
 [DR-0006](../decisions/dr-0006-decided-history-rewrite.md) and the decision records its
 `updated_by` chain reaches, and the requirement
 [Published history changes only by a recorded exception](../../openspec/specs/publication/spec.md).
@@ -25,10 +27,9 @@ it waits until the accepted branch tracks the map.
    Prove again, preview the publication of the accepted and release branches to the selected peer
    with
    `ethos publish --peer PEER --ref refs/heads/ACCEPTED --ref refs/heads/RELEASE --probe-remote --expect-head OID --json`,
-   and run the `next` command it returns. Once both branches on that peer are at this commit, each
-   branch's own run at this commit has ended, and
-   `ethos publish --observe-hosted --expect-head OID --json` reports that peer's state as `passed`,
-   release that commit under a signed annotated `vX.Y.Z` tag with
+   and run the `next` command it returns. Once both branches on that peer are at this commit and
+   the observation of [land and publish](land-and-publish.md) step 4 reports that peer's state
+   as `passed` at this commit, release that commit under a signed annotated `vX.Y.Z` tag with
    `ethos land --release --expect-head OID --release-head OID --json`, both heads `OID` since the
    release branch is now at this commit, and run the `next` command it returns; the command takes
    no tag, since the name derives from the committed [`VERSION`](../../VERSION). The installed

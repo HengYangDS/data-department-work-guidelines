@@ -7,8 +7,9 @@ relations: {}
 
 # Retire superseded downloads
 
-Use these steps when a release qualifies on a Forge and supersedes its predecessor. Removal from
-a Forge cannot be undone: a withdrawn download loses its link and gains a dated withdrawal notice
+A maintainer runs these steps once a release exists on a Forge and supersedes its predecessor;
+they end when step 4 confirms the frozen identifiers are gone. Removal from a Forge cannot be
+undone: a withdrawn download loses its link and gains a dated withdrawal notice
 that keeps the original notes, and the next edition's Changelog records the withdrawal.
 
 1. **Inventory.** List the Forge's exact package, asset, and CI record IDs, versions, digests,

@@ -71,7 +71,9 @@ attribution before acceptance.
    [Skill](.agents/skills/README.md)'s `SKILL.md`, follow the digest step in its README.
 
 5. Record the change under `Unreleased` in the Changelog, with no link to a Forge: every peer
-   receives the same file. Update every statement the change makes untrue, an earlier `Unreleased`
+   receives the same file. An entry states the reader-visible outcome once and names its Change
+   for the detail instead of repeating the Change's enumeration of edits. Update every statement
+   the change makes untrue, an earlier `Unreleased`
    entry included. [Check](#check) the edit, then commit with a scoped
    [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) subject, such as
    `docs(guidance): clarify data-use boundaries`. A commit message states only what its diff and the

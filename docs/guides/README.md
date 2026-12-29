@@ -24,6 +24,12 @@ procedure, and the [task map](../README.md) for the current rules.
 - [Review and improve the repository](review-and-improve.md): survey the installed Skills and
   tools, run read-only review lenses, verify findings, fix at the owner and re-review.
 
+## Reader contract
+
+Each guide is a procedure for a maintainer. Its opening states who runs it and when, what must
+already hold before the first step, and the state that ends the procedure, so a reader can tell
+from the opening alone whether the guide is theirs and when to stop.
+
 ## Identifiers
 
 The guides and CONTRIBUTING use these placeholders for values the reader supplies. A command that

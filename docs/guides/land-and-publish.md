@@ -7,8 +7,10 @@ relations: {}
 
 # Land and publish
 
-Use these steps to prove the exact commit, land it on the accepted branch, publish it to each
-Forge, observe each delivered run, and archive the Change.
+A maintainer runs these steps once a Change's tasks are ticked and its Work Lane can be proved,
+to prove the exact commit, land it on the accepted branch, publish it to each Forge, observe each
+delivered run, and archive the Change. They end when the archive commit is landed on the accepted
+branch and each Forge's run at it has passed.
 
 1. **Prove and land.** Prove the exact commit with
    `ethos prove --execute --full --change CHANGE_ID --expect-head OID --json` and follow its
