@@ -106,5 +106,6 @@ becomes a department rule and to link to a source rather than copy it.
 OpenSpec and ETHOS own repository change authority and historical-source
 recovery and retirement; [Contributing](../CONTRIBUTING.md) leads to them.
 [Decision records](decisions/README.md) keep choices that current rules alone
-cannot explain. Historical sources provide context, not current rules or proof.
+cannot explain. The [rewritten history map](reference/rewrite-map.md) resolves an id that the
+2026-12-28 history rewrite replaced. Historical sources provide context, not current rules or proof.
 A readable route and passing repository checks do not prove team adoption.

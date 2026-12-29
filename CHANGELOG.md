@@ -12,6 +12,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Added
+
+- The history rewrite of [DR-0006](docs/decisions/dr-0006-decided-history-rewrite.md) is applied
+  on both Forges: 1,326 commits and 55 tags were replaced, the new projects were restored and
+  the old ones deleted. The accepted branch now tracks the map from each replaced commit and
+  tag object to its counterpart in the [rewritten history map](docs/reference/rewrite-map.md),
+  with the old projects' runs, pipelines and pull or merge requests beside it. No requirement
+  of a specification changes (`skip_specs`).
+
 ### Changed
 
 - [DR-0014](docs/decisions/dr-0014-rewrite-conditions-in-the-records.md) records the repository
