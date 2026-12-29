@@ -1,6 +1,6 @@
 ---
 name: data-department-work
-description: Use when Data Department work needs a decision framed, data qualified or changed, work verified or closed, an update or risk escalation written, an incident handled, a member coached or assessed, or an Agent's delegation and stop conditions checked; routes to the owning section of the department's work guidelines at the project's release. Not for changing the guidelines repository.
+description: Use when Data Department work needs authority set, a decision framed, a failure diagnosed, data qualified or changed, work verified or closed, an update or escalation, incidents handled, a member coached, assessed or promoted, a grade or hiring bar set, or an Agent's delegation checked; routes to the owning section at the project's release. Not for changing the guidelines repository.
 license: CC-BY-4.0
 ---
 
@@ -13,11 +13,13 @@ own.
 ## When to Use
 
 - Framing a decision, a model, or a diagnosis in department work.
+- Establishing who may act, and which facts are authoritative.
 - Qualifying, admitting, or changing data that a decision relies on.
 - Committing, verifying, reporting, or closing a piece of work.
 - Writing an update, a completion report, or a risk escalation.
 - Handling an incident, a breach, or an exception.
-- Coaching or assessing a member, or improving a practice.
+- Coaching, assessing, or promoting a member, setting a grade or hiring bar, or improving a
+  practice.
 - Checking what an Agent may do under a member's delegation, and when it stops.
 
 Not for coding with no department decision in it, or for changing the

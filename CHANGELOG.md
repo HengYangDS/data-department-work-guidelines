@@ -23,6 +23,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The department work Skill now names every route its [task map](docs/README.md) offers: its
+  description and "When to Use" list gain establishing authority, failure diagnosis,
+  grade or hiring-bar expectations and promotion, within the `skills` gate's 60-word
+  description limit.
 - Each rule now has one live statement: the edit step of CONTRIBUTING links the restatement rule to
   [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance) and routes the
   Skill digest step to the [Skill README](.agents/skills/README.md), which states it; DR-0005's

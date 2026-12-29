@@ -4,7 +4,7 @@ entrypoint = "SKILL.md"
 digest_algorithm = "sha256"
 include = ["SKILL.md"]
 required_sections = ["When to Use", "Workflow", "Evidence", "Trust Boundary"]
-expected_digest = "sha256:93a8c085125ae2e66fe723e7245578b42e23f6b95068eaeb15620394d1356994"
+expected_digest = "sha256:21d412ac3e5004b7dd76687798dc365a826cc9e1ccdf3fd3270a8d163203ede5"
 
 [quality]
 placeholder_allowed = false
