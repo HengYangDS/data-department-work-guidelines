@@ -12,6 +12,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Changed
+
+- The CI supply moves to Mise 2026.12.21: `verification.toml` raises `mise_version` from
+  2026.12.7 and the generated GitHub workflow follows it; the `jdx/mise-action` pin stays
+  with the installed ETHOS model (Change `update-supply-chain`).
+
 ## [11.3.0] - 2026-12-30
 
 ### Added
