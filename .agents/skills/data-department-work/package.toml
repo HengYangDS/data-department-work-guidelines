@@ -2,9 +2,9 @@ schema_version = 2
 id = "data-department-work"
 entrypoint = "SKILL.md"
 digest_algorithm = "sha256"
-include = ["SKILL.md"]
+include = ["SKILL.md", "references/reading-a-release.md"]
 required_sections = ["When to Use", "Workflow", "Evidence", "Trust Boundary"]
-expected_digest = "sha256:429b47f85760b7857ca2ffaab9f75b498635b4de8175b2337fcdcf1ceca90e73"
+expected_digest = "sha256:88117f1abd937b02ae513cc3c4daf501e2cf1189a460ee6ca2cf64be7fa4be79"
 
 [quality]
 placeholder_allowed = false

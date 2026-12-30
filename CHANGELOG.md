@@ -14,6 +14,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The department-work Skill names work categories instead of mirroring the task map, keeps its
+  reading procedure and worked example one level deep in `references/reading-a-release.md`, and
+  the Skill README states the working upgrade and digest commands (Change `optimize-skills`).
 - Duties that lived only inside labelled examples now have body owners: consumer migration and
   the Agent limit on use admission in `docs/governance/data.md`, and preserving failed runs in
   `docs/governance/decide.md`; the verification specification states its proof obligation and the
