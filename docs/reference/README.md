@@ -15,3 +15,7 @@ See also: the [task map](../README.md) for the current rules and the
 - [Rewritten history map](rewrite-map.md): the map from each replaced commit and tag object to
   its counterpart, and the list of the two old Forge projects' records, from the one history
   rewrite of 2026-12-28.
+- [Release consumers](consumers.md): the projects known to cite a release, where their pin lives
+  and what was last observed.
+- [ETHOS requests and interim holds](ethos-requests.md): what waits on ETHOS and what this
+  repository removes when it ships.

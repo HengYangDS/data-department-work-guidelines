@@ -49,7 +49,11 @@ it waits until the accepted branch tracks the map.
    from earlier editions stay withdrawn.
 5. **Verify.** Once the peer's tag exists, run
    `ethos prove --host --execute --gate external-links --expect-head OID --json` in the final
-   checkout and keep its full report. The shipped policy counts a `503` as temporary; any other
+   checkout and keep its full report. Then make the edition reach its consumers: ask each project
+   in the [release consumers](../reference/consumers.md) whose pin moves to take the new tag and
+   read its file back, and move the installed Skill to the tag with
+   `skills-manager-cli skills set-source --git-url TREE_URL hengyangds--data-department-work`
+   (`--force` only with the owner's confirmation); read the library entry back. The shipped policy counts a `503` as temporary; any other
    broken link fails that peer's release, except on the unselected peer's URL, whose failures stay
    pending in the Change. Observe the peer's refs, Release, and source jobs at the tag, with
    `gh release view vX.Y.Z --repo OWNER/REPO --json tagName,assets,url` or

@@ -18,7 +18,9 @@ branch and each Forge's run at it has passed.
    `ethos land --expect-head OID --root WORKTREE --json`, and move the accepted branch to that
    candidate with
    `ethos land --closeout --expect-head ACCEPTED_HEAD --candidate-head OID --root MAIN --json`;
-   each previews, and the `next` command it returns applies. Publish the head with
+   each previews, and the `next` command it returns applies. Write each step's evidence to the
+   main checkout's `build/evidence/CHANGE/` from the start: `build/` is untracked local state,
+   and a lane's copy is not carried into the record when the lane retires. Publish the head with
    `ethos publish --peer PEER --ref refs/heads/ACCEPTED --probe-remote --expect-head OID --json`,
    one Forge at a time, and run the receipt command it returns. A published branch advances only
    by fast-forward; a wrong commit is corrected by a later Change, not by rewinding it.

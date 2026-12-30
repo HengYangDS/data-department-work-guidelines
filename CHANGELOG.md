@@ -14,6 +14,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- A release now reaches its consumers: `docs/reference/consumers.md` records the projects that
+  cite a release, `docs/reference/ethos-requests.md` records what waits on ETHOS, the release
+  guide moves each consumer pin and the installed Skill, and evidence is written to the main
+  checkout's `build/evidence/` from the start (Change `track-consumers-and-requests`).
 - The prose pass removes the reviewed AI-writing patterns and renames four headings, now
   `#make-meetings-produce-decisions`, `#set-the-delegation-boundary`,
   `#report-the-state-reached` and `#observe-the-system-through-measures`; every in-tree link is
