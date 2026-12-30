@@ -24,10 +24,12 @@ official Change SHALL review compatibility rather than infer it from formatting.
 
 #### Scenario: A section moves
 
-- **WHEN** a Change moves a section that a stable route reaches
-- **THEN** the old heading stays with one line that points to the new place
-- **AND** the Changelog lists the moved anchor
-- **AND THEN** the move alone does not take a major increment.
+- **WHEN** a Change moves a page or section that a stable route reaches
+- **THEN** the Change updates the incoming links in the same edit, and the old
+  path keeps no pointer page, because a current surface carries no locator page
+- **AND** the Changelog lists the moved paths and anchors
+- **AND THEN** the move alone does not take a major increment; a citation names
+  a signed release tag, where the page remains at its earlier path.
 
 ### Requirement: An edition is released on a Forge by that Forge's own evidence
 
