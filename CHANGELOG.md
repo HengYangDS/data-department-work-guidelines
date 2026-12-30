@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.4.0] - 2026-12-30
+
 ### Changed
 
 - A release now reaches its consumers: `docs/reference/consumers.md` records the projects that
