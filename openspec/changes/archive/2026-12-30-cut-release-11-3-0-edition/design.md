@@ -2,9 +2,9 @@
 
 ## Context
 
-See [proposal.md](proposal.md). [the Changelog](../../../CHANGELOG.md) holds the 11.3.0 notes
+See [proposal.md](proposal.md). [the Changelog](../../../../CHANGELOG.md) holds the 11.3.0 notes
 under `Unreleased`; step 3 of
-[the release guide](../../../docs/guides/publish-a-release.md#publish-a-release) moves them under
+[the release guide](../../../../docs/guides/publish-a-release.md#publish-a-release) moves them under
 a dated heading. The department head asked on 2026-12-30 to publish edition 11.3.0.
 
 ## Goals / Non-Goals
