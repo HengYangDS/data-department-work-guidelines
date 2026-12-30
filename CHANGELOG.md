@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.3.0] - 2026-12-30
+
 ### Added
 
 - The maintainer guide [review and improve the repository](docs/guides/review-and-improve.md)

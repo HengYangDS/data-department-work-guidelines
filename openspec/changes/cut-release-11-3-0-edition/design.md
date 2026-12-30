@@ -1,0 +1,36 @@
+# Design
+
+## Context
+
+See [proposal.md](proposal.md). [the Changelog](../../../CHANGELOG.md) holds the 11.3.0 notes
+under `Unreleased`; step 3 of
+[the release guide](../../../docs/guides/publish-a-release.md#publish-a-release) moves them under
+a dated heading. The department head asked on 2026-12-30 to publish edition 11.3.0.
+
+## Goals / Non-Goals
+
+**Goals:**
+
+- `Unreleased` has moved under `## [11.3.0] - 2026-12-30`, so the edition can be proved again,
+  tagged and released.
+
+**Non-Goals:**
+
+- Any change to the notes' text, to `VERSION`, or to any other file.
+
+## Decisions
+
+### 1. One heading line and a blank line
+
+The 11.2.0 edition Change's cut added only the dated heading and a blank line under `## [Unreleased]`;
+the same edit with this edition's date keeps the cuts alike.
+
+### 2. The date is the release date
+
+The whole edition is released on 2026-12-30, the day `VERSION` became 11.3.0.
+
+## Risks / Trade-offs
+
+- The Changelog heading and the tag's date could differ if the release slips past midnight → the
+  tag and the Release follow in the same session; if the day changes first, the heading moves in
+  a new commit before the tag.
