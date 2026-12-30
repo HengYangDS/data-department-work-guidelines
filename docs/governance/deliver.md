@@ -74,7 +74,7 @@ or report to prove effort.
 
 For data delivery, see
 [data quality and adoption](data.md); for this repository's source lifecycle,
-see [Contributing](../CONTRIBUTING.md).
+see [Contributing](../../CONTRIBUTING.md).
 
 ## The Working Loop
 

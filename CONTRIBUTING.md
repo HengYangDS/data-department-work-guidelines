@@ -7,15 +7,15 @@ also needs `gh` or `glab`. The guide holds the procedures for changing, checking
 the [maintainer guides](docs/guides/README.md) for the release procedures, and links the one owner
 of every other kind of statement:
 
-| Statement                                             | Owner                                                                                                                                      |
-| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| A work duty of members and Agents                     | Its topic section, reached from the [task map](docs/README.md)                                                                             |
-| A promise to readers, citing projects, or maintainers | Its requirement under [`openspec/specs/`](openspec/specs)                                                                                  |
-| A change's intent, design, and progress               | Its OpenSpec Change, written under the rules of [`openspec/config.yaml`](openspec/config.yaml)                                             |
-| A value, such as a version, tool, peer, or gate       | Its declaration in `.config/`, `.ethos/`, `system/`, or [`VERSION`](VERSION)                                                               |
-| Admission, proof, acceptance, and publication         | Installed ETHOS, whose contracts `ethos status --json` lists                                                                               |
-| The reason for a lasting choice                       | Its [decision record](docs/decisions/README.md)                                                                                            |
-| The evidence that a claim of a result needs           | The charter's [do not claim false completion](docs/charter.md#four-non-negotiable-boundaries); no check, host, or Forge stands for another |
+| Statement                                             | Owner                                                                                                                                                 |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A work duty of members and Agents                     | Its topic section, reached from the [task map](docs/README.md)                                                                                        |
+| A promise to readers, citing projects, or maintainers | Its requirement under [`openspec/specs/`](openspec/specs)                                                                                             |
+| A change's intent, design, and progress               | Its OpenSpec Change, written under the rules of [`openspec/config.yaml`](openspec/config.yaml)                                                        |
+| A value, such as a version, tool, peer, or gate       | Its declaration in `.config/`, `.ethos/`, `system/`, or [`VERSION`](VERSION)                                                                          |
+| Admission, proof, acceptance, and publication         | Installed ETHOS, whose contracts `ethos status --json` lists                                                                                          |
+| The reason for a lasting choice                       | Its [decision record](docs/decisions/README.md)                                                                                                       |
+| The evidence that a claim of a result needs           | The charter's [do not claim false completion](docs/governance/charter.md#four-non-negotiable-boundaries); no check, host, or Forge stands for another |
 
 ## Set up
 
@@ -57,14 +57,20 @@ attribution before acceptance.
    no longer in the tree by its full commit and exact path, and check its bytes there.
 
    Read the changed page as rendered at the desktop reading width, in its reading order, and its
-   meaning against [communication](docs/communicate.md) and the topic that owns it. When the
-   [charter](docs/charter.md), another topic, or a higher layer holds a rule, a topic states it
+   meaning against [communication](docs/governance/communicate.md) and the topic that owns it. When the
+   [charter](docs/governance/charter.md), another topic, or a higher layer holds a rule, a topic states it
    only by linking to it and states only what differs; its route may link to any page.
+
+   When a page or section moves, update its incoming links in the same edit, keep no pointer page
+   at the old path, and list the moved paths and anchors in the Changelog
+   ([publication requirement](openspec/specs/publication/spec.md#requirement-versions-follow-the-compatibility-of-the-public-surface)).
+   When a Change adds, moves or retires a `role: policy` page, update `.ethos/profile.toml`
+   `normative_sources` in the same edit.
 
    When a rule is moved, rewritten in place, or restated where that is allowed, as when a spec
    delta restates a requirement it modifies, or in the Changelog, start from the source sentence
    and follow
-   [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); it changes only
+   [communication](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance); it changes only
    what its new place requires or what its Change's proposal names. Review a change to a check's
    input with its consumers and current findings, and check each command the change adds or
    alters against its installed `--help`. After editing the

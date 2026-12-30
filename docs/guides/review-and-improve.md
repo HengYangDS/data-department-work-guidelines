@@ -18,8 +18,11 @@ at the owning source. The cycle ends when a fresh pass finds no further reposito
    read-only bound; it changes no file. Use architecture review for the layout, an AI code
    reviewer for configuration files, a whole-repository audit for risky or dead content, runbook
    and writing reviews for the guides and prose, simplification for repeated statements, and the
-   specialists for configuration drift, worktree state, and the owner's intent. Every finding
-   names its file and line and a concrete case.
+   specialists for configuration drift, worktree state, and the owner's intent. When a batch
+   adds, removes or renames a task-map route or changes the rule a route selects, walk one
+   representative member task and one Agent task through the task map, record the rule selected
+   and its interpretation limit with the Change, and report this neither as team adoption nor as
+   a release gate. Every finding names its file and line and a concrete case.
 3. **Verify each finding against current evidence.** Re-read the file or run the command a
    finding rests on. Drop a false positive and keep the evidence in the review record; a finding
    about generated files or product-owned schemas goes to that owner, not to a local patch.

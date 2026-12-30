@@ -3,14 +3,14 @@
 # Normative guidance has one semantic owner per reader task.
 profile_id = "data-department-work-guidelines"
 normative_sources = [
-  "docs/charter.md",
-  "docs/decide.md",
-  "docs/deliver.md",
-  "docs/data.md",
-  "docs/communicate.md",
-  "docs/human-agent.md",
-  "docs/evolve.md",
-  "docs/grow.md",
+  "docs/governance/charter.md",
+  "docs/governance/decide.md",
+  "docs/governance/deliver.md",
+  "docs/governance/data.md",
+  "docs/governance/communicate.md",
+  "docs/governance/human-agent.md",
+  "docs/governance/evolve.md",
+  "docs/governance/grow.md",
 ]
 record_roots = [
   "docs/decisions/",

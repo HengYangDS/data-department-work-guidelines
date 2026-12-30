@@ -14,6 +14,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The eight policy topics now live under `docs/governance/`, with a directory README there and
+  the task map at `docs/README.md` unchanged; the moved anchors are `docs/governance/charter.md`,
+  `decide.md`, `deliver.md`, `data.md`, `communicate.md`, `human-agent.md`, `evolve.md` and
+  `grow.md`, and the publication requirement states that a moved section leaves no pointer page
+  while the Changelog names the move (Change `move-policy-topics-to-governance`).
 - The CI supply moves to Mise 2026.12.21: `verification.toml` raises `mise_version` from
   2026.12.7 and the generated GitHub workflow follows it; the `jdx/mise-action` pin stays
   with the installed ETHOS model (Change `update-supply-chain`).
@@ -68,7 +73,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   grade or hiring-bar expectations and promotion, within the `skills` gate's 60-word
   description limit.
 - Each rule now has one live statement: the edit step of CONTRIBUTING links the restatement rule to
-  [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance) and routes the
+  [communication](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance) and routes the
   Skill digest step to the [Skill README](.agents/skills/README.md), which states it; DR-0005's
   Decision points to the closure rule in [OpenSpec configuration](openspec/config.yaml); the
   task map routes practice admission and the [evidence-bounded use
@@ -87,11 +92,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   publish](docs/guides/land-and-publish.md), the decision-record form link names ETHOS
   v0.3.0-beta.3, and the translation entry above no longer names the archived OpenSpec Changes.
 - Translate the two decision records DR-0003 and DR-0011 and their index rows into English, and
-  rename the `中文` column heading to `Chinese` in `docs/data.md` and `docs/grow.md`. Chinese
+  rename the `中文` column heading to `Chinese` in `docs/governance/data.md` and `docs/governance/grow.md`. Chinese
   stays only where it is a quoted original or a department name: 信、达、雅, 译例言 and 尔雅 in
-  [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); the department's
-  Chinese function names in [data](docs/data.md) and grade-band, grade and tier names in
-  [grow](docs/grow.md); and the department head's quoted words 「把 12.5 也升上去」. No requirement
+  [communication](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance); the department's
+  Chinese function names in [data](docs/governance/data.md) and grade-band, grade and tier names in
+  [grow](docs/governance/grow.md); and the department head's quoted words 「把 12.5 也升上去」. No requirement
   of a specification changes (`skip_specs`).
 - The repository runs ETHOS 0.3.0-beta.3: `.config/mise/config.toml` declares it in place of
   0.3.0-beta.2, and native `mise lock` holds it with the same three platforms. This release fixes
@@ -219,7 +224,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   review found all 273 git-tracked files; the review found every tracked file, a count no later
   commit can falsify. No requirement of a specification changes (`skip_specs`).
 - [The task map](docs/README.md) no longer restates who assesses whom. Its "Assess a period" entry
-  keeps the link to [Assess Fairly](docs/grow.md#assess-fairly) and the one-line purpose, so the
+  keeps the link to [Assess Fairly](docs/governance/grow.md#assess-fairly) and the one-line purpose, so the
   split stays stated once, in the topic that owns it. No requirement of a specification changes
   (`skip_specs`).
 - `.config/mise/config.toml` drops the comment above `minimum_release_age`. It stated the age as
@@ -324,7 +329,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Added
 
-- The charter's [stop rule](docs/charter.md#stop-and-escalate) names five situations from the list
+- The charter's [stop rule](docs/governance/charter.md#stop-and-escalate) names five situations from the list
   for Agents in human–AI collaboration, so that they bind members too: instructions in material
   conflict; another person's unrecognized or uncommitted work, or work of unknown ownership;
   verification that contradicts expectation, or expired evidence; an action that is irreversible and
@@ -363,20 +368,20 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Removed
 
-- The work score and the measuring rules for tiers. [Grades, tiers, and growth](docs/grow.md) no
-  longer offers a five-level score for one piece of work, and `docs/evolve.md#use-scores-with-care`
-  points to the [tiers](docs/grow.md#tiers-performance-at-ones-own-grade); the three scales become
-  [two](docs/grow.md#two-scales-one-line-of-evidence) (formerly
-  `docs/grow.md#three-scales-one-line-of-evidence`). How a period is read (formerly
-  `docs/grow.md#how-a-period-is-read`), with its two further conditions for D, and the evidence for
-  a tier (formerly `docs/grow.md#evidence-for-a-tier`) leave the page. [Assessing
-  fairly](docs/grow.md#assess-fairly) keeps its principles, apart from who assesses (see Changed),
+- The work score and the measuring rules for tiers. [Grades, tiers, and growth](docs/governance/grow.md) no
+  longer offers a five-level score for one piece of work, and `docs/governance/evolve.md#use-scores-with-care`
+  points to the [tiers](docs/governance/grow.md#tiers-performance-at-ones-own-grade); the three scales become
+  [two](docs/governance/grow.md#two-scales-one-line-of-evidence) (formerly
+  `docs/governance/grow.md#three-scales-one-line-of-evidence`). How a period is read (formerly
+  `docs/governance/grow.md#how-a-period-is-read`), with its two further conditions for D, and the evidence for
+  a tier (formerly `docs/governance/grow.md#evidence-for-a-tier`) leave the page. [Assessing
+  fairly](docs/governance/grow.md#assess-fairly) keeps its principles, apart from who assesses (see Changed),
   and drops its procedure: what is declared before a period, the five steps, the review on request,
   a period without a tier, citing a tier only with its period, scope and record, assessing each
   period afresh, how pay uses a tier, the ban on computing a tier automatically, the published
   agreement rate, and reading a tier against the definitions of its period. The coaching after a C,
   the statement that the member keeps the grade after a C, and the terms of an improvement period
-  go; [the next step](docs/grow.md#the-next-step) says that C and D lead to coaching and an
+  go; [the next step](docs/governance/grow.md#the-next-step) says that C and D lead to coaching and an
   improvement period. The page states what each tier means and the principles of assessing it, not
   the means of measuring it; promotion's evidence is unchanged. The department head decided this on
   2026-12-02.
@@ -404,7 +409,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   The other rules are held by the specifications, declarations, decision records and installed
   ETHOS, in some cases in a more general form, and Contributing links each owner. Statements that
   only said what a check does not prove give way to the charter's
-  [rule on claimed completion](docs/charter.md#four-non-negotiable-boundaries), and accounts of past
+  [rule on claimed completion](docs/governance/charter.md#four-non-negotiable-boundaries), and accounts of past
   releases stay in this Changelog and Git. Links to the pages now point to Contributing or to the
   specification or declaration that owns what they linked for.
 
@@ -429,13 +434,13 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
-- Step 2 of [using the smallest sufficient model](docs/decide.md#use-the-smallest-sufficient-model)
+- Step 2 of [using the smallest sufficient model](docs/governance/decide.md#use-the-smallest-sufficient-model)
   is labelled "Weigh the unknowns" instead of "Bind the observations", since it now asks only how
   each unknown affects the decision. No duty changes. The department head decided this on
   2026-12-03.
 - As the department head decided on 2026-12-03, places that restated a rule held elsewhere, with a
   different force, subject, condition or list, now link the rule or are removed, and three owners
-  are settled. Stricter: [analysis and decisions](docs/decide.md#keep-six-meanings-distinct) says
+  are settled. Stricter: [analysis and decisions](docs/governance/decide.md#keep-six-meanings-distinct) says
   that you must keep the six meanings distinct and should state with each what its row lists, and
   communication and human–AI collaboration link it (before, communication said should, the table
   gave no force, and an Agent must). It also holds the one rule on a discussion's terms: within a
@@ -443,11 +448,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   unchanged, and if a change is necessary, say what changed and why before answering; communication
   links it (before, a follow-up kept the first three and should explain a change, and a discussion
   kept one meaning for each concept and had to say when a term changed). The [record
-  sentence](docs/decide.md#record-the-choice-and-next-action) requires recording the decision and
+  sentence](docs/governance/decide.md#record-the-choice-and-next-action) requires recording the decision and
   its first action with what their rows list, which adds a trade-off and a deadline; meetings,
   review intervals and reviews link the record sentence, so their records gain these contents. A
   decision document's action and the next action that ends a completion report or handoff must also
-  name a completion condition. The [quarterly review](docs/evolve.md#cadence-and-responsibilities)
+  name a completion condition. The [quarterly review](docs/governance/evolve.md#cadence-and-responsibilities)
   assesses the admitted practices, a platform mechanism included. Looser: an L0 choice, one in a
   meeting, review or interval change included, is stated in one clear exchange instead of being
   recorded in the existing work record; an Agent's output no longer must lead with the conclusion
@@ -459,11 +464,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   stop rule, which lets it ask or escalate, and a responsible person or fact source that cannot be
   established no longer stops it by itself; one meaning for each concept within a discussion allows
   a necessary change that is stated; an Agent checks the execution preconditions before making a
-  change, not before every write; and the [boundary stop](docs/charter.md#stop-and-escalate) stops
+  change, not before every write; and the [boundary stop](docs/governance/charter.md#stop-and-escalate) stops
   the affected action, so human–AI collaboration no longer states that independent authorized work
   may continue after a stop. The other edits remove or link a narrower copy of a rule and change no
   duty: the four boundaries in an emergency, where the framing questions' answers are recorded, the
-  record and safeguards of [before acting](docs/deliver.md#before-acting), an Agent's L0 task
+  record and safeguards of [before acting](docs/governance/deliver.md#before-acting), an Agent's L0 task
   closing in one exchange, leads, independent review, the sources of facts, separating observation
   from explanation, the falsifiability of hypotheses, a meeting's actions, deferral, the next action
   of an update, completion claims, adoption, combining repetition, and the layers of a fix, which
@@ -480,18 +485,18 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   observation reads runs by commit, so the proposal branch's run could make the peer read `passed`
   before the `dev` run was listed.
 - Follow-ups of the department head's decisions of 2026-12-02 and 2026-12-03. In an
-  [emergency](docs/deliver.md#emergencies-and-exceptions), whoever discovers it also notifies the
+  [emergency](docs/governance/deliver.md#emergencies-and-exceptions), whoever discovers it also notifies the
   person responsible for the affected work, who alone must follow it through; before, the discoverer
   notified only the data or production owner. A new sentence after the charter's [keep-or-retire
-  sentences](docs/charter.md#form-follows-risk) says that keeping, combining or retiring an admitted
-  department practice follows [practice and evolution](docs/evolve.md); before, every member and
+  sentences](docs/governance/charter.md#form-follows-risk) says that keeping, combining or retiring an admitted
+  department practice follows [practice and evolution](docs/governance/evolve.md); before, every member and
   Agent should keep, combine or retire it as the keep-or-retire sentences say.
 - Three duties name whom they bind, and one condition is stated once, as the department head decided
-  on 2026-12-02. After an [emergency](docs/deliver.md#emergencies-and-exceptions), the person
+  on 2026-12-02. After an [emergency](docs/governance/deliver.md#emergencies-and-exceptions), the person
   responsible for the affected work must verify the correction, complete the record and review the
   cause; before, "you" must, which bound the discoverer too. Step 1 says that the responsible data
   or production owner is the domain or production owner of the affected data, who can differ from
-  that person. In [admitting a practice](docs/evolve.md#admit-practices-and-prevent-recurrence),
+  that person. In [admitting a practice](docs/governance/evolve.md#admit-practices-and-prevent-recurrence),
   whoever proposes it must establish need and cost, trial and evidence, and ownership and exit;
   before, "you" must. The department head or an appointed guideline maintainer should retire a
   practice that has lost its subject, has no user, duplicates a source of truth, or costs more than
@@ -499,34 +504,34 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   same conditions. As the department head decided on 2026-12-03, that sentence covers any admitted
   practice: a template, tool, Agent workflow or platform mechanism as well as a rule. Roles may be
   held by one person only when policy, authority and risk permit: the charter's [roles and
-  records](docs/charter.md#roles-and-records) adds authority and risk to policy, and [human–AI
-  collaboration](docs/human-agent.md) links it in two places instead of stating its own condition
+  records](docs/governance/charter.md#roles-and-records) adds authority and risk to policy, and [human–AI
+  collaboration](docs/governance/human-agent.md) links it in two places instead of stating its own condition
   (before, a task lead could also decide or accept when authorized, and the roles of delegated work
   had no condition), as does [data quality and
-  adoption](docs/data.md#ownership-and-change-boundaries) (before, authority and risk).
+  adoption](docs/governance/data.md#ownership-and-change-boundaries) (before, authority and risk).
 - Three sentences no longer repeat a charter rule that binds the same people with the same force.
-  [Data quality and adoption](docs/data.md#move-from-a-signal-to-controlled-use) drops "the duties
+  [Data quality and adoption](docs/governance/data.md#move-from-a-signal-to-controlled-use) drops "the duties
   under each bind with the force they state", which the charter's [reading of
-  rules](docs/charter.md#how-to-read-a-rule) says of every rule; [practice and
-  evolution](docs/evolve.md#review-critical-risks) drops "Every task must meet the hard
+  rules](docs/governance/charter.md#how-to-read-a-rule) says of every rule; [practice and
+  evolution](docs/governance/evolve.md#review-critical-risks) drops "Every task must meet the hard
   boundaries", and the same section still links those boundaries twice; and the Agent's row in
-  [human–AI collaboration](docs/human-agent.md#delegate-a-boundary-not-a-pile-of-context) links
-  the [two kinds of authority](docs/charter.md#two-kinds-of-authority) for its self-grant limit. No
+  [human–AI collaboration](docs/governance/human-agent.md#delegate-a-boundary-not-a-pile-of-context) links
+  the [two kinds of authority](docs/governance/charter.md#two-kinds-of-authority) for its self-grant limit. No
   duty changes.
 - [Contributing](CONTRIBUTING.md#prove-and-land) reads the runs of the head on each Forge with
   installed ETHOS's `ethos publish --observe-hosted` before a change or a release is called
   delivered there, and says that a GitHub run cancelled with no hosted runner, having tested
   nothing, is rerun once.
-- [Practice and evolution](docs/evolve.md#admit-practices-and-prevent-recurrence) says who admits
+- [Practice and evolution](docs/governance/evolve.md#admit-practices-and-prevent-recurrence) says who admits
   a practice: the department head or an appointed guideline maintainer decides whether to admit
   it, and must require a bounded trial, a responsible owner and evidence of net benefit. Before,
   no text said who decided, and "you" had to require them. The department head decided this on
   2026-12-02.
-- [Execution and delivery](docs/deliver.md#before-acting) and [data quality and
-  adoption](docs/data.md#ownership-and-change-boundaries) say "the existing work record", which the
-  charter's [roles and records](docs/charter.md#roles-and-records) defines, instead of their own
+- [Execution and delivery](docs/governance/deliver.md#before-acting) and [data quality and
+  adoption](docs/governance/data.md#ownership-and-change-boundaries) say "the existing work record", which the
+  charter's [roles and records](docs/governance/charter.md#roles-and-records) defines, instead of their own
   lists of tickets, reviews, project documents or product records. [Analysis and
-  decisions](docs/decide.md#frame-the-right-problem) no longer names a ticket, discussion or
+  decisions](docs/governance/decide.md#frame-the-right-problem) no longer names a ticket, discussion or
   proposal for the framing questions; its next paragraph already says where the answers go.
 - The [task map](docs/README.md) says only what each linked section holds: four entries
   (establishing authority, framing a decision, assessing a period or a promotion, and improving a
@@ -536,33 +541,33 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   starts from proposing one, which the department head or an appointed guideline maintainer admits
   on evidence of net benefit, and retires when it costs more than it returns.
 - Rules that only one role can carry name that role, as the charter's [reading of
-  rules](docs/charter.md#how-to-read-a-rule) asks; before, they said "you", which binds every member
-  and Agent. In [grades, tiers, and growth](docs/grow.md), those who assess a tier must not set it
+  rules](docs/governance/charter.md#how-to-read-a-rule) asks; before, they said "you", which binds every member
+  and Agent. In [grades, tiers, and growth](docs/governance/grow.md), those who assess a tier must not set it
   from one piece of work in place of the period's records, and the department head must not set a
   grade from one period, or a quota or a forced distribution. In [data quality and
-  adoption](docs/data.md#ownership-and-change-boundaries), the decision owner must assign
+  adoption](docs/governance/data.md#ownership-and-change-boundaries), the decision owner must assign
   responsibility for the actual work and the responsibilities listed there, and should explain any
   arrangement of cross-domain work other than one accountable task lead. In the charter's [form
-  follows risk](docs/charter.md#form-follows-risk), a method must pass the practice-admission test
+  follows risk](docs/governance/charter.md#form-follows-risk), a method must pass the practice-admission test
   before it becomes a department rule, instead of "you" having to use the test.
-- [Stop and handoff](docs/human-agent.md#stop-and-handoff) links the stop rule instead of its own
+- [Stop and handoff](docs/governance/human-agent.md#stop-and-handoff) links the stop rule instead of its own
   list for Agents. In the situations that list named, an Agent that had to stop and escalate now
   stops and asks an authorized person to decide or escalates, and the boundary clause still applies
   where continuing would also cross a boundary, or one has been breached. The charter's opening,
   analysis and decisions, execution and delivery, and the task map name the stop rule instead of
   restating some of its triggers.
-  [Communication](docs/communicate.md#know-what-the-exchange-must-accomplish) now asks you, whenever
+  [Communication](docs/governance/communicate.md#know-what-the-exchange-must-accomplish) now asks you, whenever
   the stop rule applies, to follow it and say what makes it apply before asking anyone to act;
   before, it asked this only when decisive facts or authority were missing, and allowed clarifying
   instead of escalating. In [data quality and
-  adoption](docs/data.md#ownership-and-change-boundaries), the charter's [interface
-  rule](docs/charter.md#form-follows-risk) governs the ownership and interfaces of cross-domain
+  adoption](docs/governance/data.md#ownership-and-change-boundaries), the charter's [interface
+  rule](docs/governance/charter.md#form-follows-risk) governs the ownership and interfaces of cross-domain
   work, and the topic keeps only its default of one accountable task lead; its should on clear
   interfaces, which contradicted that must, goes. Six [hard
-  risks](docs/evolve.md#review-critical-risks) become one item that links the four non-negotiable
+  risks](docs/governance/evolve.md#review-critical-risks) become one item that links the four non-negotiable
   boundaries and the two kinds of authority. [Contributing](CONTRIBUTING.md#make-a-change) step 5
   asks a Change to update every statement it makes untrue, an earlier `Unreleased` entry included.
-- Each [tier](docs/grow.md#tiers-performance-at-ones-own-grade) states its essence in one line: S
+- Each [tier](docs/governance/grow.md#tiers-performance-at-ones-own-grade) states its essence in one line: S
   already fully shows the capability of the grade above, and A already partly shows it; B is largely
   competent at the member's own grade, C partly competent, and D not competent. The old tests go:
   counted requirements, accepted and used results and the member's own key judgment for B, C and D;
@@ -572,12 +577,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   responsibility of the grade above on the way to promotion. An attempt before a delegation no
   longer rules out S, the delegation record is relied on when a promotion is read, no longer when S
   is, and ability for a delegation no longer refers to A's evidence rules. The definition of a full
-  cycle moves to [promotion](docs/grow.md#promotion), without the cycle of a responsibility, and
+  cycle moves to [promotion](docs/governance/grow.md#promotion), without the cycle of a responsibility, and
   promotion no longer names a single high score. The charter's example of a rule that binds a role
   quotes a sentence that remains. The department head decided this on 2026-12-02.
-- [Assessing fairly](docs/grow.md#assess-fairly) names who assesses a tier: the department head
+- [Assessing fairly](docs/governance/grow.md#assess-fairly) names who assesses a tier: the department head
   alone assesses each member of a horizontal
-  [function](docs/data.md#ownership-and-change-boundaries) and the lead of each team in a vertical
+  [function](docs/governance/data.md#ownership-and-change-boundaries) and the lead of each team in a vertical
   function, and every other member of such a team is assessed by the department head and the team
   lead together. This replaces two assessors who know the work, chosen by the decision owner, and
   the department head no longer designates a team lead as the decision owner for a team. Who may see
@@ -585,25 +590,25 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   charter's example of a rule that binds a role follow. The department head decided this on
   2026-12-02.
 - Two sections move to the topic of their subject:
-  [emergencies and exceptions](docs/deliver.md#emergencies-and-exceptions) from
-  `docs/evolve.md#emergencies-and-exceptions` to execution and delivery, and
-  [growing capability through real work](docs/grow.md#grow-capability-through-real-work) from
-  `docs/evolve.md#grow-capability-through-real-work` to grades, tiers, and growth. Their words are
+  [emergencies and exceptions](docs/governance/deliver.md#emergencies-and-exceptions) from
+  `docs/governance/evolve.md#emergencies-and-exceptions` to execution and delivery, and
+  [growing capability through real work](docs/governance/grow.md#grow-capability-through-real-work) from
+  `docs/governance/evolve.md#grow-capability-through-real-work` to grades, tiers, and growth. Their words are
   unchanged apart from one added sentence and one link. The emergency section gains a sentence that
   links restoring shared or production data to the requirements for
-  [changing it](docs/data.md#change-shared-or-production-data), and its repeated exception links to
-  [improving the mechanism](docs/evolve.md#improve-the-existing-mechanism). Each old heading keeps
+  [changing it](docs/governance/data.md#change-shared-or-production-data), and its repeated exception links to
+  [improving the mechanism](docs/governance/evolve.md#improve-the-existing-mechanism). Each old heading keeps
   one line that points to the new place. The paragraph on rule changes and team adoption, which
   closed the old emergency section, stays in practice and evolution at the end of improving the
   mechanism. The openings follow: execution and delivery names an urgent failure and routes to it
   first, grades, tiers, and growth names coaching, and every topic opening now gives its route
-  before its purpose. An [escalation](docs/communicate.md#escalate-risk-in-four-parts) names the
-  [decision owner](docs/charter.md#roles-and-records) where it said "the person who must decide".
-- The [charter](docs/charter.md) gives each rule that the topics share its own section:
-  [how to read a rule](docs/charter.md#how-to-read-a-rule),
-  [stop and escalate](docs/charter.md#stop-and-escalate),
-  [work from evidence](docs/charter.md#work-from-evidence), and
-  [roles and records](docs/charter.md#roles-and-records), which defines the decision owner and the
+  before its purpose. An [escalation](docs/governance/communicate.md#escalate-risk-in-four-parts) names the
+  [decision owner](docs/governance/charter.md#roles-and-records) where it said "the person who must decide".
+- The [charter](docs/governance/charter.md) gives each rule that the topics share its own section:
+  [how to read a rule](docs/governance/charter.md#how-to-read-a-rule),
+  [stop and escalate](docs/governance/charter.md#stop-and-escalate),
+  [work from evidence](docs/governance/charter.md#work-from-evidence), and
+  [roles and records](docs/governance/charter.md#roles-and-records), which defines the decision owner and the
   work record. It opens with when to use it, a route and the purpose of the guidelines, and its
   topic list groups the topics in three layers and adds grades, tiers, and growth. The stop rule
   moved from `charter.md#purpose`, which keeps a heading that points to it. The department head
@@ -613,7 +618,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
     rule that stood in a topic's opening moved, unchanged apart from a named subject, to a body
     section of the same topic, or left where a body section already stated it whole. The charter's
     writing duty moved to
-    [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance).
+    [communication](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance).
   - A rule that says "you" binds every member and their Agents; a rule that binds only a role names
     that role. Three sentences that said "you" now name the decision owner (the use of a tier), the
     authorized owner (delegating a responsibility of the next grade) or managers (repairing the
@@ -666,7 +671,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 - The release's external link check reads the Markdown that installed ETHOS treats as authored,
   which leaves out archived Changes, and uses only the shipped Lychee policy: it accepts a `503`
   answer as temporary unavailability and does not check fragments on remote pages.
-- The [charter](docs/charter.md#how-to-read-a-rule) says that, in a topic's body sections and
+- The [charter](docs/governance/charter.md#how-to-read-a-rule) says that, in a topic's body sections and
   outside labelled examples, a rule stated as fact, such as "a member below senior does not lead a
   team", binds like must, unless it continues a should or may. The removed work-practice
   specification stated many such rules at SHALL; the topics now say how all of them bind.
@@ -734,7 +739,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Added
 
-- A responsibility that the [next grade](docs/grow.md#the-next-step) adds (for a chief member, one
+- A responsibility that the [next grade](docs/governance/grow.md#the-next-step) adds (for a chief member, one
   beyond the chief row) is delegated only to a member who has shown both willingness and ability
   to carry it. Willingness is the member's agreement and, of their own accord, a request or work of
   that kind; ability is the capability shown in the records of the member's own work, as the
@@ -749,7 +754,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
-- [Grades, tiers, and growth](docs/grow.md) says how a member grows: by widening how far others can
+- [Grades, tiers, and growth](docs/governance/grow.md) says how a member grows: by widening how far others can
   rely on their work, through delivery, building methods and mechanisms, and developing others. A
   grade marks the reach of the responsibility a member has shown they can reliably carry, not the
   number of people they lead, and because entering senior or expert asks for work that holds in
@@ -760,11 +765,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
-- [Hiring](docs/grow.md#hiring) may also weigh qualities that growth in post cannot be counted on
+- [Hiring](docs/governance/grow.md#hiring) may also weigh qualities that growth in post cannot be counted on
   to supply. They are declared in writing for the role before its interviews begin, read from
   recorded evidence of how the candidate has worked, and bear only on whether to hire, beside the
   grade's description; they set neither the entry grade nor a tier.
-- After [confirming a tier](docs/grow.md#assess-fairly), the decision owner tells the member in
+- After [confirming a tier](docs/governance/grow.md#assess-fairly), the decision owner tells the member in
   person the tier and its records and goes through with the member the next step the tier points
   to.
 
@@ -774,11 +779,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 - Run ETHOS 0.2.0-beta.12 in every lane and hosted job.
 - The hosted GitHub job installs Mise 2026.11.14 instead of 2026.11.11.
-- Retell [grades, tiers, and growth](docs/grow.md) purpose first: the page opens with what grades
+- Retell [grades, tiers, and growth](docs/governance/grow.md) purpose first: the page opens with what grades
   and tiers are for, explains the tiers starting from B with the next step each points to, and,
   after a C or a D, states the department's support before the conditions that follow. The
-  [charter](docs/charter.md) gives the reason for its four boundaries, and the
-  [communication page](docs/communicate.md) the reason for its rule on meeting invitations. No
+  [charter](docs/governance/charter.md) gives the reason for its four boundaries, and the
+  [communication page](docs/governance/communicate.md) the reason for its rule on meeting invitations. No
   grade, tier, evidence rule, assessment step, or promotion or hiring rule changes.
 
 ## [10.1.3] - 2026-11-25
@@ -814,19 +819,19 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Fixed
 
-- Say, for [entering senior](docs/grow.md#promotion), that each of at least two pieces of work shows
+- Say, for [entering senior](docs/governance/grow.md#promotion), that each of at least two pieces of work shows
   a method the member designed and that the methods need not be the same, as the owner decided;
   give the borne-out prediction a sentence of its own, with the member's conclusion that another
   person used; state that promotion asks for one of the next grade's responsibilities, read from the
   same delegation records as S; and tidy the wording of entering expert and of "below senior". On
-  the [data page](docs/data.md), call the trading calendar by one name.
+  the [data page](docs/governance/data.md), call the trading calendar by one name.
 
 ## [10.0.2] - 2026-11-25
 
 ### Fixed
 
 - Bring the work-practice specification's promotion requirement to the
-  [promotion](docs/grow.md#promotion) section: the carried responsibility is read from the same
+  [promotion](docs/governance/grow.md#promotion) section: the carried responsibility is read from the same
   delegation records as S, and the scenario for a member proposed for senior asks for the borne-out
   prediction at least once, as the page does, not in two pieces of work. The page and the scenario
   say that after the first year of use the department reviews how many consecutive periods
@@ -836,7 +841,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Fixed
 
-- Correct the wording of [tiers](docs/grow.md#tiers-performance-at-ones-own-grade) and their
+- Correct the wording of [tiers](docs/governance/grow.md#tiers-performance-at-ones-own-grade) and their
   evidence, after a reader of the book found eight places it could not follow: adjacent tiers differ
   in kind, not in amount; a prediction the member's own row asks for counts toward B, and toward A
   only when it shows the item the next grade adds; a late result counts once accepted and used, and
@@ -849,7 +854,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
-- Read [tiers](docs/grow.md#tiers-performance-at-ones-own-grade) on five letters, S to D, each with
+- Read [tiers](docs/governance/grow.md#tiers-performance-at-ones-own-grade) on five letters, S to D, each with
   its Chinese name: B is the performance the grade expects, C is the passing line, and D falls below
   it. D's conditions are read first: a requirement with no accepted and used result in any of the
   period's work, an agreed improvement period that ended in the period with a requirement not met,
@@ -880,7 +885,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Changed
 
 - Name the department's nine functions in a table in the
-  [data topic](docs/data.md#ownership-and-change-boundaries), with their Chinese names: six vertical
+  [data topic](docs/governance/data.md#ownership-and-change-boundaries), with their Chinese names: six vertical
   functions along the data value chain (information acquisition, development and production,
   analysis and modeling, data science, platform engineering, infrastructure) and three horizontal
   functions across them (paradigm research, product governance, operations and delivery), as areas
@@ -894,7 +899,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 ### Changed
 
 - Name who does the work beside who is responsible in the first sentence of
-  [fidelity](docs/communicate.md#write-for-fidelity-clarity-and-elegance): meaning, facts, conditions
+  [fidelity](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance): meaning, facts, conditions
   and limits, who does the work and who is responsible, and what is uncertain all stay intact. The
   person who does a piece of work and the person accountable for it are often different.
 - Keep the Mise download cache on each GitLab runner between jobs, so a guest job downloads the
@@ -905,7 +910,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Added
 
-- Add [grades, tiers, and growth](docs/grow.md): a work score judges one piece of work, a tier a
+- Add [grades, tiers, and growth](docs/governance/grow.md): a work score judges one piece of work, a tier a
   member's work over one period at their own grade, and a grade the responsibility they have shown
   they can reliably carry. One professional sequence of eight grades in four bands (器: 学徒,
   专员; 术: 初级, 中级; 法: 高级, 资深; 道: 专家, 首席); six tiers, S to E, with B as the grade's
@@ -936,18 +941,18 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   definition now states its force: it says must, must not, should, or may as the accepted
   requirement that covers it states; what no requirement states takes should, should not, or may,
   and a restatement of the four non-negotiable boundaries takes must or must not. Before upgrading,
-  recheck L1 work against [problem framing](docs/decide.md#frame-the-right-problem),
-  [delegation](docs/human-agent.md#delegate-a-boundary-not-a-pile-of-context), [closing
-  work](docs/deliver.md#close-the-work), and [data
-  ownership](docs/data.md#ownership-and-change-boundaries), and recheck any practice you treated as
+  recheck L1 work against [problem framing](docs/governance/decide.md#frame-the-right-problem),
+  [delegation](docs/governance/human-agent.md#delegate-a-boundary-not-a-pile-of-context), [closing
+  work](docs/governance/deliver.md#close-the-work), and [data
+  ownership](docs/governance/data.md#ownership-and-change-boundaries), and recheck any practice you treated as
   mandatory that now reads should.
 - State the four words of force in full: must and must not allow no departure; should and the newly
   defined should not set the default, from which a stated reason allows departure; may leaves a
-  choice ([form follows risk](docs/charter.md#form-follows-risk)).
+  choice ([form follows risk](docs/governance/charter.md#form-follows-risk)).
 - Quote the single definition of fidelity, clarity, and elegance (信、达、雅) word for word in
-  [communication](docs/communicate.md#write-for-fidelity-clarity-and-elegance); the charter, the
+  [communication](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance); the charter, the
   README, and the writing requirement link to it instead of restating it.
-- State the stop rule once, in the [charter](docs/charter.md#purpose), with every condition the
+- State the stop rule once, in the [charter](docs/governance/charter.md#purpose), with every condition the
   pages named; a consequence counts whether or not it is irreversible. The other pages link to it.
 - Name the two data admissions: asset admission for the eight conditions of a durable asset, and use
   admission for a specified use. An admitted asset may serve the uses its last condition lists; any
@@ -1030,7 +1035,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   minimum monthly and quarterly review frequencies with defaults the responsible owner
   may adjust for a recorded reason and next review time. Preserve the review purposes
   and useful results; add weekly judgment calibration as a default. Before upgrading,
-  recheck work agreements and [review cadence](docs/evolve.md#cadence-and-responsibilities),
+  recheck work agreements and [review cadence](docs/governance/evolve.md#cadence-and-responsibilities),
   update links from `docs/governance/ethos.md` to repository governance (`docs/governance/README.md`),
   and update [DR-0001's renamed path](docs/decisions/dr-0001-human-ai-collaboration.md)
   and affected topic anchors. Published v7 editions remain unchanged.

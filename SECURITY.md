@@ -10,7 +10,7 @@ pull request: a public report would publish the problem it reports.
 Examples of what to report:
 
 - A guideline that, followed as written, would weaken a security, privacy, or
-  permission boundary. The [charter](docs/charter.md#two-kinds-of-authority)
+  permission boundary. The [charter](docs/governance/charter.md#two-kinds-of-authority)
   puts security requirements first in its order of authority.
 - A published detail that should not be public, such as personal data, an
   evaluation of a person, an internal host, or a credential.

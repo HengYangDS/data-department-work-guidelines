@@ -11,90 +11,90 @@ Choose the page that answers your next work question. Members and Agents use
 the same guidance; each topic owns its rules and points to the related work.
 
 **Urgent failure or breach:** Go directly to
-[emergencies and exceptions](deliver.md#emergencies-and-exceptions).
+[emergencies and exceptions](governance/deliver.md#emergencies-and-exceptions).
 
 ## Direction and Decisions
 
-- [Establish authority](charter.md#two-kinds-of-authority): Identify who may act
+- [Establish authority](governance/charter.md#two-kinds-of-authority): Identify who may act
   and which facts are authoritative.
   - What must be protected: The
-    [four non-negotiable boundaries](charter.md#four-non-negotiable-boundaries).
-  - Work record: Apply the [risk levels](charter.md#form-follows-risk).
-- [Frame a decision](decide.md#frame-the-right-problem): Name who must decide
+    [four non-negotiable boundaries](governance/charter.md#four-non-negotiable-boundaries).
+  - Work record: Apply the [risk levels](governance/charter.md#form-follows-risk).
+- [Frame a decision](governance/decide.md#frame-the-right-problem): Name who must decide
   what, by when, the problem to solve, who owns and accepts the work, and its
   constraints.
   - Facts and hypotheses: [Keep six meanings
-    distinct](decide.md#keep-six-meanings-distinct).
+    distinct](governance/decide.md#keep-six-meanings-distinct).
   - Options and revisit conditions: [Make the choice
-    comparable](decide.md#make-the-choice-comparable-and-actionable).
-- [Diagnose a failure](decide.md#diagnose-a-failure-and-its-prevention-gap):
+    comparable](governance/decide.md#make-the-choice-comparable-and-actionable).
+- [Diagnose a failure](governance/decide.md#diagnose-a-failure-and-its-prevention-gap):
   Explain the cause, why it escaped prevention or detection, and how to verify
   the repair.
 
 ## Data and Delivery
 
-- [Qualify a data asset](data.md#admit-a-durable-data-asset): Check source,
+- [Qualify a data asset](governance/data.md#admit-a-durable-data-asset): Check source,
   time, meaning, quality, and permission for the proposed use; define its exit
   conditions.
   - Historical research: Preserve the
-    [historical point of view](data.md#preserve-the-historical-point-of-view).
-- [Change shared or production data](data.md#change-shared-or-production-data):
+    [historical point of view](governance/data.md#preserve-the-historical-point-of-view).
+- [Change shared or production data](governance/data.md#change-shared-or-production-data):
   Check authority, replay, tests, release and recovery, permissions, and stop
   conditions before a controlled change.
   - Shared definitions: Assign
-    [modeling and lifecycle decisions](data.md#assign-modeling-and-lifecycle-decisions).
+    [modeling and lifecycle decisions](governance/data.md#assign-modeling-and-lifecycle-decisions).
   - Consumer migration: Follow the
-    [shared-identifier example](data.md#worked-change-a-shared-issuer-identifier).
-- [Verify and close work](deliver.md#close-the-work): Match the deliverable,
+    [shared-identifier example](governance/data.md#worked-change-a-shared-issuer-identifier).
+- [Verify and close work](governance/deliver.md#close-the-work): Match the deliverable,
   current verification, limits, and acceptance to the agreed completion conditions.
-  - Before execution: [Check the commitment](deliver.md#before-acting).
+  - Before execution: [Check the commitment](governance/deliver.md#before-acting).
 
 ## Collaboration and Improvement
 
-- [Prepare an update or request](communicate.md#structure-an-important-update):
+- [Prepare an update or request](governance/communicate.md#structure-an-important-update):
   Give the recipient a clear conclusion, basis, impact, request, and next step.
-  - Decision document: [Structure it](communicate.md#structure-a-decision-document).
+  - Decision document: [Structure it](governance/communicate.md#structure-a-decision-document).
   - Meeting: [Make it produce
-    decisions](communicate.md#make-meetings-produce-decisions-not-transcripts).
-  - Before sending: [Review it](communicate.md#review-before-sending).
-- [Escalate a risk](communicate.md#escalate-risk-in-four-parts) before it
+    decisions](governance/communicate.md#make-meetings-produce-decisions-not-transcripts).
+  - Before sending: [Review it](governance/communicate.md#review-before-sending).
+- [Escalate a risk](governance/communicate.md#escalate-risk-in-four-parts) before it
   causes harm.
-- [Delegate to an Agent](human-agent.md#delegate-a-boundary-not-a-pile-of-context):
+- [Delegate to an Agent](governance/human-agent.md#delegate-a-boundary-not-a-pile-of-context):
   Set scope, stop conditions, and verification; retain human responsibility.
-  - Before execution: [Check the preconditions](deliver.md#before-acting).
+  - Before execution: [Check the preconditions](governance/deliver.md#before-acting).
   - Before acceptance: [Check the actual
-    output](human-agent.md#check-agent-output).
-  - Stop or hand over: [Stop](charter.md#stop-and-escalate), or [report and
-    preserve a handoff](human-agent.md#report-and-preserve-a-handoff).
-- [Coach a member](grow.md#grow-capability-through-real-work): Review the reasoning
+    output](governance/human-agent.md#check-agent-output).
+  - Stop or hand over: [Stop](governance/charter.md#stop-and-escalate), or [report and
+    preserve a handoff](governance/human-agent.md#report-and-preserve-a-handoff).
+- [Coach a member](governance/grow.md#grow-capability-through-real-work): Review the reasoning
   at important decisions and agree on an observable improvement for the next task.
-- [Know what a grade expects](grow.md#the-professional-sequence): Read what each
+- [Know what a grade expects](governance/grow.md#the-professional-sequence): Read what each
   grade shows and the responsibility it can carry.
-- [Assess a period](grow.md#assess-fairly): Judge a member's work at their own grade from
+- [Assess a period](governance/grow.md#assess-fairly): Judge a member's work at their own grade from
   records, without a quota.
-- [Decide a promotion](grow.md#promotion): Recognize a responsibility of the
+- [Decide a promotion](governance/grow.md#promotion): Recognize a responsibility of the
   next grade that the member already carries.
-- [Set a hiring bar](grow.md#hiring): A grade's description is the bar for
+- [Set a hiring bar](governance/grow.md#hiring): A grade's description is the bar for
   hiring at that grade.
-- [Improve a practice](evolve.md#admit-practices-and-prevent-recurrence):
+- [Improve a practice](governance/evolve.md#admit-practices-and-prevent-recurrence):
   Propose a practice with its need, cost, trial, and owner; the department head
   or an appointed guideline maintainer admits it on evidence of net benefit and
   retires a practice that costs more than it returns.
-  - Critical risks: [Review them](evolve.md#review-critical-risks).
+  - Critical risks: [Review them](governance/evolve.md#review-critical-risks).
   - Review rhythm: Adjust the
-    [review cadence](evolve.md#cadence-and-responsibilities).
+    [review cadence](governance/evolve.md#cadence-and-responsibilities).
 
 ## Follow the Work Through
 
 Open only the topic needed for the next decision. [Before
-acting](deliver.md#before-acting) asks for the decision owner and what must be
-known, and [stop and escalate](charter.md#stop-and-escalate) says when to stop.
+acting](governance/deliver.md#before-acting) asks for the decision owner and what must be
+known, and [stop and escalate](governance/charter.md#stop-and-escalate) says when to stop.
 Before reporting a result, follow its verification and acceptance link.
 
 For a concrete path from research to permitted use, follow the
-[revised-market-history example](data.md#worked-decision-revised-market-history).
+[revised-market-history example](governance/data.md#worked-decision-revised-market-history).
 An Agent's delegation and execution limits are in
-[human–AI collaboration](human-agent.md).
+[human–AI collaboration](governance/human-agent.md).
 
 ## Maintain This Repository
 
@@ -105,7 +105,7 @@ map](reference/rewrite-map.md) resolves an id that the 2026-12-28 history
 rewrite replaced.
 
 [Practice
-admission](evolve.md#admit-practices-and-prevent-recurrence) says when a
+admission](governance/evolve.md#admit-practices-and-prevent-recurrence) says when a
 temporary method becomes a department rule. The [evidence-bounded use
 claim](../openspec/specs/guidance-discovery/spec.md#requirement-evidence-bounded-use-claim)
 bounds what a passing check or route proves.

@@ -204,7 +204,7 @@ collaboration](human-agent.md#delegate-a-boundary-not-a-pile-of-context).
 
 The guidelines form three layers. This charter is the core. Three topics cover
 the stages of any work, and four topics each cover a subject with its own owner
-and lifecycle. The [task map](README.md) names the topics and routes each work
+and lifecycle. The [task map](../README.md) names the topics and routes each work
 question to the one that states it.
 
 ## Guideline Stewardship
@@ -212,9 +212,9 @@ question to the one that states it.
 **Accountability:** The department head owns these guidelines and may appoint
 maintainers to organize calibration and revisions.
 
-[`VERSION`](../VERSION) identifies the edition in preparation or the last
+[`VERSION`](../../VERSION) identifies the edition in preparation or the last
 release. Working branches may include [Unreleased
-changes](../CHANGELOG.md#unreleased); you should use the signed tag for exact
+changes](../../CHANGELOG.md#unreleased); you should use the signed tag for exact
 released content.
 
 ## Purpose

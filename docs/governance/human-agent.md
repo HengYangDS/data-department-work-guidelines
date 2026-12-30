@@ -177,4 +177,4 @@ meanings](decide.md#keep-six-meanings-distinct) lists.
 
 On interruption, you must preserve state, uncommitted work, attempts and
 failures, the recovery entry, and retries known to be ineffective. Repository
-Agents also start at the [Agent entry](../AGENTS.md).
+Agents also start at the [Agent entry](../../AGENTS.md).
