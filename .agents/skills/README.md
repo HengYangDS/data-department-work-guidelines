@@ -2,7 +2,7 @@
 
 [`data-department-work`](data-department-work/SKILL.md) routes an Agent doing
 Data Department work in another project to the task map at the release that
-project names. It states no rule; the topics do.
+project names. It states no rule; the topics state every rule.
 
 After editing files included by a Skill, run `ethos prove --host --execute --gate skills --json`
 and copy the `digest` it prints into `expected_digest` in that Skill's `package.toml`; `mise run

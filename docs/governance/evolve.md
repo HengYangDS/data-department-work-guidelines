@@ -15,8 +15,8 @@ For an urgent failure or breach, go directly to
 use [practice admission](#admit-practices-and-prevent-recurrence) or the
 [review cadence](#cadence-and-responsibilities).
 
-The aim of learning is to find the next failure earlier, judge it more easily,
-and need less manual rescue.
+The aim of learning is the one [execution and delivery](deliver.md) states: the
+next occurrence is found earlier and judged more easily.
 
 ## Admit Practices and Prevent Recurrence
 
@@ -76,7 +76,7 @@ existing authority rather than copying it.
 
 Specific rule changes still follow [Contributing](../../CONTRIBUTING.md), and a
 claim that they are adopted follows [execution and
-delivery](deliver.md#name-the-state-not-the-effort).
+delivery](deliver.md#report-the-state-reached).
 
 ## Grow Capability Through Real Work
 
@@ -112,7 +112,7 @@ boundaries](charter.md#four-non-negotiable-boundaries).
 This section was removed; a member's work over a period is read through a
 [tier](grow.md#tiers-performance-at-ones-own-grade).
 
-## Observe the System Without Worshipping Numbers
+## Observe the System Through Measures
 
 You should watch the work from three angles:
 
@@ -189,7 +189,7 @@ still apply.
 
 **Members** own end-to-end results in their remit; the end-to-end result of a
 whole task stays with its
-[task lead](human-agent.md#delegate-a-boundary-not-a-pile-of-context). Members
+[task lead](human-agent.md#set-the-delegation-boundary). Members
 disclose unknowns, risks, dependencies, and failures without waiting to be
 asked.
 

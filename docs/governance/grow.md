@@ -25,11 +25,10 @@ Grades and tiers exist to help each member grow.
 A member grows by widening how far others can rely on their work. Delivery gives
 others a result they can rely on. Building methods and mechanisms leaves methods,
 checks, and standards that others can rely on without the member. Developing
-others lets more people produce results that others can rely on. One question
-ties the three together: who can now rely on what the member did. The same
-question shows how far each reaches alone: methods or coaching that no one takes
-into their own work reach no one, and delivery that leaves no method or skill
-behind reaches only as far as the member's own work.
+others lets more people produce results that others can rely on. Across all three, the measure is who can now rely on what the member did. A
+method or coaching that no one takes into their own work reaches no one; a
+delivery that leaves no method or skill behind reaches only as far as the
+member's own work.
 
 ## Two Scales, One Line of Evidence
 
@@ -86,7 +85,7 @@ authority](charter.md#two-kinds-of-authority)).
 what was not checked stated; it does not mean speed or fluency with tools. At
 every grade, work done with Agents counts as the member's when the member set
 its boundary, checked what came back, and answers for it ([delegate a
-boundary](human-agent.md#delegate-a-boundary-not-a-pile-of-context)). Years in a
+boundary](human-agent.md#set-the-delegation-boundary)). Years in a
 grade are not a requirement. A member below senior does not lead a team; a senior,
 staff, or expert member may lead one while still delivering first-line work under
 their own name.
@@ -138,9 +137,9 @@ the grade above, taken on as set out below, on the way to
 states the next step before the period, as there is no grade above. From C or D,
 it is coaching and an improvement period.
 
-A responsibility given to a member who cannot carry it hangs in the air, and
-those who rely on it have nothing to rely on; one pressed on a member who does
-not want it puts pressure in place of coaching. The authorized owner must
+Delegating a responsibility a member cannot carry leaves those who rely on it
+without support; delegating one the member does not want replaces coaching with
+pressure. The authorized owner must
 therefore delegate a responsibility that the next grade's "Responsibility it can
 carry" adds (for a chief member, one beyond the chief row) only to a member who
 has shown both willingness and ability to carry it. Willingness means the member
@@ -201,11 +200,9 @@ A full cycle is one complete round of the work that a method, standard, check,
 or judgment applies to, from its start to acceptance, such as one reporting
 period or one release.
 
-Both entries ask for work that holds in others' hands: a method another person
-adopted, and a standard that holds when the member is not there. Assessment
-therefore does not prize being irreplaceable: a member who keeps what they know
-to themselves gives others nothing they can rely on without the member, and
-cannot show this evidence.
+Both entries require work that others can use without the member: a method
+another person adopted, and a standard that holds when the member is not there. A
+member who keeps what they know to themselves cannot show this evidence.
 
 Years and calendar time do not replace any of this evidence.
 

@@ -17,8 +17,8 @@ conditions](#close-the-work).
 
 ## Before Acting
 
-You must make the commitment, owner, and completion condition visible first. The
-form may shrink with risk; the chain of trust must not skip a link. [Stop and
+You must make the commitment, owner, and completion condition visible first. A lower risk level shortens the form;
+every link from the authorized person to acceptance stays required. [Stop and
 escalate](charter.md#stop-and-escalate) says when to stop.
 
 > Authorized person and subject → commitment and boundary → bounded action →
@@ -56,11 +56,9 @@ You must not say “complete” unless **all** conditions hold:
 - Every completion criterion is satisfied.
 - Current verification matching the claim has run and passed.
 - Risks, limits, uncovered cases, and follow-up ownership are recorded.
-- The agreed [lifecycle state](#name-the-state-not-the-effort) is reached.
+- The agreed [lifecycle state](#report-the-state-reached) is reached.
 - When human acceptance is required, an authorized person has accepted the
   result.
-
-A nearby state or a planned check does not satisfy this gate.
 
 For L1 and L2 work, you must leave the material decision, actual result, limits,
 and remaining owner in the existing work record. Without a reviewable record,
@@ -91,7 +89,7 @@ boundaries change; you should retain verified parts whose inputs and conditions
 still hold. You may combine or revisit actions as needed, preserving every
 applicable duty above.
 
-## Name the State, Not the Effort
+## Report the State Reached
 
 | State                 | What it permits you to say                                                                          |
 | --------------------- | --------------------------------------------------------------------------------------------------- |

@@ -99,7 +99,7 @@ lists; any other use needs its own use admission.
 
 ## Move from a Signal to Controlled Use
 
-Before relying on a result, you must recheck key findings, reproducibility, and
+Before relying on a result, you must recheck the findings the decision rests on, reproducibility, and
 permission for the intended use. You must stop the proposed controlled use and
 escalate if its meaning or quality is unverified or permission is insufficient.
 
@@ -113,7 +113,7 @@ intended use change; deployment and feedback do not authorize another use.
   question, value hypothesis, source, and information boundary.
 - **Exploration:** What is the data? You should examine samples, meaning,
   timeline, quality profile, and alternative sources.
-- **Reproduction:** Can key findings be reproduced? You must use a replayable
+- **Reproduction:** Can the findings the decision rests on be reproduced? You must use a replayable
   method, and should use controls, anomalies, and failure explanation.
 - **Production:** Can it run reliably? You must require tests, release,
   backfill, monitoring, ownership, and recovery.

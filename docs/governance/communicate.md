@@ -53,7 +53,7 @@ overturns it; you must not hide the point behind jargon or background.
 In a follow-up, you keep the discussion's terms as [analysis and
 decisions](decide.md#keep-six-meanings-distinct) requires.
 
-## Make Meetings Produce Decisions, Not Transcripts
+## Make Meetings Produce Decisions
 
 Before a meeting, you should name the question, necessary participants, and
 inputs; you should not meet for work that can be resolved asynchronously. To
@@ -113,8 +113,6 @@ item can be cited alone.
 
 You must write with fidelity, clarity, and elegance.
 
-In practice:
-
 - You must keep actors, conditions, responsibilities, and limits intact; you
   keep the [six meanings](decide.md#keep-six-meanings-distinct) distinct as
   analysis and decisions requires; and you must not hide counterexamples,
@@ -131,8 +129,6 @@ In practice:
   keep the tone objective and measured, without slogans or pretended depth.
 - You should let structure serve judgment; you should not let a diagram stand in
   for an argument.
-
-These editing practices serve the three aims without exhausting them.
 
 ## Structure a Decision Document
 
@@ -167,8 +163,8 @@ gaps. You should link to an existing source of truth rather than copying it.
 You must revise every sentence that does not help the reader understand, judge,
 or act. You must keep examples, qualifications, and transitions that carry
 meaning. You must not keep a shorter version unless it preserves the facts,
-reasoning, limits, responsibilities, and expressive quality. No deletion
-fraction or fixed document shape is a writing standard.
+reasoning, limits, responsibilities, and expressive quality. Do not adopt a
+deletion fraction or a fixed document shape as a writing standard.
 
 ## Escalate Risk in Four Parts
 

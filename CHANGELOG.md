@@ -14,6 +14,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The prose pass removes the reviewed AI-writing patterns and renames four headings, now
+  `#make-meetings-produce-decisions`, `#set-the-delegation-boundary`,
+  `#report-the-state-reached` and `#observe-the-system-through-measures`; every in-tree link is
+  updated and the decision records keep their historical text (Change `improve-writing`).
 - The department-work Skill names work categories instead of mirroring the task map, keeps its
   reading procedure and worked example one level deep in `references/reading-a-release.md`, and
   the Skill README states the working upgrade and digest commands (Change `optimize-skills`).
@@ -523,7 +527,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   rules](docs/governance/charter.md#how-to-read-a-rule) says of every rule; [practice and
   evolution](docs/governance/evolve.md#review-critical-risks) drops "Every task must meet the hard
   boundaries", and the same section still links those boundaries twice; and the Agent's row in
-  [human–AI collaboration](docs/governance/human-agent.md#delegate-a-boundary-not-a-pile-of-context) links
+  [human–AI collaboration](docs/governance/human-agent.md#set-the-delegation-boundary) links
   the [two kinds of authority](docs/governance/charter.md#two-kinds-of-authority) for its self-grant limit. No
   duty changes.
 - [Contributing](CONTRIBUTING.md#prove-and-land) reads the runs of the head on each Forge with
@@ -950,7 +954,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   requirement that covers it states; what no requirement states takes should, should not, or may,
   and a restatement of the four non-negotiable boundaries takes must or must not. Before upgrading,
   recheck L1 work against [problem framing](docs/governance/decide.md#frame-the-right-problem),
-  [delegation](docs/governance/human-agent.md#delegate-a-boundary-not-a-pile-of-context), [closing
+  [delegation](docs/governance/human-agent.md#set-the-delegation-boundary), [closing
   work](docs/governance/deliver.md#close-the-work), and [data
   ownership](docs/governance/data.md#ownership-and-change-boundaries), and recheck any practice you treated as
   mandatory that now reads should.

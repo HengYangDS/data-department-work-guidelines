@@ -18,10 +18,10 @@ Read [how to read a rule](#how-to-read-a-rule) before relying on any rule.
 action](#from-principle-to-action) leads to the topic for the work at hand, and
 [execution and delivery](deliver.md) to verifying a later result.
 
-The value of data work is not a file acquired, a table produced, a report
-written, or a process started. Data work converts real-world signals into
-reliable judgments, data assets, and actions. These guidelines are a
-work-quality contract against four failures:
+Data work converts real-world signals into reliable judgments, data assets, and
+actions; a file acquired, a table produced, a report written, or a process
+started is an output along the way. These guidelines are a work-quality contract
+against four failures:
 
 - Disordered reasoning that confuses facts with choices.
 - Quick fixes that leave the underlying mechanism untouched.
@@ -151,7 +151,7 @@ replace outcomes.
 
 ## Form Follows Risk
 
-Risk determines the form, not whether the underlying duty exists.
+Risk sets the form; the underlying duty applies at every level.
 
 | Level         | When it applies                                                                                                               | Minimum response                                                                                                                         |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -199,7 +199,7 @@ its ticket, review, project document, or product record.
 A task lead, decision owner, and acceptor may be the same person when policy,
 authority, and risk permit; you must not infer one role's authority from
 another. The roles in delegated work are set out in [human–AI
-collaboration](human-agent.md#delegate-a-boundary-not-a-pile-of-context).
+collaboration](human-agent.md#set-the-delegation-boundary).
 
 ## From Principle to Action
 

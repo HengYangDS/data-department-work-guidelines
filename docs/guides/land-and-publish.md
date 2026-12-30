@@ -66,7 +66,7 @@ branch and each Forge's run at it has passed.
    `ethos publish --retire --receipt PATH --receipt-sha256 DIGEST --apply --authorize --expect-head OID --json`
    and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
    accepted branch contains its content, and a peer that never had the ref shows an
-   absent-to-absent entry rather than a failure. Never push around a refusal.
+   absent-to-absent entry rather than a failure.
 6. **Archive the Change.** Archive the Change with
    `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`, applied as its result
    says, once every obligation it declares has evidence: a source-only Change may archive before

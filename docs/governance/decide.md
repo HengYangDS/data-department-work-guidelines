@@ -39,8 +39,7 @@ answers are recorded.
 You must name the time, cost, compliance, technical, and resource constraints.
 
 [Stop and escalate](charter.md#stop-and-escalate) says when to stop.
-**Collecting information is not the goal; you should explain which judgment it
-could change.**
+**Explain which judgment the information you collect could change.**
 
 For [L1 and L2 work](charter.md#form-follows-risk), you should make six
 boundaries explicit:
@@ -89,8 +88,7 @@ readiness against the agreed completion conditions.
    must cover every part needed for the decision and explain how it connects to
    that decision. You must show material gaps, shared causes, and cross-cutting
    constraints; you must not force interacting parts into non-overlapping boxes
-   or count the same effect twice. A long list or polished prose cannot
-   substitute for that model.
+   or count the same effect twice.
 
 2. **Weigh the unknowns.** You should state how each unknown affects the
    decision.
@@ -114,8 +112,9 @@ you must distinguish affected from unaffected subjects, and explain both the
 direct cause and **why the existing system did not prevent or detect it in
 time**. You should address immediate containment, direct repair, and prevention
 of recurrence as distinct layers. You must choose the lightest prevention
-measure sufficient for the risk. Completing only the first two is not a systemic
-fix.
+measure sufficient for the risk. A repair needs the prevention layer as well as
+containment and direct repair; containment and repair alone leave recurrence
+unaddressed.
 
 You must reproduce the original symptom with recorded inputs and conditions when
 it is safe to do so. If reproduction is unsafe or unavailable, you must define
@@ -125,7 +124,8 @@ paths and unintended side effects; you must name what was not exercised. When yo
 you must preserve the failed runs; a later success does not erase them. Before naming a cause,
 you must compare the observations that distinguish it from the leading alternative explanations. In
 review, you should distinguish judgments that helped from those that failed, and
-explain why; a fix without changed judgment invites recurrence.
+explain why; where a judgment failed, a fix that leaves it unchanged will meet
+the same failure again.
 
 ### Check the Reasoning
 
@@ -153,7 +153,7 @@ You should check the reasoning for:
 - **Recommend:** You should state the premises, strongest objection, first step
   if chosen, and revisit trigger.
 
-The authorized person decides; a long analysis cannot stand in for authorization.
+Only the authorized person decides.
 
 ### Record the Choice and Next Action
 

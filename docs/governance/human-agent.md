@@ -11,7 +11,7 @@ relations: {}
 tests, or review to an Agent.
 
 To assign work, [set the delegation
-boundary](#delegate-a-boundary-not-a-pile-of-context). Before acceptance, [check
+boundary](#set-the-delegation-boundary). Before acceptance, [check
 the actual output](#check-agent-output). If work stops, [preserve a usable
 handoff](#report-and-preserve-a-handoff). What an Agent checks before acting is
 in [Agent execution](#agent-execution).
@@ -19,7 +19,7 @@ in [Agent execution](#agent-execution).
 Agents extend people's capacity to investigate, reason, and act within a
 delegated boundary.
 
-## Delegate a Boundary, Not a Pile of Context
+## Set the Delegation Boundary
 
 People retain direction, authorization, decisions, and responsibility for
 consequences. An Agent is an executing or reasoning entity, not a source of
@@ -88,7 +88,7 @@ responsibility.
 
 ### Check Agent Output
 
-A member checks the actual work, not just the Agent's prose summary:
+A member checks the actual work behind the Agent's prose summary:
 
 - The member must confirm the correct authority and current state, true and
   complete current inputs, and clear separation of assumptions, inferences, and
@@ -154,7 +154,7 @@ member.
 
 ### Report and Preserve a Handoff
 
-A completion report names the [delivery state](deliver.md#name-the-state-not-the-effort)
+A completion report names the [delivery state](deliver.md#report-the-state-reached)
 reached and gives:
 
 - **Work:** Goal, scope, target, version, and actual changes.

@@ -55,11 +55,11 @@ the same guidance; each topic owns its rules and points to the related work.
   Give the recipient a clear conclusion, basis, impact, request, and next step.
   - Decision document: [Structure it](governance/communicate.md#structure-a-decision-document).
   - Meeting: [Make it produce
-    decisions](governance/communicate.md#make-meetings-produce-decisions-not-transcripts).
+    decisions](governance/communicate.md#make-meetings-produce-decisions).
   - Before sending: [Review it](governance/communicate.md#review-before-sending).
 - [Escalate a risk](governance/communicate.md#escalate-risk-in-four-parts) before it
   causes harm.
-- [Delegate to an Agent](governance/human-agent.md#delegate-a-boundary-not-a-pile-of-context):
+- [Delegate to an Agent](governance/human-agent.md#set-the-delegation-boundary):
   Set scope, stop conditions, and verification; retain human responsibility.
   - Before execution: [Check the preconditions](governance/deliver.md#before-acting).
   - Before acceptance: [Check the actual
