@@ -100,9 +100,10 @@ When a Change moves the locked ETHOS release, do three things on its lane head:
 - Run `ethos lane repair-paradigm --json` and repair every gap it lists, required or not. The gaps
   under `repaired_gaps` are only planned until `--apply` writes them. For a gap left open, name in
   the Change who repairs it and when.
-- Check the `skills` gate's expiry condition, which the
-  [verification requirement](openspec/specs/verification/spec.md#requirement-verification-is-installed-ethoss-full-proof)
-  states and the [gate registry](system/gates.toml) records.
+- Check the `skills` gate's condition: the installed full graph does not select it for
+  `.agents/skills/**`, so both proof sets list it; remove it from both once the product selects it.
+  The [verification specification](openspec/specs/verification/spec.md) states the condition and
+  the [gate registry](system/gates.toml) records it.
 
 `OID`, `PEER` and the guides' other placeholders are defined in the [guides
 index](docs/guides/README.md#identifiers). Follow each result's verdict and next action. The

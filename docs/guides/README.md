@@ -48,8 +48,9 @@ introduces a new uppercase value adds its bullet here in the same edit:
 - `RELEASE_NOTES_FILE` is a temporary file holding one peer's release notes.
 - `WORKTREE` is the root of the Work Lane's checkout; `PATHS` are the files a command names;
   `ARTIFACT` is the OpenSpec artifact whose instructions `openspec instructions` prints.
-- `PATH` is a receipt file, `DIGEST` is its `sha256` field including the `sha256:` prefix, and
-  `RUN_ID` the GitHub run id.
+- `PATH` is a receipt file in the retire command and the corrections file in the repair command;
+  `DIGEST` is the receipt's `sha256` field including the `sha256:` prefix, and `RUN_ID` the GitHub
+  run id.
 - `MAIN` is the checkout of the accepted branch, and `ACCEPTED_HEAD` is that branch's current
   head `git rev-parse ACCEPTED`.
 - `API_PATH` is the API path of the item a delete command removes, for example

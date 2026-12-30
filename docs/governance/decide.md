@@ -77,8 +77,7 @@ For example, a pipeline log records 4 timeouts in 12 runs of the same revision
 in one test environment. This is an illustrative observation about those runs,
 not the production failure rate. Upstream throttling is a hypothesis; compare
 request and rate-limit timestamps before naming it as the cause. Judge release
-readiness against the agreed completion conditions. Preserve the failed runs
-when checking a repair; a later success does not erase them.
+readiness against the agreed completion conditions.
 
 ## Use the Smallest Sufficient Model
 
@@ -122,7 +121,9 @@ You must reproduce the original symptom with recorded inputs and conditions when
 it is safe to do so. If reproduction is unsafe or unavailable, you must define
 an observation or sampling plan that could distinguish the leading hypotheses.
 After a repair, you must check the original symptom, and should check adjacent
-paths and unintended side effects; you must name what was not exercised. In
+paths and unintended side effects; you must name what was not exercised. When you check a repair,
+you must preserve the failed runs; a later success does not erase them. Before naming a cause,
+you must compare the observations that distinguish it from the leading alternative explanations. In
 review, you should distinguish judgments that helped from those that failed, and
 explain why; a fix without changed judgment invites recurrence.
 

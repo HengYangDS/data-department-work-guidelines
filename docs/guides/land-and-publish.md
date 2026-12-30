@@ -38,7 +38,10 @@ branch and each Forge's run at it has passed.
    route does not clear that cause: a run tests a commit and cannot give it an identity, and no
    run of any ref repairs a commit. Correct the commit's identity first:
    `ethos lane repair-signature --corrections PATH --expect-head OID --json` previews the
-   rewrite, and the `next` command it returns applies it with `--apply --authorize`.
+   rewrite, and the `next` command it returns applies it with `--apply --authorize`. The
+   corrections file is JSON keyed by commit id, each value holding the `author` and `committer`
+   objects with their `expected` and `replacement` name and email; preview the repair and
+   read the request it prints before applying it.
    The trust requirement itself is the
    [publication requirement](../../openspec/specs/publication/spec.md#requirement-published-history-changes-only-by-a-recorded-exception).
 4. **Observe each Forge's run.** The check's name is the workflow's own, so read it from

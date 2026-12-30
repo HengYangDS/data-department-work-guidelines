@@ -63,7 +63,10 @@ historical revisions, backfills, and restatements, and whether sample selection,
 entity changes, trading calendars, or survival status introduce bias. You must
 explain how missingness, delay, conflict, and anomalies affect the conclusion.
 
-You must distinguish a missing fact from an established timing defect. If
+You must distinguish a missing fact from an established timing defect. If first availability is
+unknown or later than the simulated decision, you must obtain the earlier snapshot and correction
+history, replace or exclude the affected values, and rerun the affected results before requesting
+use admission. If
 evidence shows that a value first became available after a simulated decision,
 it cannot be used as information available at that decision. You must replace or
 exclude the affected values and rerun the analysis. If availability is unknown,
@@ -123,6 +126,9 @@ intended use change; deployment and feedback do not authorize another use.
   result and any changed judgment with the [existing work
   evidence](deliver.md#evidence-sets-the-limit-of-the-claim).
 
+An Agent may gather evidence for a use-admission decision within its delegation; it cannot make
+that decision. The task lead brings the evidence and open risks to the decision owner and acceptor.
+
 You should assess technical feasibility and business value separately. You must
 label data according to its evidence and permission: exploratory, temporary,
 limited-use, awaiting verification, or admitted. Use admission permits a
@@ -160,10 +166,6 @@ For historical validity, the finding determines the next action:
 Keep the
 proposed historical use exploratory until its evidence supports that use and
 the authorized owner has made the use-admission decision.
-
-An Agent may locate snapshots, compare revisions, or run replay checks within
-its delegation. It cannot make the use-admission decision. The task lead brings
-the evidence and open risks to the decision owner and acceptor.
 
 ## Ownership and Change Boundaries
 
@@ -283,20 +285,22 @@ Matching row counts or totals alone cannot establish that the same entities
 were matched. Keep the comparison, unexplained differences, and the report
 owner's verification with the existing migration evidence.
 
-Before retiring the old interface, establish that each affected consumer has
-migrated or that the authorized owner has ended its use. A deprecation notice
-alone does not establish completed migration. Identify failed and unverified
-joins in the existing work evidence, with their inputs, version, environment,
-impact, responsible owner, and next action.
+### Retire an Interface Only After Its Consumers Migrate
 
-If the report's migration or approved withdrawal is unverified, retirement
-remains unfinished even when local tests pass. Retain only the old interface
-and recovery material needed for that named dependency, with a resolution action
-and revisit time. After acceptance and the required release and exit decisions,
-retire the replaced live interface. Verify that the report uses the successor
-or is no longer an active consumer under the authorized decision.
-An Agent may trace dependencies, compare joins, and prepare migration evidence
-within its delegation; it cannot supply the missing acceptance or permission.
+Before retiring the old interface, you must establish that each affected consumer has migrated or
+that the authorized owner has ended its use. A deprecation notice alone does not establish
+completed migration. You must identify failed and unverified joins in the existing work evidence,
+with their inputs, version, environment, impact, responsible owner, and next action. When you
+compare joins, you must establish that the same entities were matched; matching row counts or
+totals alone does not establish it.
+
+If the report's migration or approved withdrawal is unverified, retirement remains unfinished even
+when local tests pass. You must retain only the old interface and recovery material needed for that
+named dependency, with a resolution action and revisit time. After acceptance and the required
+release and exit decisions, retire the replaced live interface, and verify that the report uses the
+successor or is no longer an active consumer under the authorized decision. An Agent may trace
+dependencies, compare joins, and prepare migration evidence within its delegation; it cannot
+supply the missing acceptance or permission.
 
 ### Own Implementation and Verification
 

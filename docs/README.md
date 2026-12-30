@@ -43,8 +43,8 @@ the same guidance; each topic owns its rules and points to the related work.
   conditions before a controlled change.
   - Shared definitions: Assign
     [modeling and lifecycle decisions](governance/data.md#assign-modeling-and-lifecycle-decisions).
-  - Consumer migration: Follow the
-    [shared-identifier example](governance/data.md#worked-change-a-shared-issuer-identifier).
+  - Consumer migration: [Retire an interface only after its consumers
+    migrate](governance/data.md#retire-an-interface-only-after-its-consumers-migrate).
 - [Verify and close work](governance/deliver.md#close-the-work): Match the deliverable,
   current verification, limits, and acceptance to the agreed completion conditions.
   - Before execution: [Check the commitment](governance/deliver.md#before-acting).

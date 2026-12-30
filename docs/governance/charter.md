@@ -38,7 +38,8 @@ choice to the responsible person.
 The same rule words bind members and their Agents unless a rule names a narrower
 subject. A rule that says "you" binds every member and the Agents acting under
 their delegation. A rule that binds only a role names that role as its subject,
-such as "the department head is the decision owner for tiers and promotions".
+such as "the department head is the decision owner for tiers and promotions"
+([promotion](grow.md#promotion)).
 
 Only a topic's body sections bind. A topic opens with when to use it, whom it
 applies to where that is narrower than this charter, and a route to the sections
@@ -202,10 +203,11 @@ collaboration](human-agent.md#delegate-a-boundary-not-a-pile-of-context).
 
 ## From Principle to Action
 
-The guidelines form three layers. This charter is the core. Three topics cover
-the stages of any work, and four topics each cover a subject with its own owner
-and lifecycle. The [task map](../README.md) names the topics and routes each work
-question to the one that states it.
+The guidelines form three layers. This charter is the core. Three topics follow the stages of a
+piece of work: [decide](decide.md), [deliver](deliver.md) and [communicate](communicate.md). Four
+topics each cover a subject with its own owner and lifecycle: [data](data.md),
+[human-agent](human-agent.md), [evolve](evolve.md) and [grow](grow.md). The
+[task map](../README.md) names the topics and routes each work question to the one that states it.
 
 ## Guideline Stewardship
 

@@ -14,6 +14,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- Duties that lived only inside labelled examples now have body owners: consumer migration and
+  the Agent limit on use admission in `docs/governance/data.md`, and preserving failed runs in
+  `docs/governance/decide.md`; the verification specification states its proof obligation and the
+  repository-code restriction as two requirements, and the charter, SECURITY and the guides name
+  the owners they cite (Change `optimize-specs-and-guidance`).
 - The eight policy topics now live under `docs/governance/`, with a directory README there and
   the task map at `docs/README.md` unchanged; the moved anchors are `docs/governance/charter.md`,
   `decide.md`, `deliver.md`, `data.md`, `communicate.md`, `human-agent.md`, `evolve.md` and
