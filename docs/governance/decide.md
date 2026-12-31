@@ -113,8 +113,7 @@ direct cause and **why the existing system did not prevent or detect it in
 time**. You should address immediate containment, direct repair, and prevention
 of recurrence as distinct layers. You must choose the lightest prevention
 measure sufficient for the risk. A repair needs the prevention layer as well as
-containment and direct repair; containment and repair alone leave recurrence
-unaddressed.
+containment and direct repair.
 
 You must reproduce the original symptom with recorded inputs and conditions when
 it is safe to do so. If reproduction is unsafe or unavailable, you must define

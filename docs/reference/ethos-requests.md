@@ -17,11 +17,13 @@ statement of record; this page keeps only the fields this repository acts on.
 | Decisions index from record front matter (Request 22)               | admitted 2026-12-29 | `docs/decisions/README.md` status and date columns stay hand-aligned            | when the generator or check ships, drop the manual alignment        |
 | The CI model's `jdx/mise-action` pin to v5.8.0 (Request 23)         | answered 2026-12-31 | `ethos lane project` keeps the model's v5.7.0 pin in `.github/workflows/ci.yml` | ETHOS ships the model's v5.8.0 pin; regenerate CI and drop this row |
 | `normative_sources` compared with `role: policy` pages (Request 24) | answered 2026-12-31 | `.ethos/profile.toml` list kept by hand                                         | when the check ships, keep only the one-line contributor duty       |
+| `skills` gate digest computed from `include` files (Request 25)     | answered 2026-12-31 | `.agents/skills/data-department-work/package.toml` `expected_digest` kept by hand | when ETHOS ships, delete the field and the README digest step; do not delete it before that release |
+| Task-map routes compared with Skill triggers (Request 26)           | answered 2026-12-31 | the task map's routes and the Skills' triggers are compared by hand             | when the check ships, set `route_source` and `routes` in `activation.toml` and drop the manual comparison |
+| Exact rerun command for a GitHub run no runner took (Request 27)    | answered 2026-12-31 | a GitHub run cancelled with no steps is rerun by hand with `gh run rerun RUN_ID` | when the observation's `next_action` carries the command, drop the manual rerun |
 
 ## Interim holds without a request
 
-These local holds wait on no ETHOS request. Each row names the file that carries the hold, what
-removes it, and when the exit is checked.
+These local holds wait on no ETHOS request.
 
 | Hold                                         | Where it lives                     | Exit                                                                                | Checked                                  |
 | -------------------------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------- |

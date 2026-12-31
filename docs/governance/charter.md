@@ -146,7 +146,7 @@ forcing reality into a single model. You must revise it when the evidence
 changes. Old approaches, tools, identities, documents, and sunk costs do not
 outrank new facts.
 
-Rules serve judgment. Forms, diagrams, meeting counts, and tool runs do not
+Rules serve judgment, and forms, diagrams, meeting counts, and tool runs do not
 replace outcomes.
 
 ## Form Follows Risk

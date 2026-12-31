@@ -19,6 +19,10 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   ETHOS request register; the land, runner and download-retirement guides state each step as a
   section and the release guide cites those sections by anchor; and the land guide states how
   long `build/evidence/` stays (Change `apply-followup-findings`).
+- The ETHOS request register records Requests 25, 26 and 27 as answered 2026-12-31 with
+  their local holds and exits, and the consumer register records `architecture-publications`
+  at `v11.5.0`; the charter, decision topic and runner guide each lose a restated clause
+  (Change `record-replies-and-prose`).
 
 ## [11.5.0] - 2026-12-31
 

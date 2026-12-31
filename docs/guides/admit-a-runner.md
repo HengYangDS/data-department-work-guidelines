@@ -35,5 +35,4 @@ an unprotected proposal ref and runs one from a protected ref.
 
 ## Record the evidence
 
-Keep the job log and each reading with the Change; the runner is admitted when every section
-above is read and recorded.
+Keep the job log and each reading with the Change.
