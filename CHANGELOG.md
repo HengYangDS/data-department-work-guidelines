@@ -19,6 +19,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   land guide says a Forge read that could not get an answer is repeated; and
   `openspec/config.yaml` states that a Change's own relative links resolve from its pre-archive
   directory (Change `close-procedure-gaps`).
+- The release guide cuts an edition when the department head asks or when a citing project needs
+  a change that only a signed tag can carry, with Changes landing on `dev` between editions; the
+  consumer register records `architecture-publications` at `v11.4.0` and removes `ddwg-film`,
+  which pins a commit and hashes rather than a tag; the request register records Requests 23
+  and 24 as sent and answered (Change `state-release-cadence`).
 
 ## [11.4.0] - 2026-12-30
 

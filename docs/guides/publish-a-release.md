@@ -9,7 +9,9 @@ relations: {}
 
 A maintainer runs these steps when the accepted source is proved and ready to become an edition,
 reading them afresh for each release and taking versions and identities from the current
-checkout. They end when each Forge shows the edition's tag, Release and jobs and the landed Work
+checkout. Cut an edition when the department head asks for one, or when a project citing the
+guides needs a change that only a signed release tag can carry; Changes land on `dev` between
+editions. They end when each Forge shows the edition's tag, Release and jobs and the landed Work
 Lane and temporary refs are retired. They publish a new edition; the one recreation of earlier tags follows
 [DR-0006](../decisions/dr-0006-decided-history-rewrite.md) and the decision records its
 `updated_by` chain reaches, and the requirement
