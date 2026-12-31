@@ -6,6 +6,7 @@ source_refs = ["system/gates.toml"]
 # by name after the selected peer's tag exists; docs/guides/publish-a-release.md owns that step.
 # Installed ETHOS ships the `skills` check without the paths it is required for, so its full graph
 # does not select it here, although `ethos plan` asks for it on changes under `.agents/skills/`.
+# Its hold and exit are in docs/reference/ethos-requests.md#interim-holds-without-a-request;
 # openspec/specs/verification/spec.md states when both proof sets list it.
 [proof_sets]
 default = ["skills"]

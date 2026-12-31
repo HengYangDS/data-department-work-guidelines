@@ -33,8 +33,9 @@ it waits until the accepted branch tracks the map.
    the required check has passed on that commit, so a commit with no successful run there is
    refused with `GH006`: publish a proposal ref for that head first, wait for its run to pass,
    then publish the accepted and release branches. Once both branches on that peer are at this
-   commit and the observation of [land and publish](land-and-publish.md) step 4 reports that
-   peer's state as `passed` at this commit, release that commit under a signed annotated
+   commit and the observation of
+   [land and publish](land-and-publish.md#observe-each-forges-run) reports that peer's state as
+   `passed` at this commit, release that commit under a signed annotated
    `vX.Y.Z` tag with
    `ethos land --release --expect-head OID --release-head OID --json`, both heads `OID` since the
    release branch is now at this commit, and run the `next` command it returns; the command takes
@@ -66,8 +67,9 @@ it waits until the accepted branch tracks the map.
    `glab release view vX.Y.Z --repo GITLAB_REPOSITORY_URL`. Then retire only the landed Work Lane
    and temporary refs through ETHOS: preview
    `ethos lane retire landed --branch LANE --expect-head OID --json` and the apply command it
-   returns, and retire the proposal ref as step 5 of [land and publish](land-and-publish.md)
-   describes. Read `git ls-remote --heads PEER` and `git ls-remote --tags PEER`
+   returns, and retire the proposal ref as
+   [land and publish](land-and-publish.md#retire-the-proposal-ref) describes. Read
+   `git ls-remote --heads PEER` and `git ls-remote --tags PEER`
    once it is done: the peer then shows only the accepted and release branches and the edition's
    tags.
 

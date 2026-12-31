@@ -92,18 +92,21 @@ attribution before acceptance.
 Run `mise run check` to check the working files; its tasks are declared in
 [`.config/mise/config.toml`](.config/mise/config.toml), and the [gate registry](system/gates.toml)
 declares the repository's gates and proof sets. The `prose` gate adds the repository's
-[spelling increment](.config/checks/vale/vale.ini).
+[spelling increment](.config/checks/vale/vale.ini); its hold and exit are in
+[interim holds](docs/reference/ethos-requests.md#interim-holds-without-a-request).
 
-When a Change moves the locked ETHOS release, do three things on its lane head:
+When a Change moves the locked ETHOS release, do four things on its lane head:
 
+- Run `ethos status --json` on the lane and record in the Change the paradigm gaps it names.
 - Run `ethos prove --host --execute --gate external-links --expect-head OID --json` once.
 - Run `ethos lane repair-paradigm --json` and repair every gap it lists, required or not. The gaps
   under `repaired_gaps` are only planned until `--apply` writes them. For a gap left open, name in
   the Change who repairs it and when.
-- Check the `skills` gate's condition: the installed full graph does not select it for
-  `.agents/skills/**`, so both proof sets list it; remove it from both once the product selects it.
-  The [verification specification](openspec/specs/verification/spec.md) states the condition and
-  the [gate registry](system/gates.toml) records it.
+- Check the `skills` gate's hold: the installed full graph does not select it for
+  `.agents/skills/**`, so both proof sets list it. The
+  [verification specification](openspec/specs/verification/spec.md) states the condition, the
+  [gate registry](system/gates.toml) records it, and
+  [interim holds](docs/reference/ethos-requests.md#interim-holds-without-a-request) gives its exit.
 
 `OID`, `PEER` and the guides' other placeholders are defined in the [guides
 index](docs/guides/README.md#identifiers). Follow each result's verdict and next action. The

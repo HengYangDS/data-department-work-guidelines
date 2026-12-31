@@ -12,6 +12,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Changed
+
+- The contributor check adds an `ethos status --json` reading to the ETHOS release step and
+  points the spelling increment and the `skills` gate to one table of interim holds in the
+  ETHOS request register; the land, runner and download-retirement guides state each step as a
+  section and the release guide cites those sections by anchor; and the land guide states how
+  long `build/evidence/` stays (Change `apply-followup-findings`).
+
 ## [11.5.0] - 2026-12-31
 
 ### Changed
