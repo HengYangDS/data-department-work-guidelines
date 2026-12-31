@@ -4,7 +4,7 @@ Four follow-ups from the 2026-12-31 diagnosis are still open and each is local t
 repository's own procedure pages. The ETHOS release step in `CONTRIBUTING.md` does not read
 `ethos status --json` before a pin move, so a new release's paradigm requirement is found
 late. Two interim holds state their exit condition only in a comment on the file that carries
-the hold, so the [request register](../../../docs/reference/ethos-requests.md) does not show
+the hold, so the [request register](../../../../docs/reference/ethos-requests.md) does not show
 them. The how-to guides number their steps and cite another guide's step number, so an
 inserted step silently breaks a reference. And the land guide does not say how long
 `build/evidence/` is kept.
