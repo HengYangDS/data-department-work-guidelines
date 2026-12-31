@@ -1,22 +1,25 @@
 ## 1. State the holds and the release step
 
-- [ ] 1.1 Add the `Interim holds without a request` table to `docs/reference/ethos-requests.md`;
+- [x] 1.1 Add the `Interim holds without a request` table to `docs/reference/ethos-requests.md`;
       done when it names the spelling increment and the `skills` gate with their files, exits
-      and check moments.
-- [ ] 1.2 Point `.config/checks/vale/vale.ini`, `system/gates.toml` and `CONTRIBUTING.md` to
+      and check moments. Met 2026-12-31 (content 45caadd8).
+- [x] 1.2 Point `.config/checks/vale/vale.ini`, `system/gates.toml` and `CONTRIBUTING.md` to
       that table; done when none of them restates the exit condition and `CONTRIBUTING.md`
       counts four actions for an ETHOS release move, the first running `ethos status --json`.
-- [ ] 1.3 State the evidence line in `docs/guides/land-and-publish.md`; done when the Prove
+      Met 2026-12-31 (content 45caadd8).
+- [x] 1.3 State the evidence line in `docs/guides/land-and-publish.md`; done when the Prove
       and land section says how long evidence stays and where what outlasts it goes.
+      Met 2026-12-31 (content 45caadd8).
 
 ## 2. Cite guide steps by anchor
 
-- [ ] 2.1 Turn the numbered steps of `docs/guides/land-and-publish.md`,
+- [x] 2.1 Turn the numbered steps of `docs/guides/land-and-publish.md`,
       `docs/guides/admit-a-runner.md` and `docs/guides/retire-superseded-downloads.md` into
       `##` sections, and update `docs/guides/publish-a-release.md` and each opening to link
       by anchor; done when no tracked guide cites a step number of another page.
-- [ ] 2.2 Record all of it under `Unreleased` in `CHANGELOG.md`; done when the entry names the
-      Change and the reader-visible outcome.
+      Met 2026-12-31 (content 45caadd8; table realigned in 879d57df).
+- [x] 2.2 Record all of it under `Unreleased` in `CHANGELOG.md`; done when the entry names the
+      Change and the reader-visible outcome. Met 2026-12-31 (content 45caadd8).
 
 ## 3. Check
 
