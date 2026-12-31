@@ -11,8 +11,8 @@ Purpose: name the projects known to cite a Data Department release, so the relea
 tell each one and move the installed Skill. Each project's own rules remain the authority for the
 tag it follows; this page only records where to look and what was last observed.
 
-| Project                     | Where its pin lives               | Last observed                  | Who updates it            |
-| --------------------------- | --------------------------------- | ------------------------------ | ------------------------- |
+| Project                     | Where its pin lives               | Last observed               | Who updates it            |
+| --------------------------- | --------------------------------- | --------------------------- | ------------------------- |
 | `architecture-publications` | its own rules file, not read here | `v11.4.0`, 2026-12-31 reply | that project's maintainer |
 
 A row's value is the last observation, not a current guarantee: re-read the project before
