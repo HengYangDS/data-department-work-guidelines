@@ -59,7 +59,8 @@ branch and each Forge's run at it has passed.
    reports as running ends. The observation reads every CI peer by commit, not by ref, so an
    earlier ref's run of the same head, such as the proposal branch's, can make that Forge read
    `passed` before the published ref's run is listed. A peer not yet published shows `no_run`,
-   and one that could not be read, such as when its Forge gave no usable answer, shows `unknown`.
+   and one that could not be read, such as when its Forge gave no usable answer, shows `unknown`;
+   read again when a Forge's answer could not be obtained, since a second call usually answers.
 5. **Retire the proposal ref.** Once the accepted ref is delivered, retire the proposal ref the
    same head was published to:
    `ethos publish --retire --ref refs/heads/proposal/LANE --probe-remote --expect-head OID --json`
@@ -68,7 +69,8 @@ branch and each Forge's run at it has passed.
    `ethos publish --retire --receipt PATH --receipt-sha256 DIGEST --apply --authorize --expect-head OID --json`
    and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
    accepted branch contains its content, and a peer that never had the ref shows an
-   absent-to-absent entry rather than a failure.
+   absent-to-absent entry rather than a failure. A preview that could not read a peer's answer
+   is run again: a second call usually answers.
 6. **Archive the Change.** Archive the Change with
    `ethos lane archive-change --change CHANGE_ID --expect-head OID --json`, applied as its result
    says, once every obligation it declares has evidence: a source-only Change may archive before

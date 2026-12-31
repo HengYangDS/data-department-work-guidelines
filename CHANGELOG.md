@@ -12,6 +12,14 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Changed
+
+- The release guide states that GitHub's protected branches refuse a push until the required
+  check has passed on that commit, so a commit with no run there needs a proposal ref first; the
+  land guide says a Forge read that could not get an answer is repeated; and
+  `openspec/config.yaml` states that a Change's own relative links resolve from its pre-archive
+  directory (Change `close-procedure-gaps`).
+
 ## [11.4.0] - 2026-12-30
 
 ### Changed

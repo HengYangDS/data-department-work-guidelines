@@ -27,9 +27,13 @@ it waits until the accepted branch tracks the map.
    Prove again, preview the publication of the accepted and release branches to the selected peer
    with
    `ethos publish --peer PEER --ref refs/heads/ACCEPTED --ref refs/heads/RELEASE --probe-remote --expect-head OID --json`,
-   and run the `next` command it returns. Once both branches on that peer are at this commit and
-   the observation of [land and publish](land-and-publish.md) step 4 reports that peer's state
-   as `passed` at this commit, release that commit under a signed annotated `vX.Y.Z` tag with
+   and run the `next` command it returns. GitHub's protected branches accept a push only once
+   the required check has passed on that commit, so a commit with no successful run there is
+   refused with `GH006`: publish a proposal ref for that head first, wait for its run to pass,
+   then publish the accepted and release branches. Once both branches on that peer are at this
+   commit and the observation of [land and publish](land-and-publish.md) step 4 reports that
+   peer's state as `passed` at this commit, release that commit under a signed annotated
+   `vX.Y.Z` tag with
    `ethos land --release --expect-head OID --release-head OID --json`, both heads `OID` since the
    release branch is now at this commit, and run the `next` command it returns; the command takes
    no tag, since the name derives from the committed [`VERSION`](../../VERSION). The installed
