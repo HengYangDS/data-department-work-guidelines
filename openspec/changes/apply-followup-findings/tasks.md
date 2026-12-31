@@ -23,8 +23,9 @@
 
 ## 3. Check
 
-- [ ] 3.1 Run the repository's check on the lane head. Done when `mise run check` passes on the
-      commit it names and `ethos prove --readiness --execute` passes on that head.
+- [x] 3.1 Run the repository's check on the lane head. Done when `mise run check` passes on the
+      commit it names and `ethos prove --readiness --execute` passes on that head. Met 2026-12-31:
+      `mise run check` exit 0 on c86c7c7a.
 
 Workflow follow-up, not tasks: archive, one full proof of the archive head, landing on `dev`,
 publication to the forges, and the Lane's retirement.
