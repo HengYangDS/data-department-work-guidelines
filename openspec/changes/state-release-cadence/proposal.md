@@ -12,7 +12,7 @@ still shows two requests as not sent after they were sent and answered on 2026-1
   asks for one or when a project citing the guides needs a change that only a signed release
   tag can carry; Changes land on `dev` between editions.
 - `docs/reference/consumers.md` records `architecture-publications` at `v11.4.0` (project
-  readback, 2026-12-31) and removes the `ddwg-film` row, because its session reported that it
+  reply, 2026-12-31) and removes the `ddwg-film` row, because its session reported that it
   pins a commit and per-file hashes in its own manifest rather than a release tag, which the
   page's own rule excludes; a sentence below the table keeps that fact.
 - `docs/reference/ethos-requests.md` records Requests 23 (the CI model's `jdx/mise-action` pin
