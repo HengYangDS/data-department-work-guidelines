@@ -53,6 +53,6 @@ what a later maintainer needs beyond that. The host backup's coverage is not pro
 
 - Anchor links break if a heading is renamed; the `markdown-links` gate checks that every such
   link resolves.
-- The 2026-12-31 retrospective recorded that the host's kopia backup does not cover this
+- The 2026-12-31 retrospective recorded that the host backup does not cover this
   repository's `build/evidence/`; the sentence says only what the repository promises and does
   not claim backup coverage.
