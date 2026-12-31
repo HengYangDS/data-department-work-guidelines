@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.5.0] - 2026-12-31
+
 ### Changed
 
 - The release guide states that GitHub's protected branches refuse a push until the required
