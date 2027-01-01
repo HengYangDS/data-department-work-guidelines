@@ -21,11 +21,15 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   long `build/evidence/` stays (Change `apply-followup-findings`).
 - The ETHOS request register records Requests 25, 26 and 27 as answered 2026-12-31 with
   their local holds and exits, and the consumer register records `architecture-publications`
-  at `v11.5.0`; the charter, decision topic and runner guide each lose a restated clause
-  (Change `record-replies-and-prose`).
+  at `v11.5.0`; the charter joins two sentences, and the decision topic and runner guide each
+  lose a restated clause (Change `record-replies-and-prose`).
 - The land guide states that `ethos publish --retire --peer PEER` retires one peer's proposal
   ref alone, so an unreadable peer holds only its own retirement (Change
   `per-peer-proposal-retire`).
+- The land guide states that a GitHub run no hosted runner took reads `unacquired` with gap
+  `hosted_run_unacquired`; the request register's purpose and the reference index include the
+  interim holds that wait on no ETHOS request; and Request 25's exit also names the digest
+  pointer in the contributor guide (Change `fix-review-findings`).
 
 ## [11.5.0] - 2026-12-31
 

@@ -64,14 +64,16 @@ delivered, observe its ref at the head and follow that ref's own run at the head
 ends. `gh run list --branch BRANCH --commit OID` or `glab ci list --ref BRANCH --sha OID`
 finds it, with the branch's short name and the full commit OID; an abbreviated OID finds
 nothing, and a run not listed yet is looked for again. A GitHub run cancelled because no
-hosted runner took it tested nothing, though the observation reports it as `failed`: rerun it
-once with `gh run rerun RUN_ID`. Then read the runs of the head with
+hosted runner took it tested nothing, and the observation reports that peer as `unacquired`
+(gap `hosted_run_unacquired`), an open state rather than a failure: rerun it once with
+`gh run rerun RUN_ID`. Then read the runs of the head with
 `ethos publish --observe-hosted --expect-head OID --json` from a checkout at that commit; that
 Forge's own state must be `passed`, and if it reads `running`, read it again once the run it
 reports as running ends. The observation reads every CI peer by commit, not by ref, so an
 earlier ref's run of the same head, such as the proposal branch's, can make that Forge read
 `passed` before the published ref's run is listed. A peer not yet published shows `no_run`,
-and one that could not be read, such as when its Forge gave no usable answer, shows `unknown`;
+one whose run no runner took shows `unacquired`, and one that could not be read, such as when
+its Forge gave no usable answer, shows `unknown`;
 read again when a Forge's answer could not be obtained, since a second call usually answers.
 
 ## Retire the proposal ref

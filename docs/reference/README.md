@@ -17,5 +17,5 @@ See also: the [task map](../README.md) for the current rules and the
   rewrite of 2026-12-28.
 - [Release consumers](consumers.md): the projects known to cite a release, where their pin lives
   and what was last observed.
-- [ETHOS requests and interim holds](ethos-requests.md): what waits on ETHOS and what this
-  repository removes when it ships.
+- [ETHOS requests and interim holds](ethos-requests.md): what waits on ETHOS, what this
+  repository removes when it ships, and local holds that wait on no request.
