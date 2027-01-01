@@ -23,6 +23,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   their local holds and exits, and the consumer register records `architecture-publications`
   at `v11.5.0`; the charter, decision topic and runner guide each lose a restated clause
   (Change `record-replies-and-prose`).
+- The land guide states that `ethos publish --retire --peer PEER` retires one peer's proposal
+  ref alone, so an unreadable peer holds only its own retirement (Change
+  `per-peer-proposal-retire`).
 
 ## [11.5.0] - 2026-12-31
 

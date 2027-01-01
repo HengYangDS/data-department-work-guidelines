@@ -85,7 +85,10 @@ value; read those values, then apply it with
 and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
 accepted branch contains its content, and a peer that never had the ref shows an
 absent-to-absent entry rather than a failure. A preview that could not read a peer's answer
-is run again: a second call usually answers.
+is run again: a second call usually answers. When a peer stays unreadable, add `--peer PEER`
+to the preview and its apply to retire that peer alone; the peers are independent, so one
+peer's failure holds only its own retirement, and the remaining peers' refs stay owed until
+they answer.
 
 ## Archive the Change
 
