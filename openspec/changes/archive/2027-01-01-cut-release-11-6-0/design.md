@@ -16,7 +16,7 @@ under a dated heading.
 
 - Cutting the dated Changelog heading here; the archived edition Change does that.
 - Moving the tag, the Release or the Skill library; they follow steps 3–5 of
-  [publishing a release](../../../docs/guides/publish-a-release.md).
+  [publishing a release](../../../../docs/guides/publish-a-release.md).
 
 ## Decisions
 
