@@ -3,7 +3,7 @@
 ## Context
 
 See `proposal.md` — Why. The 2026-12-31 and 2027-01-01 sessions left two GitHub proposal refs
-unretired because `ethos publish --retire --ref … --probe-remote` reads every declared peer
+not retired because `ethos publish --retire --ref … --probe-remote` reads every declared peer
 and GitLab is unreachable off the intranet. `ethos publish --help` lists `--peer PEER`
 ("Publish only to this declared peer, not to every peer"), and the retire probe with
 `--peer github` returned a `next` command that keeps `--peer github` and reports a gap only
