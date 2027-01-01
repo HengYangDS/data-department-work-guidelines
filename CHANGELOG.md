@@ -12,6 +12,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+### Changed
+
+- The consumer register records `architecture-publications` at `v11.6.0`, 2027-01-01 reply
+  (Change `record-consumer-v11-6-0`).
+
 ## [11.6.0] - 2027-01-01
 
 ### Changed
