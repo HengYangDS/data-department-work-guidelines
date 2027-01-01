@@ -12,6 +12,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ## [Unreleased]
 
+## [11.6.0] - 2027-01-01
+
 ### Changed
 
 - The contributor check adds an `ethos status --json` reading to the ETHOS release step and
