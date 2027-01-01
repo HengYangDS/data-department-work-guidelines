@@ -5,7 +5,7 @@ Changes since 11.5.0: `apply-followup-findings` (the ETHOS release step reads `e
 --json`, the interim-holds table, section headings in three guides and the evidence line),
 `record-replies-and-prose` (Requests 25–27 recorded as answered, the consumer register at
 `v11.5.0`, three repeated clauses trimmed), `per-peer-proposal-retire` (one peer may retire its
-proposal ref alone) and `fix-review-findings` (the unacquired run state, the Request 25 exit
+proposal ref alone) and `fix-review-findings` (the state an observation reports for a run no runner took, the Request 25 exit
 pointer, the register purpose and a Changelog wording).
 
 ## What Changes
