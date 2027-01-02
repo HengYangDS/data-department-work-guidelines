@@ -16,6 +16,8 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 - The consumer register records `architecture-publications` at `v11.6.0`, 2027-01-01 reply
   (Change `record-consumer-v11-6-0`).
+- The land guide puts `--peer PEER` on the retire preview only and calls `no_run` a blocking
+  gap; the guides index defines `TREE_URL` (Change `fix-guide-review-findings`).
 
 ## [11.6.0] - 2027-01-01
 

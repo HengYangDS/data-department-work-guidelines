@@ -46,6 +46,8 @@ introduces a new uppercase value adds its bullet here in the same edit:
 - `OWNER/REPO` is the GitHub repository that `gh repo view --json nameWithOwner` names;
   `GITLAB_REPOSITORY_URL` is the full GitLab repository URL with its scheme and API port.
 - `RELEASE_NOTES_FILE` is a temporary file holding one peer's release notes.
+- `TREE_URL` is the Forge's tree URL of the tagged Skill directory, for example
+  `https://github.com/OWNER/REPO/tree/vX.Y.Z/.agents/skills/data-department-work`.
 - `WORKTREE` is the root of the Work Lane's checkout; `PATHS` are the files a command names;
   `ARTIFACT` is the OpenSpec artifact whose instructions `openspec instructions` prints.
 - `PATH` is a receipt file in the retire command and the corrections file in the repair command;

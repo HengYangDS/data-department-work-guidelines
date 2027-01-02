@@ -71,10 +71,10 @@ hosted runner took it tested nothing, and the observation reports that peer as `
 Forge's own state must be `passed`, and if it reads `running`, read it again once the run it
 reports as running ends. The observation reads every CI peer by commit, not by ref, so an
 earlier ref's run of the same head, such as the proposal branch's, can make that Forge read
-`passed` before the published ref's run is listed. A peer not yet published shows `no_run`,
-one whose run no runner took shows `unacquired`, and one that could not be read, such as when
-its Forge gave no usable answer, shows `unknown`;
-read again when a Forge's answer could not be obtained, since a second call usually answers.
+`passed` before the published ref's run is listed. A peer not yet published shows `no_run`
+(gap `hosted_run_missing`), which blocks the observation until its run is listed; one that
+could not be read, such as when its Forge gave no usable answer, shows `unknown`, an open state
+read again, since a second call usually answers.
 
 ## Retire the proposal ref
 
@@ -87,9 +87,10 @@ value; read those values, then apply it with
 and read `git ls-remote --heads PEER` back. ETHOS retires a proposal ref only while the
 accepted branch contains its content, and a peer that never had the ref shows an
 absent-to-absent entry rather than a failure. A preview that could not read a peer's answer
-is run again: a second call usually answers. When a peer stays unreadable, add `--peer PEER`
-to the preview and its apply to retire that peer alone; the peers are independent, so one
-peer's failure holds only its own retirement, and the remaining peers' refs stay owed until
+is run again: a second call usually answers. When a peer stays unreadable, add `--peer PEER`,
+naming a peer that can be read, to the preview to retire that peer alone; the receipt fixes
+that choice, so the apply command it returns takes no `--peer`. The peers are independent, so
+one peer's failure holds only its own retirement, and the remaining peers' refs stay owed until
 they answer.
 
 ## Archive the Change
