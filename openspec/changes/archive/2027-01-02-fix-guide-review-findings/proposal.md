@@ -8,12 +8,12 @@ definition in the identifiers list the guides index owns; and the observation st
 
 ## What Changes
 
-- [the land guide](../../../docs/guides/land-and-publish.md) states that `--peer PEER` goes on the
+- [the land guide](../../../../docs/guides/land-and-publish.md) states that `--peer PEER` goes on the
   preview, naming a peer that can be read; the receipt fixes the choice and the apply command has
   no `--peer`. It also states that `no_run` blocks the observation (gap `hosted_run_missing`),
   and that `unknown` is the open state read again.
-- [the guides index](../../../docs/guides/README.md) defines `TREE_URL` in its identifiers list.
-- [the Changelog](../../../CHANGELOG.md) gains one `Unreleased` entry.
+- [the guides index](../../../../docs/guides/README.md) defines `TREE_URL` in its identifiers list.
+- [the Changelog](../../../../CHANGELOG.md) gains one `Unreleased` entry.
 - No specification, check or contributor command changes.
 
 ## Capabilities
