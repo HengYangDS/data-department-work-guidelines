@@ -42,15 +42,15 @@ responsibility.
 `data.md` already names five responsibilities: Domain, Production, Platform, Governance,
 Delivery. The modeling table, the worked change and Own Implementation use those names:
 
-| Old name | Name now |
-| --- | --- |
-| Business modeling owner (authorized domain owners) | domain owner |
-| Data-model owner | domain owner, with one named owner for shared definitions |
-| Development owner | production owner |
-| Technical owner | platform owner |
-| Product owner | governance owner |
-| Engineering owners | production and platform owners |
-| Professional owners | domain owners |
+| Old name                                           | Name now                                                  |
+| -------------------------------------------------- | --------------------------------------------------------- |
+| Business modeling owner (authorized domain owners) | domain owner                                              |
+| Data-model owner                                   | domain owner, with one named owner for shared definitions |
+| Development owner                                  | production owner                                          |
+| Technical owner                                    | platform owner                                            |
+| Product owner                                      | governance owner                                          |
+| Engineering owners                                 | production and platform owners                            |
+| Professional owners                                | domain owners                                             |
 
 Function names (development and production, platform engineering, product governance,
 operations and delivery) stay where they name a function from the nine-function table.
