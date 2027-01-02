@@ -1,7 +1,8 @@
 ## Why
 
-The local pending list `build/evidence/pending-guideline-faults.md`, recorded 2026-12-19 from the
-filmkit reading at `v11.1.0` (`2151d992`), named faults still present in the governance pages.
+The local pending list `build/evidence/pending-guideline-faults.md`, recorded 2026-12-19 from a
+source-faults reading at `v11.1.0` (`2151d992`), named faults still present in the governance
+pages.
 The head asked on 2027-01-02 to fix the items that still stand. Re-reading the current text
 leaves some already fixed and the rest below.
 
