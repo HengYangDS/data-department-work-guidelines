@@ -88,8 +88,8 @@ order:
 4. Work plans, provisional agreements, and personal preferences.
 
 Projects may clarify this order. Clarifying it does not grant the authority to
-waive an obligation; you must establish the authority to act and resolve any
-conflict before acting.
+waive an obligation; you must establish that authority and resolve any conflict
+before acting.
 
 An Agent, tool, or repository file cannot grant itself organizational
 authority to act.

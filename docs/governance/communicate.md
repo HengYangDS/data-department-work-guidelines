@@ -174,20 +174,21 @@ standard.
    must decide.
 
 > **Illustrative escalation:** “Do not admit the revised price history for this
-> historical simulation yet. The vendor changed earlier values, but we have not
-> verified when those values became knowable. Using today's file could make the
-> result depend on information unavailable at the simulated decision.
+> historical simulation yet. The vendor changed earlier values, and we have not
+> verified when those values became knowable; using today's file could make the
+> result depend on information unavailable at the simulated decision. The
+> latest safe decision time is the start of the release window.
 >
-> I have kept the file exploratory. I recommend leaving this historical result
-> out of the planned release while we obtain the earlier snapshot and correction
-> history and recheck availability. The release proceeds without this result;
-> it avoids presenting hindsight as point-in-time evidence. The alternative is
-> to reschedule this result, which delays it and requires a new deadline.
+> I have kept the file exploratory, and evidence gathering continues within
+> the existing delegation.
 >
-> The authorized decision owner for this use needs to choose between these
-> options before the release window. Evidence gathering continues within the
-> existing delegation; this use remains pending until the evidence supports it
-> and the owner admits it.”
+> I recommend leaving this historical result out of the planned release while we
+> obtain the earlier snapshot and correction history and recheck availability.
+> The release proceeds without this result, which avoids presenting hindsight as
+> point-in-time evidence. The alternative is to reschedule this result, which
+> delays it and requires a new deadline. The authorized decision owner for this
+> use must choose between these options before that time; this
+> use remains pending until the evidence supports it and the owner admits it.”
 
 ## Replace Vague Assurances with Checkable Statements
 

@@ -53,7 +53,7 @@ rule](charter.md#stop-and-escalate) says when it must stop instead.
 | ---------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | Task lead        | Clarify the goal and boundary; coordinate work, resources, and decisions. | Goal, boundary, risk, final judgment, end-to-end result, and escalation.                                                                 |
 | Decision owner   | Decide the matter within their authority to act.                          | Must record the decision and its reason as [analysis and decisions](decide.md#record-the-choice-and-next-action) requires.               |
-| Executing member | Decompose, delegate, implement, integrate, and verify.                    | Must understand and check Agent output before submission.                                                                                |
+| Executing member | Decompose, delegate, implement, integrate, and verify.                    | Submits only work checked as [Check Agent Output](#check-agent-output) requires.                                                         |
 | Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not make commitments on people's behalf; for its authority to act, see [two kinds of authority](charter.md#two-kinds-of-authority). |
 | Reviewer         | Carry out [independent review](charter.md#form-follows-risk).             | Should state findings and limits; review alone does not authorize action.                                                                |
 | Acceptor         | Confirm agreed completion when authorized.                                | Must make the acceptance decision after examining the actual work.                                                                       |
@@ -66,9 +66,6 @@ records](charter.md#roles-and-records).
 
 **The person who calls an Agent owns its context, permissions, verification, and
 result.**
-
-Submitting Agent-assisted work means the member has understood and checked the
-result and accepts responsibility for its consequences.
 
 ## Execute and Verify
 
@@ -84,9 +81,8 @@ result and accepts responsibility for its consequences.
 | Met        | The acceptor must accept the work, record acceptance, and hand off the result.               |
 
 These roles may belong to the same person under the conditions in [roles and
-records](charter.md#roles-and-records). People retain direction, authority to act,
-and responsibility; delegation and acceptance do not expand permission or transfer
-responsibility.
+records](charter.md#roles-and-records). Delegation and acceptance do not expand
+permission or transfer responsibility.
 
 ### Check Agent Output
 
@@ -121,8 +117,8 @@ model](decide.md#use-the-smallest-sufficient-model) before expanding detail;
 load only relevant material; and advance in reversible, verifiable steps within
 its authority to act and agreed scope, without incidental changes.
 
-Before making a change, it must check the [before acting](deliver.md#before-acting)
-preconditions. For extended or interrupted work, it
+Before making a change, it must check the conditions in
+[before acting](deliver.md#before-acting). For extended or interrupted work, it
 must keep the state needed to continue in the existing work record.
 
 Agent memory and output are [clues](charter.md#two-kinds-of-authority). The
