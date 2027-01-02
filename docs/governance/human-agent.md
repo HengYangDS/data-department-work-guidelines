@@ -121,8 +121,8 @@ model](decide.md#use-the-smallest-sufficient-model) before expanding detail;
 load only relevant material; and advance in reversible, verifiable steps within
 its authority to act and agreed scope, without incidental changes.
 
-Before making a change, it must check the [before acting](deliver.md#before-acting)
-preconditions. For extended or interrupted work, it
+Before making a change, it must check the conditions in
+[before acting](deliver.md#before-acting). For extended or interrupted work, it
 must keep the state needed to continue in the existing work record.
 
 Agent memory and output are [clues](charter.md#two-kinds-of-authority). The

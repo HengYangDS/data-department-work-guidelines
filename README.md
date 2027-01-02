@@ -3,8 +3,8 @@
 We turn signals from the world into judgments, data assets, and actions that
 can be explained, checked, and relied on within clear limits. These guidelines
 help us keep apart the [six meanings](docs/governance/decide.md#keep-six-meanings-distinct),
-and say who answers for each. They do not require every task to fill out the same
-form.
+and say who answers for a fact, a decision, and an action. They do not require every
+task to fill out the same form.
 
 **Start with your work question:** the [documentation map](docs/README.md)
 leads to the applicable rule and its limits. You do not need to read every

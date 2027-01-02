@@ -14,6 +14,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The charter again requires the authority to waive an obligation itself; the root README
+  says who answers for a fact, a decision and an action; and the human-agent page checks
+  the conditions in the before acting section (Change `fix-terms-review-findings`).
 - The consumer register records `architecture-publications` at `v11.6.0`, 2027-01-01 reply
   (Change `record-consumer-v11-6-0`).
 - The land guide puts `--peer PEER` on the retire preview only and calls `no_run` a blocking
