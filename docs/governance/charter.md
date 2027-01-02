@@ -18,15 +18,16 @@ Read [how to read a rule](#how-to-read-a-rule) before relying on any rule.
 action](#from-principle-to-action) leads to the topic for the work at hand, and
 [execution and delivery](deliver.md) to verifying a later result.
 
-Data work converts real-world signals into reliable judgments, data assets, and
-actions; a file acquired, a table produced, a report written, or a process
-started is an output along the way. These guidelines are a work-quality contract
+Data work converts real-world signals into judgments, data assets, and actions
+that can be explained, checked, and relied on within clear limits; a file
+acquired, a table produced, a report written, or a process started is an output
+along the way. These guidelines are a work-quality contract
 against four failures:
 
 - Disordered reasoning that confuses facts with choices.
 - Quick fixes that leave the underlying mechanism untouched.
 - Communication that leaves no one able to decide or act.
-- AI that produces more material without making judgment or outcomes more
+- Agents that produce more material without making judgment or outcomes more
   reliable.
 
 ## How to Read a Rule
@@ -53,10 +54,10 @@ not lead a team", binds like must, unless it continues a should or may.
 
 ## Stop and Escalate
 
-You must stop the affected action, and either ask an authorized person to
+You must stop the affected action, and either ask the decision owner to
 decide or escalate, when:
 
-- its subject or target, the authority or decision owner, the critical facts, or
+- its subject or target, the authority or decision owner, the decisive facts, or
   its consequences are unclear;
 - instructions materially conflict;
 - another person's unrecognized or uncommitted work, or work of unknown
@@ -142,9 +143,8 @@ conditions](data.md#admit-a-durable-data-asset).
 
 You should understand the situation and reason from evidence. You must use the
 minimum structure needed for a sound decision and a reliable result, without
-forcing reality into a single model. You must revise it when the evidence
-changes. Old approaches, tools, identities, documents, and sunk costs do not
-outrank new facts.
+forcing reality into a single model. You must revise the structure when the evidence changes. Old approaches, tools,
+documents, and sunk costs do not outrank new facts.
 
 Rules serve judgment, and forms, diagrams, meeting counts, and tool runs do not
 replace outcomes.

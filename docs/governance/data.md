@@ -26,14 +26,14 @@ establish its meaning, quality, permission, or reproducibility. You must keep
 the proposed use exploratory within its authorized scope until the evidence
 supports it.
 
-| Question                | What must be known                                                              |
-| ----------------------- | ------------------------------------------------------------------------------- |
-| Where did it come from? | Original source, acquisition method, source of truth, and authorization.        |
-| When was it knowable?   | Event, publication, collection, ingestion, and availability times.              |
-| What does it mean?      | Subject, fields, metric, granularity, units, states, and business meaning.      |
-| What changed it?        | Cleaning, mapping, revision, backfill, aggregation, and derivation.             |
-| How good is it?         | Completeness, accuracy, consistency, timeliness, stability, and anomaly limits. |
-| How may it be used?     | Use cases, permissions, limits, misuse risks, owner, and exit conditions.       |
+| Question                | What must be known                                                                                                             |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Where did it come from? | Original source, acquisition method, source of truth, and authorization.                                                       |
+| When was it knowable?   | Event, publication, collection, ingestion, and availability times; availability is when a value became accessible to its user. |
+| What does it mean?      | Subject, fields, metric, grain, units, states, and business meaning.                                                           |
+| What changed it?        | Cleaning, mapping, revision, backfill, aggregation, and derivation.                                                            |
+| How good is it?         | Completeness, accuracy, consistency, timeliness, stability, and anomaly limits.                                                |
+| How may it be used?     | Use cases, permissions, limits, misuse risks, owner, and exit conditions.                                                      |
 
 Data with unknown meaning, quality, or historical availability may be explored
 within an authorized scope, but must not be presented as a durable trusted
@@ -155,13 +155,13 @@ feed is a separate decision; the feed checks apply only if that feed is proposed
 For historical validity, the finding determines the next action:
 
 - **First availability is unknown.** Point-in-time validity remains unproved;
-  today's corrected series cannot establish what was knowable then. Obtain the
-  earlier snapshot and correction history; recheck availability before
-  requesting use admission.
+  today's corrected series cannot establish what was knowable then.
 - **First availability is later than the simulated decision.** Using that
   value as information available then is invalid for that earlier decision.
-  Replace or exclude that value and rerun affected results before requesting
-  use admission.
+
+Either finding leads to the replacement, exclusion, and rerunning that
+[Preserve the Historical Point of View](#preserve-the-historical-point-of-view)
+requires before requesting use admission.
 
 Keep the
 proposed historical use exploratory until its evidence supports that use and

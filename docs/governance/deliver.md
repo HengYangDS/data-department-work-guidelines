@@ -18,11 +18,12 @@ conditions](#close-the-work).
 ## Before Acting
 
 You must make the commitment, owner, and completion condition visible first. A lower risk level shortens the form;
-every link from the authorized person to acceptance stays required. [Stop and
+every link from the decision owner to acceptance stays required. [Stop and
 escalate](charter.md#stop-and-escalate) says when to stop.
 
-> Authorized person and subject → commitment and boundary → bounded action →
-> current evidence → bounded claim → acceptance and learning.
+A commitment runs from the decision owner and subject through the commitment and
+boundary, bounded action, current evidence, and bounded claim to acceptance and
+learning.
 
 These questions make the commitment visible:
 
@@ -56,8 +57,8 @@ You must not say “complete” unless **all** conditions hold:
 - Every completion criterion is satisfied.
 - Current verification matching the claim has run and passed.
 - Risks, limits, uncovered cases, and follow-up ownership are recorded.
-- The agreed [lifecycle state](#report-the-state-reached) is reached.
-- When human acceptance is required, an authorized person has accepted the
+- The agreed [delivery state](#report-the-state-reached) is reached.
+- When human acceptance is required, an authorized acceptor has accepted the
   result.
 
 For L1 and L2 work, you must leave the material decision, actual result, limits,

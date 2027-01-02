@@ -38,11 +38,12 @@ answers are recorded.
 
 You must name the time, cost, compliance, technical, and resource constraints.
 
-[Stop and escalate](charter.md#stop-and-escalate) says when to stop.
-**Explain which judgment the information you collect could change.**
+You must explain which judgment the information you collect could change.
 
-For [L1 and L2 work](charter.md#form-follows-risk), you should make six
-boundaries explicit:
+[Stop and escalate](charter.md#stop-and-escalate) says when to stop.
+
+For [L1 and L2 work](charter.md#form-follows-risk), you should state the
+answers above against six boundaries:
 
 - **Subject:** The system, data, people, or decision.
 - **Scope:** What is in and out.
@@ -63,7 +64,7 @@ its row lists.
 | Hypothesis | What explanation remains untested?          | What observation could refute it.                 |
 | Inference  | What follows from which facts and premises? | Reasoning and alternative explanations.           |
 | Judgment   | How is the result evaluated?                | Criterion, confidence, and limits.                |
-| Decision   | What did the authorized person choose?      | Decision owner, trade-off, and revisit condition. |
+| Decision   | What did the decision owner choose?         | Decision owner, trade-off, and revisit condition. |
 | Action     | Who will do what?                           | Owner, deadline, and completion condition.        |
 
 Besides the [leads](charter.md#two-kinds-of-authority) that the charter lists,
@@ -152,7 +153,7 @@ You should check the reasoning for:
 - **Recommend:** You should state the premises, strongest objection, first step
   if chosen, and revisit trigger.
 
-Only the authorized person decides.
+Only the decision owner decides.
 
 ### Record the Choice and Next Action
 
@@ -173,10 +174,9 @@ readiness from the state of execution:
 | State    | Say and do                                                                                         |
 | -------- | -------------------------------------------------------------------------------------------------- |
 | Ready    | Ready for the authorized owner's decision, not approved or accepted.                               |
-| Blocked  | You must name the unacceptable gap, owner, and condition for release.                              |
+| Blocked  | You must name the unacceptable gap, owner, and condition for lifting the block.                    |
 | Deferred | You must name the missing information or timing condition, how to resolve it, and when to revisit. |
 
 “Agreed in principle,” “keep looking,” and “continue progressing” are not
-decisions. You must correct a conclusion when new facts overturn it rather than
-protecting sunk costs or earlier wording. Once action begins, use [execution and
+decisions. Once action begins, use [execution and
 delivery](deliver.md) for dependencies, verification, and completion claims.

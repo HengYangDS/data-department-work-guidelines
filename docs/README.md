@@ -54,8 +54,8 @@ the same guidance; each topic owns its rules and points to the related work.
 - [Prepare an update or request](governance/communicate.md#structure-an-important-update):
   Give the recipient a clear conclusion, basis, impact, request, and next step.
   - Decision document: [Structure it](governance/communicate.md#structure-a-decision-document).
-  - Meeting: [Make it produce
-    decisions](governance/communicate.md#make-meetings-produce-decisions).
+  - Meeting: [Make it produce a decision or a named
+    change](governance/communicate.md#make-meetings-produce-a-decision-or-a-named-change).
   - Before sending: [Review it](governance/communicate.md#review-before-sending).
 - [Escalate a risk](governance/communicate.md#escalate-risk-in-four-parts) before it
   causes harm.
@@ -79,7 +79,8 @@ the same guidance; each topic owns its rules and points to the related work.
 - [Improve a practice](governance/evolve.md#admit-practices-and-prevent-recurrence):
   Propose a practice with its need, cost, trial, and owner; the department head
   or an appointed guideline maintainer admits it on evidence of net benefit and
-  retires a practice that costs more than it returns.
+  retires a practice that costs more than it returns; a necessary safeguard
+  holds without waiting for that admission.
   - Critical risks: [Review them](governance/evolve.md#review-critical-risks).
   - Review rhythm: Adjust the
     [review cadence](governance/evolve.md#cadence-and-responsibilities).

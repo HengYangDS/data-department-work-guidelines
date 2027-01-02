@@ -51,6 +51,7 @@ rule](charter.md#stop-and-escalate) says when it must stop instead.
 | Role             | May do                                                                    | Retained duty or limit                                                                                                            |
 | ---------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Task lead        | Clarify the goal and boundary; coordinate work, resources, and decisions. | Goal, boundary, risk, final judgment, end-to-end result, and escalation.                                                          |
+| Decision owner   | Decide the matter within their authority.                                 | Must record the decision and its reason as [analysis and decisions](decide.md#record-the-choice-and-next-action) requires.        |
 | Executing member | Decompose, delegate, implement, integrate, and verify.                    | Must understand and check Agent output before submission.                                                                         |
 | Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not make commitments on people's behalf; for its authority, see [two kinds of authority](charter.md#two-kinds-of-authority). |
 | Reviewer         | Carry out [independent review](charter.md#form-follows-risk).             | Should state findings and limits; review alone does not authorize action.                                                         |
@@ -108,8 +109,9 @@ that work.
 ## Agent Execution
 
 An Agent must first confirm the task, target, current state, responsible person,
-and applicable local rules; repository work also requires the exact root. It
-must make the goal, scope, non-goals, and completion condition clear. It should
+and applicable local rules; repository work also starts at the [Agent
+entry](../../AGENTS.md) and requires the exact root. It must make the goal,
+scope, non-goals, and completion condition clear. It should
 restate them when needed to resolve ambiguity or keep collaborators aligned.
 
 It keeps the [six meanings](decide.md#keep-six-meanings-distinct) distinct as
@@ -176,5 +178,4 @@ You must end with the next action, stated with what the Action row of the [six
 meanings](decide.md#keep-six-meanings-distinct) lists.
 
 On interruption, you must preserve state, uncommitted work, attempts and
-failures, the recovery entry, and retries known to be ineffective. Repository
-Agents also start at the [Agent entry](../../AGENTS.md).
+failures, the recovery steps, and retries known to be ineffective.

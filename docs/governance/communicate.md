@@ -19,8 +19,8 @@ proposal, and [escalation](#escalate-risk-in-four-parts) for an unresolved risk.
 You should answer the reader's actual need before recounting the entire process.
 When the [stop rule](charter.md#stop-and-escalate) applies, you must follow it
 and say what makes it apply before asking anyone to act. You must not request
-action beyond your authority. You should test whether an independent reader can
-identify the basis, limits, and request.
+action beyond your authority. You should test whether a reader outside the work can
+restate the conclusion, basis, limits, and next action without filling gaps.
 
 You must state the purpose of the exchange before presenting the detail.
 
@@ -46,14 +46,13 @@ You must state the purpose of the exchange before presenting the detail.
 - **Next action:** You must state it with what the Action row of the [six
   meanings](decide.md#keep-six-meanings-distinct) lists.
 
-You should answer a question first, then explain. You must say “I don't know”
-when that is true. You must revise a position immediately when new evidence
-overturns it; you must not hide the point behind jargon or background.
+You must say “I don't know” when that is true. You must not hide the point
+behind jargon or background.
 
 In a follow-up, you keep the discussion's terms as [analysis and
 decisions](decide.md#keep-six-meanings-distinct) requires.
 
-## Make Meetings Produce Decisions
+## Make Meetings Produce a Decision or a Named Change
 
 Before a meeting, you should name the question, necessary participants, and
 inputs; you should not meet for work that can be resolved asynchronously. To
@@ -62,9 +61,7 @@ supply no necessary fact, hold no decision authority, and own no action.
 
 In the meeting, you should align facts and definitions before comparing options.
 When the discussion drifts, you must return to the question that needs a
-decision. You should locate disagreement in facts, inference, values, resources,
-or authority.
-
+decision.
 Afterward, you should keep the conclusion and basis, must keep the decisions and
 actions, and should keep the open points and risks. You must record each
 decision as [analysis and
@@ -76,8 +73,8 @@ remaining question. You must not present understanding as approval or activity
 as resolution.
 
 You should challenge propositions, evidence, and costs, not personalities or
-motives. You should distinguish disagreement about a fact from disagreement
-about an inference, and both from a different risk preference despite shared
+motives. You should locate disagreement in facts, inference, values, resources,
+or authority, and distinguish a different risk preference despite shared
 reasoning.
 
 ## Write for Fidelity, Clarity, and Elegance
@@ -156,15 +153,14 @@ limits, and requested action easy to find.
 Before sending, you should check the title, first screen, sources,
 counterexamples, terminology, [classification
 basis](decide.md#use-the-smallest-sufficient-model), and causal chain; a
-timeline alone does not prove cause. You should ask whether a reader outside the
-work can restate the conclusion, basis, limits, and next action without filling
-gaps. You should link to an existing source of truth rather than copying it.
+timeline alone does not prove cause. You should link to an existing source of truth rather than copying it.
 
 You must revise every sentence that does not help the reader understand, judge,
 or act. You must keep examples, qualifications, and transitions that carry
 meaning. You must not keep a shorter version unless it preserves the facts,
-reasoning, limits, responsibilities, and expressive quality. Do not adopt a
-deletion fraction or a fixed document shape as a writing standard.
+reasoning, limits, and responsibilities, and the text's clarity and elegance.
+Do not adopt a fixed share of deletions or a fixed document shape as a writing
+standard.
 
 ## Escalate Risk in Four Parts
 
