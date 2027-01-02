@@ -27,5 +27,5 @@ The first entry names the eight pages of `54afa58e`; the second names the five p
 
 ## Risks / Trade-offs
 
-- A misdescribed entry could still omit an edit → each page list is taken from the commit's own
-  `--stat` output.
+- An entry with the wrong attribution could still omit an edit → each page list is taken from
+  the commit's own `--stat` output.
