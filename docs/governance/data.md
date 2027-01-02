@@ -298,9 +298,7 @@ If the report's migration or approved withdrawal is unverified, retirement remai
 when local tests pass. You must retain only the old interface and recovery material needed for that
 named dependency, with a resolution action and revisit time. After acceptance and the required
 release and exit decisions, retire the replaced live interface, and verify that the report uses the
-successor or is no longer an active consumer under the authorized decision. An Agent may trace
-dependencies, compare joins, and prepare migration evidence within its delegation; it cannot
-supply the missing acceptance or permission.
+successor or is no longer an active consumer under the authorized decision.
 
 ### Own Implementation and Verification
 

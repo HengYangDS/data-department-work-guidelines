@@ -9,8 +9,9 @@ answers for each. They do not require every task to fill out the same form.
 leads to the applicable rule and its limits. You do not need to read every
 topic first.
 
-The same care applies to expression, as [the definition of fidelity, clarity,
-and elegance](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance) sets out.
+The guidelines' standard for expression is the same, as [the definition of
+fidelity, clarity, and elegance](docs/governance/communicate.md#write-for-fidelity-clarity-and-elegance)
+sets out.
 
 This is a documentation repository. Members and Agents can read and use the
 guidelines without installing software. An Agent working in another project can

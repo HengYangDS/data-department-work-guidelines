@@ -170,7 +170,8 @@ claim](deliver.md#evidence-sets-the-limit-of-the-claim) must answer.
 
 Partial work names its affected scope and the delivery state reached.
 [Deferral](decide.md#decision-readiness) is a decision state; you must record it
-as that topic requires. Neither label replaces a completion check. You must
+as that topic requires. Neither a partial-work report nor a deferral replaces a
+completion check. You must
 state what remains incomplete and should state why; you should distinguish a
 missing dependency from work that has not been attempted.
 

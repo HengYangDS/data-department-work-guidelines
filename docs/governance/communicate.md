@@ -196,13 +196,10 @@ assurances with statements that another person can check:
 | --------------------------- | ------------------------------------------------------------------ |
 | “Actively progressing”      | Actual changes, current blocker, next milestone, and time.         |
 | “Probably fine”             | What passed verification, remaining risk, and confidence.          |
-| “As soon as possible”       | Owner, deadline, and escalation if that deadline is missed.        |
+| “As soon as possible”       | Owner, deadline, escalation owner, and when to involve them.       |
 | “Everyone basically agrees” | Who agreed, who objects, and who has decision authority.           |
 | “It's complicated”          | Which subjects, dependencies, conflicts, or unknowns matter.       |
 | “The Agent analyzed it”     | Its facts, the member's verification, and the conclusion's limits. |
-
-If a deadline may be missed, you must name the escalation owner and the
-condition for involving them before the delay causes harm.
 
 For a completion report, you must also follow the evidence boundary in
 [execution and delivery](deliver.md). If the problem itself is still undefined,

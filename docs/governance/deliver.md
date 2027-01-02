@@ -60,16 +60,17 @@ You must not say “complete” unless **all** conditions hold:
 - The agreed [delivery state](#report-the-state-reached) is reached.
 - When human acceptance is required, an authorized acceptor has accepted the
   result.
+- For [L1 or L2](charter.md#form-follows-risk) or repeated work, the necessary
+  test, monitor, rule, or recovery path is left in the existing system of
+  responsibility.
 
 For L1 and L2 work, you must leave the material decision, actual result, limits,
 and remaining owner in the existing work record. Without a reviewable record,
 you must not say the organization has learned from the work.
 
-Before calling [L1 or L2](charter.md#form-follows-risk) or repeated work
-complete, you must leave the necessary test, monitor, rule, or recovery path in
-the existing system of responsibility so the next occurrence is found earlier
-and judged more easily. You should not create an unconsumed evidence directory
-or report to prove effort.
+Such a path lets the next occurrence be found earlier and judged more easily.
+You should not create an unconsumed evidence directory or report to prove
+effort.
 
 For data delivery, see
 [data quality and adoption](data.md); for this repository's source lifecycle,
