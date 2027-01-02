@@ -24,13 +24,13 @@ restate the conclusion, basis, limits, and next action without filling gaps.
 
 You must state the purpose of the exchange before presenting the detail.
 
-| Purpose     | Desired result                                                                  |
-| ----------- | ------------------------------------------------------------------------------- |
-| Synchronize | A shared understanding of the same subject and facts.                           |
-| Discuss     | A better model, counterexamples, and feasible options.                          |
-| Decide      | An authorized choice among options against explicit criteria.                   |
+| Purpose     | Desired result                                                                         |
+| ----------- | -------------------------------------------------------------------------------------- |
+| Synchronize | A shared understanding of the same subject and facts.                                  |
+| Discuss     | A better model, counterexamples, and feasible options.                                 |
+| Decide      | An authorized choice among options against explicit criteria.                          |
 | Escalate    | Help with an authority to act, resource, or risk gap before work stalls or harm grows. |
-| Review      | An explanation of the mechanism and what to keep, change, or discard.           |
+| Review      | An explanation of the mechanism and what to keep, change, or discard.                  |
 
 ### Structure an Important Update
 

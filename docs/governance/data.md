@@ -189,7 +189,7 @@ nine.
 | Platform engineering       | 平台工程 | Vertical   | The shared data platform, as the capability center: ingestion and landing, processing and warehousing, data-governance tooling, evaluation support for data science, and internal tools.                           |
 | Infrastructure             | 基础设施 | Vertical   | The resource center: compute (including AI compute), storage, network, and cloud resources, with their capacity, reliability, and cost.                                                                            |
 | Paradigm research          | 范式研究 | Horizontal | The department's technical direction, such as agents and big data.                                                                                                                                                 |
-| Product governance         | 产品治理 | Horizontal | Data services and products: their value, use admission, permissions, and exit.                                                                                                                                         |
+| Product governance         | 产品治理 | Horizontal | Data services and products: their value, use admission, permissions, and exit.                                                                                                                                     |
 | Operations and delivery    | 运营交付 | Horizontal | Department operations, priorities, resources and dependencies, and the delivery of projects.                                                                                                                       |
 
 The [decision owner](charter.md#roles-and-records) must assign responsibility

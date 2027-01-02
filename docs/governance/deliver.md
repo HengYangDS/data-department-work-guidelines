@@ -136,7 +136,7 @@ When a data error, production failure, or permission or compliance breach
 threatens data, production, downstream use, or compliance:
 
 1. **Whoever discovers it** takes containment steps within their existing
-authority to act and notifies the responsible data or production owner: the [domain
+   authority to act and notifies the responsible data or production owner: the [domain
    or production owner](data.md#ownership-and-change-boundaries) of the affected
    data, who can differ from the person in step 2. Whoever discovers it also
    notifies the person in step 2.

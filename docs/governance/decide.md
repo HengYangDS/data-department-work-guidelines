@@ -58,14 +58,14 @@ answers above in six parts:
 You must keep these six meanings distinct, and you should state with each what
 its row lists.
 
-| Statement  | Question it answers                         | State with it                                     |
-| ---------- | ------------------------------------------- | ------------------------------------------------- |
-| Fact       | What was observed?                          | Source, subject, time, and scope.                 |
-| Hypothesis | What explanation remains untested?          | What observation could refute it.                 |
-| Inference  | What follows from which facts and premises? | Reasoning and alternative explanations.           |
-| Judgment   | How is the result evaluated?                | Criterion, confidence, and limits.                |
-| Decision   | What was chosen?                            | Decision owner, trade-off, and revisit trigger.   |
-| Action     | Who will do what?                           | Owner, deadline, and completion condition.        |
+| Statement  | Question it answers                         | State with it                                   |
+| ---------- | ------------------------------------------- | ----------------------------------------------- |
+| Fact       | What was observed?                          | Source, subject, time, and scope.               |
+| Hypothesis | What explanation remains untested?          | What observation could refute it.               |
+| Inference  | What follows from which facts and premises? | Reasoning and alternative explanations.         |
+| Judgment   | How is the result evaluated?                | Criterion, confidence, and limits.              |
+| Decision   | What was chosen?                            | Decision owner, trade-off, and revisit trigger. |
+| Action     | Who will do what?                           | Owner, deadline, and completion condition.      |
 
 Besides the [clues](charter.md#two-kinds-of-authority) that the charter lists,
 “this is usually true” is a clue, not a verified fact. Within a discussion and
