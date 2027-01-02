@@ -14,7 +14,8 @@ The [task map](../README.md) routes a work question to the section that answers 
 route inventory. This page is the directory entry for the policy home and names the eight topics
 by subject only.
 
-- [Charter](charter.md): authority, the stop rule, how to read a rule, roles and records, risk
+- [Charter](charter.md): the two kinds of authority, the stop rule, how to read a rule, roles
+  and records, risk
   levels, and stewardship of these guidelines.
 - [Decide](decide.md): framing a decision, the six meanings, the smallest sufficient model,
   comparable choices, and diagnosing a failure.

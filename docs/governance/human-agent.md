@@ -28,8 +28,8 @@ authorization.
 
 A delegation of [L1 or L2 work](charter.md#form-follows-risk) states:
 
-- **Purpose and scope:** Goal, decision it supports, current authorities and
-  fact sources, subject, scope, and non-goals.
+- **Purpose and scope:** Goal, decision it supports, current authority to act
+  and sources of truth, subject, scope, and non-goals.
 - **Deliverable:** Format, destination, audience, and level of detail.
 - **Constraints and permissions:** Time, security, compatibility, and cost
   limits; permitted and forbidden actions.
@@ -39,8 +39,8 @@ A delegation of [L1 or L2 work](charter.md#form-follows-risk) states:
 A low-risk task can be stated briefly. A high-risk one names the owner, recovery
 path, and who approves irreversible actions.
 
-If missing context does not materially affect direction, safety, or authority,
-the Agent should continue with reasonable stated assumptions; the [stop
+If missing context does not materially affect direction, safety, or authority
+to act, the Agent should continue with reasonable stated assumptions; the [stop
 rule](charter.md#stop-and-escalate) says when it must stop instead.
 
 > **Illustrative delegation:** “Compare the vendor's earlier and revised price
@@ -52,9 +52,9 @@ rule](charter.md#stop-and-escalate) says when it must stop instead.
 | Role             | May do                                                                    | Retained duty or limit                                                                                                            |
 | ---------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Task lead        | Clarify the goal and boundary; coordinate work, resources, and decisions. | Goal, boundary, risk, final judgment, end-to-end result, and escalation.                                                          |
-| Decision owner   | Decide the matter within their authority.                                 | Must record the decision and its reason as [analysis and decisions](decide.md#record-the-choice-and-next-action) requires.        |
+| Decision owner   | Decide the matter within their authority to act.                          | Must record the decision and its reason as [analysis and decisions](decide.md#record-the-choice-and-next-action) requires.        |
 | Executing member | Decompose, delegate, implement, integrate, and verify.                    | Must understand and check Agent output before submission.                                                                         |
-| Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not make commitments on people's behalf; for its authority, see [two kinds of authority](charter.md#two-kinds-of-authority). |
+| Agent            | Search, reason, draft, implement, test, review, and present options.      | Must not make commitments on people's behalf; for its authority to act, see [two kinds of authority](charter.md#two-kinds-of-authority). |
 | Reviewer         | Carry out [independent review](charter.md#form-follows-risk).             | Should state findings and limits; review alone does not authorize action.                                                         |
 | Acceptor         | Confirm agreed completion when authorized.                                | Must make the acceptance decision after examining the actual work.                                                                |
 
@@ -84,17 +84,17 @@ result and accepts responsibility for its consequences.
 | Met        | The acceptor must accept the work, record acceptance, and hand off the result.               |
 
 These roles may belong to the same person under the conditions in [roles and
-records](charter.md#roles-and-records). People retain direction, authority, and
-responsibility; delegation and acceptance do not expand permission or transfer
+records](charter.md#roles-and-records). People retain direction, authority to act,
+and responsibility; delegation and acceptance do not expand permission or transfer
 responsibility.
 
 ### Check Agent Output
 
 A member checks the actual work behind the Agent's prose summary:
 
-- The member must confirm the correct authority and current state, true and
-  complete current inputs, and clear separation of assumptions, inferences, and
-  judgments.
+- The member must confirm the correct authority to act and current state, true
+  and complete current inputs, and clear separation of the [six
+  meanings](decide.md#keep-six-meanings-distinct).
 - The member must compare actual changes with the agreed and reported scope and
   must inspect counterexamples, risks, non-goals, and uncovered cases.
 - The member must confirm that verification actually ran against the current
@@ -104,7 +104,7 @@ A member checks the actual work behind the Agent's prose summary:
   ownership.
 
 Even checked Agent output becomes a durable team fact only when
-its underlying source and limits are recorded in the authoritative system for
+its underlying source and limits are recorded in the source of truth for
 that work.
 
 ## Agent Execution
@@ -119,13 +119,13 @@ It keeps the [six meanings](decide.md#keep-six-meanings-distinct) distinct as
 analysis and decisions requires. It must build the [smallest sufficient
 model](decide.md#use-the-smallest-sufficient-model) before expanding detail;
 load only relevant material; and advance in reversible, verifiable steps within
-its authority and agreed scope, without incidental changes.
+its authority to act and agreed scope, without incidental changes.
 
 Before making a change, it must check the [before acting](deliver.md#before-acting)
 preconditions. For extended or interrupted work, it
 must keep the state needed to continue in the existing work record.
 
-Agent memory and output are [leads](charter.md#two-kinds-of-authority). The
+Agent memory and output are [clues](charter.md#two-kinds-of-authority). The
 Agent must check a source against the original, version, time, and applicable
 scope, and check whether the inputs are complete enough for the decision.
 

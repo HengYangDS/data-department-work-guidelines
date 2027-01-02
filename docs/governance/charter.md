@@ -57,7 +57,7 @@ not lead a team", binds like must, unless it continues a should or may.
 You must stop the affected action, and either ask the decision owner to
 decide or escalate, when:
 
-- its subject or target, the authority or decision owner, the decisive facts, or
+- its subject or target, the authority to act or decision owner, the decisive facts, or
   its consequences are unclear;
 - instructions materially conflict;
 - another person's unrecognized or uncommitted work, or work of unknown
@@ -73,7 +73,7 @@ boundary rule below applies as well.
 When one of the [four non-negotiable boundaries](#four-non-negotiable-boundaries)
 would be crossed, you must stop the affected action, make the threatened
 crossing visible, and escalate. If one has been breached, you must stop the
-affected action, disclose it, correct it within your authority, and escalate
+affected action, disclose it, correct it within your authority to act, and escalate
 according to risk.
 
 ## Two Kinds of Authority
@@ -84,26 +84,26 @@ order:
 1. Law, regulation, security requirements, and mandatory company policy.
 2. Within those boundaries, the explicit decision of the authorized owner for
    the current matter.
-3. Effective contracts, policies, specifications, and decision records.
+3. Effective agreements, policies, specifications, and decision records.
 4. Work plans, provisional agreements, and personal preferences.
 
-Projects may clarify this order. Clarifying it does not grant waiver authority;
-you must establish the authority to waive an obligation and resolve any conflict
-before acting.
+Projects may clarify this order. Clarifying it does not grant the authority to
+waive an obligation; you must establish the authority to act and resolve any
+conflict before acting.
 
-An Agent, tool, or repository file cannot grant organizational authority to
-itself.
+An Agent, tool, or repository file cannot grant itself organizational
+authority to act.
 
 **Authority about facts** answers what can establish what is true. You should
-prefer primary records and repeatable observations with a source, time, subject,
-and scope. Analysis and formal records must trace back to their original basis.
+prefer the source of truth and repeatable observations with a source, time,
+subject, and scope. Analysis and formal records must trace back to their original basis.
 Secondhand accounts, caches, generated views, Agent output, and memory are
-leads, not verified facts. Authority to act cannot make a false fact true;
+clues, not verified facts. Authority to act cannot make a false fact true;
 factual evidence does not itself grant permission to act.
 
 If an authorized request conflicts with verified facts, you must report the
 conflict and its impact. You must not alter the record or silently act as if
-either authority had overridden the other.
+either kind of authority had overridden the other.
 
 Project rules may refine sources of truth, permissions, and acceptance. They
 should link to these guidelines rather than restate shared rules. If they
@@ -179,8 +179,8 @@ default lead arrangement for cross-domain work.
 
 ## Roles and Records
 
-The **decision owner** is the person whose authority, in the order under [two
-kinds of authority](#two-kinds-of-authority), covers the decision at hand: the
+The **decision owner** is the person whose authority to act, in the order under
+[two kinds of authority](#two-kinds-of-authority), covers the decision at hand: the
 authorized owner for the current matter. The topics also call this person the
 authorized owner or the authorized decision owner.
 
@@ -188,8 +188,8 @@ The **work record** is the record the team already keeps for the work, such as
 its ticket, review, project document, or product record.
 
 A task lead, decision owner, and acceptor may be the same person when policy,
-authority, and risk permit; you must not infer one role's authority from
-another. The roles in delegated work are set out in [human–AI
+authority to act, and risk permit; you must not infer one role's authority to act
+from another. The roles in delegated work are set out in [human–AI
 collaboration](human-agent.md#set-the-delegation-boundary).
 
 ## From Principle to Action

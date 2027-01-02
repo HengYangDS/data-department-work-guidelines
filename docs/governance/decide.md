@@ -64,11 +64,11 @@ its row lists.
 | Hypothesis | What explanation remains untested?          | What observation could refute it.                 |
 | Inference  | What follows from which facts and premises? | Reasoning and alternative explanations.           |
 | Judgment   | How is the result evaluated?                | Criterion, confidence, and limits.                |
-| Decision   | What was chosen?                            | Decision owner, trade-off, and revisit condition. |
+| Decision   | What was chosen?                            | Decision owner, trade-off, and revisit trigger.   |
 | Action     | Who will do what?                           | Owner, deadline, and completion condition.        |
 
-Besides the [leads](charter.md#two-kinds-of-authority) that the charter lists,
-“this is usually true” is a lead, not a verified fact. Within a discussion and
+Besides the [clues](charter.md#two-kinds-of-authority) that the charter lists,
+“this is usually true” is a clue, not a verified fact. Within a discussion and
 its follow-ups, you must keep its terms unchanged: the subject, definitions,
 criteria, and time cutoff; if a change is necessary, you must say what changed
 and why before answering.

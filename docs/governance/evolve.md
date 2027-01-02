@@ -37,7 +37,7 @@ admit a practice, and must require a bounded trial, a responsible owner, and
 evidence of net benefit from the proposed practice.
 
 Necessary safeguards must not wait for an incident or practice admission. You
-must meet the applicable obligation within existing authority; you must use the
+must meet the applicable obligation within existing authority to act; you must use the
 trial to choose and verify a proportionate implementation, not to decide whether
 the obligation applies.
 
@@ -72,7 +72,7 @@ need not become department practice; if it does, the admission conditions above
 still apply. You must choose the [lightest form sufficient for the
 risk](decide.md#diagnose-a-failure-and-its-prevention-gap). You should keep it
 findable, usable, and maintained at its existing owner. You should link to an
-existing authority rather than copying it.
+existing source of truth rather than copying it.
 
 Specific rule changes still follow [Contributing](../../CONTRIBUTING.md), and a
 claim that they are adopted follows [execution and
@@ -92,13 +92,13 @@ cannot offset these hard risks:
 
 - A breach of any of the [four non-negotiable
   boundaries](charter.md#four-non-negotiable-boundaries), or Agent output taken
-  as fact or as authority, contrary to the [two kinds of
+  as fact or as authority to act, contrary to the [two kinds of
   authority](charter.md#two-kinds-of-authority).
 - Rhetoric or activity counts in place of reasoning and results.
 - Repeated manual rescue without a mechanism to prevent recurrence.
 
 A member should reliably carry critical responsibilities within their competence
-and authority, without depending on repeated rescue. Required review and
+and authority to act, without depending on repeated rescue. Required review and
 acceptance still apply.
 
 You must not call a result exceptional unless it produces evidenced net benefit,
@@ -124,21 +124,21 @@ You should watch the work from three angles:
   out of bounds; growth from guided execution toward independent judgment;
   and whether a new mechanism lowers total cost.
 
-For every metric, you should first name the decision it supports, its fact
-source, period, boundary, and how it could be gamed. No local metric may stand for
+For every metric, you should first name the decision it supports, its source
+of truth, period, boundary, and how it could be gamed. No local metric may stand for
 the overall value of work or a system. You must investigate anomalies through cases and
 mechanisms; you must not equate them directly with individual performance.
 
 ## Cadence and Responsibilities
 
 For every L1 or L2 task, you must align the subject and success condition at the
-start, recheck facts, options, and authority at material decisions or changed
+start, recheck facts, options, and authority to act at material decisions or changed
 risk, verify at the end, and preserve a handoff when interrupted. You must
 escalate high-risk signals when observed; a calendar must not delay containment
 or a decision.
 
 The department head or appointed guideline maintainer owns a regular review
-rhythm and must maintain it. The owner should use these defaults during active
+cadence and must maintain it. The owner should use these defaults during active
 work:
 
 | Review                          | Default interval | Required result                                                                                                                                                     |

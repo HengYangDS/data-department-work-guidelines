@@ -15,7 +15,8 @@ the same guidance; each topic owns its rules and points to the related work.
 
 ## Direction and Decisions
 
-- [Establish authority](governance/charter.md#two-kinds-of-authority): Identify who may act
+- [Establish the two kinds of authority](governance/charter.md#two-kinds-of-authority):
+  Identify who may act
   and which facts are authoritative.
   - What must be protected: The
     [four non-negotiable boundaries](governance/charter.md#four-non-negotiable-boundaries).
@@ -25,7 +26,7 @@ the same guidance; each topic owns its rules and points to the related work.
   constraints.
   - Facts and hypotheses: [Keep six meanings
     distinct](governance/decide.md#keep-six-meanings-distinct).
-  - Options and revisit conditions: [Make the choice
+  - Options and revisit triggers: [Make the choice
     comparable](governance/decide.md#make-the-choice-comparable-and-actionable).
 - [Diagnose a failure](governance/decide.md#diagnose-a-failure-and-its-prevention-gap):
   Explain the cause, why it escaped prevention or detection, and how to verify
@@ -39,7 +40,7 @@ the same guidance; each topic owns its rules and points to the related work.
   - Historical research: Preserve the
     [historical point of view](governance/data.md#preserve-the-historical-point-of-view).
 - [Change shared or production data](governance/data.md#change-shared-or-production-data):
-  Check authority, replay, tests, release and recovery, permissions, and stop
+  Check authority to act, replay, tests, release and recovery, permissions, and stop
   conditions before a controlled change.
   - Shared definitions: Assign
     [modeling and lifecycle decisions](governance/data.md#assign-modeling-and-lifecycle-decisions).
@@ -82,8 +83,8 @@ the same guidance; each topic owns its rules and points to the related work.
   retires a practice that costs more than it returns; a necessary safeguard
   holds without waiting for that admission.
   - Critical risks: [Review them](governance/evolve.md#review-critical-risks).
-  - Review rhythm: Adjust the
-    [review cadence](governance/evolve.md#cadence-and-responsibilities).
+  - Review cadence: [Cadence and
+    responsibilities](governance/evolve.md#cadence-and-responsibilities).
 
 ## Follow the Work Through
 

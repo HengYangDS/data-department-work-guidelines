@@ -19,7 +19,7 @@ proposal, and [escalation](#escalate-risk-in-four-parts) for an unresolved risk.
 You should answer the reader's actual need before recounting the entire process.
 When the [stop rule](charter.md#stop-and-escalate) applies, you must follow it
 and say what makes it apply before asking anyone to act. You must not request
-action beyond your authority. You should test whether a reader outside the work can
+action beyond your authority to act. You should test whether a reader outside the work can
 restate the conclusion, basis, limits, and next action without filling gaps.
 
 You must state the purpose of the exchange before presenting the detail.
@@ -29,12 +29,13 @@ You must state the purpose of the exchange before presenting the detail.
 | Synchronize | A shared understanding of the same subject and facts.                           |
 | Discuss     | A better model, counterexamples, and feasible options.                          |
 | Decide      | An authorized choice among options against explicit criteria.                   |
-| Escalate    | Help with an authority, resource, or risk gap before work stalls or harm grows. |
+| Escalate    | Help with an authority to act, resource, or risk gap before work stalls or harm grows. |
 | Review      | An explanation of the mechanism and what to keep, change, or discard.           |
 
 ### Structure an Important Update
 
-- **Conclusion or present state:** You should lead with the answer. A status
+- **Conclusion or [delivery state](deliver.md#report-the-state-reached):** You
+  should lead with the answer. A status
   update names what changed since the previous report, not how much activity
   occurred.
 - **Basis and impact:** You must give the decisive facts needed for the
@@ -57,7 +58,7 @@ decisions](decide.md#keep-six-meanings-distinct) requires.
 Before a meeting, you should name the question, necessary participants, and
 inputs; you should not meet for work that can be resolved asynchronously. To
 spare people's time, you should not invite someone only out of courtesy if they
-supply no necessary fact, hold no decision authority, and own no action.
+supply no necessary fact, hold no authority to act, and own no action.
 
 In the meeting, you should align facts and definitions before comparing options.
 When the discussion drifts, you must return to the question that needs a
@@ -74,8 +75,8 @@ as resolution.
 
 You should challenge propositions, evidence, and costs, not personalities or
 motives. You should locate disagreement in facts, inference, values, resources,
-or authority, and distinguish these from a different risk preference despite
-shared reasoning.
+or authority to act, and distinguish these from a different risk preference
+despite shared reasoning.
 
 ## Write for Fidelity, Clarity, and Elegance
 
@@ -198,7 +199,7 @@ assurances with statements that another person can check:
 | “Actively progressing”      | Actual changes, current blocker, next milestone, and time.         |
 | “Probably fine”             | What passed verification, remaining risk, and confidence.          |
 | “As soon as possible”       | Owner, deadline, escalation owner, and when to involve them.       |
-| “Everyone basically agrees” | Who agreed, who objects, and who has decision authority.           |
+| “Everyone basically agrees” | Who agreed, who objects, and who has authority to act.             |
 | “It's complicated”          | Which subjects, dependencies, conflicts, or unknowns matter.       |
 | “The Agent analyzed it”     | Its facts, the member's verification, and the conclusion's limits. |
 

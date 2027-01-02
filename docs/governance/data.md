@@ -77,7 +77,8 @@ explanations, and conclusions the data cannot support.
 
 ## Admit a Durable Data Asset
 
-Before data enters a lasting work system, **all eight conditions must hold**:
+**Asset admission** requires all eight conditions before data enters a lasting
+work system:
 
 | Condition                    | What to inspect                                                              |
 | ---------------------------- | ---------------------------------------------------------------------------- |
@@ -94,8 +95,8 @@ If any condition is unmet, you must label the data exploratory, temporary,
 limited-use, or awaiting verification. A limited use requires its own evidence
 and permission; it does not make the data a fully qualified asset. You must
 close the specific completion claim through [execution and
-delivery](deliver.md). An admitted asset may serve the uses its last condition
-lists; any other use needs its own use admission.
+delivery](deliver.md). An asset admitted under asset admission may serve the uses
+its last condition lists; any other use needs its own use admission.
 
 ## Move from a Signal to Controlled Use
 
@@ -131,7 +132,8 @@ that decision. The task lead brings the evidence and open risks to the decision 
 
 You should assess technical feasibility and business value separately. You must
 label data according to its evidence and permission: exploratory, temporary,
-limited-use, awaiting verification, or admitted. Use admission permits a
+limited-use, awaiting verification, or admitted under asset admission. Use
+admission permits a
 specified use under stated conditions; adoption is observed use within them, not
 inferred from deployment.
 
@@ -187,14 +189,15 @@ nine.
 | Platform engineering       | 平台工程 | Vertical   | The shared data platform, as the capability center: ingestion and landing, processing and warehousing, data-governance tooling, evaluation support for data science, and internal tools.                           |
 | Infrastructure             | 基础设施 | Vertical   | The resource center: compute (including AI compute), storage, network, and cloud resources, with their capacity, reliability, and cost.                                                                            |
 | Paradigm research          | 范式研究 | Horizontal | The department's technical direction, such as agents and big data.                                                                                                                                                 |
-| Product governance         | 产品治理 | Horizontal | Data services and products: their value, admission, permissions, and exit.                                                                                                                                         |
+| Product governance         | 产品治理 | Horizontal | Data services and products: their value, use admission, permissions, and exit.                                                                                                                                         |
 | Operations and delivery    | 运营交付 | Horizontal | Department operations, priorities, resources and dependencies, and the delivery of projects.                                                                                                                       |
 
 The [decision owner](charter.md#roles-and-records) must assign responsibility
 for the actual work. You must distinguish its output, the activities that
 produce or support it, and who decides and accepts it. The following
 responsibilities may overlap in one person or team. The decision owner must
-assign them through the department's current role and authority arrangements.
+assign them through the department's current arrangement of roles and authority
+to act.
 
 | Responsibility | Work that must be owned                                                                                                                 |
 | -------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -206,7 +209,7 @@ assign them through the department's current role and authority arrangements.
 
 Every data item must have a domain owner, a production owner once it enters
 production, platform support, and governance and delivery interfaces. Unless
-the department's role and authority arrangements say otherwise, they fall to
+the department's arrangement of roles and authority to act says otherwise, they fall to
 the functions this way. The domain owner is the function that knows the kind
 and frequency of the data: development and production for minute-level, tick,
 and snapshot data; analysis and modeling for daily and lower-frequency
@@ -229,7 +232,7 @@ L2 work](charter.md#form-follows-risk), you must name its accountable owner,
 decision mandate, and acceptor in the existing work record. These assignments
 may be held by the same person under the conditions in [roles and
 records](charter.md#roles-and-records). A shared interface does not transfer
-responsibility or grant authority over another owner's judgment.
+responsibility or grant authority to act over another owner's judgment.
 
 ### Assign Modeling and Lifecycle Decisions
 
@@ -249,7 +252,7 @@ cannot grant business or use permission.
 
 Asset governance retains permission and exit controls; production retains
 release and recovery. The task lead coordinates the decisions without taking
-over their owners' authority. You must apply the department's existing
+over their owners' authority to act. You must apply the department's existing
 assignments.
 
 #### Worked change: a shared issuer identifier
@@ -320,7 +323,7 @@ Before handing over a result, its owner must identify:
 You must keep these details with the [existing work
 evidence](deliver.md#evidence-sets-the-limit-of-the-claim). You must apply the
 [charter's risk-level safeguards](charter.md#form-follows-risk), including
-independent review for L2 work. The existing authority may also require
+independent review for L2 work. The existing authority to act may also require
 specialist review. Neither removes implementation quality responsibility or
 requires a new testing team. Verification supports acceptance, use admission,
 and release decisions; passing checks cannot grant them.
@@ -330,7 +333,7 @@ and release decisions; passing checks cannot grant them.
 Changes to production, shared assets, or critical management chains (data
 chains that feed key management decisions or reports) require:
 
-- A defined subject, impact, task lead, and authority.
+- A defined subject, impact, task lead, and authority to act.
 - Replayable inputs, logic, version, and outputs.
 - Tests, acceptance against agreed criteria, and operational observation.
 - A release window and rollback or degradation path.

@@ -78,7 +78,7 @@ path](#grow-capability-through-real-work).
 
 A grade's requirements are the items stated in the two columns of its row. A grade
 shows the responsibility a member can carry when the authorized owner assigns it;
-it does not itself grant authority ([two kinds of
+it does not itself grant authority to act ([two kinds of
 authority](charter.md#two-kinds-of-authority)).
 
 "Independently" means the next person can use what was delivered as it is, with

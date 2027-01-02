@@ -80,7 +80,7 @@ see [Contributing](../../CONTRIBUTING.md).
 
 1. **Frame** the subject, outcome, and limits.
 2. **Analyze** facts, the model, and alternatives.
-3. **Decide** within authority.
+3. **Decide** within your authority to act.
 4. **Execute** bounded action.
 5. **Verify** current evidence.
 6. **Learn** what to retain, revise, or retire.
@@ -136,7 +136,7 @@ When a data error, production failure, or permission or compliance breach
 threatens data, production, downstream use, or compliance:
 
 1. **Whoever discovers it** takes containment steps within their existing
-   authority and notifies the responsible data or production owner: the [domain
+authority to act and notifies the responsible data or production owner: the [domain
    or production owner](data.md#ownership-and-change-boundaries) of the affected
    data, who can differ from the person in step 2. Whoever discovers it also
    notifies the person in step 2.
@@ -151,7 +151,7 @@ authority to act.
 
 You must contain the impact before completing the record when recording first
 would delay the response. You must record who decided what, the facts and
-authority they used, the measure's expiry, takeover owner, and rollback
+authority to act they used, the measure's expiry, takeover owner, and rollback
 condition. Once risk is controlled, the person responsible for the affected work
 must verify the correction on affected data and dependent uses, complete the
 record, and review the cause. Repeated emergency exceptions of the same kind
