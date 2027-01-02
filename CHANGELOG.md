@@ -18,11 +18,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   (Change `record-consumer-v11-6-0`).
 - The land guide puts `--peer PEER` on the retire preview only and calls `no_run` a blocking
   gap; the guides index defines `TREE_URL` (Change `fix-guide-review-findings`).
-- Eight guideline pages move pending faults into their owner sentences: the delivery
-  completion list, the communication table row, the two labels in the human-agent page, the
-  README's expression standard, and the data page's retirement paragraph (Change
-  `fix-pending-guideline-faults`).
-- The charter, communication, data, delivery and human-agent pages state the remaining local
+- Eight guideline pages state pending faults in their owning sentences: the purpose wording,
+  the Agents term, the stop-and-escalate wording, decision-owner naming, the meeting-heading
+  link, the delivery state, the disagreement classification, and the availability and grain
+  definitions (Change `fix-pending-guideline-faults`).
+- The README, communication, data, delivery and human-agent pages state the remaining local
   guideline faults in their own sentences (Change `fix-remaining-guideline-faults`).
 
 ## [11.6.0] - 2027-01-01
