@@ -30,14 +30,14 @@ resolve any conflict before acting."
 
 ### 2. Name the rows that have an answerer
 
-The README says the guidelines "keep apart the [six meanings](../../../docs/governance/decide.md#keep-six-meanings-distinct),
+The README says the guidelines "keep apart the [six meanings](../../../../docs/governance/decide.md#keep-six-meanings-distinct),
 and say who answers for a fact, a decision, and an action", the three rows of that table
 whose "State with it" column names a source or owner.
 
 ### 3. Keep the link label
 
 The unified label `before acting` stays as the link text; the sentence around it changes:
-"Before making a change, it must check the conditions in [before acting](../../../docs/governance/deliver.md#before-acting)."
+"Before making a change, it must check the conditions in [before acting](../../../../docs/governance/deliver.md#before-acting)."
 
 ## Risks / Trade-offs
 

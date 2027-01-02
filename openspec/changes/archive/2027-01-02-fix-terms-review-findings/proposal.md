@@ -17,7 +17,7 @@ sentences whose meaning slipped during the edit:
 
 - `docs/governance/charter.md` requires the authority to waive an obligation itself.
 - `README.md` says who answers for a fact, a decision, and an action.
-- `docs/governance/human-agent.md` checks the conditions in [before acting](../../../docs/governance/deliver.md#before-acting).
+- `docs/governance/human-agent.md` checks the conditions in [before acting](../../../../docs/governance/deliver.md#before-acting).
 - `CHANGELOG.md` records the fixes under `Unreleased`.
 
 No specification or check changes.
