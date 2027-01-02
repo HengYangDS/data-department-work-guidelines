@@ -47,7 +47,7 @@ the same guidance; each topic owns its rules and points to the related work.
     migrate](governance/data.md#retire-an-interface-only-after-its-consumers-migrate).
 - [Verify and close work](governance/deliver.md#close-the-work): Match the deliverable,
   current verification, limits, and acceptance to the agreed completion conditions.
-  - Before execution: [Check the commitment](governance/deliver.md#before-acting).
+  - Before execution: [Before acting](governance/deliver.md#before-acting).
 
 ## Collaboration and Improvement
 
@@ -61,7 +61,7 @@ the same guidance; each topic owns its rules and points to the related work.
   causes harm.
 - [Delegate to an Agent](governance/human-agent.md#set-the-delegation-boundary):
   Set scope, stop conditions, and verification; retain human responsibility.
-  - Before execution: [Check the preconditions](governance/deliver.md#before-acting).
+  - Before execution: [Before acting](governance/deliver.md#before-acting).
   - Before acceptance: [Check the actual
     output](governance/human-agent.md#check-agent-output).
   - Stop or hand over: [Stop](governance/charter.md#stop-and-escalate), or [report and
@@ -100,8 +100,10 @@ An Agent's delegation and execution limits are in
 ## Maintain This Repository
 
 [Contributing](../CONTRIBUTING.md) leads to the OpenSpec and ETHOS rules for
-changing this repository. [Decision records](decisions/README.md) keep choices
-that current rules alone cannot explain. The [rewritten history
+changing this repository. OpenSpec records a change's intent, design, and tasks;
+the installed ETHOS validates, proves, lands, and publishes it.
+[Decision records](decisions/README.md) keep choices that current rules alone
+cannot explain. The [rewritten history
 map](reference/rewrite-map.md) resolves an id that the 2026-12-28 history
 rewrite replaced.
 

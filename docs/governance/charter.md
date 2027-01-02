@@ -177,16 +177,6 @@ Interfaces may be shared; end-to-end responsibility must not dissolve into
 “everyone.” The [data topic](data.md#ownership-and-change-boundaries) owns the
 default lead arrangement for cross-domain work.
 
-You should keep a concept, role, process, tool, or document when it serves a
-current obligation or produces evidenced net benefit. You should combine or
-retire it when another owner can carry the same duty more clearly at lower cost.
-Keeping, combining, or retiring an admitted department practice follows
-[practice and evolution](evolve.md). A method must pass the [practice-admission
-test](evolve.md#admit-practices-and-prevent-recurrence) before it becomes a
-department rule. You should prefer one clear interface or automatic check to
-recurring meetings and reminders when they control the same risk. You should not
-build a large platform for a low-risk, occasional problem.
-
 ## Roles and Records
 
 The **decision owner** is the person whose authority, in the order under [two
@@ -214,6 +204,16 @@ topics each cover a subject with its own owner and lifecycle: [data](data.md),
 
 **Accountability:** The department head owns these guidelines and may appoint
 maintainers to organize calibration and revisions.
+
+You should keep a concept, role, process, tool, or document when it serves a
+current obligation or produces evidenced net benefit. You should combine or
+retire it when another owner can carry the same duty more clearly at lower cost.
+Keeping, combining, or retiring an admitted department practice follows
+[practice and evolution](evolve.md). A method must pass the [practice-admission
+test](evolve.md#admit-practices-and-prevent-recurrence) before it becomes a
+department rule. You should prefer one clear interface or automatic check to
+recurring meetings and reminders when they control the same risk. You should not
+build a large platform for a low-risk, occasional problem.
 
 [`VERSION`](../../VERSION) identifies the edition in preparation or the last
 release. Working branches may include [Unreleased

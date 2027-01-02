@@ -22,8 +22,9 @@ delegated boundary.
 ## Set the Delegation Boundary
 
 People retain direction, authorization, decisions, and responsibility for
-consequences. An Agent is an executing or reasoning entity, not a source of
-organizational authorization.
+consequences. An Agent is a software system that executes or reasons under a
+member's delegation; it is not a member and is not a source of organizational
+authorization.
 
 A delegation of [L1 or L2 work](charter.md#form-follows-risk) states:
 
@@ -120,8 +121,8 @@ model](decide.md#use-the-smallest-sufficient-model) before expanding detail;
 load only relevant material; and advance in reversible, verifiable steps within
 its authority and agreed scope, without incidental changes.
 
-Before making a change, it must check the [execution
-preconditions](deliver.md#before-acting). For extended or interrupted work, it
+Before making a change, it must check the [before acting](deliver.md#before-acting)
+preconditions. For extended or interrupted work, it
 must keep the state needed to continue in the existing work record.
 
 Agent memory and output are [leads](charter.md#two-kinds-of-authority). The
