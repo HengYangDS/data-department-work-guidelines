@@ -14,6 +14,11 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The repository runs ETHOS 0.3.0-beta.4: `.config/mise/config.toml` declares it in place of
+  0.3.0-beta.3, and native `mise lock` holds it with the same three platforms. This release
+  moves the generated GitHub workflow to `jdx/mise-action` v5.8.0, adds the default forge
+  template set and the `document-role-home` reporting obligation, and accepts `style` in the
+  commit grammar. No requirement of a specification changes (`skip_specs`).
 - The consumer register records `architecture-publications` at `v11.6.0`, 2027-01-01 reply
   (Change `record-consumer-v11-6-0`).
 - The land guide puts `--peer PEER` on the retire preview only and calls `no_run` a blocking
