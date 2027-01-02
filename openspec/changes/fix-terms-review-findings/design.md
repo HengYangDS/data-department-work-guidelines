@@ -37,7 +37,7 @@ whose "State with it" column names a source or owner.
 ### 3. Keep the link label
 
 The unified label `before acting` stays as the link text; the sentence around it changes:
-"Before making a change, it must check the conditions in [before acting](deliver.md#before-acting)."
+"Before making a change, it must check the conditions in [before acting](../../../docs/governance/deliver.md#before-acting)."
 
 ## Risks / Trade-offs
 
