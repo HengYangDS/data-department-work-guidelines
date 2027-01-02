@@ -241,19 +241,19 @@ You must keep these decisions distinct when planning a data change:
 | Decision           | What must be settled                                                                                                                                     | Accountable owner                                                         |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | Business modeling  | Entities, relationships, rules, and metric meanings.                                                                                                     | Authorized domain owners.                                                 |
-| Data modeling      | Grain, identifiers and keys, constraints, time and version rules, and representation of the agreed meaning.                                              | Named data-model owner; shared definitions need one owner across domains. |
-| Development        | Preservation of the agreed model in implementation, tests, and interfaces.                                                                               | Development owner.                                                        |
-| Technical choices  | Architecture, compatibility, reliability and capacity limits, shared standards, and dependencies.                                                        | Technical owner acting within the existing mandate.                       |
-| Product management | Intended consumers, use, value, acceptance, and evolution; consumer impact, versioning, migration or deprecation notice, and evidence before retirement. | Product owner for the asset or service.                                   |
+| Data modeling      | Grain, identifiers and keys, constraints, time and version rules, and representation of the agreed meaning.                                              | Domain owner, with one named owner for shared definitions across domains. |
+| Development        | Preservation of the agreed model in implementation, tests, and interfaces.                                                                               | Production owner.                                                         |
+| Technical choices  | Architecture, compatibility, reliability and capacity limits, shared standards, and dependencies.                                                        | Platform owner acting within the existing mandate.                        |
+| Product management | Intended consumers, use, value, acceptance, and evolution; consumer impact, versioning, migration or deprecation notice, and evidence before retirement. | Governance owner for the asset or service.                                |
 
 You must bring conflicting meanings to the authorized domain owners. Choosing a
 convenient schema does not resolve that conflict, and a technical decision
 cannot grant business or use permission.
 
-Asset governance retains permission and exit controls; production retains
-release and recovery. The task lead coordinates the decisions without taking
-over their owners' authority to act. You must apply the department's existing
-assignments.
+The governance owner retains permission and exit controls; the production
+owner retains release and recovery. The task lead coordinates the decisions
+without taking over their owners' authority to act. You must apply the
+department's existing assignments.
 
 #### Worked change: a shared issuer identifier
 
@@ -264,16 +264,16 @@ wrong entities or loses matches. Apply the
 [modeling and lifecycle responsibilities](#assign-modeling-and-lifecycle-decisions)
 to this change.
 
-Business and data-model owners resolve identity and its time rules, including
-any conflict between domain definitions. Development checks affected joins
-against the agreed meaning; technical owners check compatibility. The product
-owner identifies dependent consumers and their migration. Production plans
-release and recovery, and governance confirms permission and exit conditions.
-The task lead coordinates the unresolved decisions.
+The domain owners resolve identity and its time rules, including any conflict
+between domain definitions. The production owner checks affected joins against
+the agreed meaning; the platform owner checks compatibility. The governance
+owner identifies dependent consumers and their migration. The production owner
+plans release and recovery, and the governance owner confirms permission and
+exit conditions. The task lead coordinates the unresolved decisions.
 
 Compare the old and proposed joins on the same source snapshot and reporting
 cutoff. Agree on the expected entities, reporting grain, and valid time ranges
-with the business and data-model owners before interpreting the differences:
+with the domain owners before interpreting the differences:
 
 - Compare old and proposed match status to identify lost and newly matched
   entities. Investigate unmatched rows, distinguishing intended coverage changes
@@ -305,11 +305,12 @@ successor or is no longer an active consumer under the authorized decision.
 
 ### Own Implementation and Verification
 
-Engineering owners carry responsibility from requirements and design through
-implementation, verification, release, operational feedback, and improvement,
-as applicable to the work. Development and verification are activities within
-that responsibility, not separate teams or a transfer of quality to the next
-stage. Professional owners verify the judgments and models within their remit.
+Production and platform owners carry responsibility from requirements and
+design through implementation, verification, release, operational feedback,
+and improvement, as applicable to the work. Development and verification are
+activities within that responsibility, not separate teams or a transfer of
+quality to the next stage. Domain owners verify the judgments and models within
+their remit.
 
 Before handing over a result, its owner must identify:
 

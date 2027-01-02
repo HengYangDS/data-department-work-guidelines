@@ -14,6 +14,9 @@ remain in Git history rather than being relabeled as formal SemVer releases.
 
 ### Changed
 
+- The escalation example in the communication page follows its four-part order; the
+  human-agent page states each of two duties once; and the data page uses the five
+  responsibility names for owners throughout (Change `fix-last-pending-guideline-items`).
 - The charter again requires the authority to waive an obligation itself; the root README
   says who answers for a fact, a decision and an action; and the human-agent page checks
   the conditions in the before acting section (Change `fix-terms-review-findings`).
