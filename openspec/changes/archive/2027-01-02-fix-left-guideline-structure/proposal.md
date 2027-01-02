@@ -8,11 +8,11 @@ defines an Agent without saying it is not a member.
 
 ## What Changes
 
-- [the charter](../../../docs/governance/charter.md) moves the keep-and-retire paragraph into
+- [the charter](../../../../docs/governance/charter.md) moves the keep-and-retire paragraph into
   `Guideline Stewardship`.
-- [the task map](../../../docs/README.md) glosses OpenSpec and ETHOS and uses one label for the
+- [the task map](../../../../docs/README.md) glosses OpenSpec and ETHOS and uses one label for the
   `Before Acting` link.
-- [the human-agent page](../../../docs/governance/human-agent.md) states that an Agent is not a
+- [the human-agent page](../../../../docs/governance/human-agent.md) states that an Agent is not a
   member and uses the same `Before Acting` label.
 - No specification, check or contributor command changes.
 
