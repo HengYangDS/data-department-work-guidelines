@@ -46,8 +46,8 @@ You must state the purpose of the exchange before presenting the detail.
 - **Next action:** You must state it with what the Action row of the [six
   meanings](decide.md#keep-six-meanings-distinct) lists.
 
-You must say “I don't know” when that is true. You must not hide the point
-behind jargon or background.
+You should answer a question first, then explain. You must say “I don't know”
+when that is true. You must not hide the answer behind jargon or background.
 
 In a follow-up, you keep the discussion's terms as [analysis and
 decisions](decide.md#keep-six-meanings-distinct) requires.
@@ -74,8 +74,8 @@ as resolution.
 
 You should challenge propositions, evidence, and costs, not personalities or
 motives. You should locate disagreement in facts, inference, values, resources,
-or authority, and distinguish a different risk preference despite shared
-reasoning.
+or authority, and distinguish these from a different risk preference despite
+shared reasoning.
 
 ## Write for Fidelity, Clarity, and Elegance
 
@@ -153,7 +153,8 @@ limits, and requested action easy to find.
 Before sending, you should check the title, first screen, sources,
 counterexamples, terminology, [classification
 basis](decide.md#use-the-smallest-sufficient-model), and causal chain; a
-timeline alone does not prove cause. You should link to an existing source of truth rather than copying it.
+timeline alone does not prove cause. You should link to an existing source of
+truth rather than copying it.
 
 You must revise every sentence that does not help the reader understand, judge,
 or act. You must keep examples, qualifications, and transitions that carry

@@ -43,7 +43,7 @@ You must explain which judgment the information you collect could change.
 [Stop and escalate](charter.md#stop-and-escalate) says when to stop.
 
 For [L1 and L2 work](charter.md#form-follows-risk), you should state the
-answers above against six boundaries:
+answers above in six parts:
 
 - **Subject:** The system, data, people, or decision.
 - **Scope:** What is in and out.
@@ -64,7 +64,7 @@ its row lists.
 | Hypothesis | What explanation remains untested?          | What observation could refute it.                 |
 | Inference  | What follows from which facts and premises? | Reasoning and alternative explanations.           |
 | Judgment   | How is the result evaluated?                | Criterion, confidence, and limits.                |
-| Decision   | What did the decision owner choose?         | Decision owner, trade-off, and revisit condition. |
+| Decision   | What was chosen?                            | Decision owner, trade-off, and revisit condition. |
 | Action     | Who will do what?                           | Owner, deadline, and completion condition.        |
 
 Besides the [leads](charter.md#two-kinds-of-authority) that the charter lists,

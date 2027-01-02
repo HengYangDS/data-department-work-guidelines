@@ -21,9 +21,9 @@ You must make the commitment, owner, and completion condition visible first. A l
 every link from the decision owner to acceptance stays required. [Stop and
 escalate](charter.md#stop-and-escalate) says when to stop.
 
-A commitment runs from the decision owner and subject through the commitment and
-boundary, bounded action, current evidence, and bounded claim to acceptance and
-learning.
+The chain runs from the decision owner and subject, through the commitment and
+its boundary, the bounded action, and current evidence, to a bounded claim,
+acceptance, and learning.
 
 These questions make the commitment visible:
 

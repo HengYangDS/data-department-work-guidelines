@@ -18,6 +18,12 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   (Change `record-consumer-v11-6-0`).
 - The land guide puts `--peer PEER` on the retire preview only and calls `no_run` a blocking
   gap; the guides index defines `TREE_URL` (Change `fix-guide-review-findings`).
+- Eight guideline pages move pending faults into their owner sentences: the delivery
+  completion list, the communication table row, the two labels in the human-agent page, the
+  README's expression standard, and the data page's retirement paragraph (Change
+  `fix-pending-guideline-faults`).
+- The charter, communication, data, delivery and human-agent pages state the remaining local
+  guideline faults in their own sentences (Change `fix-remaining-guideline-faults`).
 
 ## [11.6.0] - 2027-01-01
 
@@ -64,7 +70,7 @@ remain in Git history rather than being relabeled as formal SemVer releases.
   guide moves each consumer pin and the installed Skill, and evidence is written to the main
   checkout's `build/evidence/` from the start (Change `track-consumers-and-requests`).
 - The prose pass removes the reviewed AI-writing patterns and renames four headings, now
-  `#make-meetings-produce-decisions`, `#set-the-delegation-boundary`,
+  `#make-meetings-produce-a-decision-or-a-named-change`, `#set-the-delegation-boundary`,
   `#report-the-state-reached` and `#observe-the-system-through-measures`; every in-tree link is
   updated and the decision records keep their historical text (Change `improve-writing`).
 - The department-work Skill names work categories instead of mirroring the task map, keeps its

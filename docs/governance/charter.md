@@ -143,8 +143,9 @@ conditions](data.md#admit-a-durable-data-asset).
 
 You should understand the situation and reason from evidence. You must use the
 minimum structure needed for a sound decision and a reliable result, without
-forcing reality into a single model. You must revise the structure when the evidence changes. Old approaches, tools,
-documents, and sunk costs do not outrank new facts.
+forcing reality into a single model. You must revise a conclusion or structure
+when new evidence overturns it. Old approaches, tools, documents, and sunk costs
+do not outrank new facts.
 
 Rules serve judgment, and forms, diagrams, meeting counts, and tool runs do not
 replace outcomes.
