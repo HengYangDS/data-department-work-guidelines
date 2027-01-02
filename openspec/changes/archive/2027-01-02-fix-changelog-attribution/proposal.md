@@ -7,7 +7,7 @@ entries attribute their edits to the wrong Changes: the first lists edits made b
 
 ## What Changes
 
-- [the Changelog](../../../CHANGELOG.md) describes each of the two Changes since `v11.6.0` with
+- [the Changelog](../../../../CHANGELOG.md) describes each of the two Changes since `v11.6.0` with
   the pages and edits its own commit made.
 - No specification, check or contributor command changes.
 
